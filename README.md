@@ -6,7 +6,7 @@
 - [Machine-readable curriculum](data/curriculum.json)
 - [Lesson authoring and quality standard](docs/LESSON_STANDARD.md)
 
-Status: Phase 3A.1. Days 001–060 are implemented; Day 061–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
+Status: Phase 3B.6.1. Days 001–060 are implemented; Day 061–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
 90 minutes per day, 270 hours; TOPIK level 4 is an aspirational goal, not a guarantee. Everyday communication, Korean culture, travel, hobbies and relationships take priority over specialized business Korean.
 
 ## Run / preview
@@ -74,3 +74,6 @@ Status: Phase 3A.1. Days 001–060 are implemented; Day 061–180 are roadmap-on
 ## Phase 3B.5 — home and communication; Month 02 assessment
 - Days 055–059: 100 focus vocabulary slots, 60 contextual examples, 40 listening items, 40 writing/translation tasks, 50 quiz items, 40 dialogue turns, 30 reading lines, 20 expansion steps. Day 060: 30 objective questions (10 listening, 10 reading across five passages, 10 language), six writing tasks and three speaking tasks, separately self-scored. 90 minutes/day, cumulative scope Days 001–059, emphasis on Month 02. Objective pass 23/30, separate self-rating; not official TOPIK.
 - Home/furniture, chores, neighborhood, rescheduling, messages and promises. Review vocabulary 50 existing entries. Balanced shuffled answer positions; representative RR-based pronunciation and browser TTS; native/device QA pending. Month 02 complete at content level.
+
+## Phase 3B.6.1 — Content QA
+- Days 001–060 static audit: 56 exercise annotations filled, 5 titles aligned, two review labels corrected, Day 034 quiz repaired with versioned scoring. No new lesson days. See [QA report](docs/CONTENT_QA_001_060.md); run `node scripts/qa-content.mjs`. Independent native editorial and real-device audio QA pending.
