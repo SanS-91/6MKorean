@@ -67,3 +67,13 @@ tried=[];const broken=A.create({...env,synth:{getVoices(){throw Error('voices un
 tried=[];const silent=A.create({...env,appleMobile:true,synth:fallbackSynth});silent.play('안녕');tick();assert.equal(tried.length,2);assert.equal(tried[1].voice.voiceURI,'yuna');silent.cancel();
 tried=[];const denied=A.create({...env,appleMobile:true,synth:fallbackSynth});denied.play('안녕');tried[0].onerror({error:'not-allowed'});assert.equal(tried.length,1);assert.equal(denied.isActive(),false);
 console.log('Auto fallback on errors, silent start and missing voice list: passed.');
+
+const iosDefault={name:'Yuna',lang:'ko-KR',voiceURI:'ios-default',default:true},iosOther={name:'Korean Premium',lang:'ko-KR',voiceURI:'ios-other'};
+assert.equal(A.legacyVoice([iosOther,iosDefault]).voiceURI,'ios-default');assert.equal(A.legacyVoice([iosOther,iosDefault,google]).voiceURI,google.voiceURI);
+let iosCalls=[],iosCancel=0;const iosSynth={getVoices:()=>[iosOther,iosDefault],speak:u=>iosCalls.push(u),cancel:()=>iosCancel++};const ios=A.createLegacy({...env,synth:iosSynth});
+ios.play('안녕하세요.');assert.equal(iosCancel,1);assert.equal(iosCalls[0].text,'안녕하세요.');assert.equal(iosCalls[0].voice.voiceURI,'ios-default');assert.equal(iosCalls[0].lang,'ko-KR');assert.equal(iosCalls[0].pitch,undefined);assert.equal(tasks.size,0);iosCalls[0].onstart();iosCalls[0].onend();assert.equal(ios.isActive(),false);
+ios.play(['가','나'],{rate:.75});assert.equal(iosCalls.at(-1).rate,.75);iosCalls.at(-1).onend();tick();assert.equal(iosCalls.at(-1).text,'나');ios.cancel();
+ios.play('안녕');iosCalls.at(-1).onerror({error:'voice-unavailable'});assert.equal(iosCalls.at(-1).voice.voiceURI,'ios-other');iosCalls.at(-1).onend();ios.play('안녕');assert.equal(iosCalls.at(-1).voice.voiceURI,'ios-other');ios.cancel();
+iosSynth.getVoices=()=>[];ios.play('안녕');assert.equal(iosCalls.at(-1).voice,undefined);assert.equal(iosCalls.at(-1).lang,'ko-KR');ios.cancel();
+iosSynth.getVoices=()=>[iosOther];ios.play([{text:'가',silent:true},{text:'나',role:'M'}]);tick();tick();assert.equal(iosCalls.at(-1).text,'나');ios.cancel();
+console.log('Phase 2 direct Apple mobile compatibility path: passed.');

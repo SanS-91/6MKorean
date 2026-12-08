@@ -98,5 +98,62 @@ function create(env){
  }
  return {play,cancel,isActive:()=>active};
 }
-root.KoreanAudio={primary,secondary,key,korean,id,choose,rolePitch,dialogue,queue,clip,create};
+
+// Apple mobile compatibility: restore the direct Phase 2 speech path.
+// Keep queue/roleplay support, but no MP3 probing, pitch manipulation or start watchdog.
+function legacyVoice(voices,settings={},role="M"){
+ const ko=voices.filter(korean);
+ const explicit=role==="A"?settings.voiceA:role==="B"?settings.voiceB:settings.voiceMain;
+ return ko.find(v=>id(v)===explicit)||ko.find(google)||ko.find(v=>exact(v)&&v.default)||ko.find(exact)||ko[0]||null;
+}
+function createLegacy(env){
+ let generation=0,timer=null,current=null,active=false;
+ const bad=new Set();
+ function cancel(){generation++;active=false;env.clearTimeout(timer);timer=null;current=null;try{env.synth?.cancel()}catch{}}
+ function play(input,options={}){
+  const synth=env.synth;
+  if(!synth||!env.Utterance){env.status("Thiết bị không hỗ trợ giọng đọc trình duyệt.",true);return;}
+  const items=queue(input,options);
+  if(!items.length)return;
+  cancel();const token=generation,rate=Math.min(1.25,Math.max(.65,Number(options.rate)||1)),gap=Math.min(5000,Math.max(150,Number(options.gap)||650));
+  active=true;let i=0,used=new Set();
+  function next(){
+   if(token!==generation)return;
+   if(i>=items.length){active=false;current=null;env.status("Đã phát xong · "+[...used].join(" / "));return;}
+   const item=items[i];
+   const finish=()=>{if(token!==generation)return;current=null;i++;if(i<items.length)timer=env.setTimeout(next,options.shadow?Math.max(gap,Math.min(8000,1500+item.text.length*100)):gap);else next();};
+   if(item.silent){env.status("Đến lượt bạn nói · "+(i+1)+"/"+items.length);timer=env.setTimeout(finish,Math.min(12000,Math.max(2500,item.text.length*140)));return;}
+   const all=available(synth).filter(korean),preferred=legacyVoice(all,options,item.role);
+   const system={system:true,name:"Giọng hệ thống ko-KR"};
+   const keyOf=v=>v.system?"system-ko-KR":id(v);
+   const candidates=options.systemVoice===true?[system]:[preferred,...all.filter(v=>exact(v)&&v.default),...all.filter(exact),...all,system].filter(Boolean);
+   const unique=[...new Map(candidates.map(v=>[keyOf(v),v])).values()];
+   const fresh=unique.filter(v=>!bad.has(keyOf(v))),order=fresh.length?fresh:unique;
+   let j=0;
+   function say(){
+    if(token!==generation)return;
+    const v=order[j++];if(!v){active=false;env.status("Không phát được audio. Hãy kiểm tra giọng tiếng Hàn trên iPhone.",true);return;}
+    let u,started=false;
+    function error(code){if(token!==generation||current!==u)return;current=null;
+     if(!started&&!["canceled","interrupted","not-allowed"].includes(code)){bad.add(keyOf(v));if(j<order.length){say();return;}}
+     active=false;env.status("Không phát được audio: "+code+". Bấm nghe lại để thử giọng khả dụng.",true);
+    }
+    try{
+     u=new env.Utterance(item.text);current=u;
+     if(!v.system)u.voice=v;
+     u.lang="ko-KR";u.rate=rate;
+     u.onstart=()=>{if(token===generation&&current===u){started=true;bad.delete(keyOf(v));used.add(v.name);env.status("Đang phát "+(i+1)+"/"+items.length+" · "+v.name+" · "+rate+"× (iOS tương thích)");}};
+     u.onend=()=>{if(token===generation&&current===u){used.add(v.name);finish();}};
+     u.onerror=e=>error(e.error||"lỗi phát");
+     env.status("Đang chuẩn bị · "+v.name+" (iOS tương thích)");
+     synth.speak(u);
+    }catch(e){if(u&&current===u)error("lỗi giọng");else{bad.add(keyOf(v));say();}}
+   }
+   say();
+  }
+  next();
+ }
+ return {play,cancel,isActive:()=>active};
+}
+root.KoreanAudio={primary,secondary,key,korean,id,choose,rolePitch,dialogue,queue,clip,create,createLegacy,legacyVoice};
 })(globalThis);
