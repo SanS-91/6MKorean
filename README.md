@@ -103,3 +103,6 @@ Home restores the spacious hero and keeps two distinct Roadmap/Review paths. Six
 ## Phase 3B.6.5 — Final QA
 - Content and published index checks passed; 684 learning/audio/mock UI assertions passed (45 + 28 + 611), including all 60 lesson routes, 60 batch-specific skill routes and six roadmap months. Exact quiz threshold and backup consistency hardened. Lesson standard v1.2 matches actual assessment format and Month 03 targets.
 - [Final QA report](docs/FINAL_QA_001_060.md). Rebuild index after content edits; run `node scripts/qa-all.mjs`. Physical-device, native-language and fixed neural audio QA remain outstanding. Ready to start Month 03 content authoring, not full release certification.
+
+## Phase 3C.1A — Google Korean voice preference
+- Main learning audio prefers Google 한국의 when available, independent of dialogue roles; natural pitch, Korean-only fallback, and one-main-voice dialogue option. See [Google voice update](docs/AUDIO_GOOGLE_PRIORITY.md).

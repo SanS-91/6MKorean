@@ -7,18 +7,24 @@ const key=(text,role="A")=>JSON.stringify([role==="B"?"B":"A",normalize(text)]);
 const korean=v=>/^ko(?:[-_]|$)/i.test(v?.lang||"");
 const exact=v=>/^ko[-_]kr$/i.test(v?.lang||"");
 const id=v=>String(v?.voiceURI||v?.name||"");
+const google=v=>korean(v)&&/google/i.test(String(v?.name||"")+" "+id(v));
+const quality=v=>(exact(v)?100:0)+(/neural|natural|premium|enhanced/i.test(v.name)?40:0)+(v.default?3:0);
 const rank=(v,role)=> (exact(v)?100:0)+(/neural|natural|premium|enhanced/i.test(v.name)?20:0)+(role==="A"?/sun.?hi|heami|yuna|유나|선희|female/i.test(v.name)?30:0:/in.?joon|hyun.?su|지훈|인준|male\b/i.test(v.name)&&!/female/i.test(v.name)?30:0)+(v.default?3:0);
 function choose(voices,settings={}){
  const list=voices.filter(korean),sort=role=>[...list].sort((a,b)=>rank(b,role)-rank(a,role)||id(a).localeCompare(id(b)));
- const a=list.find(v=>id(v)===settings.voiceA)||sort("A")[0]||null;
+ const ranked=[...list].sort((a,b)=>Number(google(b))-Number(google(a))||quality(b)-quality(a)||id(a).localeCompare(id(b)));
+ const preferred=ranked.find(google)||null;
+ const main=list.find(v=>id(v)===settings.voiceMain)||ranked[0]||null;
+ const explicitA=list.find(v=>id(v)===settings.voiceA);
+ const a=explicitA||sort("A").find(v=>!preferred||id(v)!==id(preferred))||preferred||null;
  const requestedB=list.find(v=>id(v)===settings.voiceB&&id(v)!==id(a));
- const b=requestedB||sort("B").find(v=>id(v)!==id(a))||a;
- return {a,b,distinct:!!a&&!!b&&id(a)!==id(b),voices:sort("A")};
+ const b=requestedB||(preferred&&id(preferred)!==id(a)?preferred:null)||sort("B").find(v=>id(v)!==id(a))||a;
+ return {a,b,main,preferred,distinct:!!a&&!!b&&id(a)!==id(b),voices:ranked};
 }
-function rolePitch(pair,role,contrast=true){return contrast&&!pair.distinct&&pair.a?(role==="B"?.82:1.12):1;}
+function rolePitch(pair,role,contrast=false){return role!=="M"&&contrast&&!pair.distinct&&pair.a?(role==="B"?.82:1.12):1;}
 function dialogue(lines,skip=""){const roles=[...new Set(lines.map(x=>x[0]))];return lines.map(x=>({text:x[1],role:roles.indexOf(x[0])%2?"B":"A",silent:skip!==""&&x[0]===skip}));}
 function queue(input,options={}){
- const seq=(Array.isArray(input)?input:[input]).map(x=>typeof x==="string"?{text:normalize(x),role:"A",silent:false}:{text:normalize(x?.text),role:x?.role==="B"?"B":"A",silent:!!x?.silent}).filter(x=>x.text);
+ const seq=(Array.isArray(input)?input:[input]).map(x=>typeof x==="string"?{text:normalize(x),role:"M",silent:false}:{text:normalize(x?.text),role:x?.role==="B"?"B":x?.role==="A"?"A":"M",silent:!!x?.silent}).filter(x=>x.text);
  const repeat=[1,2,3].includes(Number(options.repeat))?Number(options.repeat):1;
  return Array.from({length:repeat},()=>seq).flat();
 }
@@ -37,14 +43,15 @@ function create(env){
   const live=()=>token===generation;
   function fail(msg){if(!live())return;cancel();env.status(msg,true);}
   function next(){if(!live())return;clear();if(i>=items.length){active=false;env.status("Đã phát xong · "+[...used].join(" / "));return;}const item=items[i];
-   const label=(i+1)+"/"+items.length+" · Vai "+item.role+" · "+rate+"×";
+   const label=(i+1)+"/"+items.length+" · "+(item.role==="M"?"Giọng học chính":"Vai "+item.role)+" · "+rate+"×";
    function done(){if(!live())return;clear();i++;timer=env.setTimeout(next,options.shadow?Math.max(gap,Math.min(8000,1500+item.text.length*100)):gap);}
    if(item.silent){env.status("Đến lượt bạn nói · "+label);timer=env.setTimeout(done,Math.min(12000,Math.max(2500,item.text.length*140)));return;}
-   function browser(){if(!live())return;const synth=env.synth,voices=choose(synth?.getVoices?.()||[],options);const v=item.role==="B"?voices.b:voices.a;
+   function browser(){if(!live())return;const synth=env.synth,voices=choose(synth?.getVoices?.()||[],options);const v=item.role==="M"?voices.main:item.role==="B"?voices.b:voices.a;
     if(!synth||!env.Utterance||!v){fail("Không có giọng tiếng Hàn trên thiết bị và chưa có MP3 cho mục này. Hãy cài giọng Hàn trong cài đặt hệ thống.");return;}
-    try{const u=new env.Utterance(item.text);utterance=u;u.voice=v;u.lang=v.lang;u.rate=rate;u.pitch=rolePitch(voices,item.role,options.contrast!==false);u.onstart=()=>{if(live())env.status("Browser TTS · "+v.name+" · "+label+(voices.distinct?"":options.contrast===false?" · một giọng":" · một giọng, đổi cao độ "+u.pitch+"×"));};u.onend=()=>{if(live()){utterance=null;done();}};u.onerror=e=>{if(live())fail("Browser TTS lỗi: "+(e.error||"không phát được"));};used.add("TTS "+v.name+(voices.distinct?"":options.contrast===false?"":" · đổi cao độ"));watchdog=env.setTimeout(()=>fail("Audio bị gián đoạn. Hãy bấm nghe lại."),Math.max(30000,item.text.length*450));synth.speak(u);}catch(e){fail("Không phát được giọng trình duyệt: "+e.message);}
+    try{const u=new env.Utterance(item.text);utterance=u;u.voice=v;u.lang=v.lang;u.rate=rate;u.pitch=rolePitch(voices,item.role,options.contrast===true);u.onstart=()=>{if(live())env.status("Browser TTS · "+v.name+" · "+label+(item.role==="M"?"":voices.distinct?"":options.contrast!==true?" · một giọng":" · một giọng, đổi cao độ "+u.pitch+"×"));};u.onend=()=>{if(live()){utterance=null;done();}};u.onerror=e=>{if(live())fail("Browser TTS lỗi: "+(e.error||"không phát được"));};used.add("TTS "+v.name+(item.role==="M"||voices.distinct||options.contrast!==true?"":" · đổi cao độ"));watchdog=env.setTimeout(()=>fail("Audio bị gián đoạn. Hãy bấm nghe lại."),Math.max(30000,item.text.length*450));synth.speak(u);}catch(e){fail("Không phát được giọng trình duyệt: "+e.message);}
    }
-   const src=options.mode==="browser"?null:clip(manifest,item);
+   const selected=choose(env.synth?.getVoices?.()||[],options);const selectedVoice=item.role==="M"?selected.main:item.role==="B"?selected.b:selected.a;
+   const src=options.mode==="browser"||google(selectedVoice)?null:clip(manifest,item);
    if(!src||!env.Audio){browser();return}
    try{const a=new env.Audio(src);media=a;let settled=false;
     const fallback=()=>{if(!live()||settled)return;settled=true;clear();a.onended=a.onerror=null;a.pause();if(media===a)media=null;browser();};
