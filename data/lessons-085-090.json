@@ -57,11 +57,11 @@
             {
               "ko": "비가 많이 오면 길이 막혀요.",
               "vi": "Nếu mưa nhiều đường tắc.",
-              "reading": "비가 만이 오면 기리 마켜요",
-              "guide": "bi-ga man-i o-myeon gi-ri ma-kyeo-yo",
+              "reading": "비가 마니 오면 기리 마켜요",
+              "guide": "bi-ga ma-ni o-myeon gi-ri ma-kyeo-yo",
               "pos": "Câu / cụm từ",
               "form": "V/A-(으)면",
-              "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+              "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm.",
               "note": "Nghe, nhắc lại rồi thay thông tin."
             },
             {
@@ -532,11 +532,11 @@
         {
           "ko": "비가 많이 오면 길이 막혀요.",
           "vi": "Nếu mưa nhiều đường tắc.",
-          "reading": "비가 만이 오면 기리 마켜요",
-          "guide": "bi-ga man-i o-myeon gi-ri ma-kyeo-yo",
+          "reading": "비가 마니 오면 기리 마켜요",
+          "guide": "bi-ga ma-ni o-myeon gi-ri ma-kyeo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)면; V/A-기 때문에",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -602,11 +602,11 @@
         {
           "ko": "봄에는 꽃이 많이 피기 때문에 공원이 아름다워요.",
           "vi": "Vì xuân nhiều hoa nở nên công viên đẹp.",
-          "reading": "보메는 꼬치 만이 피기 때무네 공워니 아름다워요",
-          "guide": "bo-me-neun kko-chi man-i pi-gi ttae-mu-ne gong-wo-ni a-reum-da-wo-yo",
+          "reading": "보메는 꼬치 마니 피기 때무네 공워니 아름다워요",
+          "guide": "bo-me-neun kko-chi ma-ni pi-gi ttae-mu-ne gong-wo-ni a-reum-da-wo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)면; V/A-기 때문에",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -690,11 +690,11 @@
             {
               "ko": "비가 많이 오면 길이 막혀요.",
               "vi": "Nếu mưa nhiều đường tắc.",
-              "reading": "비가 만이 오면 기리 마켜요",
-              "guide": "bi-ga man-i o-myeon gi-ri ma-kyeo-yo",
+              "reading": "비가 마니 오면 기리 마켜요",
+              "guide": "bi-ga ma-ni o-myeon gi-ri ma-kyeo-yo",
               "pos": "Câu / cụm từ",
               "form": "V/A-(으)면",
-              "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+              "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm.",
               "note": "Nghe, nhắc lại rồi thay thông tin.",
               "detail": "Nếu mưa nhiều đường tắc. · 춥으면 → 추우면 (ㅂ bất quy tắc)."
             },
@@ -857,11 +857,11 @@
         },
         {
           "ko": "아니요. 비가 많이 오는 때가 있어요.",
-          "reading": "아니요 비가 만이 오는 때가 이써요",
-          "guide": "a-ni-yo bi-ga man-i o-neun ttae-ga i-sseo-yo",
+          "reading": "아니요 비가 마니 오는 때가 이써요",
+          "guide": "a-ni-yo bi-ga ma-ni o-neun ttae-ga i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)면; V/A-기 때문에",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+          "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm."
         },
         {
           "ko": "비가 오면 주로 뭐 해요?",
@@ -923,11 +923,11 @@
           {
             "ko": "꽃이 많아서 매일 산책했어요.",
             "vi": "Vì nhiều hoa nên mỗi ngày đi dạo.",
-            "reading": "꼬치 만아서 매일 산채캐써요",
-            "guide": "kko-chi man-a-seo mae-il san-chae-kae-sseo-yo",
+            "reading": "꼬치 마나서 매일 산채캐써요",
+            "guide": "kko-chi ma-na-seo mae-il san-chae-kae-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-(으)면; V/A-기 때문에",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+            "change": "많아서 → [마나서]: Lược ㅎ trong ㄶ trước nguyên âm.",
             "note": "Nghe, nhắc lại rồi thay thông tin."
           },
           {
@@ -943,11 +943,11 @@
           {
             "ko": "날씨가 선선하면 오래 걸을 수 있어요.",
             "vi": "Nếu trời mát có thể đi bộ lâu.",
-            "reading": "날씨가 선선하면 오래 거를 수 이써요",
-            "guide": "nal-ssi-ga seon-seon-ha-myeon o-rae geo-reul su i-sseo-yo",
+            "reading": "날씨가 선선하면 오래 거를 쑤 이써요",
+            "guide": "nal-ssi-ga seon-seon-ha-myeon o-rae geo-reul ssu i-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-(으)면; V/A-기 때문에",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+            "change": "걸을 수 → [거를 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền.",
             "note": "Nghe, nhắc lại rồi thay thông tin."
           }
         ],
@@ -989,11 +989,11 @@
           "prompt": "Mưa từ khi nào?",
           "answer": "Buổi chiều",
           "meta": {
-            "reading": "오후부터 비가 내릴 거예요",
-            "guide": "o-hu-bu-teo bi-ga nae-ril geo-ye-yo",
+            "reading": "오후부터 비가 내릴 꺼예요",
+            "guide": "o-hu-bu-teo bi-ga nae-ril kkeo-ye-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-(으)면; V/A-기 때문에",
-            "change": "Cách đọc đại diện; lưu ý âm cuối và nhịp cụm."
+            "change": "내릴 거예요 → [내릴 꺼예요]: căng âm sau định ngữ -(으)ㄹ khi nói liền."
           }
         },
         {
@@ -1067,11 +1067,11 @@
           "prompt": "Độ ẩm thế nào?",
           "answer": "Thấp",
           "meta": {
-            "reading": "내이른 습또가 나즐 거예요",
-            "guide": "nae-i-reun seup-tto-ga na-jeul geo-ye-yo",
+            "reading": "내이른 습또가 나즐 꺼예요",
+            "guide": "nae-i-reun seup-tto-ga na-jeul kkeo-ye-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-(으)면; V/A-기 때문에",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+            "change": "낮을 거예요 → [나즐 꺼예요]: căng âm sau định ngữ -(으)ㄹ khi nói liền."
           }
         }
       ],
@@ -1081,11 +1081,11 @@
           "answer": "날씨가 따뜻하면 창문을 열 거예요.",
           "note": "Đáp án mẫu; đối chiếu ý và dạng chia.",
           "meta": {
-            "reading": "날씨가 따뜨타면 창무늘 열 거예요",
-            "guide": "nal-ssi-ga tta-tteu-ta-myeon chang-mu-neul yeol geo-ye-yo",
+            "reading": "날씨가 따뜨타면 창무늘 열 꺼예요",
+            "guide": "nal-ssi-ga tta-tteu-ta-myeon chang-mu-neul yeol kkeo-ye-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-(으)면; V/A-기 때문에",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+            "change": "열 거예요 → [열 꺼예요]: căng âm sau định ngữ -(으)ㄹ khi nói liền."
           }
         },
         {
@@ -1129,11 +1129,11 @@
           "answer": "저는 가을을 좋아해요. 날씨가 선선하면 자주 걸어요. 경치가 아름답기 때문에 사진을 많이 찍어요.",
           "note": "Đáp án mẫu; đối chiếu ý và dạng chia.",
           "meta": {
-            "reading": "저는 가으를 조아해요 날씨가 선선하면 자주 거러요 경치가 아름답끼 때무네 사지늘 만이 찌거요",
-            "guide": "jeo-neun ga-eu-reul jo-a-hae-yo nal-ssi-ga seon-seon-ha-myeon ja-ju geo-reo-yo gyeong-chi-ga a-reum-dap-kki ttae-mu-ne sa-ji-neul man-i jji-geo-yo",
+            "reading": "저는 가으를 조아해요 날씨가 선선하면 자주 거러요 경치가 아름답끼 때무네 사지늘 마니 찌거요",
+            "guide": "jeo-neun ga-eu-reul jo-a-hae-yo nal-ssi-ga seon-seon-ha-myeon ja-ju geo-reo-yo gyeong-chi-ga a-reum-dap-kki ttae-mu-ne sa-ji-neul ma-ni jji-geo-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-(으)면; V/A-기 때문에",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+            "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm."
           },
           "multiline": true
         },
@@ -1268,44 +1268,44 @@
       ],
       "expansion": [
         {
-          "ko": "봄이 오면 꽃이 피어요.",
-          "vi": "Khi xuân đến hoa nở.",
-          "reading": "보미 오면 꼬치 피어요",
-          "guide": "bo-mi o-myeon kko-chi pi-eo-yo",
+          "ko": "비가 와요.",
+          "vi": "Trời mưa.",
+          "reading": "비가 와요",
+          "guide": "bi-ga wa-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)면; V/A-기 때문에",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Câu gốc"
         },
         {
-          "ko": "날씨가 추우면 집에 있어요.",
-          "vi": "Nếu trời lạnh tôi ở nhà.",
-          "reading": "날씨가 추우면 지베 이써요",
-          "guide": "nal-ssi-ga chu-u-myeon ji-be i-sseo-yo",
+          "ko": "비가 많이 와요.",
+          "vi": "Trời mưa nhiều.",
+          "reading": "비가 마니 와요",
+          "guide": "bi-ga ma-ni wa-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)면; V/A-기 때문에",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Bổ sung thông tin / mẫu mới"
         },
         {
-          "ko": "기온이 내려가면 코트를 입어요.",
-          "vi": "Khi nhiệt độ giảm tôi mặc áo khoác.",
-          "reading": "기오니 내려가면 코트를 이버요",
-          "guide": "gi-o-ni nae-ryeo-ga-myeon ko-teu-reul i-beo-yo",
+          "ko": "비가 많이 오면 집에 있어요.",
+          "vi": "Nếu mưa nhiều tôi ở nhà.",
+          "reading": "비가 마니 오면 지베 이써요",
+          "guide": "bi-ga ma-ni o-myeon ji-be i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)면; V/A-기 때문에",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Phát triển câu"
         },
         {
-          "ko": "봄에는 꽃이 많이 피기 때문에 공원이 아름다워요.",
-          "vi": "Vì xuân nhiều hoa nở nên công viên đẹp.",
-          "reading": "보메는 꼬치 만이 피기 때무네 공워니 아름다워요",
-          "guide": "bo-me-neun kko-chi man-i pi-gi ttae-mu-ne gong-wo-ni a-reum-da-wo-yo",
+          "ko": "비가 많이 오면 집에서 책을 읽어요.",
+          "vi": "Nếu mưa nhiều tôi đọc sách ở nhà.",
+          "reading": "비가 마니 오면 지베서 채글 일거요",
+          "guide": "bi-ga ma-ni o-myeon ji-be-seo chae-geul il-geo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)면; V/A-기 때문에",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Vận dụng vào ngữ cảnh"
         }
       ],
       "contentDesign": {
@@ -1875,11 +1875,11 @@
         {
           "ko": "캠핑 장소를 찾느라고 시간이 많이 걸렸어요.",
           "vi": "Vì mải tìm nơi cắm trại nên mất nhiều thời gian.",
-          "reading": "캠핑 장소를 찬느라고 시가니 만이 걸려써요",
-          "guide": "kaem-ping jang-so-reul chan-neu-ra-go si-ga-ni man-i geol-lyeo-sseo-yo",
+          "reading": "캠핑 장소를 찬느라고 시가니 마니 걸려써요",
+          "guide": "kaem-ping jang-so-reul chan-neu-ra-go si-ga-ni ma-ni geol-lyeo-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-느라고; V-면서",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -2591,44 +2591,44 @@
       ],
       "expansion": [
         {
-          "ko": "텐트를 치느라고 점심을 늦게 먹었어요.",
-          "vi": "Vì mải dựng lều nên ăn trưa muộn.",
-          "reading": "텐트를 치느라고 점시믈 늗께 머거써요",
-          "guide": "ten-teu-reul chi-neu-ra-go jeom-si-meul neut-kke meo-geo-sseo-yo",
+          "ko": "걸어요.",
+          "vi": "Tôi đi bộ.",
+          "reading": "거러요",
+          "guide": "geo-reo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-느라고; V-면서",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-느라고; V-(으)면서",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Câu gốc"
         },
         {
-          "ko": "짐을 싸느라고 전화를 못 받았어요.",
-          "vi": "Vì mải xếp đồ nên không nghe điện thoại.",
-          "reading": "지믈 싸느라고 전화를 못 바다써요",
-          "guide": "ji-meul ssa-neu-ra-go jeon-hwa-reul mot ba-da-sseo-yo",
+          "ko": "숲을 걸어요.",
+          "vi": "Tôi đi bộ trong rừng.",
+          "reading": "수플 거러요",
+          "guide": "su-peul geo-reo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-느라고; V-면서",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-느라고; V-(으)면서",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Bổ sung thông tin / mẫu mới"
         },
         {
-          "ko": "캠핑 장소를 찾느라고 시간이 많이 걸렸어요.",
-          "vi": "Vì mải tìm nơi cắm trại nên mất nhiều thời gian.",
-          "reading": "캠핑 장소를 찬느라고 시가니 만이 걸려써요",
-          "guide": "kaem-ping jang-so-reul chan-neu-ra-go si-ga-ni man-i geol-lyeo-sseo-yo",
+          "ko": "숲을 걸으면서 새소리를 들어요.",
+          "vi": "Vừa đi bộ trong rừng vừa nghe tiếng chim.",
+          "reading": "수플 거르면서 새소리를 드러요",
+          "guide": "su-peul geo-reu-myeon-seo sae-so-ri-reul deu-reo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-느라고; V-면서",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-느라고; V-(으)면서",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Phát triển câu"
         },
         {
-          "ko": "밥을 먹으면서 계획을 세워요.",
-          "vi": "Vừa ăn cơm vừa lên kế hoạch.",
-          "reading": "바블 머그면서 계회글 세워요",
-          "guide": "ba-beul meo-geu-myeon-seo gye-hoe-geul se-wo-yo",
+          "ko": "친구와 숲을 걸으면서 새소리를 들어요.",
+          "vi": "Tôi cùng bạn vừa đi trong rừng vừa nghe tiếng chim.",
+          "reading": "친구와 수플 거르면서 새소리를 드러요",
+          "guide": "chin-gu-wa su-peul geo-reu-myeon-seo sae-so-ri-reul deu-reo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-느라고; V-면서",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-느라고; V-(으)면서",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Vận dụng vào ngữ cảnh"
         }
       ],
       "contentDesign": {
@@ -2713,11 +2713,11 @@
             {
               "ko": "신발이 젖었는데 갈아 신을 수 있어요?",
               "vi": "Giày ướt, đổi giày được không?",
-              "reading": "신바리 저전는데 가라 시늘 수 이써요",
-              "guide": "sin-ba-ri jeo-jeon-neun-de ga-ra si-neul su i-sseo-yo",
+              "reading": "신바리 저전는데 가라 시늘 쑤 이써요",
+              "guide": "sin-ba-ri jeo-jeon-neun-de ga-ra si-neul ssu i-sseo-yo",
               "pos": "Câu / cụm từ",
               "form": "V-는데 / A-(으)ㄴ데 / N인데",
-              "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+              "change": "신을 수 → [시늘 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền.",
               "note": "Nghe, nhắc lại rồi thay thông tin."
             }
           ]
@@ -3188,11 +3188,11 @@
         {
           "ko": "신발이 젖었는데 갈아 신을 수 있어요?",
           "vi": "Giày ướt, đổi giày được không?",
-          "reading": "신바리 저전는데 가라 시늘 수 이써요",
-          "guide": "sin-ba-ri jeo-jeon-neun-de ga-ra si-neul su i-sseo-yo",
+          "reading": "신바리 저전는데 가라 시늘 쑤 이써요",
+          "guide": "sin-ba-ri jeo-jeon-neun-de ga-ra si-neul ssu i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-는/(으)ㄴ데; V-다가",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "신을 수 → [시늘 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -3258,21 +3258,21 @@
         {
           "ko": "비가 그쳤는데 길에 물이 많아요.",
           "vi": "Mưa tạnh nhưng đường nhiều nước.",
-          "reading": "비가 그쳔는데 기레 무리 만아요",
-          "guide": "bi-ga geu-chyeon-neun-de gi-re mu-ri man-a-yo",
+          "reading": "비가 그쳔는데 기레 무리 마나요",
+          "guide": "bi-ga geu-chyeon-neun-de gi-re mu-ri ma-na-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-는/(으)ㄴ데; V-다가",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "많아요 → [마나요]: Lược ㅎ trong ㄶ trước nguyên âm.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
           "ko": "문이 닫혀 있는데 전화해 볼까요?",
           "vi": "Cửa đóng, thử gọi điện nhé?",
-          "reading": "무니 다텨 인는데 전화해 볼까요",
-          "guide": "mu-ni da-tyeo in-neun-de jeon-hwa-hae bol-kka-yo",
+          "reading": "무니 다처 인는데 전화해 볼까요",
+          "guide": "mu-ni da-cheo in-neun-de jeon-hwa-hae bol-kka-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-는/(으)ㄴ데; V-다가",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "닫혀 → [다처]: ㄷ + 히 → 치, dạng rút gọn 닫혀 [다처].",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -3347,11 +3347,11 @@
             {
               "ko": "신발이 젖었는데 갈아 신을 수 있어요?",
               "vi": "Giày ướt, đổi giày được không?",
-              "reading": "신바리 저전는데 가라 시늘 수 이써요",
-              "guide": "sin-ba-ri jeo-jeon-neun-de ga-ra si-neul su i-sseo-yo",
+              "reading": "신바리 저전는데 가라 시늘 쑤 이써요",
+              "guide": "sin-ba-ri jeo-jeon-neun-de ga-ra si-neul ssu i-sseo-yo",
               "pos": "Câu / cụm từ",
               "form": "V-는데 / A-(으)ㄴ데 / N인데",
-              "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+              "change": "신을 수 → [시늘 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền.",
               "note": "Nghe, nhắc lại rồi thay thông tin.",
               "detail": "Giày ướt, đổi giày được không? · 춥는데 → 추운데."
             }
@@ -3589,11 +3589,11 @@
           {
             "ko": "다행히 휴대폰으로 결제할 수 있었어요.",
             "vi": "May là có thể thanh toán bằng điện thoại.",
-            "reading": "다행히 휴대포느로 결제할 수 이써써요",
-            "guide": "da-haeng-hi hyu-dae-po-neu-ro gyeol-je-hal su i-sseo-sseo-yo",
+            "reading": "다행히 휴대포느로 결제할 쑤 이써써요",
+            "guide": "da-haeng-hi hyu-dae-po-neu-ro gyeol-je-hal ssu i-sseo-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-는/(으)ㄴ데; V-다가",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+            "change": "결제할 수 → [결제할 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền.",
             "note": "Nghe, nhắc lại rồi thay thông tin."
           }
         ],
@@ -3674,11 +3674,11 @@
           "prompt": "Vấn đề gì?",
           "answer": "Nước đọng",
           "meta": {
-            "reading": "기레 무리 만이 고여써요",
-            "guide": "gi-re mu-ri man-i go-yeo-sseo-yo",
+            "reading": "기레 무리 마니 고여써요",
+            "guide": "gi-re mu-ri ma-ni go-yeo-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-는/(으)ㄴ데; V-다가",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+            "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm."
           }
         },
         {
@@ -3914,44 +3914,44 @@
       ],
       "expansion": [
         {
-          "ko": "비가 오는데 우산이 없어요.",
-          "vi": "Trời mưa mà tôi không có ô.",
-          "reading": "비가 오는데 우사니 업써요",
-          "guide": "bi-ga o-neun-de u-sa-ni eop-sseo-yo",
+          "ko": "걸어요.",
+          "vi": "Tôi đi bộ.",
+          "reading": "거러요",
+          "guide": "geo-reo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V/A-는/(으)ㄴ데; V-다가",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-는데 / A-(으)ㄴ데 / N인데; V-다가",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Câu gốc"
         },
         {
-          "ko": "길이 미끄러운데 조심하세요.",
-          "vi": "Đường trơn, hãy cẩn thận.",
-          "reading": "기리 미끄러운데 조심하세요",
-          "guide": "gi-ri mi-kkeu-reo-un-de jo-sim-ha-se-yo",
+          "ko": "길을 걷다가 멈췄어요.",
+          "vi": "Đang đi bộ thì dừng.",
+          "reading": "기를 걷따가 멈춰써요",
+          "guide": "gi-reul geot-tta-ga meom-chwo-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V/A-는/(으)ㄴ데; V-다가",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-는데 / A-(으)ㄴ데 / N인데; V-다가",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Bổ sung thông tin / mẫu mới"
         },
         {
-          "ko": "오늘은 휴일인데 가게가 열려 있어요.",
-          "vi": "Ngày nghỉ nhưng cửa hàng mở.",
-          "reading": "오느른 휴이린데 가게가 열려 이써요",
-          "guide": "o-neu-reun hyu-i-rin-de ga-ge-ga yeol-lyeo i-sseo-yo",
+          "ko": "길을 걷다가 비를 맞았어요.",
+          "vi": "Đang đi thì bị dính mưa.",
+          "reading": "기를 걷따가 비를 마자써요",
+          "guide": "gi-reul geot-tta-ga bi-reul ma-ja-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V/A-는/(으)ㄴ데; V-다가",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-는데 / A-(으)ㄴ데 / N인데; V-다가",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Phát triển câu"
         },
         {
-          "ko": "책을 읽다가 잠이 들었어요.",
-          "vi": "Đang đọc sách thì ngủ thiếp.",
-          "reading": "채글 익따가 자미 드러써요",
-          "guide": "chae-geul ik-tta-ga ja-mi deu-reo-sseo-yo",
+          "ko": "길을 걷다가 비를 맞았는데 우산이 없었어요.",
+          "vi": "Đang đi thì bị dính mưa mà không có ô.",
+          "reading": "기를 걷따가 비를 마잔는데 우사니 업써써요",
+          "guide": "gi-reul geot-tta-ga bi-reul ma-jan-neun-de u-sa-ni eop-sseo-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V/A-는/(으)ㄴ데; V-다가",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-는데 / A-(으)ㄴ데 / N인데; V-다가",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Vận dụng vào ngữ cảnh"
         }
       ],
       "contentDesign": {
@@ -4075,11 +4075,11 @@
             {
               "ko": "제가 사진을 찍어 줄게요.",
               "vi": "Tôi sẽ chụp ảnh giúp bạn.",
-              "reading": "제가 사지늘 찌거 줄게요",
-              "guide": "je-ga sa-ji-neul jji-geo jul-ge-yo",
+              "reading": "제가 사지늘 찌거 줄께요",
+              "guide": "je-ga sa-ji-neul jji-geo jul-kke-yo",
               "pos": "Câu / cụm từ",
               "form": "V-아/어 주다",
-              "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+              "change": "줄게요 → [줄께요]: Căng âm trong đuôi -(으)ㄹ게요.",
               "note": "Nghe, nhắc lại rồi thay thông tin."
             },
             {
@@ -4551,11 +4551,11 @@
         {
           "ko": "제가 사진을 찍어 줄게요.",
           "vi": "Tôi sẽ chụp ảnh giúp bạn.",
-          "reading": "제가 사지늘 찌거 줄게요",
-          "guide": "je-ga sa-ji-neul jji-geo jul-ge-yo",
+          "reading": "제가 사지늘 찌거 줄께요",
+          "guide": "je-ga sa-ji-neul jji-geo jul-kke-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "줄게요 → [줄께요]: Căng âm trong đuôi -(으)ㄹ게요.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -4591,11 +4591,11 @@
         {
           "ko": "동생에게 노래를 불러 줄 거예요.",
           "vi": "Sẽ hát cho em nghe.",
-          "reading": "동생에게 노래를 불러 줄 거예요",
-          "guide": "dong-saeng-e-ge no-rae-reul bul-leo jul geo-ye-yo",
+          "reading": "동생에게 노래를 불러 줄 꺼예요",
+          "guide": "dong-saeng-e-ge no-rae-reul bul-leo jul kkeo-ye-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Cách đọc đại diện; lưu ý âm cuối và nhịp cụm.",
+          "change": "줄 거예요 → [줄 꺼예요]: căng âm sau định ngữ -(으)ㄹ khi nói liền.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -4621,11 +4621,11 @@
         {
           "ko": "촛불을 켜 주실 수 있어요?",
           "vi": "Có thể thắp nến giúp không?",
-          "reading": "촏뿌를 켜 주실 수 이써요",
-          "guide": "chot-ppu-reul kyeo ju-sil su i-sseo-yo",
+          "reading": "초뿌를 켜 주실 쑤 이써요",
+          "guide": "cho-ppu-reul kyeo ju-sil ssu i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "촛불을 → [초뿌를]: Cách đọc đại diện [초뿌를]; nối ㄹ. 주실 수 → [주실 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         }
       ],
@@ -4709,11 +4709,11 @@
             {
               "ko": "제가 사진을 찍어 줄게요.",
               "vi": "Tôi sẽ chụp ảnh giúp bạn.",
-              "reading": "제가 사지늘 찌거 줄게요",
-              "guide": "je-ga sa-ji-neul jji-geo jul-ge-yo",
+              "reading": "제가 사지늘 찌거 줄께요",
+              "guide": "je-ga sa-ji-neul jji-geo jul-kke-yo",
               "pos": "Câu / cụm từ",
               "form": "V-아/어 주다",
-              "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+              "change": "줄게요 → [줄께요]: Căng âm trong đuôi -(으)ㄹ게요.",
               "note": "Nghe, nhắc lại rồi thay thông tin.",
               "detail": "Tôi sẽ chụp ảnh giúp bạn. · 돕다 → 도와주다; 만들다 → 만들어 주다."
             },
@@ -4818,11 +4818,11 @@
         },
         {
           "ko": "제가 케이크를 주문해 줄게요.",
-          "reading": "제가 케이크를 주문해 줄게요",
-          "guide": "je-ga ke-i-keu-reul ju-mun-hae jul-ge-yo",
+          "reading": "제가 케이크를 주문해 줄께요",
+          "guide": "je-ga ke-i-keu-reul ju-mun-hae jul-kke-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Cách đọc đại diện; lưu ý âm cuối và nhịp cụm."
+          "change": "줄게요 → [줄께요]: Căng âm trong đuôi -(으)ㄹ게요."
         },
         {
           "ko": "그럼 저는 카드를 준비할게요.",
@@ -4842,19 +4842,19 @@
         },
         {
           "ko": "네, 비밀을 지킬게요.",
-          "reading": "네 비미를 지킬게요",
-          "guide": "ne bi-mi-reul ji-kil-ge-yo",
+          "reading": "네 비미를 지킬께요",
+          "guide": "ne bi-mi-reul ji-kil-kke-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+          "change": "지킬게요 → [지킬께요]: Căng âm trong đuôi -(으)ㄹ게요."
         },
         {
           "ko": "사진도 많이 찍어 주세요.",
-          "reading": "사진도 만이 찌거 주세요",
-          "guide": "sa-jin-do man-i jji-geo ju-se-yo",
+          "reading": "사진도 마니 찌거 주세요",
+          "guide": "sa-jin-do ma-ni jji-geo ju-se-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+          "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm."
         },
         {
           "ko": "물론이죠. 정말 기대돼요.",
@@ -5062,11 +5062,11 @@
           "answer": "카드를 써 줄게요.",
           "note": "Đáp án mẫu; đối chiếu ý và dạng chia.",
           "meta": {
-            "reading": "카드를 써 줄게요",
-            "guide": "ka-deu-reul sseo jul-ge-yo",
+            "reading": "카드를 써 줄께요",
+            "guide": "ka-deu-reul sseo jul-kke-yo",
             "pos": "Câu / cụm từ",
             "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-            "change": "Cách đọc đại diện; lưu ý âm cuối và nhịp cụm."
+            "change": "줄게요 → [줄께요]: Căng âm trong đuôi -(으)ㄹ게요."
           }
         },
         {
@@ -5098,11 +5098,11 @@
           "answer": "내일은 제 친구의 생일이에요. 작은 파티를 준비할까 해요. 동생이 케이크를 사 줄 거예요.",
           "note": "Đáp án mẫu; đối chiếu ý và dạng chia.",
           "meta": {
-            "reading": "내이른 제 친구의 생이리에요 자근 파티를 준비할까 해요 동생이 케이크를 사 줄 거예요",
-            "guide": "nae-i-reun je chin-gu-ui saeng-i-ri-e-yo ja-geun pa-ti-reul jun-bi-hal-kka hae-yo dong-saeng-i ke-i-keu-reul sa jul geo-ye-yo",
+            "reading": "내이른 제 친구의 생이리에요 자근 파티를 준비할까 해요 동생이 케이크를 사 줄 꺼예요",
+            "guide": "nae-i-reun je chin-gu-ui saeng-i-ri-e-yo ja-geun pa-ti-reul jun-bi-hal-kka hae-yo dong-saeng-i ke-i-keu-reul sa jul kkeo-ye-yo",
             "pos": "Câu / cụm từ",
             "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+            "change": "줄 거예요 → [줄 꺼예요]: căng âm sau định ngữ -(으)ㄹ khi nói liền."
           },
           "multiline": true
         },
@@ -5237,44 +5237,44 @@
       ],
       "expansion": [
         {
-          "ko": "이번 주에 작은 파티를 열까 해요.",
-          "vi": "Tôi định mở tiệc nhỏ tuần này.",
-          "reading": "이번 주에 자근 파티를 열까 해요",
-          "guide": "i-beon ju-e ja-geun pa-ti-reul yeol-kka hae-yo",
+          "ko": "꽃을 사요.",
+          "vi": "Tôi mua hoa.",
+          "reading": "꼬츨 사요",
+          "guide": "kko-cheul sa-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Câu gốc"
         },
         {
-          "ko": "친구에게 책을 선물할까 해요.",
-          "vi": "Định tặng sách cho bạn.",
-          "reading": "친구에게 채글 선물할까 해요",
-          "guide": "chin-gu-e-ge chae-geul seon-mul-hal-kka hae-yo",
+          "ko": "꽃을 살까 해요.",
+          "vi": "Tôi định mua hoa.",
+          "reading": "꼬츨 살까 해요",
+          "guide": "kko-cheul sal-kka hae-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Bổ sung thông tin / mẫu mới"
         },
         {
-          "ko": "카드를 손으로 쓸까 해요.",
-          "vi": "Định viết thiệp bằng tay.",
-          "reading": "카드를 소느로 쓸까 해요",
-          "guide": "ka-deu-reul so-neu-ro sseul-kka hae-yo",
+          "ko": "어머니께 꽃을 사 드릴까 해요.",
+          "vi": "Tôi định mua hoa tặng mẹ.",
+          "reading": "어머니께 꼬츨 사 드릴까 해요",
+          "guide": "eo-meo-ni-kke kko-cheul sa deu-ril-kka hae-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Phát triển câu"
         },
         {
-          "ko": "이 선물을 포장해 주세요.",
-          "vi": "Xin gói món quà này.",
-          "reading": "이 선무를 포장해 주세요",
-          "guide": "i seon-mu-reul po-jang-hae ju-se-yo",
+          "ko": "생일에 어머니께 꽃을 사 드릴까 해요.",
+          "vi": "Tôi định mua hoa tặng mẹ vào sinh nhật.",
+          "reading": "생이레 어머니께 꼬츨 사 드릴까 해요",
+          "guide": "saeng-i-re eo-meo-ni-kke kko-cheul sa deu-ril-kka hae-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄹ까 하다; V-아/어 주다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Vận dụng vào ngữ cảnh"
         }
       ],
       "contentDesign": {
@@ -5904,11 +5904,11 @@
         {
           "ko": "동료들의 응원 덕분에 자신감이 생겼어요.",
           "vi": "Nhờ đồng nghiệp cổ vũ tôi có tự tin.",
-          "reading": "동료드릐 응원 덕뿌네 자신가미 생겨써요",
-          "guide": "dong-ryo-deu-rui eung-won deok-ppu-ne ja-sin-ga-mi saeng-gyeo-sseo-yo",
+          "reading": "동뇨드레 응원 덕뿌네 자신가미 생겨써요",
+          "guide": "dong-nyo-deu-re eung-won deok-ppu-ne ja-sin-ga-mi saeng-gyeo-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "동료들의 → [동뇨드레]: ㄹ → ㄴ sau ㅇ; trợ từ 의 có thể đọc 에.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -5934,11 +5934,11 @@
         {
           "ko": "다음에는 시간이 더 많았으면 좋겠어요.",
           "vi": "Mong lần sau có nhiều thời gian hơn.",
-          "reading": "다으메는 시가니 더 만아쓰면 조케써요",
-          "guide": "da-eu-me-neun si-ga-ni deo man-a-sseu-myeon jo-ke-sseo-yo",
+          "reading": "다으메는 시가니 더 마나쓰면 조케써요",
+          "guide": "da-eu-me-neun si-ga-ni deo ma-na-sseu-myeon jo-ke-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "많았으면 → [마나쓰면]: Lược ㅎ; nối ㅆ sang nguyên âm.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -6165,19 +6165,19 @@
         },
         {
           "ko": "친구와 편하게 이야기할 수 있었으면 좋겠어요.",
-          "reading": "친구와 편하게 이야기할 수 이써쓰면 조케써요",
-          "guide": "chin-gu-wa pyeon-ha-ge i-ya-gi-hal su i-sseo-sseu-myeon jo-ke-sseo-yo",
+          "reading": "친구와 편하게 이야기할 쑤 이써쓰면 조케써요",
+          "guide": "chin-gu-wa pyeon-ha-ge i-ya-gi-hal ssu i-sseo-sseu-myeon jo-ke-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+          "change": "이야기할 수 → [이야기할 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền."
         },
         {
           "ko": "분명히 할 수 있을 거예요.",
-          "reading": "분명히 할 수 이쓸 거예요",
-          "guide": "bun-myeong-hi hal su i-sseul geo-ye-yo",
+          "reading": "분명히 할 쑤 이쓸 꺼예요",
+          "guide": "bun-myeong-hi hal ssu i-sseul kkeo-ye-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+          "change": "할 수 → [할 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền. 있을 거예요 → [이쓸 꺼예요]: căng âm sau định ngữ -(으)ㄹ khi nói liền."
         },
         {
           "ko": "응원해 줘서 정말 고마워요.",
@@ -6235,11 +6235,11 @@
           {
             "ko": "앞으로도 이런 날이 많았으면 좋겠어요.",
             "vi": "Mong sau này có nhiều ngày như vậy.",
-            "reading": "아프로도 이런 나리 만아쓰면 조케써요",
-            "guide": "a-peu-ro-do i-reon na-ri man-a-sseu-myeon jo-ke-sseo-yo",
+            "reading": "아프로도 이런 나리 마나쓰면 조케써요",
+            "guide": "a-peu-ro-do i-reon na-ri ma-na-sseu-myeon jo-ke-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+            "change": "많았으면 → [마나쓰면]: Lược ㅎ; nối ㅆ sang nguyên âm.",
             "note": "Nghe, nhắc lại rồi thay thông tin."
           }
         ],
@@ -6421,11 +6421,11 @@
           "answer": "오늘은 특별한 날이에요. 여러분이 도와준 덕분에 목표를 이뤘어요. 함께 좋은 추억을 많이 만들었으면 좋겠어요.",
           "note": "Đáp án mẫu; đối chiếu ý và dạng chia.",
           "meta": {
-            "reading": "오느른 특뼐한 나리에요 여러부니 도와준 덕뿌네 목표를 이뤄써요 함께 조은 추어글 만이 만드러쓰면 조케써요",
-            "guide": "o-neu-reun teuk-ppyeol-han na-ri-e-yo yeo-reo-bu-ni do-wa-jun deok-ppu-ne mok-pyo-reul i-rwo-sseo-yo ham-kke jo-eun chu-eo-geul man-i man-deu-reo-sseu-myeon jo-ke-sseo-yo",
+            "reading": "오느른 특뼐한 나리에요 여러부니 도와준 덕뿌네 목표를 이뤄써요 함께 조은 추어글 마니 만드러쓰면 조케써요",
+            "guide": "o-neu-reun teuk-ppyeol-han na-ri-e-yo yeo-reo-bu-ni do-wa-jun deok-ppu-ne mok-pyo-reul i-rwo-sseo-yo ham-kke jo-eun chu-eo-geul ma-ni man-deu-reo-sseu-myeon jo-ke-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+            "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm."
           },
           "multiline": true
         },
@@ -6436,11 +6436,11 @@
           "answer": "Khi mới học tiếng Hàn tôi rất căng thẳng. Nhờ thầy cô cổ vũ tôi tiếp tục học. Mong sau này nói tự nhiên hơn.",
           "note": "Chấp nhận diễn đạt tương đương.",
           "meta": {
-            "reading": "저는 처음 한구거를 배울 때 만이 긴장해써요 선생니믜 응원 덕뿌네 계속 공부해써요 아프로 더 자연스럽께 말해쓰면 조케써요",
-            "guide": "jeo-neun cheo-eum han-gu-geo-reul bae-ul ttae man-i gin-jang-hae-sseo-yo seon-saeng-ni-mui eung-won deok-ppu-ne gye-sok gong-bu-hae-sseo-yo a-peu-ro deo ja-yeon-seu-reop-kke mal-hae-sseu-myeon jo-ke-sseo-yo",
+            "reading": "저는 처음 한구거를 배울 때 마니 긴장해써요 선생니믜 응원 덕뿌네 계속 공부해써요 아프로 더 자연스럽께 말해쓰면 조케써요",
+            "guide": "jeo-neun cheo-eum han-gu-geo-reul bae-ul ttae ma-ni gin-jang-hae-sseo-yo seon-saeng-ni-mui eung-won deok-ppu-ne gye-sok gong-bu-hae-sseo-yo a-peu-ro deo ja-yeon-seu-reop-kke mal-hae-sseu-myeon jo-ke-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+            "change": "많이 → [마니]: Lược ㅎ trong ㄶ trước nguyên âm."
           },
           "multiline": true
         }
@@ -6560,44 +6560,44 @@
       ],
       "expansion": [
         {
-          "ko": "친구가 도와준 덕분에 일을 끝냈어요.",
-          "vi": "Nhờ bạn giúp tôi hoàn thành việc.",
-          "reading": "친구가 도와준 덕뿌네 이를 끈내써요",
-          "guide": "chin-gu-ga do-wa-jun deok-ppu-ne i-reul kkeun-nae-sseo-yo",
+          "ko": "합격했어요.",
+          "vi": "Tôi thi đỗ.",
+          "reading": "합껴캐써요",
+          "guide": "hap-kkyeo-kae-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-(으)ㄴ 덕분에 / N 덕분에; V/A-았/었으면 좋겠다",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Câu gốc"
         },
         {
-          "ko": "가족 덕분에 힘을 얻었어요.",
-          "vi": "Nhờ gia đình có thêm sức mạnh.",
-          "reading": "가족 덕뿌네 히믈 어더써요",
-          "guide": "ga-jok deok-ppu-ne hi-meul eo-deo-sseo-yo",
+          "ko": "시험에 합격했어요.",
+          "vi": "Tôi đã thi đỗ.",
+          "reading": "시허메 합껴캐써요",
+          "guide": "si-heo-me hap-kkyeo-kae-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-(으)ㄴ 덕분에 / N 덕분에; V/A-았/었으면 좋겠다",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Bổ sung thông tin / mẫu mới"
         },
         {
-          "ko": "매일 운동하는 덕분에 건강해졌어요.",
-          "vi": "Nhờ tập mỗi ngày tôi khỏe hơn.",
-          "reading": "매일 운동하는 덕뿌네 건강해져써요",
-          "guide": "mae-il un-dong-ha-neun deok-ppu-ne geon-gang-hae-jyeo-sseo-yo",
+          "ko": "친구가 도와준 덕분에 시험에 합격했어요.",
+          "vi": "Nhờ bạn giúp tôi thi đỗ.",
+          "reading": "친구가 도와준 덕뿌네 시허메 합껴캐써요",
+          "guide": "chin-gu-ga do-wa-jun deok-ppu-ne si-heo-me hap-kkyeo-kae-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-(으)ㄴ 덕분에 / N 덕분에; V/A-았/었으면 좋겠다",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Phát triển câu"
         },
         {
-          "ko": "오래오래 기억했으면 좋겠어요.",
-          "vi": "Mong nhớ mãi thật lâu.",
-          "reading": "오래오래 기어캐쓰면 조케써요",
-          "guide": "o-rae-o-rae gi-eo-kae-sseu-myeon jo-ke-sseo-yo",
+          "ko": "친구가 도와준 덕분에 시험에 합격했어요. 다음에도 함께 공부했으면 좋겠어요.",
+          "vi": "Nhờ bạn giúp tôi thi đỗ. Mong lần sau vẫn học cùng nhau.",
+          "reading": "친구가 도와준 덕뿌네 시허메 합껴캐써요 다으메도 함께 공부해쓰면 조케써요",
+          "guide": "chin-gu-ga do-wa-jun deok-ppu-ne si-heo-me hap-kkyeo-kae-sseo-yo da-eu-me-do ham-kke gong-bu-hae-sseu-myeon jo-ke-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-(으)ㄴ 덕분에 / N 덕분에; V/A-았/었으면 좋겠다",
+          "change": "Cách đọc đại diện; nghe theo cụm và đối chiếu nối âm.",
+          "note": "Vận dụng vào ngữ cảnh"
         }
       ],
       "contentDesign": {
@@ -6635,7 +6635,7 @@
       "sections": [
         {
           "title": "Hướng dẫn",
-          "body": "Đánh giá nội bộ tích lũy ba tháng, không phải đề TOPIK chính thức. 30 câu khách quan: 10 nghe, 10 đọc, 10 ngôn ngữ. Mục tiêu 23/30; viết và nói tự chấm riêng theo rubric 5 điểm. Gợi ý tối thiểu 6/10 từng nhóm, 3/5 mỗi kỹ năng tự chấm."
+          "body": "Đánh giá nội bộ tích lũy ba tháng, không phải đề TOPIK chính thức. 30 câu khách quan: 10 nghe, 10 đọc, 10 ngôn ngữ. Mục tiêu 23/30; viết và nói tự chấm riêng theo rubric 5 điểm. Gợi ý tối thiểu 6/10 từng nhóm, 3/5 mỗi kỹ năng tự chấm. Đề kiểm tra chỉ lấy mẫu kiến thức trọng tâm, không bao phủ mọi cấu trúc đã học."
         }
       ],
       "studyPlan": [
@@ -7777,17 +7777,17 @@
           "multiline": true
         },
         {
-          "prompt": "Dịch đoạn Hàn–Việt.",
+          "prompt": "Dịch đoạn tiếng Hàn sang tiếng Việt.",
           "sourceKo": "주말에 친구와 캠핑을 갈까 해요. 날씨가 좋으면 산책하면서 사진을 찍을 거예요. 비가 오면 집에서 영화를 보기로 했어요.",
           "answerLanguage": "vi",
           "answer": "Cuối tuần tôi định đi cắm trại với bạn. Nếu trời đẹp sẽ vừa đi dạo vừa chụp ảnh. Nếu mưa đã quyết định xem phim ở nhà.",
           "note": "Đáp án tham khảo; tự chấm theo rubric, chấp nhận cách diễn đạt tương đương.",
           "meta": {
-            "reading": "주마레 친구와 캠핑을 갈까 해요 날씨가 조으면 산채카면서 사지늘 찌글 거예요 비가 오면 지베서 영화를 보기로 해써요",
-            "guide": "ju-ma-re chin-gu-wa kaem-ping-eul gal-kka hae-yo nal-ssi-ga jo-eu-myeon san-chae-ka-myeon-seo sa-ji-neul jji-geul geo-ye-yo bi-ga o-myeon ji-be-seo yeong-hwa-reul bo-gi-ro hae-sseo-yo",
+            "reading": "주마레 친구와 캠핑을 갈까 해요 날씨가 조으면 산채카면서 사지늘 찌글 꺼예요 비가 오면 지베서 영화를 보기로 해써요",
+            "guide": "ju-ma-re chin-gu-wa kaem-ping-eul gal-kka hae-yo nal-ssi-ga jo-eu-myeon san-chae-ka-myeon-seo sa-ji-neul jji-geul kkeo-ye-yo bi-ga o-myeon ji-be-seo yeong-hwa-reul bo-gi-ro hae-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "Ôn tổng hợp",
-            "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh."
+            "change": "찍을 거예요 → [찌글 꺼예요]: căng âm sau định ngữ -(으)ㄹ khi nói liền."
           },
           "multiline": true
         }
@@ -8064,7 +8064,7 @@
           "passage": "친구가 추천해 준 책 덕분에 새로운 취미가 생겼어요. 요즘은 주말마다 책을 읽어요."
         },
         {
-          "prompt": "Có thể nói tiếng Hàn",
+          "prompt": "Có thể nói tiếng Hàn (chọn mẫu -(으)ㄹ 수 있다)",
           "options": [
             "한국어를 말할 수 있어요",
             "한국어를 말하기 수 있어요",
@@ -8072,7 +8072,7 @@
             "한국어를 말해서 수 있어요"
           ],
           "answer": 0,
-          "explanation": "Đáp án: 한국어를 말할 수 있어요.",
+          "explanation": "-(으)ㄹ 수 있다 diễn tả năng lực/khả năng; 말하다 → 말할. Cũng có thể nói 한국어로 말할 수 있어요.",
           "group": "language"
         },
         {
@@ -8084,7 +8084,7 @@
             "제주도에 간 적이 있어요"
           ],
           "answer": 3,
-          "explanation": "Đáp án: 제주도에 간 적이 있어요.",
+          "explanation": "가다 → 간 적이 있다: kinh nghiệm đã từng xảy ra.",
           "group": "language"
         },
         {
@@ -8096,7 +8096,7 @@
             "어머니께서 자요"
           ],
           "answer": 2,
-          "explanation": "Đáp án: 어머니께서 주무세요.",
+          "explanation": "주무시다 là kính ngữ của 자다; 께서 đánh dấu chủ thể đáng kính.",
           "group": "language"
         },
         {
@@ -8108,7 +8108,7 @@
             "갈 거자고 했어요"
           ],
           "answer": 1,
-          "explanation": "Đáp án: 갈 거라고 했어요.",
+          "explanation": "Tương lai/ý định -(으)ㄹ 거예요 chuyển sang lời dẫn -(으)ㄹ 거라고 하다.",
           "group": "language"
         },
         {
@@ -8120,7 +8120,7 @@
             "일할느라고 못 먹었어요"
           ],
           "answer": 0,
-          "explanation": "Đáp án: 일하느라고 못 먹었어요.",
+          "explanation": "-느라고 gắn vào gốc động từ hành động, thường dẫn tới kết quả bất lợi; không chèn -았/었.",
           "group": "language"
         },
         {
@@ -8132,7 +8132,7 @@
             "추우면"
           ],
           "answer": 3,
-          "explanation": "Đáp án: 추우면.",
+          "explanation": "춥다 là tính từ ㅂ bất quy tắc: 춥- → 추우- trước -면.",
           "group": "language"
         },
         {
@@ -8144,7 +8144,7 @@
             "어디 가자고 물었어요"
           ],
           "answer": 2,
-          "explanation": "Đáp án: 어디 가냐고 물었어요.",
+          "explanation": "-냐고 묻다 thuật câu hỏi; -자고 하다 thuật lời rủ, -다고 하다 thuật lời trần thuật.",
           "group": "language"
         },
         {
@@ -8156,7 +8156,7 @@
             "들면서 걸어요"
           ],
           "answer": 1,
-          "explanation": "Đáp án: 들으면서 걸어요.",
+          "explanation": "듣다 bất quy tắc ㄷ → ㄹ trước nguyên âm: 들으면서.",
           "group": "language"
         },
         {
@@ -8168,7 +8168,7 @@
             "도와주기 덕분에"
           ],
           "answer": 0,
-          "explanation": "Đáp án: 도와준 덕분에.",
+          "explanation": "도와주다 → 도와준 덕분에: nhờ hành động đã xảy ra, kết quả tích cực.",
           "group": "language"
         },
         {
@@ -8180,7 +8180,7 @@
             "시간이 있었으면 좋겠어요"
           ],
           "answer": 3,
-          "explanation": "Đáp án: 시간이 있었으면 좋겠어요.",
+          "explanation": "있다 → 있었으면 좋겠다 diễn tả mong ước, không bắt buộc là quá khứ.",
           "group": "language"
         }
       ],
@@ -8229,7 +8229,7 @@
           "6–8 lượt hai vai: rủ đi dã ngoại, hỏi lịch, xử lý sự cố mưa, thuật lại lời rủ.",
           "90–120 giây: kể một ngày đặc biệt, giải thích nhờ ai và nêu mong ước; dùng ba mẫu Month 03."
         ],
-        "note": "Đánh giá nội bộ tích lũy ba tháng, không phải đề TOPIK chính thức. 30 câu khách quan: 10 nghe, 10 đọc, 10 ngôn ngữ. Mục tiêu 23/30; viết và nói tự chấm riêng theo rubric 5 điểm. Gợi ý tối thiểu 6/10 từng nhóm, 3/5 mỗi kỹ năng tự chấm."
+        "note": "Đánh giá nội bộ tích lũy ba tháng, không phải đề TOPIK chính thức. 30 câu khách quan: 10 nghe, 10 đọc, 10 ngôn ngữ. Mục tiêu 23/30; viết và nói tự chấm riêng theo rubric 5 điểm. Gợi ý tối thiểu 6/10 từng nhóm, 3/5 mỗi kỹ năng tự chấm. Đề kiểm tra chỉ lấy mẫu kiến thức trọng tâm, không bao phủ mọi cấu trúc đã học."
       },
       "expansion": [
         {
@@ -8306,11 +8306,11 @@
         {
           "ko": "꽃이 많아서 매일 산책했어요.",
           "vi": "Vì nhiều hoa nên mỗi ngày đi dạo.",
-          "reading": "꼬치 만아서 매일 산채캐써요",
-          "guide": "kko-chi man-a-seo mae-il san-chae-kae-sseo-yo",
+          "reading": "꼬치 마나서 매일 산채캐써요",
+          "guide": "kko-chi ma-na-seo mae-il san-chae-kae-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)면; V/A-기 때문에",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "많아서 → [마나서]: Lược ㅎ trong ㄶ trước nguyên âm.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -8326,11 +8326,11 @@
         {
           "ko": "날씨가 선선하면 오래 걸을 수 있어요.",
           "vi": "Nếu trời mát có thể đi bộ lâu.",
-          "reading": "날씨가 선선하면 오래 거를 수 이써요",
-          "guide": "nal-ssi-ga seon-seon-ha-myeon o-rae geo-reul su i-sseo-yo",
+          "reading": "날씨가 선선하면 오래 거를 쑤 이써요",
+          "guide": "nal-ssi-ga seon-seon-ha-myeon o-rae geo-reul ssu i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)면; V/A-기 때문에",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "걸을 수 → [거를 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         }
       ],
@@ -8470,11 +8470,11 @@
         {
           "ko": "다행히 휴대폰으로 결제할 수 있었어요.",
           "vi": "May là có thể thanh toán bằng điện thoại.",
-          "reading": "다행히 휴대포느로 결제할 수 이써써요",
-          "guide": "da-haeng-hi hyu-dae-po-neu-ro gyeol-je-hal su i-sseo-sseo-yo",
+          "reading": "다행히 휴대포느로 결제할 쑤 이써써요",
+          "guide": "da-haeng-hi hyu-dae-po-neu-ro gyeol-je-hal ssu i-sseo-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-는/(으)ㄴ데; V-다가",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "결제할 수 → [결제할 쑤]: căng âm sau định ngữ -(으)ㄹ khi nói liền.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         }
       ],
@@ -8614,11 +8614,11 @@
         {
           "ko": "앞으로도 이런 날이 많았으면 좋겠어요.",
           "vi": "Mong sau này có nhiều ngày như vậy.",
-          "reading": "아프로도 이런 나리 만아쓰면 조케써요",
-          "guide": "a-peu-ro-do i-reon na-ri man-a-sseu-myeon jo-ke-sseo-yo",
+          "reading": "아프로도 이런 나리 마나쓰면 조케써요",
+          "guide": "a-peu-ro-do i-reon na-ri ma-na-sseu-myeon jo-ke-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
-          "change": "Gợi ý nối âm/căng âm theo âm tiết; đối chiếu audio, phiên âm tự động có thể cần hiệu chỉnh.",
+          "change": "많았으면 → [마나쓰면]: Lược ㅎ; nối ㅆ sang nguyên âm.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         }
       ],

@@ -158,11 +158,11 @@
             {
               "ko": "내일 병원에 모시고 갈게요.",
               "vi": "Mai tôi sẽ đưa ông/bà đến bệnh viện.",
-              "reading": "내일 병워네 모시고 갈게요",
-              "guide": "nae-il byeong-wo-ne mo-si-go gal-ge-yo",
+              "reading": "내일 병워네 모시고 갈께요",
+              "guide": "nae-il byeong-wo-ne mo-si-go gal-kke-yo",
               "pos": "Câu / cụm từ",
               "form": "드리다 / 여쭙다 / 뵙다 / 모시다",
-              "change": "Đối chiếu 내일 병원에 모시고 갈게요 → 내일 병워네 모시고 갈게요: chú ý âm cuối, nối âm hoặc đồng hóa ở âm tiết thay đổi.",
+              "change": "갈게요 → [갈께요]: Căng âm trong đuôi -(으)ㄹ게요.",
               "note": "Nghe, đọc theo cụm ý; thay đổi chủ thể hoặc hoàn cảnh."
             }
           ],
@@ -655,11 +655,11 @@
         {
           "ko": "내일 병원에 모시고 갈게요.",
           "vi": "Mai tôi sẽ đưa ông/bà đến bệnh viện.",
-          "reading": "내일 병워네 모시고 갈게요",
-          "guide": "nae-il byeong-wo-ne mo-si-go gal-ge-yo",
+          "reading": "내일 병워네 모시고 갈께요",
+          "guide": "nae-il byeong-wo-ne mo-si-go gal-kke-yo",
           "pos": "Câu / cụm từ",
           "form": "-(으)시-; 계시다/드시다/주무시다",
-          "change": "Đối chiếu 내일 병원에 모시고 갈게요 → 내일 병워네 모시고 갈게요: chú ý âm cuối, nối âm hoặc đồng hóa ở âm tiết thay đổi.",
+          "change": "갈게요 → [갈께요]: Căng âm trong đuôi -(으)ㄹ게요.",
           "note": "Nghe, đọc theo cụm ý; thay đổi chủ thể hoặc hoàn cảnh."
         },
         {
@@ -833,11 +833,11 @@
             {
               "ko": "내일 병원에 모시고 갈게요.",
               "vi": "Mai tôi sẽ đưa ông/bà đến bệnh viện.",
-              "reading": "내일 병워네 모시고 갈게요",
-              "guide": "nae-il byeong-wo-ne mo-si-go gal-ge-yo",
+              "reading": "내일 병워네 모시고 갈께요",
+              "guide": "nae-il byeong-wo-ne mo-si-go gal-kke-yo",
               "pos": "Câu / cụm từ",
               "form": "드리다 / 여쭙다 / 뵙다 / 모시다",
-              "change": "Đối chiếu 내일 병원에 모시고 갈게요 → 내일 병워네 모시고 갈게요: chú ý âm cuối, nối âm hoặc đồng hóa ở âm tiết thay đổi.",
+              "change": "갈게요 → [갈께요]: Căng âm trong đuôi -(으)ㄹ게요.",
               "note": "Nghe, đọc theo cụm ý; thay đổi chủ thể hoặc hoàn cảnh.",
               "detail": "Mai tôi sẽ đưa ông/bà đến bệnh viện. · 제가 선생님께 물어보시겠어요 → 제가 선생님께 여쭤볼게요."
             }
@@ -2467,11 +2467,11 @@
           "prompt": "Nghe và viết cụm suy đoán tính từ.",
           "answer": "밝은 것 같아요",
           "meta": {
-            "reading": "분위기가 발근 걷 까타요",
-            "guide": "bun-wi-gi-ga bal-geun geot kka-ta-yo",
+            "reading": "부뉘기가 발근 걷 까타요",
+            "guide": "bu-nwi-gi-ga bal-geun geot kka-ta-yo",
             "pos": "Câu / cụm từ",
             "form": "V-는 것 같다; A-(으)ㄴ 것 같다; V-고 싶다",
-            "change": "것 trước 같: âm cuối [t] và ㄱ căng."
+            "change": "분위기가 → [부뉘기가]: Nối ㄴ sang âm tiết 위."
           }
         },
         {

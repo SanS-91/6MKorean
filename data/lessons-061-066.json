@@ -1246,7 +1246,7 @@
         },
         {
           "title": "A-(으)ㄴ 편이다 · Khá, thuộc kiểu",
-          "body": "Tính từ có 받침 + 은; không 받침 + ㄴ; ㄹ lược; ㅂ bất quy tắc: 낙천적이다 → 낙천적인, 조용하다 → 조용한."
+          "body": "Tính từ có 받침 + -은; không 받침 + -ㄴ; gốc ㄹ bỏ ㄹ (길다 → 긴). ㅂ bất quy tắc: 춥다 → 추운, 어렵다 → 어려운. 조용하다 → 조용한; 낙천적이다 → 낙천적인 (이다), không phải ㅂ bất quy tắc."
         }
       ],
       "grammar": [
@@ -1283,7 +1283,7 @@
           "id": "g62-2",
           "pattern": "A-(으)ㄴ 편이다",
           "title": "Khá, thuộc kiểu",
-          "rule": "Tính từ có 받침 + 은; không 받침 + ㄴ; ㄹ lược; ㅂ bất quy tắc: 낙천적이다 → 낙천적인, 조용하다 → 조용한.",
+          "rule": "Tính từ có 받침 + -은; không 받침 + -ㄴ; gốc ㄹ bỏ ㄹ (길다 → 긴). ㅂ bất quy tắc: 춥다 → 추운, 어렵다 → 어려운. 조용하다 → 조용한; 낙천적이다 → 낙천적인 (이다), không phải ㅂ bất quy tắc.",
           "examples": [
             {
               "ko": "저는 약속을 잘 지키는 편이에요.",
@@ -1855,7 +1855,7 @@
         },
         {
           "title": "A-(으)ㄴ 편이다",
-          "tip": "Tính từ có 받침 + 은; không 받침 + ㄴ; ㄹ lược; ㅂ bất quy tắc: 낙천적이다 → 낙천적인, 조용하다 → 조용한.",
+          "tip": "Tính từ có 받침 + -은; không 받침 + -ㄴ; gốc ㄹ bỏ ㄹ (길다 → 긴). ㅂ bất quy tắc: 춥다 → 추운, 어렵다 → 어려운. 조용하다 → 조용한; 낙천적이다 → 낙천적인 (이다), không phải ㅂ bất quy tắc.",
           "items": [
             {
               "ko": "저는 약속을 잘 지키는 편이에요.",
@@ -2481,11 +2481,11 @@
             {
               "ko": "한국어를 배우는군요.",
               "vi": "À, bạn học tiếng Hàn.",
-              "reading": "한국어를 배우는군요",
-              "guide": "han-guk-eo-reul bae-u-neun-gun-yo",
+              "reading": "한구거를 배우는군요",
+              "guide": "han-gu-geo-reul bae-u-neun-gun-yo",
               "pos": "Câu / cụm từ",
               "form": "V-는군요 / A-군요 / N(이)군요; V/A-네요 / N(이)네요",
-              "change": "Cách đọc đại diện theo âm tiết; chú ý nhịp và ngữ điệu.",
+              "change": "한국어를 → [한구거를]: Nối ㄱ sang 어.",
               "note": "Nghe, nhắc lại và thay đổi thông tin."
             },
             {
@@ -2751,13 +2751,13 @@
         {
           "ko": "분위기",
           "vi": "Bầu không khí",
-          "reading": "분위기",
-          "guide": "bun-wi-gi",
-          "pron": "bun-wi-gi",
+          "reading": "부뉘기",
+          "guide": "bu-nwi-gi",
+          "pron": "bu-nwi-gi",
           "pos": "Danh từ",
           "form": "분위기가 좋다",
           "note": "분위기가 좋다",
-          "change": "Đọc theo âm ghi; chú ý âm cuối và dạng chia.",
+          "change": "분위기 → [부뉘기]: Nối ㄴ sang âm tiết 위.",
           "review": false
         },
         {
@@ -2901,11 +2901,11 @@
         {
           "ko": "한국어를 배우는군요.",
           "vi": "À, bạn học tiếng Hàn.",
-          "reading": "한국어를 배우는군요",
-          "guide": "han-guk-eo-reul bae-u-neun-gun-yo",
+          "reading": "한구거를 배우는군요",
+          "guide": "han-gu-geo-reul bae-u-neun-gun-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는군요 / A-군요 / N(이)군요; V/A-네요 / N(이)네요",
-          "change": "Cách đọc đại diện theo âm tiết; chú ý nhịp và ngữ điệu.",
+          "change": "한국어를 → [한구거를]: Nối ㄱ sang 어.",
           "note": "Nghe, nhắc lại và thay đổi thông tin."
         },
         {
@@ -2961,11 +2961,11 @@
         {
           "ko": "분위기가 좋네요.",
           "vi": "Không khí tốt thật.",
-          "reading": "분위기가 존네요",
-          "guide": "bun-wi-gi-ga jon-ne-yo",
+          "reading": "부뉘기가 존네요",
+          "guide": "bu-nwi-gi-ga jon-ne-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는군요 / A-군요 / N(이)군요; V/A-네요 / N(이)네요",
-          "change": "Đối chiếu cách đọc Hangul: lưu ý nối âm, biến âm hoặc âm cuối ở phần khác chính tả.",
+          "change": "분위기가 → [부뉘기가]: Nối ㄴ sang âm tiết 위.",
           "note": "Nghe, nhắc lại và thay đổi thông tin."
         },
         {
@@ -3057,11 +3057,11 @@
             {
               "ko": "한국어를 배우는군요.",
               "vi": "À, bạn học tiếng Hàn.",
-              "reading": "한국어를 배우는군요",
-              "guide": "han-guk-eo-reul bae-u-neun-gun-yo",
+              "reading": "한구거를 배우는군요",
+              "guide": "han-gu-geo-reul bae-u-neun-gun-yo",
               "pos": "Câu / cụm từ",
               "form": "V-는군요 / A-군요 / N(이)군요; V/A-네요 / N(이)네요",
-              "change": "Cách đọc đại diện theo âm tiết; chú ý nhịp và ngữ điệu.",
+              "change": "한국어를 → [한구거를]: Nối ㄱ sang 어.",
               "note": "Nghe, nhắc lại và thay đổi thông tin.",
               "detail": "가군요 (hiện tại) → 가는군요"
             },
@@ -3615,11 +3615,11 @@
         {
           "ko": "한국어를 배우는군요.",
           "vi": "À, bạn học tiếng Hàn.",
-          "reading": "한국어를 배우는군요",
-          "guide": "han-guk-eo-reul bae-u-neun-gun-yo",
+          "reading": "한구거를 배우는군요",
+          "guide": "han-gu-geo-reul bae-u-neun-gun-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는군요 / A-군요 / N(이)군요; V/A-네요 / N(이)네요",
-          "change": "Cách đọc đại diện theo âm tiết; chú ý nhịp và ngữ điệu.",
+          "change": "한국어를 → [한구거를]: Nối ㄱ sang 어.",
           "note": "Nghe, nhắc lại và thay đổi thông tin."
         },
         {
@@ -6238,7 +6238,7 @@
           "id": "g62-2",
           "pattern": "A-(으)ㄴ 편이다",
           "title": "Khá, thuộc kiểu",
-          "rule": "Tính từ có 받침 + 은; không 받침 + ㄴ; ㄹ lược; ㅂ bất quy tắc: 낙천적이다 → 낙천적인, 조용하다 → 조용한.",
+          "rule": "Tính từ có 받침 + -은; không 받침 + -ㄴ; gốc ㄹ bỏ ㄹ (길다 → 긴). ㅂ bất quy tắc: 춥다 → 추운, 어렵다 → 어려운. 조용하다 → 조용한; 낙천적이다 → 낙천적인 (이다), không phải ㅂ bất quy tắc.",
           "examples": [
             {
               "ko": "저는 약속을 잘 지키는 편이에요.",
@@ -6272,11 +6272,11 @@
             {
               "ko": "한국어를 배우는군요.",
               "vi": "À, bạn học tiếng Hàn.",
-              "reading": "한국어를 배우는군요",
-              "guide": "han-guk-eo-reul bae-u-neun-gun-yo",
+              "reading": "한구거를 배우는군요",
+              "guide": "han-gu-geo-reul bae-u-neun-gun-yo",
               "pos": "Câu / cụm từ",
               "form": "V-는군요 / A-군요 / N(이)군요; V/A-네요 / N(이)네요",
-              "change": "Cách đọc đại diện theo âm tiết; chú ý nhịp và ngữ điệu.",
+              "change": "한국어를 → [한구거를]: Nối ㄱ sang 어.",
               "note": "Nghe, nhắc lại và thay đổi thông tin."
             },
             {
@@ -6911,11 +6911,11 @@
         {
           "ko": "오늘 분위기가 밝네요.",
           "vi": "Không khí hôm nay tươi sáng nhỉ.",
-          "reading": "오늘 분위기가 방네요",
-          "guide": "o-neul bun-wi-gi-ga bang-ne-yo",
+          "reading": "오늘 부뉘기가 방네요",
+          "guide": "o-neul bu-nwi-gi-ga bang-ne-yo",
           "pos": "Câu / cụm từ",
           "form": "Ôn Day 061–065; -아/어 보이다; -는 편; -네요; 덕분에; -(으)실래요; -기는 하지만",
-          "change": "Đối chiếu cách đọc Hangul: lưu ý nối âm, biến âm hoặc âm cuối ở phần khác chính tả.",
+          "change": "분위기가 → [부뉘기가]: Nối ㄴ sang âm tiết 위.",
           "note": "Nghe, nhắc lại và thay đổi thông tin."
         },
         {
@@ -7020,11 +7020,11 @@
             {
               "ko": "오늘 분위기가 밝네요.",
               "vi": "Không khí hôm nay tươi sáng nhỉ.",
-              "reading": "오늘 분위기가 방네요",
-              "guide": "o-neul bun-wi-gi-ga bang-ne-yo",
+              "reading": "오늘 부뉘기가 방네요",
+              "guide": "o-neul bu-nwi-gi-ga bang-ne-yo",
               "pos": "Câu / cụm từ",
               "form": "Ôn Day 061–065; -아/어 보이다; -는 편; -네요; 덕분에; -(으)실래요; -기는 하지만",
-              "change": "Đối chiếu cách đọc Hangul: lưu ý nối âm, biến âm hoặc âm cuối ở phần khác chính tả.",
+              "change": "분위기가 → [부뉘기가]: Nối ㄴ sang âm tiết 위.",
               "note": "Nghe, nhắc lại và thay đổi thông tin.",
               "detail": "Không khí hôm nay tươi sáng nhỉ."
             },
@@ -7755,11 +7755,11 @@
         {
           "ko": "오늘 분위기가 밝네요.",
           "vi": "Không khí hôm nay tươi sáng nhỉ.",
-          "reading": "오늘 분위기가 방네요",
-          "guide": "o-neul bun-wi-gi-ga bang-ne-yo",
+          "reading": "오늘 부뉘기가 방네요",
+          "guide": "o-neul bu-nwi-gi-ga bang-ne-yo",
           "pos": "Câu / cụm từ",
           "form": "Ôn Day 061–065; -아/어 보이다; -는 편; -네요; 덕분에; -(으)실래요; -기는 하지만",
-          "change": "Đối chiếu cách đọc Hangul: lưu ý nối âm, biến âm hoặc âm cuối ở phần khác chính tả.",
+          "change": "분위기가 → [부뉘기가]: Nối ㄴ sang âm tiết 위.",
           "note": "Nghe, nhắc lại và thay đổi thông tin."
         }
       ],
