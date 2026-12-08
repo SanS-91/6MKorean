@@ -15,3 +15,9 @@ Status: Phase 2 pilot source committed. Responsive web UI and Day 001–006 are 
 - Browser Korean TTS requires a ko-KR voice installed on the device; audio is not a pre-generated native recording.
 - Local progress, scores, answers, notes and weak flashcards are stored per browser. Recording is temporary, requires HTTPS/localhost and microphone permission.
 - Phase 2 QA: JavaScript parse, curriculum schema, answer key ranges, six 90-minute plans, asset paths and template generation checked. Full real-browser/device/audio QA remains Phase 7.
+
+## Phase 2.1 — pilot refinement
+- More spacious homepage hero, five cycle palettes, distinct color accents for ten lesson sections.
+- Day 001–006: 99 timed subactivities (90 minutes/day), 20 audio contrast groups / 99 audio items, 33 contextual examples, 51 listening prompts, 75 writing/translation prompts and 66 quiz questions. Counts include review repetitions.
+- Sequential TTS at 1× / 0.75×, replay twice, cancel on navigation; still device-dependent ko-KR, not validated human speech.
+- QA: 55 data/template checks passed; sequential audio queue, cancellation and replacement verified with mocked speech synthesis. Physical-device layout, natural pronunciation and real playback remain unverified.
