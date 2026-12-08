@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "status": "phase-2-pilot",
   "lessons": [
     {
@@ -381,37 +381,79 @@
           "ko": "나무",
           "vi": "Cây",
           "prompt": "Chép từ 2 âm tiết.",
-          "answer": "나무"
+          "answer": "나무",
+          "meta": {
+            "reading": "나무",
+            "guide": "na-mu",
+            "pos": "Danh từ",
+            "form": "나무",
+            "change": "Không biến âm"
+          }
         },
         {
           "ko": "우유",
           "vi": "Sữa",
           "prompt": "Chép từ nghe được.",
-          "answer": "우유"
+          "answer": "우유",
+          "meta": {
+            "reading": "우유",
+            "guide": "u-yu",
+            "pos": "Danh từ",
+            "form": "우유",
+            "change": "ㅇ đầu không phát âm"
+          }
         },
         {
           "ko": "바다",
           "vi": "Biển",
           "prompt": "Chép từ nghe được.",
-          "answer": "바다"
+          "answer": "바다",
+          "meta": {
+            "reading": "바다",
+            "guide": "pa-đa",
+            "pos": "Danh từ",
+            "form": "바다",
+            "change": "ㅂ đầu không hoàn toàn giống b tiếng Việt"
+          }
         },
         {
           "ko": "모자",
           "vi": "Mũ",
           "prompt": "Chép từ nghe được.",
-          "answer": "모자"
+          "answer": "모자",
+          "meta": {
+            "reading": "모자",
+            "guide": "mô-cha",
+            "pos": "Danh từ",
+            "form": "모자",
+            "change": "ㅈ giữa từ có thể gần âm j hữu thanh"
+          }
         },
         {
           "ko": "오이",
           "vi": "Dưa leo",
           "prompt": "Chép từ nghe được.",
-          "answer": "오이"
+          "answer": "오이",
+          "meta": {
+            "reading": "오이",
+            "guide": "ô-i",
+            "pos": "Danh từ",
+            "form": "오이",
+            "change": "Hai âm tiết bắt đầu bằng ㅇ"
+          }
         },
         {
           "ko": "아기",
           "vi": "Em bé",
           "prompt": "Chép từ nghe được.",
-          "answer": "아기"
+          "answer": "아기",
+          "meta": {
+            "reading": "아기",
+            "guide": "a-ki",
+            "pos": "Danh từ",
+            "form": "아기",
+            "change": "ㄱ giữa từ có thể hữu thanh"
+          }
         },
         {
           "ko": "누",
@@ -444,12 +486,26 @@
         {
           "prompt": "Viết Hangul cho từ namu (cây).",
           "answer": "나무",
-          "note": "Hai khối âm tiết."
+          "note": "Hai khối âm tiết.",
+          "meta": {
+            "reading": "나무",
+            "guide": "na-mu",
+            "pos": "Danh từ",
+            "form": "나무",
+            "change": "Không biến âm"
+          }
         },
         {
           "prompt": "Viết Hangul cho từ uyu (sữa).",
           "answer": "우유",
-          "note": "Cả hai âm tiết bắt đầu bằng ㅇ."
+          "note": "Cả hai âm tiết bắt đầu bằng ㅇ.",
+          "meta": {
+            "reading": "우유",
+            "guide": "u-yu",
+            "pos": "Danh từ",
+            "form": "우유",
+            "change": "ㅇ đầu không phát âm"
+          }
         },
         {
           "prompt": "ㅈ + ㅓ",
@@ -474,12 +530,26 @@
         {
           "prompt": "Viết Hangul: biển.",
           "answer": "바다",
-          "note": "바 + 다."
+          "note": "바 + 다.",
+          "meta": {
+            "reading": "바다",
+            "guide": "pa-đa",
+            "pos": "Danh từ",
+            "form": "바다",
+            "change": "ㅂ đầu không hoàn toàn giống b tiếng Việt"
+          }
         },
         {
           "prompt": "Viết Hangul: mũ.",
           "answer": "모자",
-          "note": "모 + 자."
+          "note": "모 + 자.",
+          "meta": {
+            "reading": "모자",
+            "guide": "mô-cha",
+            "pos": "Danh từ",
+            "form": "모자",
+            "change": "ㅈ giữa từ có thể gần âm j hữu thanh"
+          }
         }
       ],
       "speaking": [
@@ -1316,43 +1386,92 @@
           "ko": "커피",
           "vi": "Cà phê",
           "prompt": "Viết từ nghe được.",
-          "answer": "커피"
+          "answer": "커피",
+          "meta": {
+            "reading": "커피",
+            "guide": "khơ-phi",
+            "pos": "Danh từ",
+            "form": "커피",
+            "change": "ㅋ và ㅍ bật hơi"
+          }
         },
         {
           "ko": "의자",
           "vi": "Ghế",
           "prompt": "Viết từ nghe được.",
-          "answer": "의자"
+          "answer": "의자",
+          "meta": {
+            "reading": "의자",
+            "guide": "ưi-cha",
+            "pos": "Danh từ",
+            "form": "의자",
+            "change": "ㅢ đầu từ; giữ âm lướt i"
+          }
         },
         {
           "ko": "사과",
           "vi": "Táo",
           "prompt": "Viết từ nghe được.",
-          "answer": "사과"
+          "answer": "사과",
+          "meta": {
+            "reading": "사과",
+            "guide": "sa-kwa",
+            "pos": "Danh từ",
+            "form": "사과",
+            "change": "ㅘ là âm ghép wa"
+          }
         },
         {
           "ko": "돼지",
           "vi": "Heo",
           "prompt": "Chép từ.",
-          "answer": "돼지"
+          "answer": "돼지",
+          "meta": {
+            "reading": "돼지",
+            "guide": "twe-chi",
+            "pos": "Danh từ",
+            "form": "돼지",
+            "change": "ㅙ thường gần we"
+          }
         },
         {
           "ko": "뽀뽀",
           "vi": "Nụ hôn",
           "prompt": "Chép từ.",
-          "answer": "뽀뽀"
+          "answer": "뽀뽀",
+          "meta": {
+            "reading": "뽀뽀",
+            "guide": "pô-pô",
+            "pos": "Danh từ",
+            "form": "뽀뽀",
+            "change": "ㅃ căng cả hai âm tiết"
+          }
         },
         {
           "ko": "기차",
           "vi": "Tàu hỏa",
           "prompt": "Chép từ.",
-          "answer": "기차"
+          "answer": "기차",
+          "meta": {
+            "reading": "기차",
+            "guide": "ki-cha",
+            "pos": "Danh từ",
+            "form": "기차",
+            "change": "ㅊ bật hơi"
+          }
         },
         {
           "ko": "꼬리",
           "vi": "Đuôi",
           "prompt": "Chép từ.",
-          "answer": "꼬리"
+          "answer": "꼬리",
+          "meta": {
+            "reading": "꼬리",
+            "guide": "kô-ri",
+            "pos": "Danh từ",
+            "form": "꼬리",
+            "change": "ㄲ căng; ㄹ giữa nguyên âm gần r"
+          }
         }
       ],
       "practice": [
@@ -1364,7 +1483,14 @@
         {
           "prompt": "ㅇ + ㅟ",
           "answer": "위",
-          "note": "ㅇ giữ chỗ."
+          "note": "ㅇ giữ chỗ.",
+          "meta": {
+            "reading": "위",
+            "guide": "wi",
+            "pos": "Danh từ",
+            "form": "위",
+            "change": "ㅟ"
+          }
         },
         {
           "prompt": "ㅉ + ㅏ",
@@ -1374,12 +1500,26 @@
         {
           "prompt": "Viết từ 'cà phê'.",
           "answer": "커피",
-          "note": "Hai phụ âm bật hơi ㅋ, ㅍ."
+          "note": "Hai phụ âm bật hơi ㅋ, ㅍ.",
+          "meta": {
+            "reading": "커피",
+            "guide": "khơ-phi",
+            "pos": "Danh từ",
+            "form": "커피",
+            "change": "ㅋ và ㅍ bật hơi"
+          }
         },
         {
           "prompt": "Viết từ 'ghế'.",
           "answer": "의자",
-          "note": "Âm tiết đầu 의."
+          "note": "Âm tiết đầu 의.",
+          "meta": {
+            "reading": "의자",
+            "guide": "ưi-cha",
+            "pos": "Danh từ",
+            "form": "의자",
+            "change": "ㅢ đầu từ; giữ âm lướt i"
+          }
         },
         {
           "prompt": "Đọc 가–카–까 rồi viết ba âm tiết.",
@@ -1404,12 +1544,26 @@
         {
           "prompt": "Viết 'tàu hỏa'.",
           "answer": "기차",
-          "note": "ㅊ bật hơi."
+          "note": "ㅊ bật hơi.",
+          "meta": {
+            "reading": "기차",
+            "guide": "ki-cha",
+            "pos": "Danh từ",
+            "form": "기차",
+            "change": "ㅊ bật hơi"
+          }
         },
         {
           "prompt": "Viết 'táo'.",
           "answer": "사과",
-          "note": "과 chứa ㅘ."
+          "note": "과 chứa ㅘ.",
+          "meta": {
+            "reading": "사과",
+            "guide": "sa-kwa",
+            "pos": "Danh từ",
+            "form": "사과",
+            "change": "ㅘ là âm ghép wa"
+          }
         },
         {
           "prompt": "Phân loại ㄱ, ㅋ, ㄲ.",
@@ -2253,7 +2407,14 @@
           "ko": "한국어",
           "vi": "Tiếng Hàn",
           "prompt": "Chép từ.",
-          "answer": "한국어"
+          "answer": "한국어",
+          "meta": {
+            "reading": "한구거",
+            "guide": "han-ku-kơ",
+            "pos": "Danh từ",
+            "form": "한국어",
+            "change": "Nối âm ㄱ → đầu 어"
+          }
         },
         {
           "ko": "옷을",
@@ -2265,19 +2426,40 @@
           "ko": "읽어요",
           "vi": "Đọc",
           "prompt": "Viết chính tả.",
-          "answer": "읽어요"
+          "answer": "읽어요",
+          "meta": {
+            "reading": "일거요",
+            "guide": "il-kơ-yô",
+            "pos": "Động từ đã chia",
+            "form": "읽다 → 읽어요",
+            "change": "받침 kép ㄺ tách trước 어"
+          }
         },
         {
           "ko": "밥을 먹어요.",
           "vi": "Tôi ăn cơm.",
           "prompt": "Chép câu mẫu đã học.",
-          "answer": "밥을 먹어요."
+          "answer": "밥을 먹어요.",
+          "meta": {
+            "reading": "바블 머거요",
+            "guide": "pa-bưl mơ-kơ-yô",
+            "pos": "Câu / cụm từ",
+            "form": "밥 (danh từ) + 을; 먹다 → 먹어요",
+            "change": "Nối âm ㅂ/ㄱ"
+          }
         },
         {
           "ko": "책을 읽어요.",
           "vi": "Tôi đọc sách.",
           "prompt": "Chép câu mẫu đã học.",
-          "answer": "책을 읽어요."
+          "answer": "책을 읽어요.",
+          "meta": {
+            "reading": "채글 일거요",
+            "guide": "che-kưl il-kơ-yô",
+            "pos": "Câu / cụm từ",
+            "form": "책 + 을; 읽다 → 읽어요",
+            "change": "Nối âm ㄱ; ㄺ tách trước 어"
+          }
         }
       ],
       "practice": [
@@ -3109,55 +3291,118 @@
           "ko": "학교",
           "vi": "Trường học",
           "prompt": "Ghi cách đọc theo Hangul.",
-          "answer": "[학꾜]"
+          "answer": "[학꾜]",
+          "meta": {
+            "reading": "학꾜",
+            "guide": "hak-kkyô",
+            "pos": "Danh từ",
+            "form": "학교",
+            "change": "Căng hóa ㄱ → ㄲ"
+          }
         },
         {
           "ko": "같이",
           "vi": "Cùng nhau",
           "prompt": "Ghi cách đọc.",
-          "answer": "[가치]"
+          "answer": "[가치]",
+          "meta": {
+            "reading": "가치",
+            "guide": "ka-chi",
+            "pos": "Phó từ",
+            "form": "같이",
+            "change": "Vòm hóa ㅌ + 이 → ㅊ"
+          }
         },
         {
           "ko": "국물",
           "vi": "Nước canh",
           "prompt": "Ghi cách đọc.",
-          "answer": "[궁물]"
+          "answer": "[궁물]",
+          "meta": {
+            "reading": "궁물",
+            "guide": "kung-mul",
+            "pos": "Danh từ",
+            "form": "국물",
+            "change": "Mũi hóa ㄱ → ㅇ trước ㅁ"
+          }
         },
         {
           "ko": "신라",
           "vi": "Silla",
           "prompt": "Ghi cách đọc.",
-          "answer": "[실라]"
+          "answer": "[실라]",
+          "meta": {
+            "reading": "실라",
+            "guide": "sil-la",
+            "pos": "Danh từ riêng",
+            "form": "신라",
+            "change": "Đồng hóa ㄴ + ㄹ → ㄹㄹ"
+          }
         },
         {
           "ko": "합니다",
           "vi": "Làm (trang trọng)",
           "prompt": "Ghi cách đọc.",
-          "answer": "[함니다]"
+          "answer": "[함니다]",
+          "meta": {
+            "reading": "함니다",
+            "guide": "ham-ni-đa",
+            "pos": "Động từ đã chia",
+            "form": "하다 → 합니다",
+            "change": "Mũi hóa ㅂ → ㅁ"
+          }
         },
         {
           "ko": "식당",
           "vi": "Nhà hàng",
           "prompt": "Ghi cách đọc.",
-          "answer": "[식땅]"
+          "answer": "[식땅]",
+          "meta": {
+            "reading": "식땅",
+            "guide": "sik-ttang",
+            "pos": "Danh từ",
+            "form": "식당",
+            "change": "Căng hóa ㄷ → ㄸ"
+          }
         },
         {
           "ko": "먹는",
           "vi": "Ăn (định ngữ)",
           "prompt": "Ghi cách đọc.",
-          "answer": "[멍는]"
+          "answer": "[멍는]",
+          "meta": {
+            "reading": "멍는",
+            "guide": "mơng-nưn",
+            "pos": "Động từ định ngữ",
+            "form": "먹다 → 먹는",
+            "change": "Mũi hóa ㄱ → ㅇ trước ㄴ"
+          }
         },
         {
           "ko": "설날",
           "vi": "Tết Hàn",
           "prompt": "Ghi cách đọc.",
-          "answer": "[설랄]"
+          "answer": "[설랄]",
+          "meta": {
+            "reading": "설랄",
+            "guide": "sơl-lal",
+            "pos": "Danh từ",
+            "form": "설날",
+            "change": "Đồng hóa ㄹ + ㄴ → ㄹㄹ"
+          }
         },
         {
           "ko": "같이 가요.",
           "vi": "Đi cùng nhé.",
           "prompt": "Dịch câu nghe được.",
-          "answer": "Đi cùng nhé."
+          "answer": "Đi cùng nhé.",
+          "meta": {
+            "reading": "가치 가요",
+            "guide": "ka-chi ka-yô",
+            "pos": "Câu / cụm từ",
+            "form": "같이 (phó từ) + 가다 → 가요",
+            "change": "Vòm hóa 같이"
+          }
         }
       ],
       "practice": [
@@ -3189,7 +3434,14 @@
         {
           "prompt": "Viết chính tả từ có nghĩa 'trường học', đọc 학꾜.",
           "answer": "학교",
-          "note": "Không viết theo dạng biến âm."
+          "note": "Không viết theo dạng biến âm.",
+          "meta": {
+            "reading": "학꾜",
+            "guide": "hak-kkyô",
+            "pos": "Danh từ",
+            "form": "학교",
+            "change": "Căng hóa ㄱ → ㄲ"
+          }
         },
         {
           "prompt": "국밥 đọc?",
@@ -4094,76 +4346,167 @@
           "ko": "안녕하세요",
           "vi": "Xin chào",
           "prompt": "Bạn nghe lời chào nào?",
-          "answer": "안녕하세요"
+          "answer": "안녕하세요",
+          "meta": {
+            "reading": "안녕하세요",
+            "guide": "an-nyơng-ha-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕하다 → 안녕하세요",
+            "change": "Kính ngữ"
+          }
         },
         {
           "ko": "죄송합니다",
           "vi": "Xin lỗi",
           "prompt": "Người nói cảm ơn hay xin lỗi?",
-          "answer": "Xin lỗi"
+          "answer": "Xin lỗi",
+          "meta": {
+            "reading": "죄송함니다",
+            "guide": "chwe-sông-ham-ni-đa",
+            "pos": "Tính từ đã chia",
+            "form": "죄송하다 → 죄송합니다",
+            "change": "ㅂ → ㅁ trước ㄴ; 죄 có cách đọc gần jwe"
+          }
         },
         {
           "ko": "안녕히 계세요",
           "vi": "Tạm biệt người ở lại",
           "prompt": "Người nghe ở lại hay rời đi?",
-          "answer": "Ở lại"
+          "answer": "Ở lại",
+          "meta": {
+            "reading": "안녕히 계세요",
+            "guide": "an-nyơng-hi kye-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕히 + 계시다 → 계세요",
+            "change": "Nói với người ở"
+          }
         },
         {
           "ko": "고마워요",
           "vi": "Cảm ơn",
           "prompt": "Cách nói thân mật hay lịch sự thân thiện?",
-          "answer": "Lịch sự thân thiện"
+          "answer": "Lịch sự thân thiện",
+          "meta": {
+            "reading": "고마워요",
+            "guide": "kô-ma-wơ-yô",
+            "pos": "Tính từ đã chia",
+            "form": "고맙다 → 고마워요",
+            "change": "ㅂ bất quy tắc → 우/워"
+          }
         },
         {
           "ko": "처음 뵙겠습니다",
           "vi": "Hân hạnh gặp lần đầu",
           "prompt": "Dùng khi nào?",
-          "answer": "Gặp lần đầu trang trọng."
+          "answer": "Gặp lần đầu trang trọng.",
+          "meta": {
+            "reading": "처음 뵙껟씀니다",
+            "guide": "chhơ-ưm bwep-kkêt-ssưm-ni-đa",
+            "pos": "Cụm trang trọng",
+            "form": "처음 + 뵙다 → 뵙겠습니다",
+            "change": "Căng hóa, ㅆ cuối và mũi hóa trong 습니다"
+          }
         },
         {
           "ko": "안녕히 가세요",
           "vi": "Tạm biệt người đi",
           "prompt": "Người nghe đi hay ở?",
-          "answer": "Đi."
+          "answer": "Đi.",
+          "meta": {
+            "reading": "안녕히 가세요",
+            "guide": "an-nyơng-hi ka-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕히 + 가다 → 가세요",
+            "change": "Nói với người đi"
+          }
         },
         {
           "ko": "괜찮아요",
           "vi": "Không sao",
           "prompt": "Dịch cụm.",
-          "answer": "Không sao."
+          "answer": "Không sao.",
+          "meta": {
+            "reading": "괜차나요",
+            "guide": "kwen-cha-na-yô",
+            "pos": "Tính từ đã chia",
+            "form": "괜찮다 → 괜찮아요",
+            "change": "ㅎ trong ㄶ lược trước nguyên âm; ㄴ nối âm"
+          }
         },
         {
           "ko": "실례합니다",
           "vi": "Xin phép",
           "prompt": "Dịch cụm.",
-          "answer": "Xin phép / làm phiền."
+          "answer": "Xin phép / làm phiền.",
+          "meta": {
+            "reading": "실례함니다",
+            "guide": "sil-lye-ham-ni-đa",
+            "pos": "Động từ đã chia",
+            "form": "실례하다 → 실례합니다",
+            "change": "Mũi hóa ㅂ → ㅁ"
+          }
         }
       ],
       "practice": [
         {
           "prompt": "Chào người mới gặp.",
           "answer": "안녕하세요.",
-          "note": "Cách thông dụng."
+          "note": "Cách thông dụng.",
+          "meta": {
+            "reading": "안녕하세요",
+            "guide": "an-nyơng-ha-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕하다 → 안녕하세요",
+            "change": "Kính ngữ"
+          }
         },
         {
           "prompt": "Cảm ơn nhân viên cửa hàng.",
           "answer": "감사합니다.",
-          "note": "Lịch sự, trang trọng."
+          "note": "Lịch sự, trang trọng.",
+          "meta": {
+            "reading": "감사함니다",
+            "guide": "kam-sa-ham-ni-đa",
+            "pos": "Động từ đã chia",
+            "form": "감사하다 → 감사합니다",
+            "change": "ㅂ → ㅁ trước ㄴ"
+          }
         },
         {
           "prompt": "Xin lỗi khi vô tình làm phiền người lạ.",
           "answer": "죄송합니다.",
-          "note": "Phù hợp khi cần xin lỗi."
+          "note": "Phù hợp khi cần xin lỗi.",
+          "meta": {
+            "reading": "죄송함니다",
+            "guide": "chwe-sông-ham-ni-đa",
+            "pos": "Tính từ đã chia",
+            "form": "죄송하다 → 죄송합니다",
+            "change": "ㅂ → ㅁ trước ㄴ; 죄 có cách đọc gần jwe"
+          }
         },
         {
           "prompt": "Bạn ra về, nhân viên vẫn ở quán.",
           "answer": "안녕히 계세요.",
-          "note": "Người nghe ở lại."
+          "note": "Người nghe ở lại.",
+          "meta": {
+            "reading": "안녕히 계세요",
+            "guide": "an-nyơng-hi kye-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕히 + 계시다 → 계세요",
+            "change": "Nói với người ở"
+          }
         },
         {
           "prompt": "Bạn ở lại, người kia ra về.",
           "answer": "안녕히 가세요.",
-          "note": "Người nghe rời đi."
+          "note": "Người nghe rời đi.",
+          "meta": {
+            "reading": "안녕히 가세요",
+            "guide": "an-nyơng-hi ka-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕히 + 가다 → 가세요",
+            "change": "Nói với người đi"
+          }
         },
         {
           "prompt": "괜찮아요.",
@@ -4173,37 +4516,86 @@
         {
           "prompt": "Hẹn gặp lại người quen.",
           "answer": "또 봐요.",
-          "note": "Lịch sự thân thiện."
+          "note": "Lịch sự thân thiện.",
+          "meta": {
+            "reading": "또 봐요",
+            "guide": "ttô pwa-yô",
+            "pos": "Câu / cụm từ",
+            "form": "또 + 보다 → 봐요",
+            "change": "Dạng rút gọn"
+          }
         },
         {
           "prompt": "Gặp lần đầu trang trọng.",
           "answer": "처음 뵙겠습니다.",
-          "note": "Cụm cố định."
+          "note": "Cụm cố định.",
+          "meta": {
+            "reading": "처음 뵙껟씀니다",
+            "guide": "chhơ-ưm bwep-kkêt-ssưm-ni-đa",
+            "pos": "Cụm trang trọng",
+            "form": "처음 + 뵙다 → 뵙겠습니다",
+            "change": "Căng hóa, ㅆ cuối và mũi hóa trong 습니다"
+          }
         },
         {
           "prompt": "Nhờ người lạ cho qua đường (mở lời).",
           "answer": "실례합니다.",
-          "note": "Xin phép."
+          "note": "Xin phép.",
+          "meta": {
+            "reading": "실례함니다",
+            "guide": "sil-lye-ham-ni-đa",
+            "pos": "Động từ đã chia",
+            "form": "실례하다 → 실례합니다",
+            "change": "Mũi hóa ㅂ → ㅁ"
+          }
         },
         {
           "prompt": "Cảm ơn người quen lịch sự thân thiện.",
           "answer": "고마워요.",
-          "note": "Có thể dùng 감사합니다 tùy hoàn cảnh."
+          "note": "Có thể dùng 감사합니다 tùy hoàn cảnh.",
+          "meta": {
+            "reading": "고마워요",
+            "guide": "kô-ma-wơ-yô",
+            "pos": "Tính từ đã chia",
+            "form": "고맙다 → 고마워요",
+            "change": "ㅂ bất quy tắc → 우/워"
+          }
         },
         {
           "prompt": "Xin lỗi người quen lịch sự thân thiện.",
           "answer": "미안해요.",
-          "note": "Trang trọng hơn: 죄송합니다."
+          "note": "Trang trọng hơn: 죄송합니다.",
+          "meta": {
+            "reading": "미안해요",
+            "guide": "mi-an-he-yô",
+            "pos": "Tính từ đã chia",
+            "form": "미안하다 → 미안해요",
+            "change": "하다 → 해요"
+          }
         },
         {
           "prompt": "Bạn ở nhà, khách ra về.",
           "answer": "안녕히 가세요.",
-          "note": "Nói với người đi."
+          "note": "Nói với người đi.",
+          "meta": {
+            "reading": "안녕히 가세요",
+            "guide": "an-nyơng-hi ka-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕히 + 가다 → 가세요",
+            "change": "Nói với người đi"
+          }
         },
         {
           "prompt": "Khách rời nhà bạn, họ nói gì với bạn?",
           "answer": "안녕히 계세요.",
-          "note": "Nói với người ở."
+          "note": "Nói với người ở.",
+          "meta": {
+            "reading": "안녕히 계세요",
+            "guide": "an-nyơng-hi kye-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕히 + 계시다 → 계세요",
+            "change": "Nói với người ở"
+          }
         }
       ],
       "speaking": [
@@ -5199,43 +5591,92 @@
           "ko": "나무",
           "vi": "Cây",
           "prompt": "Chép từ.",
-          "answer": "나무"
+          "answer": "나무",
+          "meta": {
+            "reading": "나무",
+            "guide": "na-mu",
+            "pos": "Danh từ",
+            "form": "나무",
+            "change": "Không biến âm"
+          }
         },
         {
           "ko": "사과",
           "vi": "Táo",
           "prompt": "Chép từ.",
-          "answer": "사과"
+          "answer": "사과",
+          "meta": {
+            "reading": "사과",
+            "guide": "sa-kwa",
+            "pos": "Danh từ",
+            "form": "사과",
+            "change": "ㅘ là âm ghép wa"
+          }
         },
         {
           "ko": "한국어",
           "vi": "Tiếng Hàn",
           "prompt": "Chép từ.",
-          "answer": "한국어"
+          "answer": "한국어",
+          "meta": {
+            "reading": "한구거",
+            "guide": "han-ku-kơ",
+            "pos": "Danh từ",
+            "form": "한국어",
+            "change": "Nối âm ㄱ → đầu 어"
+          }
         },
         {
           "ko": "같이",
           "vi": "Cùng nhau",
           "prompt": "Ghi cách phát âm.",
-          "answer": "[가치]"
+          "answer": "[가치]",
+          "meta": {
+            "reading": "가치",
+            "guide": "ka-chi",
+            "pos": "Phó từ",
+            "form": "같이",
+            "change": "Vòm hóa ㅌ + 이 → ㅊ"
+          }
         },
         {
           "ko": "학교",
           "vi": "Trường học",
           "prompt": "Ghi cách phát âm.",
-          "answer": "[학꾜]"
+          "answer": "[학꾜]",
+          "meta": {
+            "reading": "학꾜",
+            "guide": "hak-kkyô",
+            "pos": "Danh từ",
+            "form": "학교",
+            "change": "Căng hóa ㄱ → ㄲ"
+          }
         },
         {
           "ko": "죄송합니다",
           "vi": "Xin lỗi",
           "prompt": "Dịch lời nói.",
-          "answer": "Xin lỗi"
+          "answer": "Xin lỗi",
+          "meta": {
+            "reading": "죄송함니다",
+            "guide": "chwe-sông-ham-ni-đa",
+            "pos": "Tính từ đã chia",
+            "form": "죄송하다 → 죄송합니다",
+            "change": "ㅂ → ㅁ trước ㄴ; 죄 có cách đọc gần jwe"
+          }
         },
         {
           "ko": "의자",
           "vi": "Ghế",
           "prompt": "Chép từ.",
-          "answer": "의자"
+          "answer": "의자",
+          "meta": {
+            "reading": "의자",
+            "guide": "ưi-cha",
+            "pos": "Danh từ",
+            "form": "의자",
+            "change": "ㅢ đầu từ; giữ âm lướt i"
+          }
         },
         {
           "ko": "밥을",
@@ -5247,13 +5688,27 @@
           "ko": "합니다",
           "vi": "Làm",
           "prompt": "Ghi cách đọc.",
-          "answer": "[함니다]"
+          "answer": "[함니다]",
+          "meta": {
+            "reading": "함니다",
+            "guide": "ham-ni-đa",
+            "pos": "Động từ đã chia",
+            "form": "하다 → 합니다",
+            "change": "Mũi hóa ㅂ → ㅁ"
+          }
         },
         {
           "ko": "안녕히 계세요",
           "vi": "Tạm biệt người ở lại",
           "prompt": "Người nghe ở hay đi?",
-          "answer": "Ở lại."
+          "answer": "Ở lại.",
+          "meta": {
+            "reading": "안녕히 계세요",
+            "guide": "an-nyơng-hi kye-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕히 + 계시다 → 계세요",
+            "change": "Nói với người ở"
+          }
         }
       ],
       "practice": [
@@ -5265,7 +5720,14 @@
         {
           "prompt": "Viết từ sữa.",
           "answer": "우유",
-          "note": "Hai âm tiết bắt đầu ㅇ."
+          "note": "Hai âm tiết bắt đầu ㅇ.",
+          "meta": {
+            "reading": "우유",
+            "guide": "u-yu",
+            "pos": "Danh từ",
+            "form": "우유",
+            "change": "ㅇ đầu không phát âm"
+          }
         },
         {
           "prompt": "Đọc 옷을.",
@@ -5285,12 +5747,26 @@
         {
           "prompt": "Xin lỗi người lạ.",
           "answer": "죄송합니다.",
-          "note": "Trang trọng."
+          "note": "Trang trọng.",
+          "meta": {
+            "reading": "죄송함니다",
+            "guide": "chwe-sông-ham-ni-đa",
+            "pos": "Tính từ đã chia",
+            "form": "죄송하다 → 죄송합니다",
+            "change": "ㅂ → ㅁ trước ㄴ; 죄 có cách đọc gần jwe"
+          }
         },
         {
           "prompt": "Chào tạm biệt người ở lại.",
           "answer": "안녕히 계세요.",
-          "note": "Dùng 계세요."
+          "note": "Dùng 계세요.",
+          "meta": {
+            "reading": "안녕히 계세요",
+            "guide": "an-nyơng-hi kye-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "안녕히 + 계시다 → 계세요",
+            "change": "Nói với người ở"
+          }
         },
         {
           "prompt": "Dịch 또 봐요.",
@@ -5305,7 +5781,14 @@
         {
           "prompt": "Viết từ 'ghế'.",
           "answer": "의자",
-          "note": "ㅢ đầu từ."
+          "note": "ㅢ đầu từ.",
+          "meta": {
+            "reading": "의자",
+            "guide": "ưi-cha",
+            "pos": "Danh từ",
+            "form": "의자",
+            "change": "ㅢ đầu từ; giữ âm lướt i"
+          }
         },
         {
           "prompt": "책을 đọc?",
@@ -5320,12 +5803,26 @@
         {
           "prompt": "Gặp người lạ ở tiệm: mở lời.",
           "answer": "실례합니다.",
-          "note": "Xin phép."
+          "note": "Xin phép.",
+          "meta": {
+            "reading": "실례함니다",
+            "guide": "sil-lye-ham-ni-đa",
+            "pos": "Động từ đã chia",
+            "form": "실례하다 → 실례합니다",
+            "change": "Mũi hóa ㅂ → ㅁ"
+          }
         },
         {
           "prompt": "Cảm ơn rồi tạm biệt người ở lại.",
           "answer": "감사합니다. 안녕히 계세요.",
-          "note": "Hai cụm lịch sự."
+          "note": "Hai cụm lịch sự.",
+          "meta": {
+            "reading": "감사함니다 안녕히 계세요",
+            "guide": "kam-sa-ham-ni-đa. an-nyơng-hi kye-sê-yô",
+            "pos": "Câu / cụm từ",
+            "form": "감사하다 → 감사합니다; 계시다 → 계세요",
+            "change": "Mũi hóa ㅂ"
+          }
         }
       ],
       "speaking": [
@@ -5866,5 +6363,95 @@
   "pronunciationConvention": {
     "reading": "Hangul ghi cách đọc chuẩn/điển hình; ngoặc vuông khi hiển thị.",
     "guide": "Gợi âm gần đúng cho người Việt, dấu ơ/ư/ô/ê để phân biệt nguyên âm, gạch nối tách âm tiết; không có thanh điệu tiếng Việt tương ứng, không phải IPA hay quy chuẩn romanization; kk/tt/pp/ss/jj chỉ âm căng, kh/th/ph/ch chỉ gần đúng âm bật hơi. Ưu tiên nghe audio và Hangul."
-  }
+  },
+  "skillReading": [
+    {
+      "title": "카페에서 · Tại quán cà phê",
+      "lines": [
+        {
+          "ko": "안녕하세요. 커피 주세요.",
+          "vi": "Xin chào. Cho tôi cà phê.",
+          "reading": "안녕하세요 커피 주세요",
+          "guide": "an-nyơng-ha-sê-yô. khơ-phi chu-sê-yô",
+          "form": "안녕하다 → 안녕하세요; 커피 (danh từ) + 주다 → 주세요",
+          "change": "ㅋ/ㅍ bật hơi",
+          "pos": "Câu / cụm từ"
+        },
+        {
+          "ko": "네, 여기 있습니다.",
+          "vi": "Vâng, của bạn đây.",
+          "reading": "네 여기 읻씀니다",
+          "guide": "ne, yơ-ki it-ssưm-ni-đa",
+          "form": "네 (thán từ); 여기; 있다 → 있습니다",
+          "change": "Âm cuối ㅆ → ㄷ, căng hóa, mũi hóa",
+          "pos": "Câu / cụm từ"
+        },
+        {
+          "ko": "감사합니다. 안녕히 계세요.",
+          "vi": "Cảm ơn. Tạm biệt.",
+          "reading": "감사함니다 안녕히 계세요",
+          "guide": "kam-sa-ham-ni-đa. an-nyơng-hi kye-sê-yô",
+          "form": "감사하다 → 감사합니다; 계시다 → 계세요",
+          "change": "Mũi hóa ㅂ",
+          "pos": "Câu / cụm từ"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Khách gọi món gì?",
+          "answer": "커피 — Cà phê.",
+          "note": "커피 주세요."
+        },
+        {
+          "prompt": "Ai ở lại quán?",
+          "answer": "Nhân viên ở lại.",
+          "note": "Khách nói 안녕히 계세요 với người ở lại."
+        }
+      ]
+    },
+    {
+      "title": "일상생활 · Sinh hoạt",
+      "lines": [
+        {
+          "ko": "밥을 먹어요.",
+          "vi": "Tôi ăn cơm.",
+          "reading": "바블 머거요",
+          "guide": "pa-bưl mơ-kơ-yô",
+          "form": "밥 (danh từ) + 을; 먹다 → 먹어요",
+          "change": "Nối âm ㅂ/ㄱ",
+          "pos": "Câu / cụm từ"
+        },
+        {
+          "ko": "책을 읽어요.",
+          "vi": "Tôi đọc sách.",
+          "reading": "채글 일거요",
+          "guide": "che-kưl il-kơ-yô",
+          "form": "책 + 을; 읽다 → 읽어요",
+          "change": "Nối âm ㄱ; ㄺ tách trước 어",
+          "pos": "Câu / cụm từ"
+        },
+        {
+          "ko": "학교에 가요.",
+          "vi": "Tôi đi đến trường.",
+          "reading": "학꾜에 가요",
+          "guide": "hak-kkyô-ê ka-yô",
+          "form": "학교 + 에; 가다 → 가요",
+          "change": "Căng hóa 학교",
+          "pos": "Câu / cụm từ"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Người nói đọc gì?",
+          "answer": "책 — Sách.",
+          "note": "책을 읽어요."
+        },
+        {
+          "prompt": "Người nói đi đâu?",
+          "answer": "학교 — Trường học.",
+          "note": "학교에 가요."
+        }
+      ]
+    }
+  ]
 }
