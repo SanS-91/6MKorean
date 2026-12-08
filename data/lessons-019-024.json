@@ -4109,7 +4109,7 @@
           "form": "정말",
           "note": "정말 배우고 싶어요",
           "change": "ㄹ cuối",
-          "review": false
+          "review": true
         }
       ],
       "examples": [
