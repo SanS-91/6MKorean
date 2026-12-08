@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>6MKorean · Kiểm tra Audio iPhone</title><style>body{font:16px system-ui,sans-serif;background:#f9f5f8;color:#29232a;margin:0 auto;padding:20px;max-width:620px}section{background:white;border:1px solid #e6dce4;border-radius:14px;padding:16px;margin:12px 0}button{font:inherit;color:#fff;background:#884b72;border:0;border-radius:9px;padding:12px;margin:5px 0;width:100%;text-align:left}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f1edf2;padding:10px;border-radius:8px}small{color:#665b64}a{color:#884b72}h1{font-size:23px}h2{font-size:17px}</style></head>
-<body><a href="./?v=3c1ar5#day-062">← Về bài học</a><h1>Kiểm tra Audio iPhone</h1><p>Ba phép thử độc lập, không sử dụng Audio Engine, dữ liệu bài học hoặc thiết lập đã lưu. Không gửi nhật ký đi đâu.</p>
-<section><h2>1 · Giọng Hàn Phase 2</h2><p>Chọn giọng Hàn như bản cũ và phát trực tiếp.</p><button id="old">▶ Nghe Phase 2 · 안녕하세요.</button></section>
-<section><h2>2 · Giọng hệ thống</h2><p>Phát trực tiếp, chỉ yêu cầu ngôn ngữ ko-KR, không chỉ định giọng.</p><button id="sys">▶ Nghe giọng hệ thống · 안녕하세요.</button></section>
-<section><h2>3 · Kiểm tra loa bằng âm thanh thường</h2><p>Âm báo ngắn, không sử dụng TTS.</p><audio id="tone" controls preload="metadata" style="width:100%"></audio></section>
+<body><a href="./?v=3c1ar6#day-062">← Về bài học</a><h1>Kiểm tra Audio iPhone</h1><p>Ba phép thử độc lập, không sử dụng Audio Engine, dữ liệu bài học hoặc thiết lập đã lưu. Không gửi nhật ký đi đâu.</p>
+<section><h2>1 · Giọng Hàn Phase 2</h2><p>Chọn giọng Hàn như bản cũ và phát trực tiếp.</p><button id="old" type="button">▶ Nghe Phase 2 · 안녕하세요.</button><p id="old-status" role="status">Chưa bấm</p></section>
+<section><h2>2 · Giọng hệ thống</h2><p>Phát trực tiếp, chỉ yêu cầu ngôn ngữ ko-KR, không chỉ định giọng.</p><button id="sys" type="button">▶ Nghe giọng hệ thống · 안녕하세요.</button><p id="sys-status" role="status">Chưa bấm</p></section>
+<section><h2>4 · Khôi phục phiên đọc</h2><button id="resume" type="button">▶ Resume + đọc tiếng Hàn</button><p id="resume-status" role="status">Chưa bấm</p><small>Thử khôi phục phiên Speech Synthesis nếu bị tạm dừng.</small></section><section><h2>3 · Kiểm tra loa bằng âm thanh thường</h2><p>Âm báo ngắn, không sử dụng TTS.</p><audio id="tone" controls preload="metadata" style="width:100%"></audio></section>
 <section><h2>Kết quả</h2><button id="refresh">↻ Cập nhật danh sách giọng Hàn</button><pre id="inventory"></pre><pre id="log">Chưa thử phát.</pre><small>Nếu không nghe, chụp màn hình phần Kết quả sau khi thử cả ba nút. Có thể thử tăng âm lượng media và tắt chế độ im lặng để đối chiếu.</small></section>
 <script>
 (function(){
@@ -12,8 +12,25 @@ var inv=document.getElementById('inventory'),out=document.getElementById('log');
 function write(s){out.textContent+=(out.textContent==='Chưa thử phát.'?'':'\n')+s;if(out.textContent.indexOf('Chưa thử phát.')===0)out.textContent=out.textContent.replace('Chưa thử phát.','');}
 function voices(){try{return synth&&synth.getVoices?synth.getVoices():[]}catch(e){write('getVoices: '+e.message);return[]}}
 function list(){var all=voices(),ko=all.filter(function(v){return /^ko(?:[-_]|$)/i.test(v.lang||'')});inv.textContent='Speech API: '+(synth&&U?'có':'không')+'\nTổng giọng: '+all.length+' | Giọng Hàn: '+ko.length+'\n'+ko.map(function(v){return v.name+' · '+v.lang+(v.default?' · mặc định':'')}).join('\n');return ko;}
-function run(mode){var token=++seq;clearTimeout(timer);var ko=list();if(!synth||!U){write(mode+': không có Speech API');return}var v=ko.find(function(v){return v.lang.toLowerCase()==='ko-kr'&&v.default})||ko.find(function(v){return v.lang.toLowerCase()==='ko-kr'})||ko[0];if(mode==='Phase 2'&&!v){write('Phase 2: không có giọng ko-KR');return}try{if(mode==='Phase 2')synth.cancel();else if(synth.speaking||synth.pending)synth.cancel();var u=new U('안녕하세요. 오늘도 한국어를 공부해요.');current=u;if(mode==='Phase 2')u.voice=v;u.lang='ko-KR';u.rate=1;write(mode+': gọi speak · '+(mode==='Phase 2'?v.name:'hệ thống')+' · paused='+synth.paused);var started=false;u.onstart=function(){if(token!==seq)return;started=true;write(mode+': START')};u.onend=function(){if(token!==seq)return;clearTimeout(timer);write(mode+': END');current=null};u.onerror=function(e){if(token!==seq)return;clearTimeout(timer);write(mode+': ERROR '+e.error);current=null};synth.speak(u);timer=setTimeout(function(){if(token===seq&&current===u)write(mode+': sau 8 giây · start='+started+' · speaking='+synth.speaking+' · pending='+synth.pending+' · paused='+synth.paused)},8000)}catch(e){write(mode+': EXCEPTION '+e.message)}}
-document.getElementById('old').onclick=function(){run('Phase 2')};document.getElementById('sys').onclick=function(){run('Hệ thống')};document.getElementById('refresh').onclick=list;if(synth&&synth.addEventListener)synth.addEventListener('voiceschanged',list);list();
+function run(mode,buttonId){
+var local=document.getElementById(buttonId+'-status');function report(s){local.textContent=s;write(mode+': '+s)}
+report('Đã nhận thao tác bấm');var token=++seq;clearTimeout(timer);var started=false;
+try{
+var ko=list();if(!synth||!U){report('Không có Speech API');return}
+var v=ko.find(function(v){return v.lang.toLowerCase()==='ko-kr'&&v.default})||ko.find(function(v){return v.lang.toLowerCase()==='ko-kr'})||ko[0];
+if(mode==='Phase 2'&&!v){report('Không có giọng ko-KR');return}
+if(mode==='Phase 2')synth.cancel();else if(synth.speaking||synth.pending)synth.cancel();
+if(mode==='Resume')synth.resume();
+var u=new U('안녕하세요.');current=u;if(mode!=='Hệ thống'&&v)u.voice=v;u.lang='ko-KR';u.rate=1;
+u.onstart=function(){if(token!==seq)return;started=true;report('START · đang đọc')};
+u.onend=function(){if(token!==seq)return;clearTimeout(timer);report('END · đã kết thúc');current=null};
+u.onerror=function(e){if(token!==seq)return;clearTimeout(timer);report('ERROR '+e.error);current=null};
+report('Đã gọi speak · '+(mode!=='Hệ thống'&&v?v.name:'hệ thống')+' · paused='+synth.paused);
+timer=setTimeout(function(){if(token===seq&&current===u)report('Sau 8 giây · start='+started+' · speaking='+synth.speaking+' · pending='+synth.pending+' · paused='+synth.paused)},8000);
+synth.speak(u);
+}catch(e){report('EXCEPTION '+e.message)}
+}
+document.getElementById('old').onclick=function(){run('Phase 2','old')};document.getElementById('sys').onclick=function(){run('Hệ thống','sys')};document.getElementById('resume').onclick=function(){run('Resume','resume')};document.getElementById('refresh').onclick=list;if(synth&&synth.addEventListener)synth.addEventListener('voiceschanged',list);list();
 var n=8000,buf=new ArrayBuffer(44+n*2),d=new DataView(buf);function tag(o,s){for(var i=0;i<s.length;i++)d.setUint8(o+i,s.charCodeAt(i))}tag(0,'RIFF');d.setUint32(4,36+n*2,true);tag(8,'WAVE');tag(12,'fmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,1,true);d.setUint32(24,16000,true);d.setUint32(28,32000,true);d.setUint16(32,2,true);d.setUint16(34,16,true);tag(36,'data');d.setUint32(40,n*2,true);for(var i=0;i<n;i++)d.setInt16(44+i*2,Math.round(5000*Math.sin(2*Math.PI*440*i/16000)*Math.min(1,i/160,(n-i)/160)),true);var tone=document.getElementById('tone');tone.src=URL.createObjectURL(new Blob([buf],{type:'audio/wav'}));tone.onplaying=function(){write('Âm báo: PLAYING')};tone.onended=function(){write('Âm báo: END')};tone.onerror=function(){write('Âm báo: ERROR '+(tone.error?tone.error.code:'unknown'))};
 })();
 </script></body></html>

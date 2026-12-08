@@ -146,6 +146,7 @@ function createLegacy(env){
      u.onend=()=>{if(token===generation&&current===u){used.add(v.name);finish();}};
      u.onerror=e=>error(e.error||"lỗi phát");
      env.status("Đang chuẩn bị · "+v.name+" (iOS tương thích)");
+     if(synth.paused&&typeof synth.resume==="function")synth.resume();
      synth.speak(u);
     }catch(e){if(u&&current===u)error("lỗi giọng");else{bad.add(keyOf(v));say();}}
    }
