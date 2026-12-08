@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "status": "phase-3a.1",
   "lessons": [
     {
@@ -671,8 +671,8 @@
         ],
         [
           "B",
-          "저는 한국 사람이에요.",
-          "Tôi là người Hàn Quốc."
+          "저는 한국 학생입니다.",
+          "Tôi là sinh viên Hàn Quốc (trang trọng)."
         ],
         [
           "A",
@@ -711,12 +711,12 @@
           "change": "Căng hóa ㅅ"
         },
         {
-          "ko": "저는 한국 사람이에요.",
-          "reading": "저는 한국 사라미에요",
-          "guide": "jeo-neun han-guk sa-ra-mi-e-yo",
+          "ko": "저는 한국 학생입니다.",
+          "reading": "저는 한국 학쌩임니다",
+          "guide": "jeo-neun han-guk hak-ssaeng-im-ni-da",
           "pos": "Câu / cụm từ",
-          "form": "한국 사람 + 이에요",
-          "change": "Nối ㅁ"
+          "form": "한국 학생 + 입니다",
+          "change": "Căng hóa ㅅ; mũi hóa ㅂ"
         },
         {
           "ko": "만나서 반가워요.",
@@ -748,13 +748,13 @@
             "change": "Nối ㅁ, ㄴ"
           },
           {
-            "ko": "저는 베트남 사람이에요.",
-            "vi": "Tôi là người Việt Nam.",
-            "reading": "저는 베트남 사라미에요",
-            "guide": "jeo-neun be-teu-nam sa-ra-mi-e-yo",
+            "ko": "저는 베트남 학생입니다.",
+            "vi": "Tôi là sinh viên Việt Nam (trang trọng).",
+            "reading": "저는 베트남 학쌩임니다",
+            "guide": "jeo-neun be-teu-nam hak-ssaeng-im-ni-da",
             "pos": "Câu / cụm từ",
-            "form": "사람 + 이에요",
-            "change": "Nối ㅁ"
+            "form": "베트남 학생 + 입니다",
+            "change": "Căng hóa ㅅ; mũi hóa ㅂ"
           },
           {
             "ko": "이 사람은 제 친구예요.",
@@ -7527,13 +7527,13 @@
           "change": "Nối ㅁ, ㄴ"
         },
         {
-          "ko": "저는 베트남 사람이에요.",
-          "vi": "Tôi là người Việt Nam.",
-          "reading": "저는 베트남 사라미에요",
-          "guide": "jeo-neun be-teu-nam sa-ra-mi-e-yo",
+          "ko": "저는 베트남 학생입니다.",
+          "vi": "Tôi là sinh viên Việt Nam (trang trọng).",
+          "reading": "저는 베트남 학쌩임니다",
+          "guide": "jeo-neun be-teu-nam hak-ssaeng-im-ni-da",
           "pos": "Câu / cụm từ",
-          "form": "사람 + 이에요",
-          "change": "Nối ㅁ"
+          "form": "베트남 학생 + 입니다",
+          "change": "Căng hóa ㅅ; mũi hóa ㅂ"
         },
         {
           "ko": "이 사람은 제 친구예요.",
