@@ -21,3 +21,10 @@ Status: Phase 2 pilot source committed. Responsive web UI and Day 001–006 are 
 - Day 001–006: 99 timed subactivities (90 minutes/day), 20 audio contrast groups / 99 audio items, 33 contextual examples, 51 listening prompts, 75 writing/translation prompts and 66 quiz questions. Counts include review repetitions.
 - Sequential TTS at 1× / 0.75×, replay twice, cancel on navigation; still device-dependent ko-KR, not validated human speech.
 - QA: 55 data/template checks passed; sequential audio queue, cancellation and replacement verified with mocked speech synthesis. Physical-device layout, natural pronunciation and real playback remain unverified.
+
+## Phase 2.2 — Korean-first & study enrichment
+- Korean primary titles for all 180 days, 6 months, 30 cycles; Vietnamese subtitles preserved.
+- Day 001–006: 123 vocabulary exposures (94 distinct Korean entries), 63 annotated examples; Hangul pronunciation, approximate Vietnamese reading cue, part of speech, lemma/inflection and sound change notes. Vietnamese cues are approximate, not Korean tones or IPA.
+- 90-minute guided schedules, vocabulary 20–25 minutes and examples 15–20 minutes per day. Prior knowledge sections retained; schedule is authoritative.
+- Eight skill review routes: pronunciation, vocabulary, grammar, listening, reading, speaking, writing/translation and topics. Includes two short comprehension passages; pilot scope only. More advanced content not yet published.
+- QA: 78/78 data and simulated template/routing checks passed. Physical-browser/voice testing remains unverified.
