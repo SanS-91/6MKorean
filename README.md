@@ -112,3 +112,6 @@ Home restores the spacious hero and keeps two distinct Roadmap/Review paths. Six
 
 ## Phase 3C.3 — Memories & plans (Day 073–078)
 - Five new lessons and review, 90 minutes/day; 78 days published. See [batch QA](docs/PHASE_3C_3_RELEASE.md).
+
+## Phase 3C.4 — Leisure & hobbies (Day 079–084)
+- Five new lessons and review, 90 minutes/day; 84 days published. See [batch QA](docs/PHASE_3C_4_RELEASE.md).

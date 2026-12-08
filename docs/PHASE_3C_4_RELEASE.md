@@ -1,0 +1,5 @@
+# Phase 3C.4 — Day 079–084
+
+Five 90-minute lessons plus review. 140 vocabulary exposures (110 teaching + 30 retrieval), 85 examples, 50 listening items, 60 dialogue turns, 31 reading sentences, 38 translation/correction tasks (12 connected paragraphs), 70 quiz questions, 24 expansion steps. New contexts follow Month 03 matrix. Reuse equivalent sense keys; distinguish 메시지 (tin nhắn) from 메시지 (thông điệp). Teach reported statements, questions and proposals sequentially, including conversational -냐고 and traditional variants. Audio standard inherited; no engine change.
+
+QA: 568 local JS structural assertions passed; 0 example-overlap groups within permitted threshold. Representative Hangul readings and syllable-separated RR-based guides, not exhaustive native phonetic verification. Full index rebuild and UI QA follow. No progress reset.
