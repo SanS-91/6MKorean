@@ -86,3 +86,33 @@ assert.equal(B.restore({done:{},notes:{},scores:{1:{correct:2,total:3,pct:67}}},
 console.log("Full coverage:",allDays.length,"lessons,",idx.batches.length*6,"batch-specific skill routes, 6 roadmap months; threshold and backup guards passed.");
 
 assert.equal(app.clean().rate,"auto");assert.equal(B.restore({done:{},scores:{},notes:{},rate:"auto",audioStandard:1},app.clean(),L).rate,"auto");assert.ok(audioControls>0);console.log("Rendered audio controls:",audioControls);
+
+/* Month 03 final QA: assessment translation, listening labels, and portable progress. */
+loc.hash="#day-090";await app.refresh();
+const assessment90=allDays.find(d=>d.day===90);
+assert.ok(assessment90?.assessment);
+const assessmentHTML=node("#main").innerHTML;
+assert.ok(assessmentHTML.includes("MONTHLY ASSESSMENT")&&assessmentHTML.includes("3개월 차 종합 평가"));
+assert.equal((assessmentHTML.match(/class="assess-passage ko"/g)||[]).length,10);
+assert.equal((assessmentHTML.match(/data-answer="90-assessment-writing-/g)||[]).length,6);
+const reverseTask=assessment90.practice.find(t=>t.sourceKo&&t.answerLanguage==="vi");
+assert.ok(reverseTask);
+assert.ok(assessmentHTML.includes('lang="ko">'+reverseTask.sourceKo+'</p>'));
+assert.ok(assessmentHTML.includes('lang="vi">'+reverseTask.answer+'</b>'));
+assert.ok(assessmentHTML.includes('data-speak="'+reverseTask.sourceKo+'"'));
+assert.ok(!assessmentHTML.includes('data-speak="'+reverseTask.answer+'"'));
+assert.ok(assessmentHTML.includes('placeholder="Viết bản dịch tiếng Việt…"'));
+assert.ok(assessmentHTML.includes('data-audio-skill="listening" data-audio-day="90"'));
+assert.equal(app.quizPass(assessment90,{correct:23,total:30,version:1}),true);
+assert.equal(app.quizPass(assessment90,{correct:22,total:30,version:1}),false);
+loc.hash="#day-085";await app.refresh();
+assert.ok(node("#main").innerHTML.includes('placeholder="Viết cả đoạn bằng tiếng Việt…"'));
+const restored90=B.restore({done:{1:true,60:true,90:true},scores:{90:{correct:24,total:30,pct:80,version:1,groups:{listening:{correct:8,total:10},reading:{correct:8,total:10},language:{correct:8,total:10}}}},notes:{90:"giữ nguyên"},answers:{"90-assessment-writing-0":"한국어"},sectionChecks:{90:{objectives:true,quiz:true,practice:true,speaking:true,finish:true}},assessmentRubrics:{90:{writing:{0:2,1:2,2:1},speaking:{0:2,1:1,2:1}}},srs:{[idx.words[0].key]:L.grade(null,"good",1700000000000)},audioStandard:1,rate:"auto"},app.clean(),L);
+assert.equal(restored90.done[90],true);
+assert.equal(restored90.scores[90].pct,80);
+assert.equal(restored90.notes[90],"giữ nguyên");
+assert.equal(restored90.answers["90-assessment-writing-0"],"한국어");
+assert.equal(restored90.assessmentRubrics[90].writing[0],2);
+assert.ok(L.valid(restored90.srs[idx.words[0].key]));
+for(const b of idx.batches){assert.equal(calls.filter(p=>p===b.path).length,b.path==="data/lessons-007-012.json"?2:1,b.path+" fetch count")}
+console.log("Month 03 final QA: reverse translation, listening labels, Day 090 backup, cache reuse passed.");
