@@ -1,0 +1,5188 @@
+{
+  "version": "1.1.0",
+  "status": "curriculum-design-not-lesson-content",
+  "language": "vi-KR",
+  "target": "TOPIK cấp 4 (aspirational)",
+  "months": [
+    {
+      "month": 1,
+      "name": "Korean Foundation",
+      "cycles": [
+        "Hangul & phát âm",
+        "Giới thiệu & gia đình",
+        "Sinh hoạt & thời gian",
+        "Thời tiết & kế hoạch",
+        "Giao tiếp thiết yếu"
+      ],
+      "koName": "한국어 기초",
+      "koCycles": [
+        "한글과 발음",
+        "자기소개와 가족",
+        "일상과 시간",
+        "날씨와 계획",
+        "기초 생활 회화"
+      ]
+    },
+    {
+      "month": 2,
+      "name": "Everyday Korean",
+      "cycles": [
+        "Ẩm thực & gọi món",
+        "Thời trang & làm đẹp",
+        "Du lịch & đi lại",
+        "Sức khỏe & vận động",
+        "Nhà cửa & lịch hẹn"
+      ],
+      "koName": "일상생활 한국어",
+      "koCycles": [
+        "음식과 주문",
+        "패션과 미용",
+        "여행과 교통",
+        "건강과 운동",
+        "집과 약속"
+      ]
+    },
+    {
+      "month": 3,
+      "name": "Natural Communication",
+      "cycles": [
+        "Cảm xúc & kết bạn",
+        "Quan hệ & kính ngữ",
+        "Kỷ niệm & kế hoạch",
+        "Giải trí & sở thích",
+        "Thiên nhiên & dịp đặc biệt"
+      ],
+      "koName": "자연스러운 소통",
+      "koCycles": [
+        "감정과 친구",
+        "관계와 높임말",
+        "추억과 계획",
+        "여가와 취미",
+        "자연과 특별한 날"
+      ]
+    },
+    {
+      "month": 4,
+      "name": "Korean Life & Culture",
+      "cycles": [
+        "Văn hóa & ẩm thực Hàn",
+        "Khám phá Hàn Quốc",
+        "K-drama, K-pop & giao tiếp",
+        "Sinh hoạt tại Hàn Quốc",
+        "Giao lưu & trải nghiệm"
+      ],
+      "koName": "한국 생활과 문화",
+      "koCycles": [
+        "한국 문화와 음식",
+        "한국 여행",
+        "드라마와 K팝, 소통",
+        "한국에서의 일상",
+        "교류와 체험"
+      ]
+    },
+    {
+      "month": 5,
+      "name": "Express Yourself",
+      "cycles": [
+        "Thói quen & phát triển",
+        "Cảm xúc & quan hệ",
+        "Phong cách & tiêu dùng",
+        "Công nghệ & học tập",
+        "Xã hội & môi trường"
+      ],
+      "koName": "생각과 감정 표현",
+      "koCycles": [
+        "습관과 성장",
+        "감정과 관계",
+        "스타일과 소비",
+        "기술과 학습",
+        "사회와 환경"
+      ]
+    },
+    {
+      "month": 6,
+      "name": "Korean Fluency & Mastery",
+      "cycles": [
+        "Kể chuyện & sắc thái",
+        "Ứng biến thực tế",
+        "Tin tức & suy luận",
+        "Quan điểm & lập luận",
+        "Tổng hợp TOPIK II"
+      ],
+      "koName": "한국어 종합 실력",
+      "koCycles": [
+        "이야기와 뉘앙스",
+        "실전 상황 대처",
+        "뉴스와 추론",
+        "의견과 논리",
+        "TOPIK II 종합"
+      ]
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "id": "day-001",
+      "month": 1,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Hangul & phát âm",
+      "minutes": 90,
+      "title": "Hangul: phụ âm và nguyên âm",
+      "vocabularySeeds": [
+        "한글",
+        "자음",
+        "모음",
+        "가",
+        "나",
+        "다"
+      ],
+      "grammar": "Ghép khối âm tiết CV",
+      "output": "Đọc 12 âm tiết đơn; kiểm tra đầu vào ngắn tùy chọn (không tính điểm TOPIK)",
+      "recallDays": [],
+      "vocabularyTarget": null,
+      "koTitle": "한글의 자음과 모음",
+      "koTheme": "한글과 발음"
+    },
+    {
+      "day": 2,
+      "id": "day-002",
+      "month": 1,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Hangul & phát âm",
+      "minutes": 90,
+      "title": "Hangul: nguyên âm ghép và phụ âm đôi",
+      "vocabularySeeds": [
+        "왜",
+        "위",
+        "의",
+        "까",
+        "따",
+        "빠"
+      ],
+      "grammar": "Cấu tạo âm tiết; ㅐ/ㅔ; ㄲ/ㅋ/ㄱ",
+      "output": "Phân biệt và đọc các cặp âm",
+      "recallDays": [
+        1
+      ],
+      "vocabularyTarget": null,
+      "koTitle": "복합 모음과 된소리",
+      "koTheme": "한글과 발음"
+    },
+    {
+      "day": 3,
+      "id": "day-003",
+      "month": 1,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Hangul & phát âm",
+      "minutes": 90,
+      "title": "Batchim và nối âm",
+      "vocabularySeeds": [
+        "밥",
+        "책",
+        "옷",
+        "꽃",
+        "한국어",
+        "읽어요"
+      ],
+      "grammar": "받침; 7 âm cuối; 연음",
+      "output": "Đọc từ và cụm ngắn",
+      "recallDays": [
+        2
+      ],
+      "vocabularyTarget": null,
+      "koTitle": "받침과 연음",
+      "koTheme": "한글과 발음"
+    },
+    {
+      "day": 4,
+      "id": "day-004",
+      "month": 1,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Hangul & phát âm",
+      "minutes": 90,
+      "title": "Biến âm và phát âm tự nhiên",
+      "vocabularySeeds": [
+        "학교",
+        "같이",
+        "국물",
+        "합니다",
+        "신라"
+      ],
+      "grammar": "경음화; 구개음화; 비음화; 유음화",
+      "output": "Nghe và đối chiếu chữ viết với cách đọc",
+      "recallDays": [
+        3,
+        1
+      ],
+      "vocabularyTarget": null,
+      "koTitle": "음운 변동과 자연스러운 발음",
+      "koTheme": "한글과 발음"
+    },
+    {
+      "day": 5,
+      "id": "day-005",
+      "month": 1,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Hangul & phát âm",
+      "minutes": 90,
+      "title": "Chào hỏi và phép lịch sự",
+      "vocabularySeeds": [
+        "안녕하세요",
+        "감사합니다",
+        "죄송합니다",
+        "안녕히 가세요",
+        "네",
+        "아니요"
+      ],
+      "grammar": "Công thức chào hỏi cố định; 해요체/하십시오체 nhận diện",
+      "output": "Chào, cảm ơn, xin lỗi và tạm biệt",
+      "recallDays": [
+        4,
+        2
+      ],
+      "vocabularyTarget": null,
+      "koTitle": "인사와 예절",
+      "koTheme": "한글과 발음"
+    },
+    {
+      "day": 6,
+      "id": "day-006",
+      "month": 1,
+      "cycle": 1,
+      "type": "review",
+      "theme": "Hangul & phát âm",
+      "minutes": 90,
+      "title": "Review 01 – Hangul & phát âm",
+      "scope": [
+        1,
+        5
+      ],
+      "recallDays": [
+        5,
+        3
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 한글과 발음",
+      "koTheme": "한글과 발음"
+    },
+    {
+      "day": 7,
+      "id": "day-007",
+      "month": 1,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Giới thiệu & gia đình",
+      "minutes": 90,
+      "title": "Giới thiệu bản thân",
+      "vocabularySeeds": [
+        "이름",
+        "사람",
+        "베트남",
+        "한국",
+        "학생",
+        "친구"
+      ],
+      "grammar": "N은/는; N이에요/예요; N입니다",
+      "output": "Tự giới thiệu 4 câu",
+      "recallDays": [
+        4
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "자기소개",
+      "koTheme": "자기소개와 가족"
+    },
+    {
+      "day": 8,
+      "id": "day-008",
+      "month": 1,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Giới thiệu & gia đình",
+      "minutes": 90,
+      "title": "Nghề nghiệp và quốc tịch",
+      "vocabularySeeds": [
+        "회사원",
+        "의사",
+        "선생님",
+        "나라",
+        "국적",
+        "직업"
+      ],
+      "grammar": "N이/가 아니에요; N입니까?",
+      "output": "Hỏi đáp nghề nghiệp và quốc tịch",
+      "recallDays": [
+        7,
+        5,
+        1
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "직업과 국적",
+      "koTheme": "자기소개와 가족"
+    },
+    {
+      "day": 9,
+      "id": "day-009",
+      "month": 1,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Giới thiệu & gia đình",
+      "minutes": 90,
+      "title": "Đồ vật quanh mình",
+      "vocabularySeeds": [
+        "책",
+        "가방",
+        "휴대폰",
+        "물",
+        "이것",
+        "저것"
+      ],
+      "grammar": "이/그/저; 뭐예요?; N이/가 있어요/없어요",
+      "output": "Hỏi tên đồ vật, mô tả vật sở hữu",
+      "recallDays": [
+        8,
+        2
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "주변의 물건",
+      "koTheme": "자기소개와 가족"
+    },
+    {
+      "day": 10,
+      "id": "day-010",
+      "month": 1,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Giới thiệu & gia đình",
+      "minutes": 90,
+      "title": "Gia đình và người thân",
+      "vocabularySeeds": [
+        "가족",
+        "부모님",
+        "언니",
+        "오빠",
+        "동생",
+        "남편"
+      ],
+      "grammar": "N의; 하고; N은/는 N이/가 있어요",
+      "output": "Giới thiệu thành viên gia đình",
+      "recallDays": [
+        9,
+        7,
+        3
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "가족과 친척",
+      "koTheme": "자기소개와 가족"
+    },
+    {
+      "day": 11,
+      "id": "day-011",
+      "month": 1,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Giới thiệu & gia đình",
+      "minutes": 90,
+      "title": "Địa điểm và vị trí",
+      "vocabularySeeds": [
+        "집",
+        "학교",
+        "방",
+        "앞",
+        "뒤",
+        "옆"
+      ],
+      "grammar": "N에 있어요; 위/아래/안/밖",
+      "output": "Mô tả vị trí đồ vật trong phòng",
+      "recallDays": [
+        10,
+        8,
+        4
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "장소와 위치",
+      "koTheme": "자기소개와 가족"
+    },
+    {
+      "day": 12,
+      "id": "day-012",
+      "month": 1,
+      "cycle": 2,
+      "type": "review",
+      "theme": "Giới thiệu & gia đình",
+      "minutes": 90,
+      "title": "Review 02 – Giới thiệu & gia đình",
+      "scope": [
+        7,
+        11
+      ],
+      "recallDays": [
+        11,
+        9,
+        5
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 자기소개와 가족",
+      "koTheme": "자기소개와 가족"
+    },
+    {
+      "day": 13,
+      "id": "day-013",
+      "month": 1,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Sinh hoạt & thời gian",
+      "minutes": 90,
+      "title": "Động từ sinh hoạt",
+      "vocabularySeeds": [
+        "가다",
+        "오다",
+        "먹다",
+        "마시다",
+        "보다",
+        "자다"
+      ],
+      "grammar": "V-아/어요; N을/를",
+      "output": "Kể 5 hành động hằng ngày",
+      "recallDays": [
+        10
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "일상 동사",
+      "koTheme": "일상과 시간"
+    },
+    {
+      "day": 14,
+      "id": "day-014",
+      "month": 1,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Sinh hoạt & thời gian",
+      "minutes": 90,
+      "title": "Một ngày của tôi",
+      "vocabularySeeds": [
+        "일어나다",
+        "씻다",
+        "공부하다",
+        "쉬다",
+        "일하다",
+        "운동하다"
+      ],
+      "grammar": "N에서; N에 가다; 하다→해요",
+      "output": "Nói về lịch sinh hoạt",
+      "recallDays": [
+        13,
+        11,
+        7
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "나의 하루",
+      "koTheme": "일상과 시간"
+    },
+    {
+      "day": 15,
+      "id": "day-015",
+      "month": 1,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Sinh hoạt & thời gian",
+      "minutes": 90,
+      "title": "Số đếm Hán Hàn",
+      "vocabularySeeds": [
+        "일",
+        "이",
+        "삼",
+        "십",
+        "백",
+        "천"
+      ],
+      "grammar": "Số Hán Hàn + 원/번/분",
+      "output": "Nghe giá tiền và số điện thoại",
+      "recallDays": [
+        14,
+        8,
+        1
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "한자어 수",
+      "koTheme": "일상과 시간"
+    },
+    {
+      "day": 16,
+      "id": "day-016",
+      "month": 1,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Sinh hoạt & thời gian",
+      "minutes": 90,
+      "title": "Số đếm thuần Hàn",
+      "vocabularySeeds": [
+        "하나",
+        "둘",
+        "셋",
+        "개",
+        "명",
+        "잔"
+      ],
+      "grammar": "한/두/세/네 + lượng từ; 나이",
+      "output": "Đếm người, đồ vật, đồ uống",
+      "recallDays": [
+        15,
+        13,
+        9,
+        2
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "고유어 수",
+      "koTheme": "일상과 시간"
+    },
+    {
+      "day": 17,
+      "id": "day-017",
+      "month": 1,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Sinh hoạt & thời gian",
+      "minutes": 90,
+      "title": "Giờ giấc và ngày tháng",
+      "vocabularySeeds": [
+        "시",
+        "분",
+        "오늘",
+        "내일",
+        "어제",
+        "주말"
+      ],
+      "grammar": "N에; 부터/까지",
+      "output": "Nói giờ hẹn và ngày tháng",
+      "recallDays": [
+        16,
+        14,
+        10,
+        3
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "시간과 날짜",
+      "koTheme": "일상과 시간"
+    },
+    {
+      "day": 18,
+      "id": "day-018",
+      "month": 1,
+      "cycle": 3,
+      "type": "review",
+      "theme": "Sinh hoạt & thời gian",
+      "minutes": 90,
+      "title": "Review 03 – Sinh hoạt & thời gian",
+      "scope": [
+        13,
+        17
+      ],
+      "recallDays": [
+        17,
+        15,
+        11,
+        4
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 일상과 시간",
+      "koTheme": "일상과 시간"
+    },
+    {
+      "day": 19,
+      "id": "day-019",
+      "month": 1,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Thời tiết & kế hoạch",
+      "minutes": 90,
+      "title": "Thời tiết và cảm nhận",
+      "vocabularySeeds": [
+        "날씨",
+        "덥다",
+        "춥다",
+        "좋다",
+        "맑다",
+        "비"
+      ],
+      "grammar": "A-아/어요; 안 A/V; ㅂ bất quy tắc cơ bản",
+      "output": "Mô tả thời tiết và cảm giác",
+      "recallDays": [
+        16,
+        5
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "날씨와 기분",
+      "koTheme": "날씨와 계획"
+    },
+    {
+      "day": 20,
+      "id": "day-020",
+      "month": 1,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Thời tiết & kế hoạch",
+      "minutes": 90,
+      "title": "Hôm qua tôi làm gì",
+      "vocabularySeeds": [
+        "어제",
+        "만나다",
+        "사다",
+        "듣다",
+        "영화",
+        "산책"
+      ],
+      "grammar": "V/A-았/었어요; ㄷ bất quy tắc cơ bản",
+      "output": "Kể lại hoạt động hôm qua",
+      "recallDays": [
+        19,
+        17,
+        13
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "어제 한 일",
+      "koTheme": "날씨와 계획"
+    },
+    {
+      "day": 21,
+      "id": "day-021",
+      "month": 1,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Thời tiết & kế hoạch",
+      "minutes": 90,
+      "title": "Kế hoạch ngày mai",
+      "vocabularySeeds": [
+        "내일",
+        "약속",
+        "준비하다",
+        "여행",
+        "이번",
+        "다음"
+      ],
+      "grammar": "V-(으)ㄹ 거예요; N에",
+      "output": "Nói 5 kế hoạch sắp tới",
+      "recallDays": [
+        20,
+        14,
+        7
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "내일의 계획",
+      "koTheme": "날씨와 계획"
+    },
+    {
+      "day": 22,
+      "id": "day-022",
+      "month": 1,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Thời tiết & kế hoạch",
+      "minutes": 90,
+      "title": "Sở thích và mong muốn",
+      "vocabularySeeds": [
+        "취미",
+        "음악",
+        "요리",
+        "읽다",
+        "수영",
+        "배우다"
+      ],
+      "grammar": "V-고 싶어요; N을/를 좋아해요",
+      "output": "Nói sở thích và mong muốn",
+      "recallDays": [
+        21,
+        19,
+        15,
+        8
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "취미와 희망",
+      "koTheme": "날씨와 계획"
+    },
+    {
+      "day": 23,
+      "id": "day-023",
+      "month": 1,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Thời tiết & kế hoạch",
+      "minutes": 90,
+      "title": "Khả năng và việc không thể làm",
+      "vocabularySeeds": [
+        "할 수 있다",
+        "못하다",
+        "운전하다",
+        "노래",
+        "말하다",
+        "잘"
+      ],
+      "grammar": "V-(으)ㄹ 수 있어요/없어요; 못 V",
+      "output": "Nói điều có thể và chưa thể làm",
+      "recallDays": [
+        22,
+        20,
+        16,
+        9
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "할 수 있는 일과 없는 일",
+      "koTheme": "날씨와 계획"
+    },
+    {
+      "day": 24,
+      "id": "day-024",
+      "month": 1,
+      "cycle": 4,
+      "type": "review",
+      "theme": "Thời tiết & kế hoạch",
+      "minutes": 90,
+      "title": "Review 04 – Thời tiết & kế hoạch",
+      "scope": [
+        19,
+        23
+      ],
+      "recallDays": [
+        23,
+        21,
+        17,
+        10
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 날씨와 계획",
+      "koTheme": "날씨와 계획"
+    },
+    {
+      "day": 25,
+      "id": "day-025",
+      "month": 1,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao tiếp thiết yếu",
+      "minutes": 90,
+      "title": "Gọi món đơn giản",
+      "vocabularySeeds": [
+        "메뉴",
+        "밥",
+        "국",
+        "커피",
+        "주문",
+        "물"
+      ],
+      "grammar": "N 주세요; V-아/어 주세요 (yêu cầu cơ bản)",
+      "output": "Gọi món và yêu cầu thêm nước",
+      "recallDays": [
+        22,
+        11
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "간단한 음식 주문",
+      "koTheme": "기초 생활 회화"
+    },
+    {
+      "day": 26,
+      "id": "day-026",
+      "month": 1,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao tiếp thiết yếu",
+      "minutes": 90,
+      "title": "Mua sắm và giá cả",
+      "vocabularySeeds": [
+        "가격",
+        "얼마",
+        "싸다",
+        "비싸다",
+        "옷",
+        "신발"
+      ],
+      "grammar": "얼마예요?; 이/그/저 N; 너무/좀",
+      "output": "Hỏi giá, chọn sản phẩm",
+      "recallDays": [
+        25,
+        23,
+        19
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "쇼핑과 가격",
+      "koTheme": "기초 생활 회화"
+    },
+    {
+      "day": 27,
+      "id": "day-027",
+      "month": 1,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao tiếp thiết yếu",
+      "minutes": 90,
+      "title": "Hỏi đường và đi lại",
+      "vocabularySeeds": [
+        "버스",
+        "지하철",
+        "역",
+        "길",
+        "오른쪽",
+        "왼쪽"
+      ],
+      "grammar": "N(으)로; V-으세요/세요",
+      "output": "Hỏi và chỉ đường đơn giản",
+      "recallDays": [
+        26,
+        20,
+        13
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "길 묻기와 교통",
+      "koTheme": "기초 생활 회화"
+    },
+    {
+      "day": 28,
+      "id": "day-028",
+      "month": 1,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao tiếp thiết yếu",
+      "minutes": 90,
+      "title": "Cuối tuần và lời rủ",
+      "vocabularySeeds": [
+        "주말",
+        "같이",
+        "공원",
+        "놀다",
+        "영화관",
+        "시간"
+      ],
+      "grammar": "V-(으)ㄹ까요?; V-아요/어요 (gợi ý)",
+      "output": "Rủ bạn đi chơi",
+      "recallDays": [
+        27,
+        25,
+        21,
+        14
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "주말 약속과 제안",
+      "koTheme": "기초 생활 회화"
+    },
+    {
+      "day": 29,
+      "id": "day-029",
+      "month": 1,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao tiếp thiết yếu",
+      "minutes": 90,
+      "title": "Kết nối câu cơ bản",
+      "vocabularySeeds": [
+        "그리고",
+        "하지만",
+        "그래서",
+        "바쁘다",
+        "재미있다",
+        "피곤하다"
+      ],
+      "grammar": "V/A-고; V/A-지만; -아/어서 (nguyên nhân cơ bản)",
+      "output": "Kể một ngày bằng 6 câu liên kết",
+      "recallDays": [
+        28,
+        26,
+        22,
+        15
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "기본 문장 연결",
+      "koTheme": "기초 생활 회화"
+    },
+    {
+      "day": 30,
+      "id": "day-030",
+      "month": 1,
+      "cycle": 5,
+      "type": "assessment",
+      "theme": "Giao tiếp thiết yếu",
+      "minutes": 90,
+      "title": "Assessment Month 01",
+      "scope": [
+        1,
+        29
+      ],
+      "recallDays": [
+        29,
+        27,
+        23,
+        16
+      ],
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        29
+      ],
+      "koTitle": "1개월 차 종합 평가",
+      "koTheme": "기초 생활 회화"
+    },
+    {
+      "day": 31,
+      "id": "day-031",
+      "month": 2,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Ẩm thực & gọi món",
+      "minutes": 90,
+      "title": "Quán cà phê và đồ uống",
+      "vocabularySeeds": [
+        "아이스",
+        "따뜻하다",
+        "라테",
+        "얼음",
+        "설탕",
+        "포장"
+      ],
+      "grammar": "N 말고; V-아/어 주세요; A-(으)ㄴ N",
+      "output": "Đặt đồ uống tùy chỉnh",
+      "recallDays": [
+        28,
+        17,
+        1
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "카페와 음료",
+      "koTheme": "음식과 주문"
+    },
+    {
+      "day": 32,
+      "id": "day-032",
+      "month": 2,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Ẩm thực & gọi món",
+      "minutes": 90,
+      "title": "Nhà hàng và khẩu vị",
+      "vocabularySeeds": [
+        "맵다",
+        "달다",
+        "짜다",
+        "싱겁다",
+        "반찬",
+        "계산"
+      ],
+      "grammar": "A-아/어하다 (cảm xúc/sở thích thích hợp, không áp dụng tùy tiện); N보다; 더/덜",
+      "output": "Nhận xét khẩu vị, yêu cầu tính tiền",
+      "recallDays": [
+        31,
+        29,
+        25,
+        2
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "식당과 입맛",
+      "koTheme": "음식과 주문"
+    },
+    {
+      "day": 33,
+      "id": "day-033",
+      "month": 2,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Ẩm thực & gọi món",
+      "minutes": 90,
+      "title": "Nấu ăn tại nhà",
+      "vocabularySeeds": [
+        "재료",
+        "썰다",
+        "넣다",
+        "끓이다",
+        "볶다",
+        "양념"
+      ],
+      "grammar": "V-고 나서; V-아/어서 (trình tự)",
+      "output": "Mô tả cách nấu món đơn giản",
+      "recallDays": [
+        32,
+        26,
+        19,
+        3
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "집에서 요리하기",
+      "koTheme": "음식과 주문"
+    },
+    {
+      "day": 34,
+      "id": "day-034",
+      "month": 2,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Ẩm thực & gọi món",
+      "minutes": 90,
+      "title": "Siêu thị và chợ",
+      "vocabularySeeds": [
+        "장보다",
+        "채소",
+        "과일",
+        "봉지",
+        "신선하다",
+        "할인"
+      ],
+      "grammar": "N마다; N밖에 + phủ định",
+      "output": "Mua hàng theo số lượng và ngân sách",
+      "recallDays": [
+        33,
+        31,
+        27,
+        20,
+        4
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "마트와 시장",
+      "koTheme": "음식과 주문"
+    },
+    {
+      "day": 35,
+      "id": "day-035",
+      "month": 2,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Ẩm thực & gọi món",
+      "minutes": 90,
+      "title": "Giao đồ ăn và mang về",
+      "vocabularySeeds": [
+        "배달",
+        "주소",
+        "주문하다",
+        "도착하다",
+        "포장하다",
+        "늦다"
+      ],
+      "grammar": "V-아/어 주실래요?; V-고 있어요",
+      "output": "Đặt đồ ăn và hỏi tình trạng giao hàng",
+      "recallDays": [
+        34,
+        32,
+        28,
+        21,
+        5
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "배달과 포장 주문",
+      "koTheme": "음식과 주문"
+    },
+    {
+      "day": 36,
+      "id": "day-036",
+      "month": 2,
+      "cycle": 1,
+      "type": "review",
+      "theme": "Ẩm thực & gọi món",
+      "minutes": 90,
+      "title": "Review 05 – Ẩm thực & gọi món",
+      "scope": [
+        31,
+        35
+      ],
+      "recallDays": [
+        35,
+        33,
+        29,
+        22
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 음식과 주문",
+      "koTheme": "음식과 주문"
+    },
+    {
+      "day": 37,
+      "id": "day-037",
+      "month": 2,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Thời trang & làm đẹp",
+      "minutes": 90,
+      "title": "Quần áo và phong cách",
+      "vocabularySeeds": [
+        "사이즈",
+        "입다",
+        "신다",
+        "어울리다",
+        "색깔",
+        "스타일"
+      ],
+      "grammar": "V-는 N; A-(으)ㄴ N; N처럼",
+      "output": "Chọn trang phục theo sở thích",
+      "recallDays": [
+        34,
+        23,
+        7
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "옷과 스타일",
+      "koTheme": "패션과 미용"
+    },
+    {
+      "day": 38,
+      "id": "day-038",
+      "month": 2,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Thời trang & làm đẹp",
+      "minutes": 90,
+      "title": "Mỹ phẩm và chăm sóc da",
+      "vocabularySeeds": [
+        "피부",
+        "화장품",
+        "건조하다",
+        "바르다",
+        "선크림",
+        "보습"
+      ],
+      "grammar": "V-기 전에; V-(으)ㄴ 후에",
+      "output": "Kể quy trình chăm sóc da",
+      "recallDays": [
+        37,
+        35,
+        31,
+        8
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "화장품과 피부 관리",
+      "koTheme": "패션과 미용"
+    },
+    {
+      "day": 39,
+      "id": "day-039",
+      "month": 2,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Thời trang & làm đẹp",
+      "minutes": 90,
+      "title": "Tiệm tóc và làm đẹp",
+      "vocabularySeeds": [
+        "머리",
+        "자르다",
+        "염색하다",
+        "길이",
+        "자연스럽다",
+        "예약"
+      ],
+      "grammar": "V-아/어 주세요; V-지 말아 주세요",
+      "output": "Giải thích kiểu tóc mong muốn",
+      "recallDays": [
+        38,
+        32,
+        25,
+        9
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "미용실과 헤어스타일",
+      "koTheme": "패션과 미용"
+    },
+    {
+      "day": 40,
+      "id": "day-040",
+      "month": 2,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Thời trang & làm đẹp",
+      "minutes": 90,
+      "title": "Mua sắm online",
+      "vocabularySeeds": [
+        "배송",
+        "교환",
+        "환불",
+        "후기",
+        "품절",
+        "결제"
+      ],
+      "grammar": "V-아/어도 돼요?; V-(으)면 돼요",
+      "output": "Hỏi đổi trả và đặt hàng",
+      "recallDays": [
+        39,
+        37,
+        33,
+        26,
+        10
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "온라인 쇼핑",
+      "koTheme": "패션과 미용"
+    },
+    {
+      "day": 41,
+      "id": "day-041",
+      "month": 2,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Thời trang & làm đẹp",
+      "minutes": 90,
+      "title": "So sánh và lựa chọn",
+      "vocabularySeeds": [
+        "편하다",
+        "가볍다",
+        "무겁다",
+        "튼튼하다",
+        "디자인",
+        "선택"
+      ],
+      "grammar": "N보다; N 중에서; 가장/제일",
+      "output": "So sánh hai sản phẩm",
+      "recallDays": [
+        40,
+        38,
+        34,
+        27,
+        11
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "비교와 선택",
+      "koTheme": "패션과 미용"
+    },
+    {
+      "day": 42,
+      "id": "day-042",
+      "month": 2,
+      "cycle": 2,
+      "type": "review",
+      "theme": "Thời trang & làm đẹp",
+      "minutes": 90,
+      "title": "Review 06 – Thời trang & làm đẹp",
+      "scope": [
+        37,
+        41
+      ],
+      "recallDays": [
+        41,
+        39,
+        35,
+        28
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 패션과 미용",
+      "koTheme": "패션과 미용"
+    },
+    {
+      "day": 43,
+      "id": "day-043",
+      "month": 2,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Du lịch & đi lại",
+      "minutes": 90,
+      "title": "Sân bay và chuyến bay",
+      "vocabularySeeds": [
+        "공항",
+        "비행기",
+        "여권",
+        "탑승",
+        "수하물",
+        "출발"
+      ],
+      "grammar": "V-아/어야 해요; N까지",
+      "output": "Hỏi giờ bay và thủ tục",
+      "recallDays": [
+        40,
+        29,
+        13
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "공항과 비행기",
+      "koTheme": "여행과 교통"
+    },
+    {
+      "day": 44,
+      "id": "day-044",
+      "month": 2,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Du lịch & đi lại",
+      "minutes": 90,
+      "title": "Khách sạn và đặt phòng",
+      "vocabularySeeds": [
+        "호텔",
+        "숙소",
+        "예약하다",
+        "체크인",
+        "체크아웃",
+        "객실"
+      ],
+      "grammar": "V-(으)려고 해요; V-(으)ㄹ 수 있을까요?",
+      "output": "Đặt phòng và hỏi tiện nghi",
+      "recallDays": [
+        43,
+        41,
+        37,
+        14
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "숙소와 예약",
+      "koTheme": "여행과 교통"
+    },
+    {
+      "day": 45,
+      "id": "day-045",
+      "month": 2,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Du lịch & đi lại",
+      "minutes": 90,
+      "title": "Tàu điện và xe buýt",
+      "vocabularySeeds": [
+        "환승",
+        "정류장",
+        "교통카드",
+        "요금",
+        "내리다",
+        "타다"
+      ],
+      "grammar": "V-(으)려면; V-다가",
+      "output": "Hỏi tuyến và cách chuyển tàu",
+      "recallDays": [
+        44,
+        38,
+        31,
+        15
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "지하철과 버스",
+      "koTheme": "여행과 교통"
+    },
+    {
+      "day": 46,
+      "id": "day-046",
+      "month": 2,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Du lịch & đi lại",
+      "minutes": 90,
+      "title": "Tham quan và chụp ảnh",
+      "vocabularySeeds": [
+        "관광지",
+        "입장권",
+        "사진",
+        "경치",
+        "구경하다",
+        "박물관"
+      ],
+      "grammar": "V-아/어 보다; V-(으)ㄴ 적이 있다",
+      "output": "Hỏi trải nghiệm và địa điểm",
+      "recallDays": [
+        45,
+        43,
+        39,
+        32,
+        16
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "관광과 사진 촬영",
+      "koTheme": "여행과 교통"
+    },
+    {
+      "day": 47,
+      "id": "day-047",
+      "month": 2,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Du lịch & đi lại",
+      "minutes": 90,
+      "title": "Sự cố khi đi du lịch",
+      "vocabularySeeds": [
+        "잃어버리다",
+        "지갑",
+        "분실물",
+        "찾다",
+        "도움",
+        "길을 잃다"
+      ],
+      "grammar": "V-게 되다 cơ bản; V-아/어 버리다",
+      "output": "Nhờ hỗ trợ khi thất lạc đồ",
+      "recallDays": [
+        46,
+        44,
+        40,
+        33,
+        17
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "여행 중 문제 해결",
+      "koTheme": "여행과 교통"
+    },
+    {
+      "day": 48,
+      "id": "day-048",
+      "month": 2,
+      "cycle": 3,
+      "type": "review",
+      "theme": "Du lịch & đi lại",
+      "minutes": 90,
+      "title": "Review 07 – Du lịch & đi lại",
+      "scope": [
+        43,
+        47
+      ],
+      "recallDays": [
+        47,
+        45,
+        41,
+        34
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 여행과 교통",
+      "koTheme": "여행과 교통"
+    },
+    {
+      "day": 49,
+      "id": "day-049",
+      "month": 2,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sức khỏe & vận động",
+      "minutes": 90,
+      "title": "Cơ thể và triệu chứng",
+      "vocabularySeeds": [
+        "몸",
+        "머리",
+        "배",
+        "목",
+        "아프다",
+        "열"
+      ],
+      "grammar": "A/V-(으)니까; N이/가 아파요",
+      "output": "Mô tả triệu chứng đơn giản",
+      "recallDays": [
+        46,
+        35,
+        19
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "몸과 증상",
+      "koTheme": "건강과 운동"
+    },
+    {
+      "day": 50,
+      "id": "day-050",
+      "month": 2,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sức khỏe & vận động",
+      "minutes": 90,
+      "title": "Nhà thuốc và lịch khám",
+      "vocabularySeeds": [
+        "약국",
+        "약",
+        "병원",
+        "진료",
+        "복용하다",
+        "예약"
+      ],
+      "grammar": "V-(으)면; V-지 마세요",
+      "output": "Hỏi cách dùng và đặt lịch khám",
+      "recallDays": [
+        49,
+        47,
+        43,
+        20
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "약국과 진료 예약",
+      "koTheme": "건강과 운동"
+    },
+    {
+      "day": 51,
+      "id": "day-051",
+      "month": 2,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sức khỏe & vận động",
+      "minutes": 90,
+      "title": "Tập thể dục và vận động",
+      "vocabularySeeds": [
+        "운동",
+        "스트레칭",
+        "걷다",
+        "근육",
+        "체력",
+        "건강"
+      ],
+      "grammar": "V-기 위해(서); V-는 게 좋아요",
+      "output": "Nói mục tiêu và thói quen tập luyện",
+      "recallDays": [
+        50,
+        44,
+        37,
+        21
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "운동과 건강",
+      "koTheme": "건강과 운동"
+    },
+    {
+      "day": 52,
+      "id": "day-052",
+      "month": 2,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sức khỏe & vận động",
+      "minutes": 90,
+      "title": "Giấc ngủ và nghỉ ngơi",
+      "vocabularySeeds": [
+        "잠",
+        "불면",
+        "휴식",
+        "졸리다",
+        "스트레스",
+        "깨다"
+      ],
+      "grammar": "V-는 동안; V-아/어 보세요",
+      "output": "Kể thói quen ngủ nghỉ",
+      "recallDays": [
+        51,
+        49,
+        45,
+        38,
+        22
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "수면과 휴식",
+      "koTheme": "건강과 운동"
+    },
+    {
+      "day": 53,
+      "id": "day-053",
+      "month": 2,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sức khỏe & vận động",
+      "minutes": 90,
+      "title": "Thói quen ăn uống",
+      "vocabularySeeds": [
+        "식사",
+        "영양",
+        "간식",
+        "식습관",
+        "물",
+        "충분히"
+      ],
+      "grammar": "V-도록 하다 (lời khuyên); V-지 않다",
+      "output": "Nói cách duy trì thói quen lành mạnh",
+      "recallDays": [
+        52,
+        50,
+        46,
+        39,
+        23
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "식습관",
+      "koTheme": "건강과 운동"
+    },
+    {
+      "day": 54,
+      "id": "day-054",
+      "month": 2,
+      "cycle": 4,
+      "type": "review",
+      "theme": "Sức khỏe & vận động",
+      "minutes": 90,
+      "title": "Review 08 – Sức khỏe & vận động",
+      "scope": [
+        49,
+        53
+      ],
+      "recallDays": [
+        53,
+        51,
+        47,
+        40
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 건강과 운동",
+      "koTheme": "건강과 운동"
+    },
+    {
+      "day": 55,
+      "id": "day-055",
+      "month": 2,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Nhà cửa & lịch hẹn",
+      "minutes": 90,
+      "title": "Nhà cửa và nội thất",
+      "vocabularySeeds": [
+        "거실",
+        "부엌",
+        "침대",
+        "소파",
+        "창문",
+        "가구"
+      ],
+      "grammar": "N에 N을/를 놓다; A-(으)ㄴ N",
+      "output": "Mô tả căn nhà yêu thích",
+      "recallDays": [
+        52,
+        41,
+        25
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "집과 가구",
+      "koTheme": "집과 약속"
+    },
+    {
+      "day": 56,
+      "id": "day-056",
+      "month": 2,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Nhà cửa & lịch hẹn",
+      "minutes": 90,
+      "title": "Dọn dẹp và việc nhà",
+      "vocabularySeeds": [
+        "청소하다",
+        "빨래하다",
+        "설거지",
+        "정리하다",
+        "쓰레기",
+        "버리다"
+      ],
+      "grammar": "V-아/어 놓다; V-고 나서",
+      "output": "Lên kế hoạch dọn nhà",
+      "recallDays": [
+        55,
+        53,
+        49,
+        26
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "청소와 집안일",
+      "koTheme": "집과 약속"
+    },
+    {
+      "day": 57,
+      "id": "day-057",
+      "month": 2,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Nhà cửa & lịch hẹn",
+      "minutes": 90,
+      "title": "Khu phố và tiện ích",
+      "vocabularySeeds": [
+        "동네",
+        "편의점",
+        "시장",
+        "공원",
+        "가까이",
+        "편리하다"
+      ],
+      "grammar": "N 근처에; V-기 편하다",
+      "output": "Giới thiệu khu phố của mình",
+      "recallDays": [
+        56,
+        50,
+        43,
+        27
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "동네와 편의 시설",
+      "koTheme": "집과 약속"
+    },
+    {
+      "day": 58,
+      "id": "day-058",
+      "month": 2,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Nhà cửa & lịch hẹn",
+      "minutes": 90,
+      "title": "Hẹn gặp và đổi lịch",
+      "vocabularySeeds": [
+        "약속",
+        "약속을 잡다",
+        "미루다",
+        "취소하다",
+        "가능하다",
+        "늦다"
+      ],
+      "grammar": "V-(으)ㄹ래요?; V-(으)면 어때요?",
+      "output": "Sắp xếp và đổi lịch hẹn",
+      "recallDays": [
+        57,
+        55,
+        51,
+        44,
+        28
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "약속과 일정 변경",
+      "koTheme": "집과 약속"
+    },
+    {
+      "day": 59,
+      "id": "day-059",
+      "month": 2,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Nhà cửa & lịch hẹn",
+      "minutes": 90,
+      "title": "Điện thoại và nhắn tin",
+      "vocabularySeeds": [
+        "전화",
+        "문자",
+        "연락하다",
+        "받다",
+        "보내다",
+        "답장"
+      ],
+      "grammar": "V-아/어 줄게요; V-(으)ㄹ게요",
+      "output": "Nhắn tin hẹn gặp, gọi lại",
+      "recallDays": [
+        58,
+        56,
+        52,
+        45,
+        29
+      ],
+      "vocabularyTarget": 12,
+      "koTitle": "전화와 문자",
+      "koTheme": "집과 약속"
+    },
+    {
+      "day": 60,
+      "id": "day-060",
+      "month": 2,
+      "cycle": 5,
+      "type": "assessment",
+      "theme": "Nhà cửa & lịch hẹn",
+      "minutes": 90,
+      "title": "Assessment Month 02",
+      "scope": [
+        31,
+        59
+      ],
+      "recallDays": [
+        59,
+        57,
+        53,
+        46
+      ],
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        59
+      ],
+      "koTitle": "2개월 차 종합 평가",
+      "koTheme": "집과 약속"
+    },
+    {
+      "day": 61,
+      "id": "day-061",
+      "month": 3,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Cảm xúc & kết bạn",
+      "minutes": 90,
+      "title": "Cảm xúc cơ bản và tâm trạng",
+      "vocabularySeeds": [
+        "기쁘다",
+        "슬프다",
+        "속상하다",
+        "설레다",
+        "긴장하다",
+        "마음"
+      ],
+      "grammar": "A-아/어 보여요; A-아/어하다",
+      "output": "Miêu tả cảm xúc của mình và người khác",
+      "recallDays": [
+        58,
+        47,
+        31
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "기본 감정과 기분",
+      "koTheme": "감정과 친구"
+    },
+    {
+      "day": 62,
+      "id": "day-062",
+      "month": 3,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Cảm xúc & kết bạn",
+      "minutes": 90,
+      "title": "Kể về bạn bè",
+      "vocabularySeeds": [
+        "친하다",
+        "성격",
+        "사귀다",
+        "믿다",
+        "다정하다",
+        "배려"
+      ],
+      "grammar": "V-는 편이다; A-(으)ㄴ 편이다",
+      "output": "Mô tả tính cách bạn thân",
+      "recallDays": [
+        61,
+        59,
+        55,
+        32
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "친구 이야기",
+      "koTheme": "감정과 친구"
+    },
+    {
+      "day": 63,
+      "id": "day-063",
+      "month": 3,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Cảm xúc & kết bạn",
+      "minutes": 90,
+      "title": "Làm quen và trò chuyện",
+      "vocabularySeeds": [
+        "처음",
+        "인상",
+        "관심",
+        "공통점",
+        "소개",
+        "어색하다"
+      ],
+      "grammar": "V-는군요/A-군요; V/A-네요",
+      "output": "Trò chuyện với người mới gặp",
+      "recallDays": [
+        62,
+        56,
+        49,
+        33
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "첫 만남과 대화",
+      "koTheme": "감정과 친구"
+    },
+    {
+      "day": 64,
+      "id": "day-064",
+      "month": 3,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Cảm xúc & kết bạn",
+      "minutes": 90,
+      "title": "Khen ngợi và đáp lời",
+      "vocabularySeeds": [
+        "멋지다",
+        "예쁘다",
+        "잘하다",
+        "대단하다",
+        "칭찬",
+        "겸손"
+      ],
+      "grammar": "V/A-네요; N 덕분에",
+      "output": "Khen và phản hồi tự nhiên",
+      "recallDays": [
+        63,
+        61,
+        57,
+        50,
+        34
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "칭찬과 대답",
+      "koTheme": "감정과 친구"
+    },
+    {
+      "day": 65,
+      "id": "day-065",
+      "month": 3,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Cảm xúc & kết bạn",
+      "minutes": 90,
+      "title": "Mời, nhận lời và từ chối",
+      "vocabularySeeds": [
+        "초대",
+        "참석하다",
+        "거절하다",
+        "부담",
+        "괜찮다",
+        "아쉽다"
+      ],
+      "grammar": "V-(으)실래요?; V-기는 하지만",
+      "output": "Nhận lời hoặc từ chối lịch sự",
+      "recallDays": [
+        64,
+        62,
+        58,
+        51,
+        35
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "초대와 수락, 거절",
+      "koTheme": "감정과 친구"
+    },
+    {
+      "day": 66,
+      "id": "day-066",
+      "month": 3,
+      "cycle": 1,
+      "type": "review",
+      "theme": "Cảm xúc & kết bạn",
+      "minutes": 90,
+      "title": "Review 09 – Cảm xúc & kết bạn",
+      "scope": [
+        61,
+        65
+      ],
+      "recallDays": [
+        65,
+        63,
+        59,
+        52
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 감정과 친구",
+      "koTheme": "감정과 친구"
+    },
+    {
+      "day": 67,
+      "id": "day-067",
+      "month": 3,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Quan hệ & kính ngữ",
+      "minutes": 90,
+      "title": "Gia đình và kính ngữ",
+      "vocabularySeeds": [
+        "어르신",
+        "할머니",
+        "할아버지",
+        "댁",
+        "말씀",
+        "생신"
+      ],
+      "grammar": "-(으)시-; 계시다/드시다/주무시다",
+      "output": "Hỏi thăm người lớn tuổi",
+      "recallDays": [
+        64,
+        53,
+        37
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "가족과 높임말",
+      "koTheme": "관계와 높임말"
+    },
+    {
+      "day": 68,
+      "id": "day-068",
+      "month": 3,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Quan hệ & kính ngữ",
+      "minutes": 90,
+      "title": "Tình yêu và hẹn hò",
+      "vocabularySeeds": [
+        "데이트",
+        "연애",
+        "고백",
+        "마음에 들다",
+        "설레다",
+        "상대"
+      ],
+      "grammar": "V-는 것 같다; A-(으)ㄴ 것 같다; V-고 싶다",
+      "output": "Nói về buổi hẹn và cảm nhận",
+      "recallDays": [
+        67,
+        65,
+        61,
+        38
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "연애와 데이트",
+      "koTheme": "관계와 높임말"
+    },
+    {
+      "day": 69,
+      "id": "day-069",
+      "month": 3,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Quan hệ & kính ngữ",
+      "minutes": 90,
+      "title": "Quan tâm và an ủi",
+      "vocabularySeeds": [
+        "걱정",
+        "위로",
+        "힘들다",
+        "응원하다",
+        "괜찮다",
+        "기운"
+      ],
+      "grammar": "V-지 않아도 돼요; V-아/어 봐요",
+      "output": "An ủi bạn khi gặp chuyện khó",
+      "recallDays": [
+        68,
+        62,
+        55,
+        39
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "관심과 위로",
+      "koTheme": "관계와 높임말"
+    },
+    {
+      "day": 70,
+      "id": "day-070",
+      "month": 3,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Quan hệ & kính ngữ",
+      "minutes": 90,
+      "title": "Bất đồng và làm hòa",
+      "vocabularySeeds": [
+        "오해",
+        "사과하다",
+        "다투다",
+        "서운하다",
+        "화해하다",
+        "솔직하다"
+      ],
+      "grammar": "V/A-다고 생각하다; -거든요",
+      "output": "Giải thích hiểu lầm và xin lỗi",
+      "recallDays": [
+        69,
+        67,
+        63,
+        56,
+        40
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "오해와 화해",
+      "koTheme": "관계와 높임말"
+    },
+    {
+      "day": 71,
+      "id": "day-071",
+      "month": 3,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Quan hệ & kính ngữ",
+      "minutes": 90,
+      "title": "Ranh giới và yêu cầu lịch sự",
+      "vocabularySeeds": [
+        "부탁",
+        "부담스럽다",
+        "존중하다",
+        "불편하다",
+        "사정",
+        "양해"
+      ],
+      "grammar": "V-아/어 주셨으면 좋겠어요; V-기 어렵다",
+      "output": "Bày tỏ nhu cầu một cách lịch sự",
+      "recallDays": [
+        70,
+        68,
+        64,
+        57,
+        41
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "개인적인 경계와 정중한 부탁",
+      "koTheme": "관계와 높임말"
+    },
+    {
+      "day": 72,
+      "id": "day-072",
+      "month": 3,
+      "cycle": 2,
+      "type": "review",
+      "theme": "Quan hệ & kính ngữ",
+      "minutes": 90,
+      "title": "Review 10 – Quan hệ & kính ngữ",
+      "scope": [
+        67,
+        71
+      ],
+      "recallDays": [
+        71,
+        69,
+        65,
+        58
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 관계와 높임말",
+      "koTheme": "관계와 높임말"
+    },
+    {
+      "day": 73,
+      "id": "day-073",
+      "month": 3,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Kỷ niệm & kế hoạch",
+      "minutes": 90,
+      "title": "Kể kỷ niệm thời thơ ấu",
+      "vocabularySeeds": [
+        "어릴 때",
+        "기억",
+        "추억",
+        "자라다",
+        "놀이터",
+        "고향"
+      ],
+      "grammar": "V/A-(으)ㄹ 때; V-곤 하다",
+      "output": "Kể một kỷ niệm tuổi thơ",
+      "recallDays": [
+        70,
+        59,
+        43
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "어린 시절의 추억",
+      "koTheme": "추억과 계획"
+    },
+    {
+      "day": 74,
+      "id": "day-074",
+      "month": 3,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Kỷ niệm & kế hoạch",
+      "minutes": 90,
+      "title": "Những lần đầu tiên",
+      "vocabularySeeds": [
+        "처음",
+        "경험",
+        "도전",
+        "실패",
+        "성공",
+        "낯설다"
+      ],
+      "grammar": "V-(으)ㄴ 적이 있다/없다; V-게 되다",
+      "output": "Kể trải nghiệm lần đầu",
+      "recallDays": [
+        73,
+        71,
+        67,
+        44
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "첫 경험",
+      "koTheme": "추억과 계획"
+    },
+    {
+      "day": 75,
+      "id": "day-075",
+      "month": 3,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Kỷ niệm & kế hoạch",
+      "minutes": 90,
+      "title": "Sự thay đổi của bản thân",
+      "vocabularySeeds": [
+        "변화",
+        "습관",
+        "익숙하다",
+        "달라지다",
+        "적응하다",
+        "예전"
+      ],
+      "grammar": "A-아/어지다; V-게 되다",
+      "output": "So sánh bản thân trước và nay",
+      "recallDays": [
+        74,
+        68,
+        61,
+        45
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "나의 변화",
+      "koTheme": "추억과 계획"
+    },
+    {
+      "day": 76,
+      "id": "day-076",
+      "month": 3,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Kỷ niệm & kế hoạch",
+      "minutes": 90,
+      "title": "Dự định và ước mơ",
+      "vocabularySeeds": [
+        "꿈",
+        "목표",
+        "이루다",
+        "계획",
+        "기대",
+        "노력하다"
+      ],
+      "grammar": "V-(으)려고; V-기로 하다",
+      "output": "Chia sẻ mục tiêu cá nhân",
+      "recallDays": [
+        75,
+        73,
+        69,
+        62,
+        46
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "계획과 꿈",
+      "koTheme": "추억과 계획"
+    },
+    {
+      "day": 77,
+      "id": "day-077",
+      "month": 3,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Kỷ niệm & kế hoạch",
+      "minutes": 90,
+      "title": "Điều tiếc nuối và lời hứa",
+      "vocabularySeeds": [
+        "후회하다",
+        "실수",
+        "약속",
+        "기회",
+        "아쉽다",
+        "다시"
+      ],
+      "grammar": "V-(으)ㄹ 걸 그랬다; V-겠어요",
+      "output": "Nói tiếc nuối và quyết tâm",
+      "recallDays": [
+        76,
+        74,
+        70,
+        63,
+        47
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "후회와 약속",
+      "koTheme": "추억과 계획"
+    },
+    {
+      "day": 78,
+      "id": "day-078",
+      "month": 3,
+      "cycle": 3,
+      "type": "review",
+      "theme": "Kỷ niệm & kế hoạch",
+      "minutes": 90,
+      "title": "Review 11 – Kỷ niệm & kế hoạch",
+      "scope": [
+        73,
+        77
+      ],
+      "recallDays": [
+        77,
+        75,
+        71,
+        64
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 추억과 계획",
+      "koTheme": "추억과 계획"
+    },
+    {
+      "day": 79,
+      "id": "day-079",
+      "month": 3,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Giải trí & sở thích",
+      "minutes": 90,
+      "title": "Sở thích âm nhạc",
+      "vocabularySeeds": [
+        "노래",
+        "가수",
+        "공연",
+        "가사",
+        "멜로디",
+        "듣다"
+      ],
+      "grammar": "V-는 것을 좋아하다; V-다가",
+      "output": "Chia sẻ gu âm nhạc",
+      "recallDays": [
+        76,
+        65,
+        49
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "음악 취향",
+      "koTheme": "여가와 취미"
+    },
+    {
+      "day": 80,
+      "id": "day-080",
+      "month": 3,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Giải trí & sở thích",
+      "minutes": 90,
+      "title": "Phim và chương trình giải trí",
+      "vocabularySeeds": [
+        "드라마",
+        "배우",
+        "장면",
+        "줄거리",
+        "감동",
+        "결말"
+      ],
+      "grammar": "V-는 중이다; V/A-더라고요",
+      "output": "Kể về bộ phim đã xem",
+      "recallDays": [
+        79,
+        77,
+        73,
+        50
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "영화와 예능",
+      "koTheme": "여가와 취미"
+    },
+    {
+      "day": 81,
+      "id": "day-081",
+      "month": 3,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Giải trí & sở thích",
+      "minutes": 90,
+      "title": "Sách và podcast",
+      "vocabularySeeds": [
+        "책",
+        "소설",
+        "작가",
+        "이야기",
+        "추천",
+        "내용"
+      ],
+      "grammar": "V/A-다고 하다; N(이)라고 하다",
+      "output": "Giới thiệu nội dung đã đọc/nghe",
+      "recallDays": [
+        80,
+        74,
+        67,
+        51
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "책과 팟캐스트",
+      "koTheme": "여가와 취미"
+    },
+    {
+      "day": 82,
+      "id": "day-082",
+      "month": 3,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Giải trí & sở thích",
+      "minutes": 90,
+      "title": "Mạng xã hội và tin nhắn",
+      "vocabularySeeds": [
+        "게시물",
+        "댓글",
+        "공유하다",
+        "구독",
+        "팔로우",
+        "알림"
+      ],
+      "grammar": "V-냐고/느냐고 하다; V-자고 하다",
+      "output": "Thuật lại câu hỏi và lời rủ",
+      "recallDays": [
+        81,
+        79,
+        75,
+        68,
+        52
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "소셜 미디어와 메시지",
+      "koTheme": "여가와 취미"
+    },
+    {
+      "day": 83,
+      "id": "day-083",
+      "month": 3,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Giải trí & sở thích",
+      "minutes": 90,
+      "title": "Chụp ảnh và lưu giữ kỷ niệm",
+      "vocabularySeeds": [
+        "풍경",
+        "사진첩",
+        "추억",
+        "남기다",
+        "찍다",
+        "간직하다"
+      ],
+      "grammar": "V-아/어 두다; V-(으)ㄹ 만하다",
+      "output": "Kể một bức ảnh đáng nhớ",
+      "recallDays": [
+        82,
+        80,
+        76,
+        69,
+        53
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "사진과 추억",
+      "koTheme": "여가와 취미"
+    },
+    {
+      "day": 84,
+      "id": "day-084",
+      "month": 3,
+      "cycle": 4,
+      "type": "review",
+      "theme": "Giải trí & sở thích",
+      "minutes": 90,
+      "title": "Review 12 – Giải trí & sở thích",
+      "scope": [
+        79,
+        83
+      ],
+      "recallDays": [
+        83,
+        81,
+        77,
+        70
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 여가와 취미",
+      "koTheme": "여가와 취미"
+    },
+    {
+      "day": 85,
+      "id": "day-085",
+      "month": 3,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "minutes": 90,
+      "title": "Thời tiết bốn mùa",
+      "vocabularySeeds": [
+        "계절",
+        "봄",
+        "여름",
+        "가을",
+        "겨울",
+        "장마"
+      ],
+      "grammar": "V/A-(으)면; V/A-기 때문에",
+      "output": "Mô tả mùa và sở thích",
+      "recallDays": [
+        82,
+        71,
+        55
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "사계절과 날씨",
+      "koTheme": "자연과 특별한 날"
+    },
+    {
+      "day": 86,
+      "id": "day-086",
+      "month": 3,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "minutes": 90,
+      "title": "Thiên nhiên và dã ngoại",
+      "vocabularySeeds": [
+        "산",
+        "바다",
+        "숲",
+        "캠핑",
+        "등산",
+        "햇빛"
+      ],
+      "grammar": "V-느라고; V-면서",
+      "output": "Kể chuyến đi ngoài trời",
+      "recallDays": [
+        85,
+        83,
+        79,
+        56
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "자연과 나들이",
+      "koTheme": "자연과 특별한 날"
+    },
+    {
+      "day": 87,
+      "id": "day-087",
+      "month": 3,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "minutes": 90,
+      "title": "Ngày mưa và sự cố nhỏ",
+      "vocabularySeeds": [
+        "우산",
+        "젖다",
+        "미끄럽다",
+        "고장",
+        "불편하다",
+        "갑자기"
+      ],
+      "grammar": "V/A-는/(으)ㄴ데; V-다가",
+      "output": "Giải thích sự cố bất ngờ",
+      "recallDays": [
+        86,
+        80,
+        73,
+        57
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "비 오는 날과 작은 문제",
+      "koTheme": "자연과 특별한 날"
+    },
+    {
+      "day": 88,
+      "id": "day-088",
+      "month": 3,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "minutes": 90,
+      "title": "Tổ chức sinh nhật",
+      "vocabularySeeds": [
+        "생일",
+        "케이크",
+        "선물",
+        "축하",
+        "깜짝",
+        "준비"
+      ],
+      "grammar": "V-(으)ㄹ까 하다; V-아/어 주다",
+      "output": "Lên kế hoạch sinh nhật",
+      "recallDays": [
+        87,
+        85,
+        81,
+        74,
+        58
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "생일 준비",
+      "koTheme": "자연과 특별한 날"
+    },
+    {
+      "day": 89,
+      "id": "day-089",
+      "month": 3,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "minutes": 90,
+      "title": "Một ngày đặc biệt",
+      "vocabularySeeds": [
+        "기념일",
+        "특별하다",
+        "기억나다",
+        "기쁘다",
+        "감동하다",
+        "함께"
+      ],
+      "grammar": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
+      "output": "Kể lại và bày tỏ mong ước",
+      "recallDays": [
+        88,
+        86,
+        82,
+        75,
+        59
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "특별한 하루",
+      "koTheme": "자연과 특별한 날"
+    },
+    {
+      "day": 90,
+      "id": "day-090",
+      "month": 3,
+      "cycle": 5,
+      "type": "assessment",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "minutes": 90,
+      "title": "Assessment Month 03",
+      "scope": [
+        61,
+        89
+      ],
+      "recallDays": [
+        89,
+        87,
+        83,
+        76
+      ],
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        89
+      ],
+      "koTitle": "3개월 차 종합 평가",
+      "koTheme": "자연과 특별한 날"
+    },
+    {
+      "day": 91,
+      "id": "day-091",
+      "month": 4,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Văn hóa & ẩm thực Hàn",
+      "minutes": 90,
+      "title": "Phép lịch sự trong văn hóa Hàn",
+      "vocabularySeeds": [
+        "예절",
+        "인사",
+        "존댓말",
+        "반말",
+        "나이",
+        "존중"
+      ],
+      "grammar": "N에 따라; V-(으)ㄴ/는 반면에",
+      "output": "So sánh phép lịch sự Việt–Hàn",
+      "recallDays": [
+        88,
+        77,
+        61
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "한국의 예절",
+      "koTheme": "한국 문화와 음식"
+    },
+    {
+      "day": 92,
+      "id": "day-092",
+      "month": 4,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Văn hóa & ẩm thực Hàn",
+      "minutes": 90,
+      "title": "Ẩm thực Hàn Quốc",
+      "vocabularySeeds": [
+        "한식",
+        "김치",
+        "비빔밥",
+        "떡볶이",
+        "반찬",
+        "발효"
+      ],
+      "grammar": "V-는 데; A/V-(으)ㄹ 뿐만 아니라",
+      "output": "Giới thiệu món Hàn yêu thích",
+      "recallDays": [
+        91,
+        89,
+        85,
+        62
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "한국 음식",
+      "koTheme": "한국 문화와 음식"
+    },
+    {
+      "day": 93,
+      "id": "day-093",
+      "month": 4,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Văn hóa & ẩm thực Hàn",
+      "minutes": 90,
+      "title": "Bữa ăn cùng người Hàn",
+      "vocabularySeeds": [
+        "식사 예절",
+        "수저",
+        "어른",
+        "차리다",
+        "따르다",
+        "권하다"
+      ],
+      "grammar": "V-(으)ㄴ 다음에; V-도록 하다 (hướng dẫn/nhắc nhở)",
+      "output": "Mô phỏng bữa ăn và phép lịch sự",
+      "recallDays": [
+        92,
+        86,
+        79,
+        63
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "한국의 식사 예절",
+      "koTheme": "한국 문화와 음식"
+    },
+    {
+      "day": 94,
+      "id": "day-094",
+      "month": 4,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Văn hóa & ẩm thực Hàn",
+      "minutes": 90,
+      "title": "Lễ Seollal và Chuseok",
+      "vocabularySeeds": [
+        "설날",
+        "추석",
+        "세배",
+        "떡국",
+        "송편",
+        "명절"
+      ],
+      "grammar": "V/A-다고 알려져 있다; N을/를 비롯해",
+      "output": "Giới thiệu truyền thống ngày lễ",
+      "recallDays": [
+        93,
+        91,
+        87,
+        80,
+        64
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "설날과 추석",
+      "koTheme": "한국 문화와 음식"
+    },
+    {
+      "day": 95,
+      "id": "day-095",
+      "month": 4,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Văn hóa & ẩm thực Hàn",
+      "minutes": 90,
+      "title": "Hanbok và trải nghiệm truyền thống",
+      "vocabularySeeds": [
+        "한복",
+        "전통",
+        "궁궐",
+        "체험",
+        "대여",
+        "문화재"
+      ],
+      "grammar": "V-아/어 보니; V-길 잘했다",
+      "output": "Kể trải nghiệm văn hóa",
+      "recallDays": [
+        94,
+        92,
+        88,
+        81,
+        65
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "한복과 전통 체험",
+      "koTheme": "한국 문화와 음식"
+    },
+    {
+      "day": 96,
+      "id": "day-096",
+      "month": 4,
+      "cycle": 1,
+      "type": "review",
+      "theme": "Văn hóa & ẩm thực Hàn",
+      "minutes": 90,
+      "title": "Review 13 – Văn hóa & ẩm thực Hàn",
+      "scope": [
+        91,
+        95
+      ],
+      "recallDays": [
+        95,
+        93,
+        89,
+        82
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 한국 문화와 음식",
+      "koTheme": "한국 문화와 음식"
+    },
+    {
+      "day": 97,
+      "id": "day-097",
+      "month": 4,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Khám phá Hàn Quốc",
+      "minutes": 90,
+      "title": "Seoul và các khu phố",
+      "vocabularySeeds": [
+        "서울",
+        "거리",
+        "번화가",
+        "골목",
+        "한강",
+        "야경"
+      ],
+      "grammar": "V/A-기로 유명하다; N에 비해",
+      "output": "Mô tả địa điểm và ấn tượng",
+      "recallDays": [
+        94,
+        83,
+        67
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "서울과 동네 탐방",
+      "koTheme": "한국 여행"
+    },
+    {
+      "day": 98,
+      "id": "day-098",
+      "month": 4,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Khám phá Hàn Quốc",
+      "minutes": 90,
+      "title": "Jeju và thiên nhiên",
+      "vocabularySeeds": [
+        "제주도",
+        "바닷가",
+        "오름",
+        "바람",
+        "일출",
+        "경치"
+      ],
+      "grammar": "V/A-(으)ㄹ 정도로; V/A-더군요",
+      "output": "Kể chuyến đi thiên nhiên",
+      "recallDays": [
+        97,
+        95,
+        91,
+        68
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "제주도와 자연",
+      "koTheme": "한국 여행"
+    },
+    {
+      "day": 99,
+      "id": "day-099",
+      "month": 4,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Khám phá Hàn Quốc",
+      "minutes": 90,
+      "title": "Chợ truyền thống và mua sắm",
+      "vocabularySeeds": [
+        "전통시장",
+        "상인",
+        "흥정",
+        "구경거리",
+        "먹거리",
+        "분위기"
+      ],
+      "grammar": "V-다 보면; N에 따라",
+      "output": "Trải nghiệm mua sắm tại chợ",
+      "recallDays": [
+        98,
+        92,
+        85,
+        69
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "전통시장과 쇼핑",
+      "koTheme": "한국 여행"
+    },
+    {
+      "day": 100,
+      "id": "day-100",
+      "month": 4,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Khám phá Hàn Quốc",
+      "minutes": 90,
+      "title": "Bảo tàng và di tích",
+      "vocabularySeeds": [
+        "역사",
+        "유적",
+        "전시",
+        "관람",
+        "해설",
+        "유물"
+      ],
+      "grammar": "V-(으)ㄴ/는 것으로 알려져 있다; N에 대한",
+      "output": "Tóm tắt thông tin di tích",
+      "recallDays": [
+        99,
+        97,
+        93,
+        86,
+        70
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "박물관과 유적지",
+      "koTheme": "한국 여행"
+    },
+    {
+      "day": 101,
+      "id": "day-101",
+      "month": 4,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Khám phá Hàn Quốc",
+      "minutes": 90,
+      "title": "Lịch trình du lịch linh hoạt",
+      "vocabularySeeds": [
+        "일정",
+        "동선",
+        "여유",
+        "경비",
+        "이동",
+        "예상"
+      ],
+      "grammar": "V-(으)ㄹ 경우; V-는 대신에",
+      "output": "Lập và điều chỉnh lịch trình",
+      "recallDays": [
+        100,
+        98,
+        94,
+        87,
+        71
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "유연한 여행 일정",
+      "koTheme": "한국 여행"
+    },
+    {
+      "day": 102,
+      "id": "day-102",
+      "month": 4,
+      "cycle": 2,
+      "type": "review",
+      "theme": "Khám phá Hàn Quốc",
+      "minutes": 90,
+      "title": "Review 14 – Khám phá Hàn Quốc",
+      "scope": [
+        97,
+        101
+      ],
+      "recallDays": [
+        101,
+        99,
+        95,
+        88
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 한국 여행",
+      "koTheme": "한국 여행"
+    },
+    {
+      "day": 103,
+      "id": "day-103",
+      "month": 4,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "K-drama, K-pop & giao tiếp",
+      "minutes": 90,
+      "title": "K-drama và thể loại phim",
+      "vocabularySeeds": [
+        "장르",
+        "로맨스",
+        "주인공",
+        "연출",
+        "연기",
+        "몰입"
+      ],
+      "grammar": "V/A-더라고요; V/A-(으)ㄹ 줄 알았다",
+      "output": "Nhận xét phim không tiết lộ kết thúc",
+      "recallDays": [
+        100,
+        89,
+        73
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "한국 드라마와 영화 장르",
+      "koTheme": "드라마와 K팝, 소통"
+    },
+    {
+      "day": 104,
+      "id": "day-104",
+      "month": 4,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "K-drama, K-pop & giao tiếp",
+      "minutes": 90,
+      "title": "K-pop và fandom",
+      "vocabularySeeds": [
+        "아이돌",
+        "팬",
+        "무대",
+        "콘서트",
+        "응원",
+        "신곡"
+      ],
+      "grammar": "V-(으)ㄹ수록; V/A-기는 하다",
+      "output": "Giới thiệu bài hát và nghệ sĩ yêu thích",
+      "recallDays": [
+        103,
+        101,
+        97,
+        74
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "K팝과 팬 문화",
+      "koTheme": "드라마와 K팝, 소통"
+    },
+    {
+      "day": 105,
+      "id": "day-105",
+      "month": 4,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "K-drama, K-pop & giao tiếp",
+      "minutes": 90,
+      "title": "Chương trình thực tế và hài hước",
+      "vocabularySeeds": [
+        "예능",
+        "출연자",
+        "웃기다",
+        "농담",
+        "유행어",
+        "자막"
+      ],
+      "grammar": "V/A-잖아요; V/A-거든요",
+      "output": "Hiểu câu đùa và phản hồi thân mật",
+      "recallDays": [
+        104,
+        98,
+        91,
+        75
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "예능과 유머",
+      "koTheme": "드라마와 K팝, 소통"
+    },
+    {
+      "day": 106,
+      "id": "day-106",
+      "month": 4,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "K-drama, K-pop & giao tiếp",
+      "minutes": 90,
+      "title": "Tiếng Hàn thân mật và nhắn tin",
+      "vocabularySeeds": [
+        "반말",
+        "말투",
+        "줄임말",
+        "이모티콘",
+        "친구",
+        "친밀하다"
+      ],
+      "grammar": "해체 -아/어; V-자; V-지?",
+      "output": "Chuyển câu lịch sự sang thân mật phù hợp",
+      "recallDays": [
+        105,
+        103,
+        99,
+        92,
+        76
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "반말과 문자 표현",
+      "koTheme": "드라마와 K팝, 소통"
+    },
+    {
+      "day": 107,
+      "id": "day-107",
+      "month": 4,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "K-drama, K-pop & giao tiếp",
+      "minutes": 90,
+      "title": "Bình luận và đánh giá nội dung",
+      "vocabularySeeds": [
+        "리뷰",
+        "평점",
+        "장점",
+        "단점",
+        "추천하다",
+        "평가"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 편이다 ôn; V/A-다고 느끼다",
+      "output": "Viết nhận xét phim hoặc chương trình",
+      "recallDays": [
+        106,
+        104,
+        100,
+        93,
+        77
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "콘텐츠 감상과 리뷰",
+      "koTheme": "드라마와 K팝, 소통"
+    },
+    {
+      "day": 108,
+      "id": "day-108",
+      "month": 4,
+      "cycle": 3,
+      "type": "review",
+      "theme": "K-drama, K-pop & giao tiếp",
+      "minutes": 90,
+      "title": "Review 15 – K-drama, K-pop & giao tiếp",
+      "scope": [
+        103,
+        107
+      ],
+      "recallDays": [
+        107,
+        105,
+        101,
+        94
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 드라마와 K팝, 소통",
+      "koTheme": "드라마와 K팝, 소통"
+    },
+    {
+      "day": 109,
+      "id": "day-109",
+      "month": 4,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sinh hoạt tại Hàn Quốc",
+      "minutes": 90,
+      "title": "Nhà ở và thuê nhà tại Hàn",
+      "vocabularySeeds": [
+        "월세",
+        "보증금",
+        "계약",
+        "관리비",
+        "조건",
+        "집주인"
+      ],
+      "grammar": "V-는지; A-(으)ㄴ지; N인지; 알아보다",
+      "output": "Hỏi thông tin căn nhà",
+      "recallDays": [
+        106,
+        95,
+        79
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "한국의 주거와 집 구하기",
+      "koTheme": "한국에서의 일상"
+    },
+    {
+      "day": 110,
+      "id": "day-110",
+      "month": 4,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sinh hoạt tại Hàn Quốc",
+      "minutes": 90,
+      "title": "Giao thông và quy tắc công cộng",
+      "vocabularySeeds": [
+        "대중교통",
+        "자리",
+        "양보하다",
+        "승객",
+        "질서",
+        "안내"
+      ],
+      "grammar": "V-(으)면 안 되다; V-도록 되어 있다",
+      "output": "Hiểu biển báo và quy định",
+      "recallDays": [
+        109,
+        107,
+        103,
+        80
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "대중교통과 공공 예절",
+      "koTheme": "한국에서의 일상"
+    },
+    {
+      "day": 111,
+      "id": "day-111",
+      "month": 4,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sinh hoạt tại Hàn Quốc",
+      "minutes": 90,
+      "title": "Dịch vụ công cộng và tiện ích",
+      "vocabularySeeds": [
+        "주민센터",
+        "우체국",
+        "은행",
+        "도서관",
+        "서류",
+        "이용"
+      ],
+      "grammar": "V-(으)려면; V-아/어야 하다 ôn",
+      "output": "Hỏi thủ tục dịch vụ đơn giản",
+      "recallDays": [
+        110,
+        104,
+        97,
+        81
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "공공 서비스와 편의 시설",
+      "koTheme": "한국에서의 일상"
+    },
+    {
+      "day": 112,
+      "id": "day-112",
+      "month": 4,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sinh hoạt tại Hàn Quốc",
+      "minutes": 90,
+      "title": "Đời sống sinh viên",
+      "vocabularySeeds": [
+        "수업",
+        "과제",
+        "시험",
+        "동아리",
+        "학기",
+        "장학금"
+      ],
+      "grammar": "V-느라고 ôn; V-기 마련이다 (nhận diện khái quát)",
+      "output": "Kể một ngày học tập",
+      "recallDays": [
+        111,
+        109,
+        105,
+        98,
+        82
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "대학생의 생활",
+      "koTheme": "한국에서의 일상"
+    },
+    {
+      "day": 113,
+      "id": "day-113",
+      "month": 4,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Sinh hoạt tại Hàn Quốc",
+      "minutes": 90,
+      "title": "Giao tiếp tại nơi làm việc thông thường",
+      "vocabularySeeds": [
+        "동료",
+        "출근",
+        "퇴근",
+        "점심",
+        "휴가",
+        "부탁"
+      ],
+      "grammar": "V-아/어도 될까요?; V-(으)시겠어요?",
+      "output": "Xin nghỉ, nhờ đồng nghiệp và trò chuyện",
+      "recallDays": [
+        112,
+        110,
+        106,
+        99,
+        83
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "일터에서의 일상 대화",
+      "koTheme": "한국에서의 일상"
+    },
+    {
+      "day": 114,
+      "id": "day-114",
+      "month": 4,
+      "cycle": 4,
+      "type": "review",
+      "theme": "Sinh hoạt tại Hàn Quốc",
+      "minutes": 90,
+      "title": "Review 16 – Sinh hoạt tại Hàn Quốc",
+      "scope": [
+        109,
+        113
+      ],
+      "recallDays": [
+        113,
+        111,
+        107,
+        100
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 한국에서의 일상",
+      "koTheme": "한국에서의 일상"
+    },
+    {
+      "day": 115,
+      "id": "day-115",
+      "month": 4,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao lưu & trải nghiệm",
+      "minutes": 90,
+      "title": "Khác biệt văn hóa và thích nghi",
+      "vocabularySeeds": [
+        "문화 차이",
+        "적응",
+        "낯설다",
+        "익숙해지다",
+        "경험",
+        "존중"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 반면에; V/A-다 보니",
+      "output": "Chia sẻ trải nghiệm thích nghi",
+      "recallDays": [
+        112,
+        101,
+        85
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "문화 차이와 적응",
+      "koTheme": "교류와 체험"
+    },
+    {
+      "day": 116,
+      "id": "day-116",
+      "month": 4,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao lưu & trải nghiệm",
+      "minutes": 90,
+      "title": "Bạn bè quốc tế",
+      "vocabularySeeds": [
+        "외국인",
+        "언어",
+        "교류",
+        "오해",
+        "친해지다",
+        "서로"
+      ],
+      "grammar": "V-(으)ㄹ 기회가 있다; V-게 되다 ôn",
+      "output": "Kể lần giao lưu với người nước ngoài",
+      "recallDays": [
+        115,
+        113,
+        109,
+        86
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "외국인 친구",
+      "koTheme": "교류와 체험"
+    },
+    {
+      "day": 117,
+      "id": "day-117",
+      "month": 4,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao lưu & trải nghiệm",
+      "minutes": 90,
+      "title": "Lễ hội và sự kiện cộng đồng",
+      "vocabularySeeds": [
+        "축제",
+        "행사",
+        "참가",
+        "체험",
+        "공연",
+        "자원봉사"
+      ],
+      "grammar": "V-(으)ㄹ 예정이다; V-는 동안 ôn",
+      "output": "Mời bạn tham dự sự kiện",
+      "recallDays": [
+        116,
+        110,
+        103,
+        87
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "축제와 지역 행사",
+      "koTheme": "교류와 체험"
+    },
+    {
+      "day": 118,
+      "id": "day-118",
+      "month": 4,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao lưu & trải nghiệm",
+      "minutes": 90,
+      "title": "Du lịch có trách nhiệm",
+      "vocabularySeeds": [
+        "환경",
+        "관광객",
+        "지역",
+        "보호하다",
+        "쓰레기",
+        "실천"
+      ],
+      "grammar": "V-기 위해; V-도록 노력하다",
+      "output": "Đề xuất cách du lịch có trách nhiệm",
+      "recallDays": [
+        117,
+        115,
+        111,
+        104,
+        88
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "책임 있는 여행",
+      "koTheme": "교류와 체험"
+    },
+    {
+      "day": 119,
+      "id": "day-119",
+      "month": 4,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Giao lưu & trải nghiệm",
+      "minutes": 90,
+      "title": "Kể lại một tuần ở Hàn Quốc",
+      "vocabularySeeds": [
+        "여정",
+        "인상적이다",
+        "아쉬움",
+        "추억",
+        "추천",
+        "발견"
+      ],
+      "grammar": "V-았/었던 N; V/A-았/었더라면",
+      "output": "Kể hành trình và điều muốn thay đổi",
+      "recallDays": [
+        118,
+        116,
+        112,
+        105,
+        89
+      ],
+      "vocabularyTarget": 15,
+      "koTitle": "한국에서 보낸 일주일",
+      "koTheme": "교류와 체험"
+    },
+    {
+      "day": 120,
+      "id": "day-120",
+      "month": 4,
+      "cycle": 5,
+      "type": "assessment",
+      "theme": "Giao lưu & trải nghiệm",
+      "minutes": 90,
+      "title": "Assessment Month 04",
+      "scope": [
+        91,
+        119
+      ],
+      "recallDays": [
+        119,
+        117,
+        113,
+        106
+      ],
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        119
+      ],
+      "koTitle": "4개월 차 종합 평가",
+      "koTheme": "교류와 체험"
+    },
+    {
+      "day": 121,
+      "id": "day-121",
+      "month": 5,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Thói quen & phát triển",
+      "minutes": 90,
+      "title": "Thói quen tốt và kỷ luật",
+      "vocabularySeeds": [
+        "습관",
+        "꾸준히",
+        "의지",
+        "유지하다",
+        "실천",
+        "목표"
+      ],
+      "grammar": "V-다 보면; V-기 쉽다",
+      "output": "Chia sẻ cách duy trì thói quen",
+      "recallDays": [
+        118,
+        107,
+        91
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "좋은 습관과 자기 관리",
+      "koTheme": "습관과 성장"
+    },
+    {
+      "day": 122,
+      "id": "day-122",
+      "month": 5,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Thói quen & phát triển",
+      "minutes": 90,
+      "title": "Quản lý thời gian",
+      "vocabularySeeds": [
+        "시간 관리",
+        "우선순위",
+        "미루다",
+        "집중하다",
+        "일정",
+        "효율"
+      ],
+      "grammar": "V-는 데 걸리다; V-도록",
+      "output": "Nêu kế hoạch tối ưu thời gian",
+      "recallDays": [
+        121,
+        119,
+        115,
+        92
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "시간 관리",
+      "koTheme": "습관과 성장"
+    },
+    {
+      "day": 123,
+      "id": "day-123",
+      "month": 5,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Thói quen & phát triển",
+      "minutes": 90,
+      "title": "Cân bằng cuộc sống",
+      "vocabularySeeds": [
+        "균형",
+        "여유",
+        "휴식",
+        "일상",
+        "만족",
+        "부담"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 데 비해; V-는 편이 낫다",
+      "output": "Nói về cân bằng và nghỉ ngơi",
+      "recallDays": [
+        122,
+        116,
+        109,
+        93
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "삶의 균형",
+      "koTheme": "습관과 성장"
+    },
+    {
+      "day": 124,
+      "id": "day-124",
+      "month": 5,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Thói quen & phát triển",
+      "minutes": 90,
+      "title": "Tự tin và phát triển bản thân",
+      "vocabularySeeds": [
+        "자신감",
+        "성장",
+        "장점",
+        "약점",
+        "극복",
+        "노력"
+      ],
+      "grammar": "V/A-(으)ㄹ수록; V-기 나름이다",
+      "output": "Chia sẻ sự tiến bộ của bản thân",
+      "recallDays": [
+        123,
+        121,
+        117,
+        110,
+        94
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "자신감과 성장",
+      "koTheme": "습관과 성장"
+    },
+    {
+      "day": 125,
+      "id": "day-125",
+      "month": 5,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Thói quen & phát triển",
+      "minutes": 90,
+      "title": "Đối mặt với thất bại",
+      "vocabularySeeds": [
+        "실패",
+        "좌절",
+        "용기",
+        "도전",
+        "포기",
+        "극복"
+      ],
+      "grammar": "V/A-더라도; V/A-(으)ㄴ/는 셈이다",
+      "output": "Kể bài học từ thất bại",
+      "recallDays": [
+        124,
+        122,
+        118,
+        111,
+        95
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "실패를 극복하기",
+      "koTheme": "습관과 성장"
+    },
+    {
+      "day": 126,
+      "id": "day-126",
+      "month": 5,
+      "cycle": 1,
+      "type": "review",
+      "theme": "Thói quen & phát triển",
+      "minutes": 90,
+      "title": "Review 17 – Thói quen & phát triển",
+      "scope": [
+        121,
+        125
+      ],
+      "recallDays": [
+        125,
+        123,
+        119,
+        112
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 습관과 성장",
+      "koTheme": "습관과 성장"
+    },
+    {
+      "day": 127,
+      "id": "day-127",
+      "month": 5,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Cảm xúc & quan hệ",
+      "minutes": 90,
+      "title": "Cảm xúc phức tạp",
+      "vocabularySeeds": [
+        "복잡하다",
+        "불안하다",
+        "뿌듯하다",
+        "외롭다",
+        "답답하다",
+        "안심"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 듯하다; V/A-다고 느끼다",
+      "output": "Mô tả cảm xúc và nguyên nhân",
+      "recallDays": [
+        124,
+        113,
+        97
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "복잡한 감정",
+      "koTheme": "감정과 관계"
+    },
+    {
+      "day": 128,
+      "id": "day-128",
+      "month": 5,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Cảm xúc & quan hệ",
+      "minutes": 90,
+      "title": "Tình bạn lâu dài",
+      "vocabularySeeds": [
+        "우정",
+        "신뢰",
+        "관계",
+        "멀어지다",
+        "소중하다",
+        "유지"
+      ],
+      "grammar": "V/A-(으)ㄹ 뿐이다; V-기 마련이다",
+      "output": "Giải thích điều quan trọng trong tình bạn",
+      "recallDays": [
+        127,
+        125,
+        121,
+        98
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "오래가는 우정",
+      "koTheme": "감정과 관계"
+    },
+    {
+      "day": 129,
+      "id": "day-129",
+      "month": 5,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Cảm xúc & quan hệ",
+      "minutes": 90,
+      "title": "Gia đình và khác biệt thế hệ",
+      "vocabularySeeds": [
+        "세대",
+        "가치관",
+        "독립",
+        "기대",
+        "갈등",
+        "이해"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 데 반해; V/A-다고 해도",
+      "output": "Nêu quan điểm về khác biệt thế hệ",
+      "recallDays": [
+        128,
+        122,
+        115,
+        99
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "가족과 세대 차이",
+      "koTheme": "감정과 관계"
+    },
+    {
+      "day": 130,
+      "id": "day-130",
+      "month": 5,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Cảm xúc & quan hệ",
+      "minutes": 90,
+      "title": "Giao tiếp khi có xung đột",
+      "vocabularySeeds": [
+        "갈등",
+        "타협",
+        "입장",
+        "대화",
+        "해결",
+        "양보"
+      ],
+      "grammar": "V-는 한; V/A-(으)ㄹ지도 모르다",
+      "output": "Đề xuất cách xử lý bất đồng",
+      "recallDays": [
+        129,
+        127,
+        123,
+        116,
+        100
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "갈등 상황에서의 소통",
+      "koTheme": "감정과 관계"
+    },
+    {
+      "day": 131,
+      "id": "day-131",
+      "month": 5,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Cảm xúc & quan hệ",
+      "minutes": 90,
+      "title": "Lắng nghe và thấu hiểu",
+      "vocabularySeeds": [
+        "공감",
+        "경청",
+        "조언",
+        "판단",
+        "존중",
+        "감정"
+      ],
+      "grammar": "V-(으)ㄴ/는 척하다; V/A-(으)ㄹ 리가 없다",
+      "output": "Thực hành phản hồi cảm thông",
+      "recallDays": [
+        130,
+        128,
+        124,
+        117,
+        101
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "경청과 공감",
+      "koTheme": "감정과 관계"
+    },
+    {
+      "day": 132,
+      "id": "day-132",
+      "month": 5,
+      "cycle": 2,
+      "type": "review",
+      "theme": "Cảm xúc & quan hệ",
+      "minutes": 90,
+      "title": "Review 18 – Cảm xúc & quan hệ",
+      "scope": [
+        127,
+        131
+      ],
+      "recallDays": [
+        131,
+        129,
+        125,
+        118
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 감정과 관계",
+      "koTheme": "감정과 관계"
+    },
+    {
+      "day": 133,
+      "id": "day-133",
+      "month": 5,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Phong cách & tiêu dùng",
+      "minutes": 90,
+      "title": "Lối sống tối giản",
+      "vocabularySeeds": [
+        "미니멀리즘",
+        "소비",
+        "소유",
+        "필요한",
+        "정리",
+        "절약"
+      ],
+      "grammar": "V-는 대신에; V/A-(으)ㄹ수록 ôn",
+      "output": "Trình bày lợi ích và hạn chế",
+      "recallDays": [
+        130,
+        119,
+        103
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "미니멀 라이프",
+      "koTheme": "스타일과 소비"
+    },
+    {
+      "day": 134,
+      "id": "day-134",
+      "month": 5,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Phong cách & tiêu dùng",
+      "minutes": 90,
+      "title": "Thời trang và hình ảnh cá nhân",
+      "vocabularySeeds": [
+        "개성",
+        "유행",
+        "취향",
+        "표현",
+        "외모",
+        "자연스럽다"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 데다가; N에 따라 ôn",
+      "output": "Nêu quan điểm về phong cách",
+      "recallDays": [
+        133,
+        131,
+        127,
+        104
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "패션과 자기 표현",
+      "koTheme": "스타일과 소비"
+    },
+    {
+      "day": 135,
+      "id": "day-135",
+      "month": 5,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Phong cách & tiêu dùng",
+      "minutes": 90,
+      "title": "Mua sắm thông minh",
+      "vocabularySeeds": [
+        "충동구매",
+        "비교",
+        "가성비",
+        "예산",
+        "품질",
+        "필요"
+      ],
+      "grammar": "V-(으)ㄹ까 봐; V-지 않도록",
+      "output": "Giải thích tiêu chí lựa chọn",
+      "recallDays": [
+        134,
+        128,
+        121,
+        105
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "현명한 쇼핑",
+      "koTheme": "스타일과 소비"
+    },
+    {
+      "day": 136,
+      "id": "day-136",
+      "month": 5,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Phong cách & tiêu dùng",
+      "minutes": 90,
+      "title": "Tiêu dùng và tiết kiệm",
+      "vocabularySeeds": [
+        "생활비",
+        "저축",
+        "지출",
+        "낭비",
+        "계획",
+        "소비 습관"
+      ],
+      "grammar": "V-다가는; V-(으)ㄴ/는 만큼",
+      "output": "Thảo luận thói quen chi tiêu cá nhân",
+      "recallDays": [
+        135,
+        133,
+        129,
+        122,
+        106
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "소비와 절약",
+      "koTheme": "스타일과 소비"
+    },
+    {
+      "day": 137,
+      "id": "day-137",
+      "month": 5,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Phong cách & tiêu dùng",
+      "minutes": 90,
+      "title": "Sống khỏe và chăm sóc bản thân",
+      "vocabularySeeds": [
+        "자기 관리",
+        "건강",
+        "휴식",
+        "식단",
+        "운동",
+        "지속"
+      ],
+      "grammar": "V-기 위해서; V-도록 하다 ôn",
+      "output": "Nêu kế hoạch chăm sóc bản thân",
+      "recallDays": [
+        136,
+        134,
+        130,
+        123,
+        107
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "건강한 생활과 자기 돌봄",
+      "koTheme": "스타일과 소비"
+    },
+    {
+      "day": 138,
+      "id": "day-138",
+      "month": 5,
+      "cycle": 3,
+      "type": "review",
+      "theme": "Phong cách & tiêu dùng",
+      "minutes": 90,
+      "title": "Review 19 – Phong cách & tiêu dùng",
+      "scope": [
+        133,
+        137
+      ],
+      "recallDays": [
+        137,
+        135,
+        131,
+        124
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 스타일과 소비",
+      "koTheme": "스타일과 소비"
+    },
+    {
+      "day": 139,
+      "id": "day-139",
+      "month": 5,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Công nghệ & học tập",
+      "minutes": 90,
+      "title": "Công nghệ trong sinh hoạt",
+      "vocabularySeeds": [
+        "기기",
+        "앱",
+        "편리함",
+        "자동화",
+        "의존",
+        "사용"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 만큼; V/A-(으)ㄹ 수도 있다",
+      "output": "Nêu ưu và nhược điểm công nghệ",
+      "recallDays": [
+        136,
+        125,
+        109
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "일상 속 기술",
+      "koTheme": "기술과 학습"
+    },
+    {
+      "day": 140,
+      "id": "day-140",
+      "month": 5,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Công nghệ & học tập",
+      "minutes": 90,
+      "title": "Mạng xã hội và sự riêng tư",
+      "vocabularySeeds": [
+        "개인정보",
+        "노출",
+        "공유",
+        "사생활",
+        "중독",
+        "제한"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 탓에; V-지 않도록 ôn",
+      "output": "Nêu cách dùng mạng xã hội hợp lý",
+      "recallDays": [
+        139,
+        137,
+        133,
+        110
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "소셜 미디어와 사생활",
+      "koTheme": "기술과 학습"
+    },
+    {
+      "day": 141,
+      "id": "day-141",
+      "month": 5,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Công nghệ & học tập",
+      "minutes": 90,
+      "title": "Học ngoại ngữ hiệu quả",
+      "vocabularySeeds": [
+        "외국어",
+        "발음",
+        "반복",
+        "표현",
+        "실력",
+        "자신감"
+      ],
+      "grammar": "V-는 데 도움이 되다; V-다 보면 ôn",
+      "output": "Chia sẻ cách học hiệu quả",
+      "recallDays": [
+        140,
+        134,
+        127,
+        111
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "효과적인 외국어 학습",
+      "koTheme": "기술과 학습"
+    },
+    {
+      "day": 142,
+      "id": "day-142",
+      "month": 5,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Công nghệ & học tập",
+      "minutes": 90,
+      "title": "Giáo dục và học suốt đời",
+      "vocabularySeeds": [
+        "교육",
+        "배움",
+        "지식",
+        "기회",
+        "성인",
+        "경험"
+      ],
+      "grammar": "V/A-(으)ㄹ 뿐만 아니라; N에 관계없이",
+      "output": "Thảo luận học tập ở mọi độ tuổi",
+      "recallDays": [
+        141,
+        139,
+        135,
+        128,
+        112
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "교육과 평생 학습",
+      "koTheme": "기술과 학습"
+    },
+    {
+      "day": 143,
+      "id": "day-143",
+      "month": 5,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Công nghệ & học tập",
+      "minutes": 90,
+      "title": "Thông tin và tin giả",
+      "vocabularySeeds": [
+        "정보",
+        "사실",
+        "근거",
+        "확인",
+        "소문",
+        "신뢰성"
+      ],
+      "grammar": "V/A-(으)ㄴ/는지 확인하다; V/A-다고 해서",
+      "output": "Phân biệt ý kiến với thông tin kiểm chứng",
+      "recallDays": [
+        142,
+        140,
+        136,
+        129,
+        113
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "정보와 가짜 뉴스",
+      "koTheme": "기술과 학습"
+    },
+    {
+      "day": 144,
+      "id": "day-144",
+      "month": 5,
+      "cycle": 4,
+      "type": "review",
+      "theme": "Công nghệ & học tập",
+      "minutes": 90,
+      "title": "Review 20 – Công nghệ & học tập",
+      "scope": [
+        139,
+        143
+      ],
+      "recallDays": [
+        143,
+        141,
+        137,
+        130
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 기술과 학습",
+      "koTheme": "기술과 학습"
+    },
+    {
+      "day": 145,
+      "id": "day-145",
+      "month": 5,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Xã hội & môi trường",
+      "minutes": 90,
+      "title": "Môi trường và tái chế",
+      "vocabularySeeds": [
+        "환경",
+        "재활용",
+        "분리수거",
+        "일회용품",
+        "절약",
+        "오염"
+      ],
+      "grammar": "V/A-지 않을 수 없다; V-는 것이 중요하다",
+      "output": "Đề xuất hành động bảo vệ môi trường",
+      "recallDays": [
+        142,
+        131,
+        115
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "환경과 재활용",
+      "koTheme": "사회와 환경"
+    },
+    {
+      "day": 146,
+      "id": "day-146",
+      "month": 5,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Xã hội & môi trường",
+      "minutes": 90,
+      "title": "Đô thị và không gian sống",
+      "vocabularySeeds": [
+        "도시",
+        "주거",
+        "소음",
+        "교통",
+        "녹지",
+        "생활환경"
+      ],
+      "grammar": "N에 비해; V/A-(으)ㄴ/는 반면에 ôn",
+      "output": "So sánh sống ở thành phố và nông thôn",
+      "recallDays": [
+        145,
+        143,
+        139,
+        116
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "도시와 생활 공간",
+      "koTheme": "사회와 환경"
+    },
+    {
+      "day": 147,
+      "id": "day-147",
+      "month": 5,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Xã hội & môi trường",
+      "minutes": 90,
+      "title": "Động vật và thiên nhiên",
+      "vocabularySeeds": [
+        "반려동물",
+        "생명",
+        "책임",
+        "보호",
+        "서식지",
+        "자연"
+      ],
+      "grammar": "V-(으)ㄹ 책임이 있다; V/A-더라도 ôn",
+      "output": "Nêu quan điểm về nuôi thú cưng",
+      "recallDays": [
+        146,
+        140,
+        133,
+        117
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "동물과 자연",
+      "koTheme": "사회와 환경"
+    },
+    {
+      "day": 148,
+      "id": "day-148",
+      "month": 5,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Xã hội & môi trường",
+      "minutes": 90,
+      "title": "Văn hóa tiêu dùng và xu hướng",
+      "vocabularySeeds": [
+        "트렌드",
+        "유행",
+        "선택",
+        "영향",
+        "광고",
+        "소비자"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 경향이 있다; V/A-(으)ㄹ 가능성이 있다",
+      "output": "Giải thích một xu hướng đời sống",
+      "recallDays": [
+        147,
+        145,
+        141,
+        134,
+        118
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "소비문화와 유행",
+      "koTheme": "사회와 환경"
+    },
+    {
+      "day": 149,
+      "id": "day-149",
+      "month": 5,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Xã hội & môi trường",
+      "minutes": 90,
+      "title": "Cuộc sống lý tưởng",
+      "vocabularySeeds": [
+        "행복",
+        "가치",
+        "만족",
+        "자유",
+        "관계",
+        "의미"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 데 의미가 있다; V/A-다고 볼 수 있다",
+      "output": "Trình bày quan điểm sống cá nhân",
+      "recallDays": [
+        148,
+        146,
+        142,
+        135,
+        119
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "이상적인 삶",
+      "koTheme": "사회와 환경"
+    },
+    {
+      "day": 150,
+      "id": "day-150",
+      "month": 5,
+      "cycle": 5,
+      "type": "assessment",
+      "theme": "Xã hội & môi trường",
+      "minutes": 90,
+      "title": "Assessment Month 05",
+      "scope": [
+        121,
+        149
+      ],
+      "recallDays": [
+        149,
+        147,
+        143,
+        136
+      ],
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        149
+      ],
+      "koTitle": "5개월 차 종합 평가",
+      "koTheme": "사회와 환경"
+    },
+    {
+      "day": 151,
+      "id": "day-151",
+      "month": 6,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Kể chuyện & sắc thái",
+      "minutes": 90,
+      "title": "Kể chuyện tự nhiên và mạch lạc",
+      "vocabularySeeds": [
+        "사건",
+        "상황",
+        "계기",
+        "결국",
+        "뜻밖에",
+        "마침"
+      ],
+      "grammar": "V-던 N; V-았/었던 N; V-더니",
+      "output": "Kể chuyện có mở đầu, diễn biến, kết thúc",
+      "recallDays": [
+        148,
+        137,
+        121
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "자연스럽게 이야기하기",
+      "koTheme": "이야기와 뉘앙스"
+    },
+    {
+      "day": 152,
+      "id": "day-152",
+      "month": 6,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Kể chuyện & sắc thái",
+      "minutes": 90,
+      "title": "Diễn tả nguyên nhân và kết quả",
+      "vocabularySeeds": [
+        "원인",
+        "결과",
+        "이유",
+        "덕분",
+        "영향",
+        "문제"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 바람에; V/A-(으)ㄴ/는 탓에; V-느라고 ôn",
+      "output": "Phân biệt nguyên nhân tích cực và tiêu cực",
+      "recallDays": [
+        151,
+        149,
+        145,
+        122
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "원인과 결과 표현",
+      "koTheme": "이야기와 뉘앙스"
+    },
+    {
+      "day": 153,
+      "id": "day-153",
+      "month": 6,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Kể chuyện & sắc thái",
+      "minutes": 90,
+      "title": "Giả định và tình huống bất ngờ",
+      "vocabularySeeds": [
+        "가정",
+        "만약",
+        "대비",
+        "예상",
+        "선택",
+        "상황"
+      ],
+      "grammar": "V/A-았/었더라면; V-ㄴ/는다면; A-다면",
+      "output": "Nói cách xử lý nếu kế hoạch thay đổi",
+      "recallDays": [
+        152,
+        146,
+        139,
+        123
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "가정과 뜻밖의 상황",
+      "koTheme": "이야기와 뉘앙스"
+    },
+    {
+      "day": 154,
+      "id": "day-154",
+      "month": 6,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Kể chuyện & sắc thái",
+      "minutes": 90,
+      "title": "Sắc thái cảm xúc và đánh giá",
+      "vocabularySeeds": [
+        "아쉽다",
+        "다행이다",
+        "당황스럽다",
+        "놀랍다",
+        "만족",
+        "실망"
+      ],
+      "grammar": "V/A-다니; V/A-(으)ㄹ 줄 몰랐다",
+      "output": "Phản ứng với tin tức bất ngờ",
+      "recallDays": [
+        153,
+        151,
+        147,
+        140,
+        124
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "감정의 뉘앙스와 평가",
+      "koTheme": "이야기와 뉘앙스"
+    },
+    {
+      "day": 155,
+      "id": "day-155",
+      "month": 6,
+      "cycle": 1,
+      "type": "lesson",
+      "theme": "Kể chuyện & sắc thái",
+      "minutes": 90,
+      "title": "Diễn đạt lại và giải thích dễ hiểu",
+      "vocabularySeeds": [
+        "표현",
+        "설명",
+        "바꾸다",
+        "요약",
+        "핵심",
+        "예를 들다"
+      ],
+      "grammar": "N(이)란; V/A-다는 뜻이다; 다시 말해",
+      "output": "Giải thích cùng ý bằng hai cách",
+      "recallDays": [
+        154,
+        152,
+        148,
+        141,
+        125
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "바꾸어 말하고 설명하기",
+      "koTheme": "이야기와 뉘앙스"
+    },
+    {
+      "day": 156,
+      "id": "day-156",
+      "month": 6,
+      "cycle": 1,
+      "type": "review",
+      "theme": "Kể chuyện & sắc thái",
+      "minutes": 90,
+      "title": "Review 21 – Kể chuyện & sắc thái",
+      "scope": [
+        151,
+        155
+      ],
+      "recallDays": [
+        155,
+        153,
+        149,
+        142
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 이야기와 뉘앙스",
+      "koTheme": "이야기와 뉘앙스"
+    },
+    {
+      "day": 157,
+      "id": "day-157",
+      "month": 6,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Ứng biến thực tế",
+      "minutes": 90,
+      "title": "Đặt vé và xử lý thay đổi lịch trình",
+      "vocabularySeeds": [
+        "일정 변경",
+        "취소 수수료",
+        "대체",
+        "지연",
+        "환불",
+        "확인"
+      ],
+      "grammar": "V-(으)ㄹ 수밖에 없다; V-(으)ㄴ/는 대신에 ôn",
+      "output": "Thương lượng đổi lịch, tìm phương án khác",
+      "recallDays": [
+        154,
+        143,
+        127
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "예약과 일정 변경",
+      "koTheme": "실전 상황 대처"
+    },
+    {
+      "day": 158,
+      "id": "day-158",
+      "month": 6,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Ứng biến thực tế",
+      "minutes": 90,
+      "title": "Khi dịch vụ không như mong đợi",
+      "vocabularySeeds": [
+        "불만",
+        "문의",
+        "요청",
+        "해결책",
+        "안내",
+        "책임"
+      ],
+      "grammar": "V/A-기는 하지만; V-아/어 주시기 바랍니다",
+      "output": "Phản ánh vấn đề lịch sự",
+      "recallDays": [
+        157,
+        155,
+        151,
+        128
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "서비스 불만 해결",
+      "koTheme": "실전 상황 대처"
+    },
+    {
+      "day": 159,
+      "id": "day-159",
+      "month": 6,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Ứng biến thực tế",
+      "minutes": 90,
+      "title": "Đàm thoại khi gặp người lạ",
+      "vocabularySeeds": [
+        "낯선 사람",
+        "도움",
+        "실례",
+        "방향",
+        "안내",
+        "오해"
+      ],
+      "grammar": "V-(으)ㄹ까요?; V-(으)신지요 (nhận diện); V-아/어 주실 수 있나요?",
+      "output": "Hỏi thông tin và xác nhận lại",
+      "recallDays": [
+        158,
+        152,
+        145,
+        129
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "낯선 사람과 대화",
+      "koTheme": "실전 상황 대처"
+    },
+    {
+      "day": 160,
+      "id": "day-160",
+      "month": 6,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Ứng biến thực tế",
+      "minutes": 90,
+      "title": "Kể lại một trải nghiệm du lịch khó quên",
+      "vocabularySeeds": [
+        "여행담",
+        "기억에 남다",
+        "우연히",
+        "인상",
+        "발견",
+        "추억"
+      ],
+      "grammar": "V-다 보니; V-았/었더니; V-길 잘했다 ôn",
+      "output": "Kể chuyện 2–3 phút",
+      "recallDays": [
+        159,
+        157,
+        153,
+        146,
+        130
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "잊지 못할 여행 경험",
+      "koTheme": "실전 상황 대처"
+    },
+    {
+      "day": 161,
+      "id": "day-161",
+      "month": 6,
+      "cycle": 2,
+      "type": "lesson",
+      "theme": "Ứng biến thực tế",
+      "minutes": 90,
+      "title": "So sánh văn hóa và lối sống",
+      "vocabularySeeds": [
+        "차이",
+        "공통점",
+        "관습",
+        "생활 방식",
+        "관점",
+        "다양성"
+      ],
+      "grammar": "N에 비추어; V/A-(으)ㄴ/는 반면에 ôn",
+      "output": "So sánh mà không khái quát hóa quá mức",
+      "recallDays": [
+        160,
+        158,
+        154,
+        147,
+        131
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "문화와 생활 방식 비교",
+      "koTheme": "실전 상황 대처"
+    },
+    {
+      "day": 162,
+      "id": "day-162",
+      "month": 6,
+      "cycle": 2,
+      "type": "review",
+      "theme": "Ứng biến thực tế",
+      "minutes": 90,
+      "title": "Review 22 – Ứng biến thực tế",
+      "scope": [
+        157,
+        161
+      ],
+      "recallDays": [
+        161,
+        159,
+        155,
+        148
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 실전 상황 대처",
+      "koTheme": "실전 상황 대처"
+    },
+    {
+      "day": 163,
+      "id": "day-163",
+      "month": 6,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Tin tức & suy luận",
+      "minutes": 90,
+      "title": "Đọc tin tức đời sống",
+      "vocabularySeeds": [
+        "기사",
+        "제목",
+        "요지",
+        "사실",
+        "변화",
+        "조사"
+      ],
+      "grammar": "V/A-다고 보도하다; V/A-(으)ㄴ/는 것으로 나타나다",
+      "output": "Tóm tắt ý chính bản tin",
+      "recallDays": [
+        160,
+        149,
+        133
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "생활 뉴스 읽기",
+      "koTheme": "뉴스와 추론"
+    },
+    {
+      "day": 164,
+      "id": "day-164",
+      "month": 6,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Tin tức & suy luận",
+      "minutes": 90,
+      "title": "Hiểu biểu đồ và số liệu đơn giản",
+      "vocabularySeeds": [
+        "비율",
+        "증가",
+        "감소",
+        "절반",
+        "조사",
+        "응답"
+      ],
+      "grammar": "N에 따르면; N에 비해; V/A-(으)ㄴ/는 것으로 나타나다 ôn",
+      "output": "Mô tả biểu đồ sinh hoạt, luyện TOPIK câu 53",
+      "recallDays": [
+        163,
+        161,
+        157,
+        134
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "그래프와 수치 이해",
+      "koTheme": "뉴스와 추론"
+    },
+    {
+      "day": 165,
+      "id": "day-165",
+      "month": 6,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Tin tức & suy luận",
+      "minutes": 90,
+      "title": "Sức khỏe tinh thần và nghỉ ngơi",
+      "vocabularySeeds": [
+        "마음 건강",
+        "스트레스",
+        "여유",
+        "관계",
+        "휴식",
+        "지원"
+      ],
+      "grammar": "V/A-(으)ㄹ 필요가 있다; V/A-(으)ㄹ 수 있다 ôn",
+      "output": "Nêu cách chăm sóc tinh thần, không chẩn đoán",
+      "recallDays": [
+        164,
+        158,
+        151,
+        135
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "마음 건강과 휴식",
+      "koTheme": "뉴스와 추론"
+    },
+    {
+      "day": 166,
+      "id": "day-166",
+      "month": 6,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Tin tức & suy luận",
+      "minutes": 90,
+      "title": "Tranh luận về công nghệ và đời sống",
+      "vocabularySeeds": [
+        "기술",
+        "편의",
+        "의존",
+        "문제점",
+        "장점",
+        "균형"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 데 반해; V/A-다고 하더라도",
+      "output": "Nêu hai mặt của vấn đề",
+      "recallDays": [
+        165,
+        163,
+        159,
+        152,
+        136
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "기술과 일상에 대한 토론",
+      "koTheme": "뉴스와 추론"
+    },
+    {
+      "day": 167,
+      "id": "day-167",
+      "month": 6,
+      "cycle": 3,
+      "type": "lesson",
+      "theme": "Tin tức & suy luận",
+      "minutes": 90,
+      "title": "Đọc và suy luận quan điểm tác giả",
+      "vocabularySeeds": [
+        "의도",
+        "주장",
+        "근거",
+        "결론",
+        "태도",
+        "추론"
+      ],
+      "grammar": "V/A-다는 점에서; V/A-(으)ㄹ 것으로 보인다",
+      "output": "Nhận diện lập trường và căn cứ",
+      "recallDays": [
+        166,
+        164,
+        160,
+        153,
+        137
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "글쓴이의 관점 추론",
+      "koTheme": "뉴스와 추론"
+    },
+    {
+      "day": 168,
+      "id": "day-168",
+      "month": 6,
+      "cycle": 3,
+      "type": "review",
+      "theme": "Tin tức & suy luận",
+      "minutes": 90,
+      "title": "Review 23 – Tin tức & suy luận",
+      "scope": [
+        163,
+        167
+      ],
+      "recallDays": [
+        167,
+        165,
+        161,
+        154
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 뉴스와 추론",
+      "koTheme": "뉴스와 추론"
+    },
+    {
+      "day": 169,
+      "id": "day-169",
+      "month": 6,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Quan điểm & lập luận",
+      "minutes": 90,
+      "title": "Nói về lựa chọn và giá trị sống",
+      "vocabularySeeds": [
+        "가치관",
+        "선택",
+        "우선하다",
+        "만족",
+        "후회",
+        "기준"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 만큼; V/A-(으)ㄹ 바에야",
+      "output": "Nêu lựa chọn và giải thích lý do",
+      "recallDays": [
+        166,
+        155,
+        139
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "선택과 삶의 가치",
+      "koTheme": "의견과 논리"
+    },
+    {
+      "day": 170,
+      "id": "day-170",
+      "month": 6,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Quan điểm & lập luận",
+      "minutes": 90,
+      "title": "Viết đoạn văn nêu quan điểm",
+      "vocabularySeeds": [
+        "주제",
+        "주장",
+        "근거",
+        "사례",
+        "반론",
+        "결론"
+      ],
+      "grammar": "첫째/둘째; 반면에; 따라서; V/A-다고 본다",
+      "output": "Viết đoạn văn có lập luận",
+      "recallDays": [
+        169,
+        167,
+        163,
+        140
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "의견을 담은 글쓰기",
+      "koTheme": "의견과 논리"
+    },
+    {
+      "day": 171,
+      "id": "day-171",
+      "month": 6,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Quan điểm & lập luận",
+      "minutes": 90,
+      "title": "Viết thư, tin nhắn và yêu cầu",
+      "vocabularySeeds": [
+        "안내문",
+        "문의",
+        "부탁",
+        "양해",
+        "감사",
+        "답변"
+      ],
+      "grammar": "V-아/어 주시면 감사하겠습니다; V-(으)시기 바랍니다",
+      "output": "Soạn tin nhắn và email sinh hoạt",
+      "recallDays": [
+        170,
+        164,
+        157,
+        141
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "편지와 메시지, 요청",
+      "koTheme": "의견과 논리"
+    },
+    {
+      "day": 172,
+      "id": "day-172",
+      "month": 6,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Quan điểm & lập luận",
+      "minutes": 90,
+      "title": "Thuyết trình chủ đề yêu thích",
+      "vocabularySeeds": [
+        "소개",
+        "핵심",
+        "사례",
+        "설명",
+        "정리",
+        "질문"
+      ],
+      "grammar": "V/A-(으)ㄴ/는 점; N을/를 중심으로",
+      "output": "Nói 3 phút và trả lời câu hỏi",
+      "recallDays": [
+        171,
+        169,
+        165,
+        158,
+        142
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "좋아하는 주제로 발표하기",
+      "koTheme": "의견과 논리"
+    },
+    {
+      "day": 173,
+      "id": "day-173",
+      "month": 6,
+      "cycle": 4,
+      "type": "lesson",
+      "theme": "Quan điểm & lập luận",
+      "minutes": 90,
+      "title": "Thảo luận và phản biện nhẹ nhàng",
+      "vocabularySeeds": [
+        "동의",
+        "반대",
+        "의견",
+        "관점",
+        "타당하다",
+        "인정"
+      ],
+      "grammar": "V/A-다는 점은 인정하지만; V/A-(으)ㄹ 수도 있다",
+      "output": "Đồng ý một phần và nêu ý kiến khác",
+      "recallDays": [
+        172,
+        170,
+        166,
+        159,
+        143
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "토론과 부드러운 반박",
+      "koTheme": "의견과 논리"
+    },
+    {
+      "day": 174,
+      "id": "day-174",
+      "month": 6,
+      "cycle": 4,
+      "type": "review",
+      "theme": "Quan điểm & lập luận",
+      "minutes": 90,
+      "title": "Review 24 – Quan điểm & lập luận",
+      "scope": [
+        169,
+        173
+      ],
+      "recallDays": [
+        173,
+        171,
+        167,
+        160
+      ],
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "koTitle": "복습 · 의견과 논리",
+      "koTheme": "의견과 논리"
+    },
+    {
+      "day": 175,
+      "id": "day-175",
+      "month": 6,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Tổng hợp TOPIK II",
+      "minutes": 90,
+      "title": "Nghe TOPIK II: hội thoại và mục đích",
+      "vocabularySeeds": [
+        "의도",
+        "목적",
+        "장소",
+        "관계",
+        "부탁",
+        "상황"
+      ],
+      "grammar": "Ôn đuôi câu, kính ngữ và lời nói gián tiếp",
+      "output": "Nghe xác định người nói và mục đích",
+      "recallDays": [
+        172,
+        161,
+        145
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "TOPIK II 듣기: 대화와 목적",
+      "koTheme": "TOPIK II 종합"
+    },
+    {
+      "day": 176,
+      "id": "day-176",
+      "month": 6,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Tổng hợp TOPIK II",
+      "minutes": 90,
+      "title": "Nghe TOPIK II: nội dung và thái độ",
+      "vocabularySeeds": [
+        "요지",
+        "태도",
+        "의견",
+        "강조",
+        "이유",
+        "결론"
+      ],
+      "grammar": "Ôn nối câu nguyên nhân, tương phản, nhượng bộ",
+      "output": "Nghe tìm ý chính, thái độ và suy luận",
+      "recallDays": [
+        175,
+        173,
+        169,
+        146
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "TOPIK II 듣기: 내용과 태도",
+      "koTheme": "TOPIK II 종합"
+    },
+    {
+      "day": 177,
+      "id": "day-177",
+      "month": 6,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Tổng hợp TOPIK II",
+      "minutes": 90,
+      "title": "Đọc TOPIK II: điền câu và sắp xếp",
+      "vocabularySeeds": [
+        "문맥",
+        "순서",
+        "연결",
+        "주제",
+        "빈칸",
+        "단서"
+      ],
+      "grammar": "Ôn liên từ, định ngữ, danh từ hóa",
+      "output": "Giải bài điền khuyết và sắp xếp câu",
+      "recallDays": [
+        176,
+        170,
+        163,
+        147
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "TOPIK II 읽기: 빈칸과 순서",
+      "koTheme": "TOPIK II 종합"
+    },
+    {
+      "day": 178,
+      "id": "day-178",
+      "month": 6,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Tổng hợp TOPIK II",
+      "minutes": 90,
+      "title": "Đọc TOPIK II: văn bản dài và suy luận",
+      "vocabularySeeds": [
+        "핵심",
+        "주장",
+        "요약",
+        "추론",
+        "제목",
+        "근거"
+      ],
+      "grammar": "Ôn văn phong -다; cấu trúc lập luận",
+      "output": "Đọc bài dài và tìm bằng chứng cho đáp án",
+      "recallDays": [
+        177,
+        175,
+        171,
+        164,
+        148
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "TOPIK II 읽기: 긴 글과 추론",
+      "koTheme": "TOPIK II 종합"
+    },
+    {
+      "day": 179,
+      "id": "day-179",
+      "month": 6,
+      "cycle": 5,
+      "type": "lesson",
+      "theme": "Tổng hợp TOPIK II",
+      "minutes": 90,
+      "title": "Viết TOPIK II: câu 51–54 và chiến lược",
+      "vocabularySeeds": [
+        "안내",
+        "자료",
+        "변화",
+        "원인",
+        "주장",
+        "결론"
+      ],
+      "grammar": "Ôn 문어체; V/A-다는 점; N에 따르면",
+      "output": "Luyện hoàn thành câu, biểu đồ và dàn ý nghị luận",
+      "recallDays": [
+        178,
+        176,
+        172,
+        165,
+        149
+      ],
+      "vocabularyTarget": 18,
+      "koTitle": "TOPIK II 쓰기: 51–54번과 전략",
+      "koTheme": "TOPIK II 종합"
+    },
+    {
+      "day": 180,
+      "id": "day-180",
+      "month": 6,
+      "cycle": 5,
+      "type": "assessment",
+      "theme": "Tổng hợp TOPIK II",
+      "minutes": 90,
+      "title": "Assessment Month 06",
+      "scope": [
+        151,
+        179
+      ],
+      "recallDays": [
+        179,
+        177,
+        173,
+        166
+      ],
+      "output": "Đánh giá cuối khóa tích lũy Day 001–179; nghe, đọc, viết/dịch, nói; đối chiếu đầu vào và lập kế hoạch học tiếp. Đề TOPIK II đầy đủ tính giờ riêng.",
+      "cumulativeScope": [
+        1,
+        179
+      ],
+      "koTitle": "최종 종합 평가",
+      "koTheme": "TOPIK II 종합"
+    }
+  ],
+  "assumptions": {
+    "minutesPerDay": 90,
+    "coreVocabularySlots": 2190,
+    "coreVocabularySlotsMeaning": "planned exposures, not unique verified headwords",
+    "seedMeaning": "illustrative candidate words; expand and deduplicate at lesson-authoring stage",
+    "reviewSpacingDays": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "assessment": "Monthly cumulative spiral; Day 180 covers all 180 days. Full timed TOPIK mock is separate.",
+    "grammarNotation": "V=verb; A=descriptive verb/adjective; N=noun; combined patterns are shorthand to be expanded by conjugation and tense in lessons."
+  }
+}
