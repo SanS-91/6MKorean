@@ -6,7 +6,7 @@
 - [Machine-readable curriculum](data/curriculum.json)
 - [Lesson authoring and quality standard](docs/LESSON_STANDARD.md)
 
-Status: Phase 3B.6.2. Days 001–060 are implemented; Day 061–180 are roadmap-only. Spaced repetition is implemented; fixed neural audio is not yet implemented.
+Status: Phase 3B.6.3. Days 001–060 are implemented; Day 061–180 are roadmap-only. Spaced repetition is implemented; fixed neural audio is not yet implemented.
 90 minutes per day, 270 hours; TOPIK level 4 is an aspirational goal, not a guarantee. Everyday communication, Korean culture, travel, hobbies and relationships take priority over specialized business Korean.
 
 ## Run / preview
@@ -83,3 +83,8 @@ Status: Phase 3B.6.2. Days 001–060 are implemented; Day 061–180 are roadmap-
 - Four-grade flashcards, 1/3/7/14/30-day intervals, 10-minute retry and one-day hard review; only completed-day vocabulary or explicitly reviewed/marked entries are scheduled. Legacy weak markers migrate conservatively to every corresponding sense; original completion, scores, notes and answers preserved. Existing completed-day items initially due.
 - Home/Progress due summary; Review due/weak/unscheduled/all queues; Library search, month/topic/POS/status filters, source days and pagination (48 entries). Browser-local storage only. No device synchronization or actual native/device QA yet.
 - Run `node scripts/qa-learning.mjs` for deterministic engine and full-dataset tests. See [Learning Engine](docs/LEARNING_ENGINE.md).
+
+## Phase 3B.6.3 — Audio Upgrade
+- Korean-only voice selection with separately saved A/B device voice preferences, six rates (0.65–1.25), 1–3 repeats and configurable pauses. Role-play silence, shadowing, contiguous passage playback and clear source/fallback labels. Recording stops model playback.
+- Fixed MP3-ready manifest and opt-in Azure Speech generation script; SunHiNeural (A), InJoonNeural (B). No credentials configured and no paid synthesis performed; manifest initially empty, browser TTS remains actual playback. Run `node scripts/generate-audio.mjs` for a free local inventory dry run; see [Audio Upgrade](docs/AUDIO_UPGRADE.md).
+- Deterministic audio tests: `node scripts/qa-audio.mjs`. Native audio and real-device verification pending.
