@@ -345,9 +345,9 @@
         {
           "ko": "높임말",
           "vi": "Kính ngữ",
-          "reading": "노핀말",
-          "guide": "no-pin-mal",
-          "pron": "no-pin-mal",
+          "reading": "노핌말",
+          "guide": "no-pim-mal",
+          "pron": "no-pim-mal",
           "pos": "Danh từ",
           "form": "높임말을 쓰다",
           "note": "높임말을 쓰다",
@@ -1341,7 +1341,7 @@
           "prompt": "Đọc 높임말?",
           "options": [
             "높임말",
-            "노핀말",
+            "노핌말",
             "노빔말"
           ],
           "answer": 1,
