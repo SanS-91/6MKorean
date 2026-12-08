@@ -1,16 +1,17 @@
-# Lesson standard v1.1
+# Lesson standard v1.2
 
 ## Daily lesson (90 minutes)
 | Part | Minutes | Required content |
 |---|---:|---|
-| Recall | 5 | Retrieval questions from due items; references to earlier days |
-| Vocabulary | 15 | 12–18 target entries depending on month; lemma, POS, Vietnamese meaning, Hangul pronunciation and RR-based syllable-separated Latin reading (hideable), collocations, example and audio; avoid calling non-synonyms synonyms |
-| Grammar | 20 | 1–3 new or contrastive patterns; V/A/N, 받침 rules, ㄹ and irregulars, tense, speech level, restrictions, examples and common errors |
-| Listening & pronunciation | 10 | Blind listening, audio controls, hidden transcript and comprehension/dictation |
-| Reading & dialogue | 10 | Natural contextual text with translation toggle; dialogue uses appropriate relationship/register |
-| Translation | 15 | Korean–Vietnamese and Vietnamese–Korean; simple to linked sentences to paragraph; model alternatives and explanations, no single-string grading |
-| Speaking & shadowing | 10 | Prompt, model, repeat, retell or roleplay; self-record when supported |
-| Daily check | 5 | Retrieval quiz, error tags, progress and completion |
+| Recall | 5 | Retrieval from earlier lessons and due items |
+| Vocabulary | 20 | Month 03 target 20–25 entries; lemma, POS, meaning, representative Hangul reading, syllable-separated RR-based Latin guide, forms, sound changes, collocations and audio |
+| Grammar | 15 | 2–3 patterns or contrasts; forms, restrictions, tense, register, irregulars and common errors |
+| Examples & application | 10 | Month 03 target 15–18 contextual examples; teach productive variation, not copied listening tasks |
+| Listening | 10 | Independent blind listening tasks; reveal transcript/answer only after attempting |
+| Reading & dialogue | 10 | Month 03 target 4–8 linked sentences and 10–14 dialogue turns; contextual questions, roleplay |
+| Translation | 10 | Korean–Vietnamese and Vietnamese–Korean, including a connected paragraph; natural model alternatives |
+| Speaking & shadowing | 5 | Guided 1–2 minute output, sample audio, repeat and optionally self-record |
+| Daily check | 5 | Objective quiz and correction; at least 75% exact ratio and self-practice confirmation to mark complete |
 Intro Hangul days adapt the same 90 minutes to reading/writing and sound discrimination; review and assessments use separate templates.
 
 ## Progression
@@ -23,7 +24,7 @@ M6: fluent everyday scenarios, discourse, inference, TOPIK II question types; 3-
 90 minutes is a design estimate; optionally 45+45 split. Do not force formal academic vocabulary into casual conversations.
 
 ## Assessment and spaced review
-5 lesson days + review every 6 days; day 30 of each month is cumulative assessment. Day 180 covers entire course. In-app assessment: 25 listening / 25 reading / 25 writing-translation / 25 speaking points; speaking self-assessed against relevance, intelligibility, grammar and fluency. These are internal scores, not official TOPIK scores. Recommended advancement: 75/100 with no skill below 60%; remedial plan and retake; do not block navigation. Separate TOPIK practice track: TOPIK I PBT listening/reading, level 1 80/200, level 2 140/200; TOPIK II PBT listening/reading/writing, level 3 120/300, level 4 150/300. Full mock follows official timing separately; questions original or licensed. Day 1 optional diagnostic. Per-item review default 1, 3, 7, 14, 30 days, retry weak items sooner; never count repeated exposures as unique words.
+5 lesson days + review every 6 days; day 30 of each month is cumulative assessment. Day 180 covers entire course. In-app assessment (90 minutes): 30 objective items (10 listening, 10 reading, 10 vocabulary/grammar; 50 minutes), 6 writing/translation tasks (15 minutes), 3 speaking tasks (15 minutes), correction (10 minutes). Writing and speaking each have separate self-assessed rubrics out of 5 (2+2+1); do not combine them with the objective score or present them as official TOPIK scores. Completion requires at least 23/30 objective answers correct, all rubric criteria entered and explicit self-practice confirmation. Existing completion is preserved if a quiz is revised, but new completion must use the current quiz version. Navigation remains open. Separate TOPIK practice track: TOPIK I PBT listening/reading, level 1 80/200, level 2 140/200; TOPIK II PBT listening/reading/writing, level 3 120/300, level 4 150/300. Full mock follows official timing separately; questions original or licensed. Day 1 optional diagnostic. Per-item review default 1, 3, 7, 14, 30 days, retry weak items sooner; never count repeated exposures as unique words.
 
 ## Pronunciation convention (Phase 2.3)
 - Keep original Korean orthography, a separate standard/representative Hangul pronunciation, and Latin pronunciation using the Revised Romanization alphabet, separated by hyphens between syllables. Never use Vietnamese respelling. The Latin guide follows the annotated reading, including sound changes, and is not always identical to official RR transliteration. NIKL reference: https://www.korean.go.kr/front_eng/roman/roman_01.do .
@@ -42,3 +43,6 @@ M6: fluent everyday scenarios, discourse, inference, TOPIK II question types; 3-
 ## Diversity gate (approved after Phase 3A.1)
 - Each day has a concrete everyday context and skill goal; grammar and vocabulary recur intentionally, but listening, reading, dialogue and transfer tasks must not be slices of the example list. Write each separately. At foundation level target no more than 20% exact reuse of example sentences within each practice category, excluding purposeful drills and review; document exceptions. Compare normalized Korean sentences across days and modules. No copy-only review quizzes. Mix dictation, information extraction, error correction, fill-in, ordering, transformation, contextual translation and roleplay. Reading passages must be coherent, with questions supported by their text. Review retrieves earlier knowledge in fresh contexts, with selected direct retrieval.
 - Revised exercises receive revision keys so old saved answers do not appear under different prompts. Revised quizzes retain old scores for reference but require the new version for a new completion; existing completion is preserved.
+
+## Release gate — Phase 3B.6.5
+For each six-day content batch: update curriculum if needed; rebuild the published index with `node scripts/build-index.mjs`; run `node scripts/qa-all.mjs`. Keep stable exercise IDs, reading offsets and vocabulary sense IDs. Record targeted editorial findings and independently verify uncertain Korean forms. Browser TTS is the actual source until fixed audio clips exist; do not claim two real voices when a device exposes one. Review actual phone/desktop rendering and audio separately from mock tests.
