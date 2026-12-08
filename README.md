@@ -28,3 +28,7 @@ Status: Phase 2 pilot source committed. Responsive web UI and Day 001–006 are 
 - 90-minute guided schedules, vocabulary 20–25 minutes and examples 15–20 minutes per day. Prior knowledge sections retained; schedule is authoritative.
 - Eight skill review routes: pronunciation, vocabulary, grammar, listening, reading, speaking, writing/translation and topics. Includes two short comprehension passages; pilot scope only. More advanced content not yet published.
 - QA: 78/78 data and simulated template/routing checks passed. Physical-browser/voice testing remains unverified.
+
+## Phase 2.3 — pronunciation convention
+- Replaced Vietnamese respelling in pilot vocabulary, examples, dialogues and annotated exercise answers with hyphenated Latin pronunciation using the Revised Romanization alphabet and annotated Hangul reading. This is a learner-oriented reading guide rather than exact official RR in every sound-change case. See NIKL: https://www.korean.go.kr/front_eng/roman/roman_01.do .
+- Roadmap revisions are proposals pending approval; Day 007–180 remain unpublished.

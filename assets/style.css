@@ -28,7 +28,7 @@ main{max-width:1250px;padding:32px 26px 56px}.top-inner{max-width:1250px;padding
 .lesson-vi-title{font-size:19px;font-weight:700;color:#48668b;margin:6px 0}
 .pron-guide{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:6px 0 8px;font-size:14px}
 .pron-guide .reading{color:#426b9d;font-family:'Noto Sans KR',sans-serif;font-weight:600}
-.pron-guide .vn-cue{color:#775a9f;background:#f3edf9;padding:3px 8px;border-radius:6px;font-weight:700;letter-spacing:.1px}
+.pron-guide .rr-cue{color:#775a9f;background:#f3edf9;padding:3px 8px;border-radius:6px;font-weight:700;letter-spacing:.1px}
 .pron-convention{color:#605d78;background:#f2eef9;border:1px solid #e5d9f1;padding:10px 13px;border-radius:9px;font-size:13px;margin-bottom:13px}
 .lexical-meta{display:grid;gap:5px;margin:8px 0 6px;font-size:13px;line-height:1.55}
 .pos-tag{justify-self:start;background:#e6f1e5;border:1px solid #d1e2ce;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700;color:#48734c}

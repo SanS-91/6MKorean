@@ -1,10 +1,10 @@
-# Lesson standard v1.0
+# Lesson standard v1.1
 
 ## Daily lesson (90 minutes)
 | Part | Minutes | Required content |
 |---|---:|---|
 | Recall | 5 | Retrieval questions from due items; references to earlier days |
-| Vocabulary | 15 | 12–18 target entries depending on month; lemma, POS, Vietnamese meaning, Hangul pronunciation when irregular, optional romanization, collocations, example and audio; avoid calling non-synonyms synonyms |
+| Vocabulary | 15 | 12–18 target entries depending on month; lemma, POS, Vietnamese meaning, Hangul pronunciation and RR-based syllable-separated Latin reading (hideable), collocations, example and audio; avoid calling non-synonyms synonyms |
 | Grammar | 20 | 1–3 new or contrastive patterns; V/A/N, 받침 rules, ㄹ and irregulars, tense, speech level, restrictions, examples and common errors |
 | Listening & pronunciation | 10 | Blind listening, audio controls, hidden transcript and comprehension/dictation |
 | Reading & dialogue | 10 | Natural contextual text with translation toggle; dialogue uses appropriate relationship/register |
@@ -24,6 +24,10 @@ M6: fluent everyday scenarios, discourse, inference, TOPIK II question types; 3-
 
 ## Assessment and spaced review
 5 lesson days + review every 6 days; day 30 of each month is cumulative assessment. Day 180 covers entire course. In-app assessment: 25 listening / 25 reading / 25 writing-translation / 25 speaking points; speaking self-assessed against relevance, intelligibility, grammar and fluency. These are internal scores, not official TOPIK scores. Recommended advancement: 75/100 with no skill below 60%; remedial plan and retake; do not block navigation. Separate TOPIK practice track: TOPIK I PBT listening/reading, level 1 80/200, level 2 140/200; TOPIK II PBT listening/reading/writing, level 3 120/300, level 4 150/300. Full mock follows official timing separately; questions original or licensed. Day 1 optional diagnostic. Per-item review default 1, 3, 7, 14, 30 days, retry weak items sooner; never count repeated exposures as unique words.
+
+## Pronunciation convention (Phase 2.3)
+- Keep original Korean orthography, a separate standard/representative Hangul pronunciation, and Latin pronunciation using the Revised Romanization alphabet, separated by hyphens between syllables. Never use Vietnamese respelling. The Latin guide follows the annotated reading, including sound changes, and is not always identical to official RR transliteration. NIKL reference: https://www.korean.go.kr/front_eng/roman/roman_01.do .
+- Apply to vocabulary, contextual examples, dialogue and model answers where annotated. Verify the underlying Hangul pronunciation; do not infer unfamiliar lexical readings from spelling alone. Audio always uses original Korean text.
 
 ## Editorial quality gate
 - Use standard Korean spelling and spacing; reject accidental mixed-script words; valid Hanja only when explicitly labeled. Verify naturalness, translations, register, tense, particles and irregular forms.
