@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import '../assets/learning.js';
+const L=globalThis.KoreanLearningEngine, now=Date.UTC(2026,0,1), day=L.DAY;
+const v=(ko,vi,pos='Danh từ')=>({ko,vi,pos});
+const lessons=[{day:2,vocab:[v('배','Lê / bụng / thuyền'),v('밤','Đêm / hạt dẻ'),v('치마','Váy')]},{day:49,vocab:[v('배','Bụng'),v('치마','Chân váy'),v('열','Sốt / nhiệt'),v('열','Mười','Số từ thuần Hàn'),v('보다','Xem / nhìn','Động từ'),v('보다','Hơn / so với','Trợ từ')]}];
+const ws=L.build(lessons);
+assert.equal(ws.filter(w=>w.ko==='배').length,3);
+assert.deepEqual(ws.find(w=>w.ko==='배'&&w.vi==='Bụng').days,[2,49]);
+assert.equal(ws.filter(w=>w.ko==='밤').length,2);
+assert.equal(ws.filter(w=>w.ko==='치마').length,1);
+assert.equal(ws.filter(w=>w.ko==='열').length,2);
+assert.equal(ws.filter(w=>w.ko==='보다').length,2);
+let r=null,t=now;
+for(const n of [1,3,7,14,30,30]){r=L.grade(r,'good',t);assert.equal(r.due,t+n*day);t=r.due;}
+r=L.grade(r,'again',t);assert.equal(r.due,t+600000);assert.equal(r.step,-1);assert.equal(r.lapses,1);
+assert.equal(L.grade(null,'hard',now).due,now+day);assert.equal(L.grade(null,'easy',now).due,now+3*day);
+const s={done:{2:true},scores:{2:{pct:90}},notes:{2:'keep'},weak:{'배':true}};
+assert.equal(L.migrate(s,ws,now),true);assert.equal(Object.keys(s.weak).length,3);
+assert.equal(L.pool(ws,s,'due',now).length,6);assert.equal(s.notes[2],'keep');assert.equal(s.scores[2].pct,90);
+assert.equal(L.migrate(s,ws,now+day),false);
+const w=ws.find(w=>w.ko==='열');L.enroll(s,[w],now);assert.equal(L.status(w,s,now),'scheduled');assert.equal(L.status(w,s,now+day),'due');
+L.mark(s,w,true,now);assert.equal(L.due(w,s,now),true);L.mark(s,w,false,now);assert.equal(s.weak[w.key],undefined);assert.equal(L.due(w,s,now),true);
+console.log('Learning engine tests passed.');
