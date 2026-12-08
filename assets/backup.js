@@ -6,7 +6,7 @@ const own=(x,k)=>Object.prototype.hasOwnProperty.call(x,k);
 const day=k=>/^[1-9]\d{0,2}$/.test(k)&&+k<=180;
 const bad=k=>["__proto__","constructor","prototype"].includes(k);
 const text=x=>typeof x==="string"&&x.length<=100000;
-const score=x=>obj(x)&&Number.isInteger(x.correct)&&Number.isInteger(x.total)&&x.total>0&&x.total<=1000&&x.correct>=0&&x.correct<=x.total&&Number.isFinite(x.pct)&&x.pct>=0&&x.pct<=100&&(x.version===undefined||Number.isInteger(x.version)&&x.version>=1)&&(x.groups===undefined||obj(x.groups)&&Object.entries(x.groups).every(([k,v])=>!bad(k)&&obj(v)&&Number.isInteger(v.correct)&&Number.isInteger(v.total)&&v.total>0&&v.correct>=0&&v.correct<=v.total));
+const score=x=>obj(x)&&Number.isInteger(x.correct)&&Number.isInteger(x.total)&&x.total>0&&x.total<=1000&&x.correct>=0&&x.correct<=x.total&&Number.isFinite(x.pct)&&x.pct===Math.round(x.correct/x.total*100)&&(x.version===undefined||Number.isInteger(x.version)&&x.version>=1)&&(x.groups===undefined||obj(x.groups)&&Object.entries(x.groups).every(([k,v])=>!bad(k)&&obj(v)&&Number.isInteger(v.correct)&&Number.isInteger(v.total)&&v.total>0&&v.correct>=0&&v.correct<=v.total));
 const sectionIds=new Set(["objectives","learn","compare","vocab","examples","listening","practice","speaking","quiz","finish"]);
 function restore(input,defaults,L){
  if(!obj(input)||!own(input,"done")||!own(input,"scores")||!own(input,"notes"))throw Error("Không phải bản sao lưu 6MKorean");
