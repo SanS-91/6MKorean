@@ -11,9 +11,11 @@ const rank=(v,role)=> (exact(v)?100:0)+(/neural|natural|premium|enhanced/i.test(
 function choose(voices,settings={}){
  const list=voices.filter(korean),sort=role=>[...list].sort((a,b)=>rank(b,role)-rank(a,role)||id(a).localeCompare(id(b)));
  const a=list.find(v=>id(v)===settings.voiceA)||sort("A")[0]||null;
- const b=list.find(v=>id(v)===settings.voiceB)||sort("B").find(v=>id(v)!==id(a))||a;
+ const requestedB=list.find(v=>id(v)===settings.voiceB&&id(v)!==id(a));
+ const b=requestedB||sort("B").find(v=>id(v)!==id(a))||a;
  return {a,b,distinct:!!a&&!!b&&id(a)!==id(b),voices:sort("A")};
 }
+function rolePitch(pair,role,contrast=true){return contrast&&!pair.distinct&&pair.a?(role==="B"?.82:1.12):1;}
 function dialogue(lines,skip=""){const roles=[...new Set(lines.map(x=>x[0]))];return lines.map(x=>({text:x[1],role:roles.indexOf(x[0])%2?"B":"A",silent:skip!==""&&x[0]===skip}));}
 function queue(input,options={}){
  const seq=(Array.isArray(input)?input:[input]).map(x=>typeof x==="string"?{text:normalize(x),role:"A",silent:false}:{text:normalize(x?.text),role:x?.role==="B"?"B":"A",silent:!!x?.silent}).filter(x=>x.text);
@@ -40,7 +42,7 @@ function create(env){
    if(item.silent){env.status("Đến lượt bạn nói · "+label);timer=env.setTimeout(done,Math.min(12000,Math.max(2500,item.text.length*140)));return;}
    function browser(){if(!live())return;const synth=env.synth,voices=choose(synth?.getVoices?.()||[],options);const v=item.role==="B"?voices.b:voices.a;
     if(!synth||!env.Utterance||!v){fail("Không có giọng tiếng Hàn trên thiết bị và chưa có MP3 cho mục này. Hãy cài giọng Hàn trong cài đặt hệ thống.");return;}
-    try{const u=new env.Utterance(item.text);utterance=u;u.voice=v;u.lang=v.lang;u.rate=rate;u.onstart=()=>{if(live())env.status("Browser TTS · "+v.name+" · "+label+(voices.distinct?"":" · một giọng"));};u.onend=()=>{if(live()){utterance=null;done();}};u.onerror=e=>{if(live())fail("Browser TTS lỗi: "+(e.error||"không phát được"));};used.add("Browser TTS");watchdog=env.setTimeout(()=>fail("Audio bị gián đoạn. Hãy bấm nghe lại."),Math.max(30000,item.text.length*450));synth.speak(u);}catch(e){fail("Không phát được giọng trình duyệt: "+e.message);}
+    try{const u=new env.Utterance(item.text);utterance=u;u.voice=v;u.lang=v.lang;u.rate=rate;u.pitch=rolePitch(voices,item.role,options.contrast!==false);u.onstart=()=>{if(live())env.status("Browser TTS · "+v.name+" · "+label+(voices.distinct?"":options.contrast===false?" · một giọng":" · một giọng, đổi cao độ "+u.pitch+"×"));};u.onend=()=>{if(live()){utterance=null;done();}};u.onerror=e=>{if(live())fail("Browser TTS lỗi: "+(e.error||"không phát được"));};used.add("TTS "+v.name+(voices.distinct?"":options.contrast===false?"":" · đổi cao độ"));watchdog=env.setTimeout(()=>fail("Audio bị gián đoạn. Hãy bấm nghe lại."),Math.max(30000,item.text.length*450));synth.speak(u);}catch(e){fail("Không phát được giọng trình duyệt: "+e.message);}
    }
    const src=options.mode==="browser"?null:clip(manifest,item);
    if(!src||!env.Audio){browser();return}
@@ -55,5 +57,5 @@ function create(env){
  }
  return {play,cancel,isActive:()=>active};
 }
-root.KoreanAudio={primary,secondary,key,korean,id,choose,dialogue,queue,clip,create};
+root.KoreanAudio={primary,secondary,key,korean,id,choose,rolePitch,dialogue,queue,clip,create};
 })(globalThis);
