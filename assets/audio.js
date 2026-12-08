@@ -1,0 +1,59 @@
+/* Audio engine: fixed local clips first; Korean browser voices only as fallback. */
+(function(root){
+"use strict";
+const primary="ko-KR-SunHiNeural", secondary="ko-KR-InJoonNeural";
+const normalize=s=>String(s??"").normalize("NFC").trim().replace(/\s+/g," ");
+const key=(text,role="A")=>JSON.stringify([role==="B"?"B":"A",normalize(text)]);
+const korean=v=>/^ko(?:[-_]|$)/i.test(v?.lang||"");
+const exact=v=>/^ko[-_]kr$/i.test(v?.lang||"");
+const id=v=>String(v?.voiceURI||v?.name||"");
+const rank=(v,role)=> (exact(v)?100:0)+(/neural|natural|premium|enhanced/i.test(v.name)?20:0)+(role==="A"?/sun.?hi|heami|yuna|유나|선희|female/i.test(v.name)?30:0:/in.?joon|hyun.?su|지훈|인준|male\b/i.test(v.name)&&!/female/i.test(v.name)?30:0)+(v.default?3:0);
+function choose(voices,settings={}){
+ const list=voices.filter(korean),sort=role=>[...list].sort((a,b)=>rank(b,role)-rank(a,role)||id(a).localeCompare(id(b)));
+ const a=list.find(v=>id(v)===settings.voiceA)||sort("A")[0]||null;
+ const b=list.find(v=>id(v)===settings.voiceB)||sort("B").find(v=>id(v)!==id(a))||a;
+ return {a,b,distinct:!!a&&!!b&&id(a)!==id(b),voices:sort("A")};
+}
+function dialogue(lines,skip=""){const roles=[...new Set(lines.map(x=>x[0]))];return lines.map(x=>({text:x[1],role:roles.indexOf(x[0])%2?"B":"A",silent:skip!==""&&x[0]===skip}));}
+function queue(input,options={}){
+ const seq=(Array.isArray(input)?input:[input]).map(x=>typeof x==="string"?{text:normalize(x),role:"A",silent:false}:{text:normalize(x?.text),role:x?.role==="B"?"B":"A",silent:!!x?.silent}).filter(x=>x.text);
+ const repeat=[1,2,3].includes(Number(options.repeat))?Number(options.repeat):1;
+ return Array.from({length:repeat},()=>seq).flat();
+}
+function clip(manifest,item){
+ const p=manifest?.clips?.[key(item.text,item.role)];
+ return typeof p==="string"&&/^audio\/clips\/[a-f0-9]{64}\.mp3$/.test(p)?p:null;
+}
+function create(env){
+ let generation=0,timer=null,watchdog=null,media=null,active=false,utterance=null;
+ const clear=()=>{env.clearTimeout(timer);env.clearTimeout(watchdog);timer=watchdog=null};
+ function cancel(){generation++;active=false;clear();if(media){media.onended=media.onerror=null;media.pause();media=null;}utterance=null;env.synth?.cancel();}
+ function play(input,options={}){
+  cancel();const token=generation,items=queue(input,options),rate=Math.min(1.25,Math.max(.65,Number(options.rate)||1)),gap=Math.min(5000,Math.max(150,Number(options.gap)||650));
+  if(!items.length){env.status("Không có nội dung audio.",true);return}
+  active=true;let i=0,used=new Set(),manifest=options.manifest||{};
+  const live=()=>token===generation;
+  function fail(msg){if(!live())return;cancel();env.status(msg,true);}
+  function next(){if(!live())return;clear();if(i>=items.length){active=false;env.status("Đã phát xong · "+[...used].join(" / "));return;}const item=items[i];
+   const label=(i+1)+"/"+items.length+" · Vai "+item.role+" · "+rate+"×";
+   function done(){if(!live())return;clear();i++;timer=env.setTimeout(next,options.shadow?Math.max(gap,Math.min(8000,1500+item.text.length*100)):gap);}
+   if(item.silent){env.status("Đến lượt bạn nói · "+label);timer=env.setTimeout(done,Math.min(12000,Math.max(2500,item.text.length*140)));return;}
+   function browser(){if(!live())return;const synth=env.synth,voices=choose(synth?.getVoices?.()||[],options);const v=item.role==="B"?voices.b:voices.a;
+    if(!synth||!env.Utterance||!v){fail("Không có giọng tiếng Hàn trên thiết bị và chưa có MP3 cho mục này. Hãy cài giọng Hàn trong cài đặt hệ thống.");return;}
+    try{const u=new env.Utterance(item.text);utterance=u;u.voice=v;u.lang=v.lang;u.rate=rate;u.onstart=()=>{if(live())env.status("Browser TTS · "+v.name+" · "+label+(voices.distinct?"":" · một giọng"));};u.onend=()=>{if(live()){utterance=null;done();}};u.onerror=e=>{if(live())fail("Browser TTS lỗi: "+(e.error||"không phát được"));};used.add("Browser TTS");watchdog=env.setTimeout(()=>fail("Audio bị gián đoạn. Hãy bấm nghe lại."),Math.max(30000,item.text.length*450));synth.speak(u);}catch(e){fail("Không phát được giọng trình duyệt: "+e.message);}
+   }
+   const src=options.mode==="browser"?null:clip(manifest,item);
+   if(!src||!env.Audio){browser();return}
+   try{const a=new env.Audio(src);media=a;let settled=false;
+    const fallback=()=>{if(!live()||settled)return;settled=true;clear();a.onended=a.onerror=null;a.pause();if(media===a)media=null;browser();};
+    a.playbackRate=rate;a.onended=()=>{if(!live()||settled)return;settled=true;media=null;used.add("MP3 cố định");done();};a.onerror=fallback;
+    env.status("MP3 cố định · "+(item.role==="B"?secondary:primary)+" · "+label);
+    watchdog=env.setTimeout(fallback,Math.max(30000,item.text.length*450));Promise.resolve(a.play()).catch(fallback);
+   }catch(e){browser();}
+  }
+  next();
+ }
+ return {play,cancel,isActive:()=>active};
+}
+root.KoreanAudio={primary,secondary,key,korean,id,choose,dialogue,queue,clip,create};
+})(globalThis);
