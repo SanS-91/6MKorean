@@ -58,3 +58,12 @@ env.synth.getVoices=()=>[heami];mobile.play('안녕');assert.equal(spoken.at(-1)
 mobile.play('안녕',{systemVoice:true});assert.equal(spoken.at(-1).lang,'ko-KR');assert.equal(spoken.at(-1).voice,undefined);mobile.cancel();
 const noStart=[];const retry=A.create({...env,appleMobile:true,synth:{getVoices:()=>[heami],speak:u=>noStart.push(u),cancel(){}}});retry.play('안녕');noStart[0].onerror({error:'voice-unavailable'});assert.equal(noStart.length,2);assert.equal(noStart[1].voice,undefined);assert.equal(noStart[1].lang,'ko-KR');retry.cancel();
 console.log('Default dialogue main voice and Apple mobile fallback: passed.');
+
+const alt={name:'Yuna',lang:'ko-KR',voiceURI:'yuna',localService:true};
+let tried=[];const fallbackSynth={getVoices:()=>[google,alt,englishGoogle],speak:u=>tried.push(u),cancel(){}};
+const automatic=A.create({...env,appleMobile:true,synth:fallbackSynth});automatic.play('안녕');assert.equal(tried[0].voice.voiceURI,google.voiceURI);tried[0].onerror({error:'voice-unavailable'});assert.equal(tried[1].voice.voiceURI,'yuna');tried[1].onstart();tried[1].onend();tick();automatic.play('안녕하세요');assert.equal(tried.at(-1).voice.voiceURI,'yuna');automatic.cancel();
+tried=[];const empty=A.create({...env,synth:{getVoices:()=>[],speak:u=>tried.push(u),cancel(){}}});empty.play('안녕');assert.equal(tried[0].lang,'ko-KR');assert.equal(tried[0].voice,undefined);empty.cancel();
+tried=[];const broken=A.create({...env,synth:{getVoices(){throw Error('voices unavailable')},speak:u=>tried.push(u),cancel(){}}});broken.play('안녕');assert.equal(tried[0].lang,'ko-KR');broken.cancel();
+tried=[];const silent=A.create({...env,appleMobile:true,synth:fallbackSynth});silent.play('안녕');tick();assert.equal(tried.length,2);assert.equal(tried[1].voice.voiceURI,'yuna');silent.cancel();
+tried=[];const denied=A.create({...env,appleMobile:true,synth:fallbackSynth});denied.play('안녕');tried[0].onerror({error:'not-allowed'});assert.equal(tried.length,1);assert.equal(denied.isActive(),false);
+console.log('Auto fallback on errors, silent start and missing voice list: passed.');

@@ -5,6 +5,7 @@ const primary="ko-KR-SunHiNeural", secondary="ko-KR-InJoonNeural";
 const normalize=s=>String(s??"").normalize("NFC").trim().replace(/\s+/g," ");
 const key=(text,role="A")=>JSON.stringify([role==="B"?"B":"A",normalize(text)]);
 const korean=v=>/^ko(?:[-_]|$)/i.test(v?.lang||"");
+function available(synth){try{return Array.from(synth?.getVoices?.()||[])}catch{return []}}
 const exact=v=>/^ko[-_]kr$/i.test(v?.lang||"");
 const id=v=>String(v?.voiceURI||v?.name||"");
 const google=v=>korean(v)&&/google/i.test(String(v?.name||"")+" "+id(v));
@@ -34,8 +35,9 @@ function clip(manifest,item){
 }
 function create(env){
  let generation=0,timer=null,watchdog=null,media=null,active=false,utterance=null;
+ const bad=new Set();
  const clear=()=>{env.clearTimeout(timer);env.clearTimeout(watchdog);timer=watchdog=null};
- function cancel(){const busy=active||utterance||env.synth?.speaking||env.synth?.pending;generation++;active=false;clear();if(media){media.onended=media.onerror=null;media.pause();media=null;}if(utterance){utterance.onstart=utterance.onend=utterance.onerror=null;utterance=null;}if(busy)env.synth?.cancel();}
+ function cancel(){const busy=active||utterance||env.synth?.speaking||env.synth?.pending;generation++;active=false;clear();if(media){media.onended=media.onerror=null;media.pause();media=null;}if(utterance){utterance.onstart=utterance.onend=utterance.onerror=null;utterance=null;}if(busy)try{env.synth?.cancel();}catch{}}
  function play(input,options={}){
   cancel();const token=generation,items=queue(input,options),rate=Math.min(1.25,Math.max(.65,Number(options.rate)||1)),gap=Math.min(5000,Math.max(150,Number(options.gap)||650));
   if(!items.length){env.status("Không có nội dung audio.",true);return}
@@ -46,31 +48,43 @@ function create(env){
    const label=(i+1)+"/"+items.length+" · "+(item.role==="M"?"Giọng học chính":"Vai "+item.role)+" · "+rate+"×";
    function done(){if(!live())return;clear();i++;timer=env.setTimeout(next,options.shadow?Math.max(gap,Math.min(8000,1500+item.text.length*100)):gap);}
    if(item.silent){env.status("Đến lượt bạn nói · "+label);timer=env.setTimeout(done,Math.min(12000,Math.max(2500,item.text.length*140)));return;}
-   function browser(){if(!live())return;const synth=env.synth,voices=choose(synth?.getVoices?.()||[],options);const v=item.role==="M"?voices.main:item.role==="B"?voices.b:voices.a;
-    if(!synth||!env.Utterance){fail("Trình duyệt không hỗ trợ đọc tiếng Hàn. Hãy mở Safari hoặc Chrome.");return;}
-    const system=options.systemVoice===true||(!v&&env.appleMobile===true);
-    if(!v&&!system){fail("Chưa tìm thấy giọng Hàn. Hãy bật giọng tiếng Hàn trong cài đặt thiết bị rồi tải lại.");return;}
-    function attempt(useSystem){
+   function browser(){if(!live())return;const synth=env.synth,voices=choose(available(synth),options);const v=item.role==="M"?voices.main:item.role==="B"?voices.b:voices.a;
+    if(!synth||!env.Utterance){fail("Trình duyệt không hỗ trợ đọc tiếng Hàn.");return;}
+    const system={system:true,name:"Giọng hệ thống ko-KR",lang:"ko-KR"},candidateId=x=>x.system?"system-ko-KR":id(x);
+    const ranked=env.appleMobile?[...voices.voices].sort((a,b)=>Number(google(b))-Number(google(a))||Number(b.localService===true)-Number(a.localService===true)):voices.voices;
+    const candidates=options.systemVoice===true?[system]:[v,...ranked,system].filter(Boolean);
+    const unique=[...new Map(candidates.map(x=>[candidateId(x),x])).values()];
+    const fresh=unique.filter(x=>!bad.has(candidateId(x)));const order=fresh.length?fresh:unique;
+    let n=0;
+    function attempt(){
      if(!live())return;
-     try{const u=new env.Utterance(item.text);utterance=u;let started=false,finished=false;const name=useSystem?"Giọng hệ thống ko-KR":v.name;
-      if(!useSystem)u.voice=v;
-      u.lang=useSystem?"ko-KR":v.lang;u.rate=rate;u.pitch=useSystem?1:rolePitch(voices,item.role,options.contrast===true);
-      const guard=()=>live()&&!finished&&utterance===u;
-      const failed=code=>{if(!guard())return;finished=true;clear();utterance=null;
-       if(!started&&!useSystem&&env.appleMobile===true&&code!=="not-allowed"&&code!=="canceled"&&code!=="interrupted"&&code!=="chưa bắt đầu"){attempt(true);return;}
-       fail("Audio chưa phát được ("+code+"). Bấm nghe lại hoặc Thử giọng hệ thống trong Audio & hiển thị. Trên iPhone, kiểm tra giọng tiếng Hàn và âm lượng.");};
-      u.onstart=()=>{if(!guard())return;started=true;clear();env.status("Browser TTS · "+name+" · "+label);watchdog=env.setTimeout(()=>failed("quá thời gian"),Math.max(30000,item.text.length*450));};
-      u.onend=()=>{if(!guard())return;finished=true;utterance=null;used.add("TTS "+name);done();};
+     const candidate=order[n++];if(!candidate){fail("Không phát được giọng Hàn. Bấm nghe lại; trên iPhone kiểm tra âm lượng và giọng tiếng Hàn trong Cài đặt.");return;}
+     const cid=candidateId(candidate),name=candidate.name;
+     let u,started=false,finished=false;
+     const guard=()=>live()&&!finished&&utterance===u;
+     const failed=code=>{if(!guard())return;finished=true;clear();utterance=null;
+      u.onstart=u.onend=u.onerror=null;
+      if(!started&&!["not-allowed","canceled","interrupted"].includes(code)){
+       bad.add(cid);
+       if(n<order.length){env.status("Đang tự chuyển sang giọng Hàn khác…");if(synth.speaking||synth.pending)try{synth.cancel();}catch{}attempt();return;}
+      }
+      fail("Audio chưa phát được ("+code+"). Bấm nghe lại; ứng dụng sẽ tự chọn giọng dự phòng. Trên iPhone kiểm tra âm lượng và giọng tiếng Hàn.");};
+     try{
+      u=new env.Utterance(item.text);utterance=u;
+      if(!candidate.system)u.voice=candidate;
+      u.lang=candidate.lang||"ko-KR";u.rate=rate;u.pitch=candidate.system||candidate!==v?1:rolePitch(voices,item.role,options.contrast===true);
+      u.onstart=()=>{if(!guard())return;started=true;clear();bad.delete(cid);env.status("Browser TTS · "+name+" · "+label);watchdog=env.setTimeout(()=>failed("quá thời gian"),Math.max(30000,item.text.length*450));};
+      u.onend=()=>{if(!guard())return;finished=true;utterance=null;bad.delete(cid);used.add("TTS "+name);done();};
       u.onerror=e=>failed(e.error||"lỗi phát");
       env.status("Đang chuẩn bị · "+name+" · "+label);
-      watchdog=env.setTimeout(()=>failed("chưa bắt đầu"),8000);
+      watchdog=env.setTimeout(()=>failed("chưa bắt đầu"),5000);
       if(synth.paused&&typeof synth.resume==="function")synth.resume();
       synth.speak(u);
-     }catch(e){if(!useSystem&&env.appleMobile===true){clear();utterance=null;attempt(true);}else fail("Không phát được giọng trình duyệt: "+e.message);}
+     }catch(e){if(u&&guard())failed("lỗi giọng");else{bad.add(cid);attempt();}}
     }
-    attempt(system);
+    attempt();
    }
-   const selected=choose(env.synth?.getVoices?.()||[],options);const selectedVoice=item.role==="M"?selected.main:item.role==="B"?selected.b:selected.a;
+   const selected=choose(available(env.synth),options);const selectedVoice=item.role==="M"?selected.main:item.role==="B"?selected.b:selected.a;
    const src=options.mode==="browser"||options.systemVoice===true||google(selectedVoice)||(env.appleMobile===true&&!!selectedVoice)?null:clip(manifest,item);
    if(!src||!env.Audio){browser();return}
    try{const a=new env.Audio(src);media=a;let settled=false;
