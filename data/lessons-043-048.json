@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "status": "phase-3b.3",
   "pronunciationNote": "Phiên âm Latin tách âm tiết dựa trên RR và cách đọc Hangul đại diện; biến âm ranh giới từ có thể thay đổi theo nhịp nói.",
   "lessons": [
@@ -224,7 +224,7 @@
           "form": "공항에",
           "note": "공항에 도착하다",
           "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
-          "review": false
+          "review": true
         },
         {
           "ko": "비행기",
@@ -1474,7 +1474,7 @@
           "form": "호텔에",
           "note": "호텔에 묵다",
           "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
-          "review": false
+          "review": true
         },
         {
           "ko": "객실",
@@ -1606,7 +1606,7 @@
           "form": "침대가",
           "note": "침대 두 개",
           "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
-          "review": false
+          "review": true
         },
         {
           "ko": "더블룸",
@@ -1666,7 +1666,7 @@
           "form": "열쇠를",
           "note": "열쇠를 받다",
           "change": "Căng hóa; [열쒜] cũng dùng",
-          "review": false
+          "review": true
         },
         {
           "ko": "카드키",
@@ -2700,7 +2700,7 @@
           "form": "지하철을 [지하처를]",
           "note": "지하철을 타다",
           "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
-          "review": false
+          "review": true
         },
         {
           "ko": "버스",
@@ -2712,7 +2712,7 @@
           "form": "버스를",
           "note": "버스를 타다",
           "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
-          "review": false
+          "review": true
         },
         {
           "ko": "노선",
@@ -2904,7 +2904,7 @@
           "form": "내려요 / 내리려면",
           "note": "다음 역에서 내리다",
           "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
-          "review": false
+          "review": true
         },
         {
           "ko": "놓치다",
@@ -2928,7 +2928,7 @@
           "form": "걸어요 / 걸으려면",
           "note": "역까지 걷다",
           "change": "ㄷ bất quy tắc",
-          "review": false
+          "review": true
         }
       ],
       "examples": [
@@ -2973,14 +2973,14 @@
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
-          "ko": "지하철을 타다가 내렸어요.",
-          "vi": "Đang đi tàu điện thì xuống.",
-          "reading": "지하처를 타다가 내려써요",
-          "guide": "ji-ha-cheo-reul ta-da-ga nae-ryeo-sseo-yo",
+          "ko": "지하철을 타고 가다가 잠이 들었어요.",
+          "vi": "Đang đi tàu điện thì tôi ngủ thiếp đi.",
+          "reading": "지하처를 타고 가다가 자미 드러써요",
+          "guide": "ji-ha-cheo-reul ta-go ga-da-ga ja-mi deu-reo-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-다가; 내리다",
-          "change": "Nối ㄹ, ㅆ",
-          "note": "Nghe, nhắc lại rồi thay thông tin."
+          "form": "V-다가; 잠이 들다",
+          "change": "Nối ㄹ, ㅁ, ㅆ.",
+          "note": "A đang diễn ra thì B xảy ra."
         },
         {
           "ko": "역까지 걸으려면 얼마나 걸려요?",
@@ -3540,7 +3540,8 @@
         "Tình huống: Lập lộ trình giả định và chuyển tuyến. Tự thay ít nhất ba thông tin.",
         "Vẽ lộ trình giả định, hướng dẫn người khác chuyển tuyến.",
         "Che phiên âm, nghe và ghi lỗi.",
-        "시청 = tòa thị chính; 근처 = gần; -기로 했어요 = đã quyết định. Các tuyến trong bài là lộ trình giả định, không phải chỉ đường thực tế."
+        "시청 = tòa thị chính; 근처 = gần; -기로 했어요 = đã quyết định. Các tuyến trong bài là lộ trình giả định, không phải chỉ đường thực tế.",
+        "Tên tuyến thực tế thường viết 1호선, 2호선, 3호선; đọc 일 호선, 이 호선, 삼 호선. Trong bài, các tuyến chỉ để luyện cách nói."
       ],
       "quiz": [
         {
@@ -4058,7 +4059,7 @@
           "form": "찍어요 / 찍어 보다",
           "note": "사진을 찍다",
           "change": "Căng hóa",
-          "review": false
+          "review": true
         },
         {
           "ko": "구경하다",
@@ -5187,7 +5188,7 @@
           "form": "지갑을 [지가블]",
           "note": "지갑을 잃어버리다",
           "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
-          "review": false
+          "review": true
         },
         {
           "ko": "잃어버리다",
@@ -5343,7 +5344,7 @@
           "form": "문제가",
           "note": "문제가 생기다",
           "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
-          "review": false
+          "review": true
         },
         {
           "ko": "생기다",
@@ -7227,7 +7228,7 @@
         ],
         [
           "B",
-          "좋은 여행 되세요.",
+          "즐거운 여행 하세요.",
           "Chúc chuyến đi vui vẻ."
         ]
       ],
@@ -7289,12 +7290,12 @@
           "change": "Nối ㄱ, ㅂ; căng hóa"
         },
         {
-          "ko": "좋은 여행 되세요.",
-          "reading": "조은 여행 되세요",
-          "guide": "jo-eun yeo-haeng doe-se-yo",
+          "ko": "즐거운 여행 하세요.",
+          "reading": "즐거운 여행 하세요",
+          "guide": "jeul-geo-un yeo-haeng ha-se-yo",
           "pos": "Câu / cụm từ",
-          "form": "좋다 → 좋은",
-          "change": "ㅎ lược"
+          "form": "즐겁다 → 즐거운; 하세요",
+          "change": "ㅂ bất quy tắc khi tạo định ngữ."
         }
       ],
       "dialogueTitle": "Gửi hành lý và hỏi đường đi tham quan",
