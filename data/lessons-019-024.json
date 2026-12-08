@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "phase-3a.3",
   "lessons": [
     {
@@ -107,7 +107,7 @@
               "note": "Đọc, hiểu nghĩa và tự vận dụng."
             }
           ],
-          "error": "추워 안 요 → 안 추워요"
+          "error": "안추워요 → 안 추워요 (안 viết cách)."
         },
         {
           "id": "g19-3",
@@ -435,7 +435,7 @@
           "pos": "Phó từ",
           "form": "안 + A/V",
           "note": "안 추워요",
-          "change": "Viết cách từ sau",
+          "change": "Viết cách động từ/tính từ đứng sau.",
           "review": false
         },
         {
@@ -1642,7 +1642,7 @@
         },
         {
           "ko": "찍다",
-          "vi": "Chụp / 찍",
+          "vi": "Chụp (ảnh) / đánh dấu",
           "reading": "찍따",
           "guide": "jjik-tta",
           "pron": "jjik-tta",
@@ -1685,7 +1685,7 @@
           "pos": "Tính từ",
           "form": "재미있다 → 재미있었어요",
           "note": "영화가 재미있다",
-          "change": "있다 [읻따]",
+          "change": "재미있다 [재미읻따]; 재미있었어요 [재미이써써요].",
           "review": false
         }
       ],
@@ -2192,7 +2192,7 @@
           }
         },
         {
-          "prompt": "Đổi 현재 sang quá khứ: 집에서 요리해요.",
+          "prompt": "Đổi câu hiện tại sang quá khứ: 집에서 요리해요.",
           "answer": "집에서 요리했어요.",
           "note": "Tôi đã nấu ở nhà. · 요리하다 → 요리했어요",
           "meta": {
@@ -2742,7 +2742,7 @@
           "pos": "Danh từ",
           "form": "계획이 / 계획을",
           "note": "계획을 세우다",
-          "change": "계획이 [계회기]",
+          "change": "계획이 [계회기] (cũng có thể đọc [게훼기] tùy biến thể nguyên âm ㅖ/ㅚ).",
           "review": false
         },
         {
@@ -3880,7 +3880,7 @@
           "pos": "Danh từ",
           "form": "취미가",
           "note": "취미가 뭐예요?",
-          "change": "Không 받침",
+          "change": "ㅊ bật hơi; ㅟ là nguyên âm ghép.",
           "review": false
         },
         {
@@ -4983,7 +4983,7 @@
               "note": "Đọc, hiểu nghĩa và tự vận dụng."
             }
           ],
-          "error": "아직 수영을 못해요 (chưa biết bơi), không đồng nghĩa 안 해요 (không bơi)"
+          "error": "아직 수영을 못해요 (chưa biết bơi) khác với 수영을 안 해요 (không bơi)."
         }
       ],
       "studyPlan": [
@@ -5861,15 +5861,15 @@
           }
         },
         {
-          "prompt": "Dịch: Bạn tôi nói tiếng Hàn khá tốt (dùng 잘).",
-          "answer": "친구는 한국어를 잘 말해요.",
-          "note": "Bạn tôi nói tiếng Hàn tốt. · 잘 + 말하다",
+          "prompt": "Dịch: Bạn tôi nói tiếng Hàn tốt (dùng 잘).",
+          "answer": "친구는 한국어를 잘해요.",
+          "note": "Bạn tôi giỏi tiếng Hàn. · 한국어를 잘하다. Cũng có thể dùng 친구는 한국어를 잘 말해요 nếu muốn nhấn mạnh hành động nói.",
           "meta": {
-            "reading": "친구는 한구거를 잘 말해요",
-            "guide": "chin-gu-neun han-gu-geo-reul jal mal-hae-yo",
+            "reading": "친구는 한구거를 잘해요",
+            "guide": "chin-gu-neun han-gu-geo-reul jal-hae-yo",
             "pos": "Câu / cụm từ",
-            "form": "잘 + 말하다",
-            "change": "Nối ㄱ"
+            "form": "한국어 + 를; 잘하다 → 잘해요",
+            "change": "Nối ㄱ trong 한국어."
           }
         }
       ],
@@ -7066,8 +7066,8 @@
             "note": "친구는 그림을 잘 그려요. 저는 사진을 찍고 싶어요."
           },
           {
-            "prompt": "Vì sao mai không thể đi du lịch?",
-            "answer": "Phải làm việc.",
+            "prompt": "Ngày mai người kể làm gì và không thể làm gì?",
+            "answer": "Làm việc, không thể đi du lịch.",
             "note": "내일은 일해요. 여행할 수 없어요."
           }
         ]
@@ -8005,11 +8005,12 @@
           "note": "친구는 그림을 잘 그려요. 저는 사진을 찍고 싶어요."
         },
         {
-          "prompt": "Vì sao mai không thể đi du lịch?",
-          "answer": "Phải làm việc.",
+          "prompt": "Ngày mai người kể làm gì và không thể làm gì?",
+          "answer": "Làm việc, không thể đi du lịch.",
           "note": "내일은 일해요. 여행할 수 없어요."
         }
       ]
     }
-  ]
+  ],
+  "pronunciationNote": "Phiên âm Latin tách âm tiết dựa trên cách đọc Hangul ghi trong bài (RR-based). Các biến âm giữa từ có thể phụ thuộc nhịp nói. Giữ chính tả khi viết."
 }

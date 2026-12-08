@@ -6,7 +6,7 @@
 - [Machine-readable curriculum](data/curriculum.json)
 - [Lesson authoring and quality standard](docs/LESSON_STANDARD.md)
 
-Status: Phase 3A.1. Days 001–018 are implemented; Day 019–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
+Status: Phase 3A.1. Days 001–024 are implemented; Day 025–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
 90 minutes per day, 270 hours; TOPIK level 4 is an aspirational goal, not a guarantee. Everyday communication, Korean culture, travel, hobbies and relationships take priority over specialized business Korean.
 
 ## Run / preview
@@ -45,3 +45,7 @@ Status: Phase 3A.1. Days 001–018 are implemented; Day 019–180 are roadmap-on
 ## Phase 3A.2 — routines, numbers and time
 - Days 013–018: 5 learning days and 1 fresh review day. 128 vocabulary slots, 72 contextual examples, 50 independent listening prompts, 50 transfer tasks, 70 quiz items, 36 dialogue turns, 6 reading passages, 24 sentence expansion steps. Added audible number/clock/weekday reference charts and two-number-system comparison.
 - Applied diversity gate: five learning days contain no exact example reuse in listening/reading, at most 12.5% in writing per day and 16.7% in dialogue per day. Phrase-level pronunciation may vary in connected speech; native audit and real-device audio testing pending.
+
+## Phase 3A.3 — weather, experiences, plans, hobbies and ability
+- Days 019–024: 5 learning days and 1 review; 136 vocabulary slots (including 36 review slots; not unique new lemmas), 72 contextual examples, 50 listening prompts, 50 transfer tasks, 70 quiz items, 36 dialogue turns, 6 reading passages, 24 expansion steps, 6 audible reference charts. Each day 90 minutes of guided study.
+- Independent listening and reading; exact example overlap checked per day. Grammar includes adjective conjugation, short negation, ㅂ/ㄷ irregulars, past, future, desire, ability and 못. Browser TTS remains the audio engine; real-device and independent native-language QA pending.
