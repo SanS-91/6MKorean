@@ -21,3 +21,6 @@ No credentials were supplied or configured, no neural requests executed and no M
 
 ## Validation
 21 deterministic assertions passed for Korean voice selection, override, one/no Korean voice, roleplay, repeat, safe manifest path, fixed-clip playback, fallback, cancellation and shadowing. Eight mock DOM routes rendered (Day 001, 002, 055, 060, Library, Review, speaking and reading skill). JavaScript parsing and existing progress retention checked. Run `node scripts/qa-audio.mjs`. These are simulated tests; actual browser autoplay restrictions, voice availability, native-quality audio and physical devices remain unverified.
+
+## Follow-up 3B.6.4r1: dialogue diagnostics
+Day 010 has seven alternating A/B turns. Duplicate explicit voice selections are corrected by choosing a different Korean B voice when available. When only one Korean voice is exposed, optional pitch contrast differentiates A (1.12) and B (0.82) without claiming true male/female speech. A/B test buttons use the same phrase; the dialogue displays voice status and role colors. Browser engines may ignore pitch, so actual audible differentiation still requires device testing. Manifest remains empty; no fixed neural clips have been produced.
