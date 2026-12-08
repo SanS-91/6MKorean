@@ -6,7 +6,7 @@
 - [Machine-readable curriculum](data/curriculum.json)
 - [Lesson authoring and quality standard](docs/LESSON_STANDARD.md)
 
-Status: Phase 2 pilot source committed. Responsive web UI and Day 001–006 are implemented; Day 007–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
+Status: Phase 3A.1. Days 001–012 are implemented; Day 013–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
 90 minutes per day, 270 hours; TOPIK level 4 is an aspirational goal, not a guarantee. Everyday communication, Korean culture, travel, hobbies and relationships take priority over specialized business Korean.
 
 ## Run / preview
@@ -32,3 +32,8 @@ Status: Phase 2 pilot source committed. Responsive web UI and Day 001–006 are 
 ## Phase 2.3 — pronunciation convention
 - Replaced Vietnamese respelling in pilot vocabulary, examples, dialogues and annotated exercise answers with hyphenated Latin pronunciation using the Revised Romanization alphabet and annotated Hangul reading. This is a learner-oriented reading guide rather than exact official RR in every sound-change case. See NIKL: https://www.korean.go.kr/front_eng/roman/roman_01.do .
 - Roadmap revisions are proposals pending approval; Day 007–180 remain unpublished.
+
+## Phase 3A.1 — introductions, family and objects
+- Published Day 007–012 as a separate batch JSON: 5 lessons, 1 review, 90 vocabulary slots plus 28 review slots, 75 annotated examples, 24 sentence expansion steps, 36 dialogue lines, 50 listening prompts, 50 translation tasks and 70 quiz questions.
+- Structured grammar cards and reading comprehension passages per lesson; integrated 8 skill review routes, automatically generated published range and Review Day links. RR-based hyphenated reading guides follow annotated Hangul.
+- Audio remains browser ko-KR TTS; native voice playback and physical-device QA pending. SRS not yet implemented. Library flashcard keys currently group identical spelling, including some multiple senses; lesson metadata distinguishes senses.
