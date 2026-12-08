@@ -37,3 +37,18 @@ const p=B.restore(JSON.parse(saved),app.clean(),L);assert.ok(p.notes[1]==="keep"
 assert.throws(()=>B.restore({done:{1:"yes"},scores:{},notes:{}},app.clean(),L));
 assert.throws(()=>B.restore(JSON.parse('{"done":{},"scores":{},"notes":{"__proto__":"bad"}}'),app.clean(),L));
 console.log("UI/data loading: 21 checks passed.");
+
+loc.hash="#home";await app.refresh();
+assert.ok(node("#main").innerHTML.includes("home-paths"));
+assert.ok(!node("#main").innerHTML.includes("daygrid"));
+assert.ok(!node("#main").innerHTML.includes("skill-hub"));
+loc.hash="#roadmap";await app.refresh();
+assert.ok(node("#main").innerHTML.includes("daygrid"));
+assert.ok(!node("#main").innerHTML.includes("skill-hub"));
+loc.hash="#review";await app.refresh();
+assert.ok(node("#main").innerHTML.includes("skill-hub"));
+loc.hash="#day-010";await app.refresh();
+assert.ok(node("#main").innerHTML.includes("Thử giọng A"));
+assert.ok(node("#main").innerHTML.includes("Thử giọng B"));
+assert.ok(node("#main").innerHTML.includes("role-A")&&node("#main").innerHTML.includes("role-B"));
+console.log('Home/Roadmap/Review separation and Day 010 role controls: passed.');
