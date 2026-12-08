@@ -6,7 +6,7 @@
 - [Machine-readable curriculum](data/curriculum.json)
 - [Lesson authoring and quality standard](docs/LESSON_STANDARD.md)
 
-Status: Phase 3A.1. Days 001–042 are implemented; Day 043–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
+Status: Phase 3A.1. Days 001–048 are implemented; Day 049–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
 90 minutes per day, 270 hours; TOPIK level 4 is an aspirational goal, not a guarantee. Everyday communication, Korean culture, travel, hobbies and relationships take priority over specialized business Korean.
 
 ## Run / preview
@@ -62,3 +62,7 @@ Status: Phase 3A.1. Days 001–042 are implemented; Day 043–180 are roadmap-on
 ## Phase 3B.2 — fashion and beauty
 - Days 037–042: 100 focus vocabulary slots + 40 review slots, 70 contextual examples, 50 listening tasks, 50 translation tasks (7 paragraph and 6 reverse-translation prompts), 70 quiz items, 48 dialogue turns, 38 reading lines in 6 passages, 24 expansion steps, 6 audible charts. 90 minutes/day.
 - Topics: clothing and style, personal skincare routines (language practice, not medical advice), salon requests, hypothetical online returns and product comparisons. Added present relative clauses, temporal clauses, polite negative requests, permission/condition and superlatives. Balanced answer positions; exact overlap checked across examples and practice within each lesson. RR-based annotated pronunciation; native and device QA pending.
+
+## Phase 3B.3 — travel and transport
+- Days 043–048: 100 focus vocabulary slots + 40 review slots, 70 contextual examples, 50 listening tasks, 50 translation tasks (7 paragraph and 6 reverse translation prompts), 70 quiz items, 48 dialogue turns, 38 reading lines in 6 passages, 24 expansion steps and 6 audio charts. 90 minutes/day.
+- Airport procedures, lodging, transfers, sightseeing and resolving travel problems; obligation, intention, polite requests, interruption, experience and resulting changes. Travel schedules/routes/rules are hypothetical; not real travel guidance. Quiz answer positions balanced and shuffled. RR-based representative pronunciation; independent native/device QA pending.
