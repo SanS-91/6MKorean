@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "status": "phase-3b.4-draft",
+  "version": "1.0.1",
+  "status": "phase-3b.4",
   "pronunciationNote": "Phiên âm Latin tách âm tiết dựa trên RR và cách đọc Hangul đại diện; biến âm ranh giới từ có thể thay đổi theo nhịp nói.",
   "lessons": [
     {
@@ -23,7 +23,7 @@
         },
         {
           "title": "A/V-(으)니까 · Nguyên nhân, căn cứ",
-          "body": "Gốc có 받침 trừ ㄹ + 으니까; không 받침 + 니까; ㄹ lược trước ㄴ; ㅂ bất quy tắc như 어지럽다 → 어지러우니까. Có thể đi với đề nghị/mệnh lệnh, khác -아/어서 nguyên nhân trong mẫu cơ bản."
+          "body": "Gốc có 받침 trừ ㄹ + 으니까; không 받침 + 니까; ㄹ lược trước ㄴ; ㅂ bất quy tắc như 어지럽다 → 어지러우니까. Có thể đi với đề nghị/mệnh lệnh, khác -아/어서 nguyên nhân trong mẫu cơ bản. Với ㄷ bất quy tắc: 듣다 → 들으니까. 좋다 → 좋으니까 [조으니까]."
         },
         {
           "title": "N이/가 나다 / 있다 · Nêu triệu chứng",
@@ -64,7 +64,7 @@
           "id": "g49-2",
           "pattern": "A/V-(으)니까",
           "title": "Nguyên nhân, căn cứ",
-          "rule": "Gốc có 받침 trừ ㄹ + 으니까; không 받침 + 니까; ㄹ lược trước ㄴ; ㅂ bất quy tắc như 어지럽다 → 어지러우니까. Có thể đi với đề nghị/mệnh lệnh, khác -아/어서 nguyên nhân trong mẫu cơ bản.",
+          "rule": "Gốc có 받침 trừ ㄹ + 으니까; không 받침 + 니까; ㄹ lược trước ㄴ; ㅂ bất quy tắc như 어지럽다 → 어지러우니까. Có thể đi với đề nghị/mệnh lệnh, khác -아/어서 nguyên nhân trong mẫu cơ bản. Với ㄷ bất quy tắc: 듣다 → 들으니까. 좋다 → 좋으니까 [조으니까].",
           "examples": [
             {
               "ko": "몸이 피곤하니까 오늘은 쉬어요.",
@@ -295,7 +295,7 @@
           "pos": "Danh từ",
           "form": "무릎이 [무르피]",
           "note": "무릎이 아프다",
-          "change": "ㅍ cuối đọc p",
+          "change": "ㅍ cuối đọc p; khi nối trước 이: [무르피].",
           "review": false
         },
         {
@@ -503,7 +503,7 @@
           "guide": "eo-ji-reo-u-ni-kka jam-kkan an-jeul-kke-yo",
           "pos": "Câu / cụm từ",
           "form": "어지럽다 → 어지러우니까",
-          "change": "ㅂ bất quy tắc; ㄵ tách",
+          "change": "ㅂ bất quy tắc; 앉을 [안즐]; căng hóa ㄱ.",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -606,7 +606,7 @@
         },
         {
           "title": "A/V-(으)니까",
-          "tip": "Gốc có 받침 trừ ㄹ + 으니까; không 받침 + 니까; ㄹ lược trước ㄴ; ㅂ bất quy tắc như 어지럽다 → 어지러우니까. Có thể đi với đề nghị/mệnh lệnh, khác -아/어서 nguyên nhân trong mẫu cơ bản.",
+          "tip": "Gốc có 받침 trừ ㄹ + 으니까; không 받침 + 니까; ㄹ lược trước ㄴ; ㅂ bất quy tắc như 어지럽다 → 어지러우니까. Có thể đi với đề nghị/mệnh lệnh, khác -아/어서 nguyên nhân trong mẫu cơ bản. Với ㄷ bất quy tắc: 듣다 → 들으니까. 좋다 → 좋으니까 [조으니까].",
           "items": [
             {
               "ko": "몸이 피곤하니까 오늘은 쉬어요.",
@@ -1083,77 +1083,77 @@
           "prompt": "Đau thắt lưng?",
           "options": [
             "허리를 아파요.",
-            "허리가 아파요.",
             "허리에 아파요.",
+            "허리가 아파요.",
             "허리 아프다요."
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "N이/가 아파요."
         },
         {
           "prompt": "아프다 + 니까?",
           "options": [
             "아파니까",
-            "아프니까",
+            "아파요니까",
             "아프으니까",
-            "아파요니까"
+            "아프니까"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Gốc nguyên âm + 니까."
         },
         {
           "prompt": "어지럽다 + 니까?",
           "options": [
-            "어지럽으니까",
             "어지러우니까",
+            "어지럽으니까",
             "어지러니까",
             "어지러워니까"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "ㅂ bất quy tắc."
         },
         {
           "prompt": "기침이 나요?",
           "options": [
-            "Tôi ho",
+            "Tôi ngủ",
             "Tôi sốt",
             "Tôi đau gối",
-            "Tôi ngủ"
+            "Tôi ho"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "기침."
         },
         {
           "prompt": "열이 나요?",
           "options": [
-            "Bị sốt",
-            "Đói",
             "Đau vai",
+            "Đói",
+            "Bị sốt",
             "Khát"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "열."
         },
         {
           "prompt": "발목을 다쳤어요?",
           "options": [
-            "Bị thương mắt cá",
             "Đau đầu",
+            "Bị thương mắt cá",
             "Hết sốt",
             "Đau cổ tay"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "발목."
         },
         {
           "prompt": "Nghe vị trí đau.",
           "options": [
             "Vai",
-            "Bụng",
             "Họng",
+            "Bụng",
             "Đầu gối"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "목.",
           "audio": "목이 아파요."
         },
@@ -1171,12 +1171,12 @@
         {
           "prompt": "무릎이 cách đọc?",
           "options": [
-            "무르비",
             "무르피",
+            "무르비",
             "무릅이",
             "무르비이"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "Nối ㅍ."
         }
       ],
@@ -1462,7 +1462,7 @@
           "pos": "Danh từ",
           "form": "약국에 [약꾸게]",
           "note": "약국에 가다",
-          "change": "Căng hóa",
+          "change": "Căng hóa ㄱ: [약꾹]; 약국에 [약꾸게].",
           "review": true
         },
         {
@@ -1593,7 +1593,7 @@
           "pron": "yong-nyang",
           "pos": "Danh từ",
           "form": "용량을",
-          "note": "용량을 확인하다",
+          "note": "약의 용량을 확인하다; hỏi liều được chỉ định bằng 복용량 hoặc 복용 용량.",
           "change": "ㄹ → ㄴ",
           "review": false
         },
@@ -2039,13 +2039,13 @@
             "note": "Nghe, nhắc lại rồi thay thông tin."
           },
           {
-            "ko": "예약 시간이 바뀌면 전화해 주세요.",
-            "vi": "Nếu giờ hẹn thay đổi xin gọi.",
-            "reading": "예약 시가니 바뀌면 전화해 주세요",
-            "guide": "ye-yak si-ga-ni ba-kkwi-myeon jeon-hwa-hae ju-se-yo",
+            "ko": "예약을 변경하려면 접수처에 전화해 주세요.",
+            "vi": "Muốn đổi lịch, xin gọi quầy đăng ký.",
+            "reading": "예야글 변경하려면 접쑤처에 전화해 주세요",
+            "guide": "ye-ya-geul byeon-gyeong-ha-ryeo-myeon jeop-ssu-cheo-e jeon-hwa-hae ju-se-yo",
             "pos": "Câu / cụm từ",
-            "form": "V-면",
-            "change": "Nối ㄴ",
+            "form": "V-(으)려면; N에",
+            "change": "Nối ㄱ; căng hóa",
             "note": "Nghe, nhắc lại rồi thay thông tin."
           },
           {
@@ -2083,7 +2083,7 @@
           {
             "prompt": "Nếu đổi giờ hẹn thì làm gì?",
             "answer": "Gọi điện.",
-            "note": "예약 시간이 바뀌면 전화해 주세요."
+            "note": "예약을 변경하려면 접수처에 전화해 주세요."
           }
         ]
       },
@@ -2311,22 +2311,22 @@
           "prompt": "있다 + nếu?",
           "options": [
             "있면",
-            "있으면",
             "있어요면",
+            "있으면",
             "이시면"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "받침 + 으면."
         },
         {
           "prompt": "들어가다 + đừng?",
           "options": [
             "들어가요지 마세요",
-            "들어가지 마세요",
             "들어가고 마세요",
+            "들어가지 마세요",
             "들어가다 마세요"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "V-지 마세요."
         },
         {
@@ -2343,12 +2343,12 @@
         {
           "prompt": "약사?",
           "options": [
-            "Dược sĩ",
             "Bác sĩ",
+            "Dược sĩ",
             "Khách",
             "Lễ tân"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "약사."
         },
         {
@@ -2389,33 +2389,33 @@
           "options": [
             "9 giờ",
             "10 giờ",
-            "11 giờ",
-            "12 giờ"
+            "12 giờ",
+            "11 giờ"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "11 giờ.",
           "audio": "열한 시에 예약했어요."
         },
         {
           "prompt": "복용 방법?",
           "options": [
-            "Cách dùng thuốc",
+            "Giờ ngủ",
             "Giá thuốc",
             "Cách đi",
-            "Giờ ngủ"
+            "Cách dùng thuốc"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "복용."
         },
         {
           "prompt": "-지 마세요 là?",
           "options": [
-            "Nhờ đừng làm",
             "Muốn làm",
+            "Nhờ đừng làm",
             "Đã làm",
             "Từng làm"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Phủ định mệnh lệnh."
         }
       ],
@@ -2500,7 +2500,7 @@
         },
         {
           "title": "V-는 게 좋아요 · Đánh giá/lời khuyên",
-          "body": "-는 게 là dạng rút gọn của -는 것이; gốc ㄹ lược trước ㄴ: 만들다 → 만드는 게. Tùy ngữ cảnh, nghĩa làm V là tốt/thích hợp hoặc thích làm V."
+          "body": "-는 게 là dạng rút gọn của -는 것이; gốc ㄹ lược trước ㄴ: 만들다 → 만드는 게. Tùy ngữ cảnh, nghĩa làm V là tốt/thích hợp hoặc thích làm V. So với V-고 싶어요 (muốn làm), V-는 게 좋아요 thường đánh giá hành động là tốt/thích hợp; V-는 것을 좋아해요 diễn đạt thích hành động rõ hơn."
         },
         {
           "title": "N을/를 기록하다 · Nói về hoạt động và mục tiêu",
@@ -2541,7 +2541,7 @@
           "id": "g51-2",
           "pattern": "V-는 게 좋아요",
           "title": "Đánh giá/lời khuyên",
-          "rule": "-는 게 là dạng rút gọn của -는 것이; gốc ㄹ lược trước ㄴ: 만들다 → 만드는 게. Tùy ngữ cảnh, nghĩa làm V là tốt/thích hợp hoặc thích làm V.",
+          "rule": "-는 게 là dạng rút gọn của -는 것이; gốc ㄹ lược trước ㄴ: 만들다 → 만드는 게. Tùy ngữ cảnh, nghĩa làm V là tốt/thích hợp hoặc thích làm V. So với V-고 싶어요 (muốn làm), V-는 게 좋아요 thường đánh giá hành động là tốt/thích hợp; V-는 것을 좋아해요 diễn đạt thích hành động rõ hơn.",
           "examples": [
             {
               "ko": "운동할 때 자세를 확인하는 게 좋아요.",
@@ -3083,7 +3083,7 @@
         },
         {
           "title": "V-는 게 좋아요",
-          "tip": "-는 게 là dạng rút gọn của -는 것이; gốc ㄹ lược trước ㄴ: 만들다 → 만드는 게. Tùy ngữ cảnh, nghĩa làm V là tốt/thích hợp hoặc thích làm V.",
+          "tip": "-는 게 là dạng rút gọn của -는 것이; gốc ㄹ lược trước ㄴ: 만들다 → 만드는 게. Tùy ngữ cảnh, nghĩa làm V là tốt/thích hợp hoặc thích làm V. So với V-고 싶어요 (muốn làm), V-는 게 좋아요 thường đánh giá hành động là tốt/thích hợp; V-는 것을 좋아해요 diễn đạt thích hành động rõ hơn.",
           "items": [
             {
               "ko": "운동할 때 자세를 확인하는 게 좋아요.",
@@ -3521,7 +3521,7 @@
         {
           "prompt": "Dịch đoạn: Tôi đến phòng gym ba lần mỗi tuần. Mục tiêu là nâng thể lực. Tôi ghi số hiệp và trọng lượng. Tôi muốn kiểm tra tư thế.",
           "answer": "일주일에 세 번 헬스장에 가요. 체력을 기르는 것이 목표예요. 세트 수하고 무게를 기록해요. 자세를 확인하고 싶어요.",
-          "note": "Nhật ký tập giả định. · N에; V-기 위해; V-고 싶다",
+          "note": "Nhật ký tập giả định. · V-는 것이 목표예요; V-고 싶다.",
           "meta": {
             "reading": "일쭈이레 세 번 헬스장에 가요 체려글 기르는 거시 목표예요 세트 수하고 무게를 기로캐요 자세를 화긴하고 시퍼요",
             "guide": "il-jju-i-re se beon hel-seu-jang-e ga-yo che-ryeo-geul gi-reu-neun geo-si mok-pyo-ye-yo se-teu su-ha-go mu-ge-reul gi-ro-kae-yo ja-se-reul hwa-gin-ha-go si-peo-yo",
@@ -3548,12 +3548,12 @@
         {
           "prompt": "기르다 + mục đích?",
           "options": [
-            "기르기 위해",
-            "기러기 위해",
             "기르어요기 위해",
+            "기러기 위해",
+            "기르기 위해",
             "기르고 위해"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Gốc + 기 위해."
         },
         {
@@ -3570,23 +3570,23 @@
         {
           "prompt": "체력 nghĩa?",
           "options": [
-            "Thể lực",
             "Tạ",
+            "Thể lực",
             "Số lần",
             "Thực đơn"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "체력."
         },
         {
           "prompt": "횟수?",
           "options": [
-            "Số lần",
+            "Thời gian",
             "Giá",
             "Trọng lượng",
-            "Thời gian"
+            "Số lần"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "횟수."
         },
         {
@@ -3614,12 +3614,12 @@
         {
           "prompt": "무게를 조절해요?",
           "options": [
-            "Điều chỉnh tạ/trọng lượng",
             "Đặt lịch",
+            "Điều chỉnh tạ/trọng lượng",
             "Đọc sách",
             "Đi bộ"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "조절하다."
         },
         {
@@ -3637,12 +3637,12 @@
         {
           "prompt": "꾸준히?",
           "options": [
-            "Đều đặn",
+            "Hôm qua",
             "Đột nhiên",
             "Chỉ hôm nay",
-            "Hôm qua"
+            "Đều đặn"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "꾸준히."
         },
         {
@@ -3735,7 +3735,7 @@
       "sections": [
         {
           "title": "V-는 동안 · Trong khi",
-          "body": "Gắn -는 동안 vào động từ, chỉ một khoảng thời gian có hành động hoặc trạng thái đang diễn ra. Gốc ㄹ lược: 살다 → 사는 동안."
+          "body": "Gắn -는 동안 vào động từ, chỉ một khoảng thời gian có hành động hoặc trạng thái đang diễn ra. Gốc ㄹ lược: 살다 → 사는 동안. Với tính từ, không máy móc gắn -는; bài này tập trung động từ và 있다/없다."
         },
         {
           "title": "V-아/어 보세요 · Gợi ý thử",
@@ -3751,7 +3751,7 @@
           "id": "g52-1",
           "pattern": "V-는 동안",
           "title": "Trong khi",
-          "rule": "Gắn -는 동안 vào động từ, chỉ một khoảng thời gian có hành động hoặc trạng thái đang diễn ra. Gốc ㄹ lược: 살다 → 사는 동안.",
+          "rule": "Gắn -는 동안 vào động từ, chỉ một khoảng thời gian có hành động hoặc trạng thái đang diễn ra. Gốc ㄹ lược: 살다 → 사는 동안. Với tính từ, không máy móc gắn -는; bài này tập trung động từ và 있다/없다.",
           "examples": [
             {
               "ko": "제가 자는 동안 비가 왔어요.",
@@ -4141,7 +4141,7 @@
           "guide": "mat-chu-da",
           "pron": "mat-chu-da",
           "pos": "Động từ",
-          "form": "맞춰요",
+          "form": "맞춰요 [맏춰요] / 맞춘 [맏춘]",
           "note": "알람을 맞추다",
           "change": "ㅈ cuối trước ㅊ đọc t",
           "review": false
@@ -4296,7 +4296,7 @@
       "comparisons": [
         {
           "title": "V-는 동안",
-          "tip": "Gắn -는 동안 vào động từ, chỉ một khoảng thời gian có hành động hoặc trạng thái đang diễn ra. Gốc ㄹ lược: 살다 → 사는 동안.",
+          "tip": "Gắn -는 동안 vào động từ, chỉ một khoảng thời gian có hành động hoặc trạng thái đang diễn ra. Gốc ㄹ lược: 살다 → 사는 동안. Với tính từ, không máy móc gắn -는; bài này tập trung động từ và 있다/없다.",
           "items": [
             {
               "ko": "제가 자는 동안 비가 왔어요.",
@@ -4787,23 +4787,23 @@
         {
           "prompt": "자다 + trong khi?",
           "options": [
-            "자는 동안",
-            "자요는 동안",
             "자고 동안",
+            "자요는 동안",
+            "자는 동안",
             "잔 동안만"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "V-는 동안."
         },
         {
           "prompt": "살다 + 는 동안?",
           "options": [
             "살는 동안",
-            "사는 동안",
+            "산 동안",
             "살아요 동안",
-            "산 동안"
+            "사는 동안"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "ㄹ lược."
         },
         {
@@ -4820,23 +4820,23 @@
         {
           "prompt": "일곱 시간 동안?",
           "options": [
-            "Trong bảy tiếng",
-            "Lúc 7 giờ",
             "Sau 7 giờ",
+            "Lúc 7 giờ",
+            "Trong bảy tiếng",
             "Bảy lần"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Thời lượng."
         },
         {
           "prompt": "졸리다?",
           "options": [
-            "Buồn ngủ",
             "Đói",
+            "Buồn ngủ",
             "Chóng mặt",
             "No"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "졸리다."
         },
         {
@@ -4877,22 +4877,22 @@
           "prompt": "눕다 hiện tại?",
           "options": [
             "눕어요",
-            "누워요",
+            "눕아요",
             "눠요",
-            "눕아요"
+            "누워요"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "ㅂ bất quy tắc."
         },
         {
           "prompt": "V-아/어 보세요?",
           "options": [
-            "Hãy thử làm",
             "Đã từng",
+            "Hãy thử làm",
             "Đừng làm",
             "Phải làm"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Gợi ý thử."
         }
       ],
@@ -4974,7 +4974,7 @@
       "sections": [
         {
           "title": "V-도록 하다 · Lời nhắc hoặc cam kết",
-          "body": "Gốc V + 도록 하다; trong bài dùng -도록 해요/하세요 để nhắc, -도록 할게요 để cam kết. Có các chức năng nâng cao khác (mục đích, khiến), học sau."
+          "body": "Gốc V + 도록 하다; trong bài dùng -도록 해요/하세요 để nhắc, -도록 할게요 để cam kết. Có các chức năng nâng cao khác (mục đích, khiến), học sau. Trong giao tiếp, -도록 하세요 có thể nghe như chỉ dẫn; -도록 할게요 là cam kết của người nói."
         },
         {
           "title": "V-지 않다 · Phủ định dài",
@@ -4990,7 +4990,7 @@
           "id": "g53-1",
           "pattern": "V-도록 하다",
           "title": "Lời nhắc hoặc cam kết",
-          "rule": "Gốc V + 도록 하다; trong bài dùng -도록 해요/하세요 để nhắc, -도록 할게요 để cam kết. Có các chức năng nâng cao khác (mục đích, khiến), học sau.",
+          "rule": "Gốc V + 도록 하다; trong bài dùng -도록 해요/하세요 để nhắc, -도록 할게요 để cam kết. Có các chức năng nâng cao khác (mục đích, khiến), học sau. Trong giao tiếp, -도록 하세요 có thể nghe như chỉ dẫn; -도록 할게요 là cam kết của người nói.",
           "examples": [
             {
               "ko": "저녁에 식사 시간을 기록하도록 해요.",
@@ -5051,16 +5051,6 @@
           "rule": "Động từ đã hoàn tất: 먹다 → 먹은, 준비하다 → 준비한. Gốc ㄹ bỏ ㄹ; một số bất quy tắc thay đổi. Ôn với nhật ký món đã ăn.",
           "examples": [
             {
-              "ko": "적당한 양을 골라요.",
-              "vi": "Tôi chọn lượng vừa phải.",
-              "reading": "적땅한 양을 골라요",
-              "guide": "jeok-ttang-han yang-eul gol-la-yo",
-              "pos": "Câu / cụm từ",
-              "form": "A-(으)ㄴ N; 고르다",
-              "change": "Căng hóa; 르 bất quy tắc",
-              "note": "Nghe, nhắc lại rồi thay thông tin."
-            },
-            {
               "ko": "오늘 먹은 음식을 기록해요.",
               "vi": "Tôi ghi lại món đã ăn hôm nay.",
               "reading": "오늘 머근 음시글 기로캐요",
@@ -5068,6 +5058,16 @@
               "pos": "Câu / cụm từ",
               "form": "V-(으)ㄴ N; 기록하다",
               "change": "Nối ㄱ; bật hơi",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "어제 준비한 식사예요.",
+              "vi": "Đây là bữa ăn đã chuẩn bị hôm qua.",
+              "reading": "어제 준비한 식싸예요",
+              "guide": "eo-je jun-bi-han sik-ssa-ye-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-(으)ㄴ N",
+              "change": "Căng hóa ㅅ",
               "note": "Nghe, nhắc lại rồi thay thông tin."
             }
           ],
@@ -5535,7 +5535,7 @@
       "comparisons": [
         {
           "title": "V-도록 하다",
-          "tip": "Gốc V + 도록 하다; trong bài dùng -도록 해요/하세요 để nhắc, -도록 할게요 để cam kết. Có các chức năng nâng cao khác (mục đích, khiến), học sau.",
+          "tip": "Gốc V + 도록 하다; trong bài dùng -도록 해요/하세요 để nhắc, -도록 할게요 để cam kết. Có các chức năng nâng cao khác (mục đích, khiến), học sau. Trong giao tiếp, -도록 하세요 có thể nghe như chỉ dẫn; -도록 할게요 là cam kết của người nói.",
           "items": [
             {
               "ko": "저녁에 식사 시간을 기록하도록 해요.",
@@ -5590,16 +5590,6 @@
           "tip": "Động từ đã hoàn tất: 먹다 → 먹은, 준비하다 → 준비한. Gốc ㄹ bỏ ㄹ; một số bất quy tắc thay đổi. Ôn với nhật ký món đã ăn.",
           "items": [
             {
-              "ko": "적당한 양을 골라요.",
-              "vi": "Tôi chọn lượng vừa phải.",
-              "detail": "Căng hóa; 르 bất quy tắc",
-              "reading": "적땅한 양을 골라요",
-              "guide": "jeok-ttang-han yang-eul gol-la-yo",
-              "pos": "Câu / cụm từ",
-              "form": "A-(으)ㄴ N; 고르다",
-              "change": "Căng hóa; 르 bất quy tắc"
-            },
-            {
               "ko": "오늘 먹은 음식을 기록해요.",
               "vi": "Tôi ghi lại món đã ăn hôm nay.",
               "detail": "Nối ㄱ; bật hơi",
@@ -5608,6 +5598,16 @@
               "pos": "Câu / cụm từ",
               "form": "V-(으)ㄴ N; 기록하다",
               "change": "Nối ㄱ; bật hơi"
+            },
+            {
+              "ko": "어제 준비한 식사예요.",
+              "vi": "Đây là bữa ăn đã chuẩn bị hôm qua.",
+              "detail": "Căng hóa ㅅ",
+              "reading": "어제 준비한 식싸예요",
+              "guide": "eo-je jun-bi-han sik-ssa-ye-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-(으)ㄴ N",
+              "change": "Căng hóa ㅅ"
             }
           ]
         }
@@ -6049,78 +6049,78 @@
           "prompt": "먹다 + định ngữ quá khứ?",
           "options": [
             "먹는",
-            "먹은",
+            "먹어요",
             "먹을",
-            "먹어요"
+            "먹은"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "먹은."
         },
         {
           "prompt": "식단?",
           "options": [
-            "Thực đơn",
             "Giấc ngủ",
+            "Thực đơn",
             "Tạ",
             "Hộ chiếu"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "식단."
         },
         {
           "prompt": "끼니를 거르다?",
           "options": [
-            "Bỏ bữa",
             "Tập gym",
+            "Bỏ bữa",
             "Đi ngủ",
             "Đặt lịch"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "거르다."
         },
         {
           "prompt": "배고파요?",
           "options": [
-            "Đói",
-            "No",
             "Buồn ngủ",
+            "No",
+            "Đói",
             "Khô"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "배고프다."
         },
         {
           "prompt": "단백질?",
           "options": [
-            "Chất đạm",
+            "Nước",
             "Chất béo",
             "Đồ ăn khuya",
-            "Nước"
+            "Chất đạm"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "단백질."
         },
         {
           "prompt": "Nghe món ăn.",
           "options": [
-            "Cơm",
             "Trứng",
+            "Cơm",
             "Rau",
             "Sữa"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "달걀.",
           "audio": "달걀을 먹었어요."
         },
         {
           "prompt": "규칙적인 식사?",
           "options": [
-            "Ăn uống đều đặn",
-            "Ăn khuya",
             "Bỏ bữa",
+            "Ăn khuya",
+            "Ăn uống đều đặn",
             "Đổi món"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "규칙적이다."
         },
         {
@@ -6192,6 +6192,1806 @@
             "거르지 않아요",
             "기록하도록 할게요",
             "배가 불러요"
+          ],
+          "audio": true
+        }
+      ]
+    },
+    {
+      "day": 54,
+      "koTitle": "복습 · 건강과 운동",
+      "subtitle": "Tổng ôn 08 – Sức khỏe và vận động",
+      "objectives": [
+        "Mô tả cơ thể và đặt lịch bằng câu điều kiện.",
+        "Kể mục tiêu tập, thời gian ngủ, thói quen sinh hoạt.",
+        "Hoàn thành 20 câu mới; mục tiêu 15/20."
+      ],
+      "recall": [
+        "Nhớ 5 bộ phận và 5 triệu chứng trước khi mở bài.",
+        "Tự nói 6 mẫu câu về điều kiện, mục đích và thời gian.",
+        "Ôn phủ định dài và định ngữ quá khứ."
+      ],
+      "sections": [
+        {
+          "title": "Cơ thể và điều kiện",
+          "body": "N이/가 아파요; A/V-(으)니까; A/V-(으)면; V-지 마세요."
+        },
+        {
+          "title": "Mục đích và thời gian",
+          "body": "V-기 위해(서); V-는 게 좋아요; V-는 동안; V-아/어 보세요."
+        },
+        {
+          "title": "Thói quen và cam kết",
+          "body": "V-지 않다; V-도록 하다; V-(으)ㄴ N."
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g49-1",
+          "pattern": "N이/가 아파요",
+          "title": "Mô tả vị trí đau",
+          "rule": "N chỉ bộ phận + 이/가 + 아파요; ví dụ 무릎이, 허리가. 아프다 là tính từ, ㅡ lược trước 아. 다치다 thường dùng N을/를 다치다.",
+          "examples": [
+            {
+              "ko": "허리가 아파요.",
+              "vi": "Tôi đau thắt lưng.",
+              "reading": "허리가 아파요",
+              "guide": "heo-ri-ga a-pa-yo",
+              "pos": "Câu / cụm từ",
+              "form": "N이/가 아파요",
+              "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "무릎이 아파요.",
+              "vi": "Tôi đau đầu gối.",
+              "reading": "무르피 아파요",
+              "guide": "mu-reu-pi a-pa-yo",
+              "pos": "Câu / cụm từ",
+              "form": "무릎 + 이",
+              "change": "Nối ㅍ",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "허리를 아파요 → 허리가 아파요"
+        },
+        {
+          "id": "g49-2",
+          "pattern": "A/V-(으)니까",
+          "title": "Nguyên nhân, căn cứ",
+          "rule": "Gốc có 받침 trừ ㄹ + 으니까; không 받침 + 니까; ㄹ lược trước ㄴ; ㅂ bất quy tắc như 어지럽다 → 어지러우니까. Có thể đi với đề nghị/mệnh lệnh, khác -아/어서 nguyên nhân trong mẫu cơ bản. Với ㄷ bất quy tắc: 듣다 → 들으니까. 좋다 → 좋으니까 [조으니까].",
+          "examples": [
+            {
+              "ko": "몸이 피곤하니까 오늘은 쉬어요.",
+              "vi": "Vì mệt nên hôm nay tôi nghỉ.",
+              "reading": "모미 피곤하니까 오느른 쉬어요",
+              "guide": "mo-mi pi-gon-ha-ni-kka o-neu-reun swi-eo-yo",
+              "pos": "Câu / cụm từ",
+              "form": "A-(으)니까",
+              "change": "Nối ㅁ, ㄹ",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "어지러우니까 잠깐 앉을게요.",
+              "vi": "Vì chóng mặt nên tôi sẽ ngồi một lát.",
+              "reading": "어지러우니까 잠깐 안즐께요",
+              "guide": "eo-ji-reo-u-ni-kka jam-kkan an-jeul-kke-yo",
+              "pos": "Câu / cụm từ",
+              "form": "어지럽다 → 어지러우니까",
+              "change": "ㅂ bất quy tắc; ㄵ tách",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "아파요니까 → 아프니까"
+        },
+        {
+          "id": "g50-1",
+          "pattern": "A/V-(으)면",
+          "title": "Điều kiện nếu/khi",
+          "rule": "Có 받침 trừ ㄹ + 으면; không 받침 hoặc ㄹ + 면. Bất quy tắc: 듣다 → 들으면. 있다 → 있으면.",
+          "examples": [
+            {
+              "ko": "예약이 가능하면 알려 주세요.",
+              "vi": "Nếu đặt lịch được, xin báo tôi.",
+              "reading": "예야기 가능하면 알려 주세요",
+              "guide": "ye-ya-gi ga-neung-ha-myeon al-lyeo ju-se-yo",
+              "pos": "Câu / cụm từ",
+              "form": "A-(으)면",
+              "change": "Nối ㄱ",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "시간이 있으면 병원에 갈 거예요.",
+              "vi": "Nếu có thời gian tôi sẽ đi khám.",
+              "reading": "시가니 이쓰면 병워네 갈 꺼예요",
+              "guide": "si-ga-ni i-sseu-myeon byeong-wo-ne gal kkeo-ye-yo",
+              "pos": "Câu / cụm từ",
+              "form": "있다 + 으면",
+              "change": "Nối ㄴ; căng hóa",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "있면 → 있으면"
+        },
+        {
+          "id": "g50-2",
+          "pattern": "V-지 마세요",
+          "title": "Yêu cầu không làm",
+          "rule": "Gốc V + 지 마세요, không chia -아/어요 trước 지. So với -지 말아 주세요, đây là lời nhắc/cấm trực tiếp hơn.",
+          "examples": [
+            {
+              "ko": "여기에서 기다리지 마세요.",
+              "vi": "Xin đừng chờ ở đây.",
+              "reading": "여기에서 기다리지 마세요",
+              "guide": "yeo-gi-e-seo gi-da-ri-ji ma-se-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-지 마세요",
+              "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "진료실에 바로 들어가지 마세요.",
+              "vi": "Xin đừng vào phòng khám ngay.",
+              "reading": "질료시레 바로 드러가지 마세요",
+              "guide": "jil-lyo-si-re ba-ro deu-reo-ga-ji ma-se-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-지 마세요",
+              "change": "Đồng hóa ㄹ; nối ㄹ",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "들어가요지 마세요 → 들어가지 마세요"
+        },
+        {
+          "id": "g51-1",
+          "pattern": "V-기 위해(서)",
+          "title": "Mục đích",
+          "rule": "Gốc động từ + 기 위해(서), diễn đạt mục đích của chủ thể. Danh từ dùng N을/를 위해(서). Không chia hiện tại trước 기.",
+          "examples": [
+            {
+              "ko": "체력을 기르기 위해 운동해요.",
+              "vi": "Tôi tập để nâng thể lực.",
+              "reading": "체려글 기르기 위해 운동해요",
+              "guide": "che-ryeo-geul gi-reu-gi wi-hae un-dong-hae-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-기 위해; 기르다",
+              "change": "Nối ㄱ",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "균형을 잡기 위해 연습해요.",
+              "vi": "Tôi luyện để giữ thăng bằng.",
+              "reading": "균형을 잡끼 위해 연스패요",
+              "guide": "gyun-hyeong-eul jap-kki wi-hae yeon-seu-pae-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-기 위해",
+              "change": "Căng hóa; bật hơi",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "기르어요기 위해 → 기르기 위해"
+        },
+        {
+          "id": "g51-2",
+          "pattern": "V-는 게 좋아요",
+          "title": "Đánh giá/lời khuyên",
+          "rule": "-는 게 là dạng rút gọn của -는 것이; gốc ㄹ lược trước ㄴ: 만들다 → 만드는 게. Tùy ngữ cảnh, nghĩa làm V là tốt/thích hợp hoặc thích làm V. So với V-고 싶어요 (muốn làm), V-는 게 좋아요 thường đánh giá hành động là tốt/thích hợp; V-는 것을 좋아해요 diễn đạt thích hành động rõ hơn.",
+          "examples": [
+            {
+              "ko": "운동할 때 자세를 확인하는 게 좋아요.",
+              "vi": "Khi tập, kiểm tra tư thế là điều tốt.",
+              "reading": "운동할 때 자세를 화긴하는 게 조아요",
+              "guide": "un-dong-hal ttae ja-se-reul hwa-gin-ha-neun ge jo-a-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-는 게 좋아요",
+              "change": "Nối ㄱ; ㅎ lược",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "무게를 기록하는 게 좋아요.",
+              "vi": "Ghi lại trọng lượng là điều tốt.",
+              "reading": "무게를 기로카는 게 조아요",
+              "guide": "mu-ge-reul gi-ro-ka-neun ge jo-a-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-는 게 좋아요",
+              "change": "Bật hơi; ㅎ lược",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "기록해요는 게 → 기록하는 게"
+        },
+        {
+          "id": "g52-1",
+          "pattern": "V-는 동안",
+          "title": "Trong khi",
+          "rule": "Gắn -는 동안 vào động từ, chỉ một khoảng thời gian có hành động hoặc trạng thái đang diễn ra. Gốc ㄹ lược: 살다 → 사는 동안. Với tính từ, không máy móc gắn -는; bài này tập trung động từ và 있다/없다.",
+          "examples": [
+            {
+              "ko": "제가 자는 동안 비가 왔어요.",
+              "vi": "Trong lúc tôi ngủ trời mưa.",
+              "reading": "제가 자는 동안 비가 와써요",
+              "guide": "je-ga ja-neun dong-an bi-ga wa-sseo-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-는 동안",
+              "change": "Nối ㅆ",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "쉬는 동안 음악을 들어요.",
+              "vi": "Trong lúc nghỉ tôi nghe nhạc.",
+              "reading": "쉬는 동안 으마글 드러요",
+              "guide": "swi-neun dong-an eu-ma-geul deu-reo-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-는 동안; 듣다",
+              "change": "Nối ㄱ; ㄷ bất quy tắc",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "자요는 동안 → 자는 동안"
+        },
+        {
+          "id": "g52-2",
+          "pattern": "V-아/어 보세요",
+          "title": "Gợi ý thử",
+          "rule": "Chia gốc theo -아/어 rồi thêm 보세요; 끄다 → 꺼 보세요; 맞추다 → 맞춰 보세요. Không nhầm với 보다 nghĩa nhìn.",
+          "examples": [
+            {
+              "ko": "조용한 방에서 쉬어 보세요.",
+              "vi": "Hãy thử nghỉ ở phòng yên tĩnh.",
+              "reading": "조용한 방에서 쉬어 보세요",
+              "guide": "jo-yong-han bang-e-seo swi-eo bo-se-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-아/어 보세요",
+              "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "알람을 맞춰 보세요.",
+              "vi": "Hãy thử đặt báo thức.",
+              "reading": "알라믈 맏춰 보세요",
+              "guide": "al-la-meul mat-chwo bo-se-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-아/어 보세요",
+              "change": "Nối ㅁ; ㅈ cuối đọc t",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "끄다 보세요 → 꺼 보세요"
+        },
+        {
+          "id": "g53-1",
+          "pattern": "V-도록 하다",
+          "title": "Lời nhắc hoặc cam kết",
+          "rule": "Gốc V + 도록 하다; trong bài dùng -도록 해요/하세요 để nhắc, -도록 할게요 để cam kết. Có các chức năng nâng cao khác (mục đích, khiến), học sau. Trong giao tiếp, -도록 하세요 có thể nghe như chỉ dẫn; -도록 할게요 là cam kết của người nói.",
+          "examples": [
+            {
+              "ko": "저녁에 식사 시간을 기록하도록 해요.",
+              "vi": "Cố gắng ghi lại giờ ăn buổi tối nhé.",
+              "reading": "저녀게 식싸 시가늘 기로카도록 해요",
+              "guide": "jeo-nyeo-ge sik-ssa si-ga-neul gi-ro-ka-do-rok hae-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-도록 하다 (khuyên/nhắc)",
+              "change": "Nối ㄱ, ㄴ; căng hóa; bật hơi",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "식단을 적도록 할게요.",
+              "vi": "Tôi sẽ cố ghi lại thực đơn.",
+              "reading": "식따늘 적또록 할께요",
+              "guide": "sik-tta-neul jeok-tto-rok hal-kke-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-도록 하다; ㄹ게요",
+              "change": "Căng hóa; nối ㄴ",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "기록해요도록 → 기록하도록"
+        },
+        {
+          "id": "g53-2",
+          "pattern": "V-지 않다",
+          "title": "Phủ định dài",
+          "rule": "Gốc động từ/tính từ + 지 않다; chia 않다 ở cuối. 먹지 않아요, 거르지 않아요. Phân biệt 못 (không thể) và 안 (không).",
+          "examples": [
+            {
+              "ko": "끼니를 거르지 않아요.",
+              "vi": "Tôi không bỏ bữa.",
+              "reading": "끼니를 거르지 아나요",
+              "guide": "kki-ni-reul geo-reu-ji a-na-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-지 않다",
+              "change": "ㅎ lược",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "야식을 자주 먹지 않아요.",
+              "vi": "Tôi không thường ăn khuya.",
+              "reading": "야시글 자주 먹찌 아나요",
+              "guide": "ya-si-geul ja-ju meok-jji a-na-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-지 않다",
+              "change": "Nối ㄱ; căng hóa; ㅎ lược",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            }
+          ],
+          "error": "먹어요지 않아요 → 먹지 않아요"
+        }
+      ],
+      "studyPlan": [
+        {
+          "title": "Truy hồi",
+          "minutes": 10,
+          "steps": [
+            {
+              "minutes": 10,
+              "task": "Tự nhớ mẫu trước khi xem."
+            }
+          ]
+        },
+        {
+          "title": "Từ vựng & Flashcard",
+          "minutes": 15,
+          "steps": [
+            {
+              "minutes": 15,
+              "task": "Ôn 40 mục, nghe từ yếu."
+            }
+          ]
+        },
+        {
+          "title": "Ngữ pháp",
+          "minutes": 15,
+          "steps": [
+            {
+              "minutes": 15,
+              "task": "Đối chiếu các chức năng và dạng chia."
+            }
+          ]
+        },
+        {
+          "title": "Ví dụ & vận dụng",
+          "minutes": 10,
+          "steps": [
+            {
+              "minutes": 10,
+              "task": "Thay vị trí, thời gian và hành động."
+            }
+          ]
+        },
+        {
+          "title": "Nghe & đọc",
+          "minutes": 15,
+          "steps": [
+            {
+              "minutes": 15,
+              "task": "Nghe 10 mục và đọc đoạn 8 dòng."
+            }
+          ]
+        },
+        {
+          "title": "Viết & nói",
+          "minutes": 15,
+          "steps": [
+            {
+              "minutes": 15,
+              "task": "Dịch hai đoạn, kể nhật ký 90 giây."
+            }
+          ]
+        },
+        {
+          "title": "Mini assessment",
+          "minutes": 10,
+          "steps": [
+            {
+              "minutes": 10,
+              "task": "Làm 20 câu và chữa lỗi."
+            }
+          ]
+        }
+      ],
+      "vocabMinutes": 15,
+      "exampleMinutes": 10,
+      "vocab": [
+        {
+          "ko": "몸",
+          "vi": "Cơ thể",
+          "reading": "몸",
+          "guide": "mom",
+          "pron": "mom",
+          "pos": "Danh từ",
+          "form": "몸이 [모미]",
+          "note": "몸이 안 좋다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "목",
+          "vi": "Cổ / họng",
+          "reading": "목",
+          "guide": "mok",
+          "pron": "mok",
+          "pos": "Danh từ",
+          "form": "목이 [모기]",
+          "note": "목이 아프다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "허리",
+          "vi": "Thắt lưng",
+          "reading": "허리",
+          "guide": "heo-ri",
+          "pron": "heo-ri",
+          "pos": "Danh từ",
+          "form": "허리가",
+          "note": "허리가 아프다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "어깨",
+          "vi": "Vai",
+          "reading": "어깨",
+          "guide": "eo-kkae",
+          "pron": "eo-kkae",
+          "pos": "Danh từ",
+          "form": "어깨가",
+          "note": "어깨가 뻐근하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "무릎",
+          "vi": "Đầu gối",
+          "reading": "무릅",
+          "guide": "mu-reup",
+          "pron": "mu-reup",
+          "pos": "Danh từ",
+          "form": "무릎이 [무르피]",
+          "note": "무릎이 아프다",
+          "change": "ㅍ cuối đọc p",
+          "review": true
+        },
+        {
+          "ko": "발목",
+          "vi": "Mắt cá chân",
+          "reading": "발목",
+          "guide": "bal-mok",
+          "pron": "bal-mok",
+          "pos": "Danh từ",
+          "form": "발목이 [발모기]",
+          "note": "발목을 다치다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "증상",
+          "vi": "Triệu chứng",
+          "reading": "증상",
+          "guide": "jeung-sang",
+          "pron": "jeung-sang",
+          "pos": "Danh từ",
+          "form": "증상이",
+          "note": "증상을 설명하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "기침",
+          "vi": "Ho",
+          "reading": "기침",
+          "guide": "gi-chim",
+          "pron": "gi-chim",
+          "pos": "Danh từ",
+          "form": "기침이",
+          "note": "기침이 나다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "열",
+          "vi": "Sốt / nhiệt",
+          "reading": "열",
+          "guide": "yeol",
+          "pron": "yeol",
+          "pos": "Danh từ",
+          "form": "열이 [여리]",
+          "note": "열이 나다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "아프다",
+          "vi": "Đau / ốm",
+          "reading": "아프다",
+          "guide": "a-peu-da",
+          "pron": "a-peu-da",
+          "pos": "Tính từ",
+          "form": "아파요 / 아프니까",
+          "note": "허리가 아프다",
+          "change": "ㅡ lược trước 아",
+          "review": true
+        },
+        {
+          "ko": "어지럽다",
+          "vi": "Chóng mặt",
+          "reading": "어지럽따",
+          "guide": "eo-ji-reop-tta",
+          "pron": "eo-ji-reop-tta",
+          "pos": "Tính từ",
+          "form": "어지러워요 / 어지러우니까",
+          "note": "머리가 어지럽다",
+          "change": "ㅂ bất quy tắc",
+          "review": true
+        },
+        {
+          "ko": "다치다",
+          "vi": "Bị thương",
+          "reading": "다치다",
+          "guide": "da-chi-da",
+          "pron": "da-chi-da",
+          "pos": "Động từ",
+          "form": "다쳐요 / 다쳤어요",
+          "note": "발목을 다치다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "약국",
+          "vi": "Nhà thuốc",
+          "reading": "약꾹",
+          "guide": "yak-kkuk",
+          "pron": "yak-kkuk",
+          "pos": "Danh từ",
+          "form": "약국에 [약꾸게]",
+          "note": "약국에 가다",
+          "change": "Căng hóa",
+          "review": true
+        },
+        {
+          "ko": "약사",
+          "vi": "Dược sĩ",
+          "reading": "약싸",
+          "guide": "yak-ssa",
+          "pron": "yak-ssa",
+          "pos": "Danh từ",
+          "form": "약사에게",
+          "note": "약사에게 물어보다",
+          "change": "Căng hóa",
+          "review": true
+        },
+        {
+          "ko": "의사",
+          "vi": "Bác sĩ",
+          "reading": "의사",
+          "guide": "ui-sa",
+          "pron": "ui-sa",
+          "pos": "Danh từ",
+          "form": "의사에게",
+          "note": "의사에게 설명하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "진료",
+          "vi": "Khám chữa bệnh",
+          "reading": "질료",
+          "guide": "jil-lyo",
+          "pron": "jil-lyo",
+          "pos": "Danh từ",
+          "form": "진료를",
+          "note": "진료를 받다",
+          "change": "ㄴ + ㄹ → ㄹㄹ",
+          "review": true
+        },
+        {
+          "ko": "접수",
+          "vi": "Tiếp nhận / đăng ký",
+          "reading": "접쑤",
+          "guide": "jeop-ssu",
+          "pron": "jeop-ssu",
+          "pos": "Danh từ",
+          "form": "접수하다",
+          "note": "접수를 하다",
+          "change": "Căng hóa",
+          "review": true
+        },
+        {
+          "ko": "처방전",
+          "vi": "Đơn thuốc",
+          "reading": "처방전",
+          "guide": "cheo-bang-jeon",
+          "pron": "cheo-bang-jeon",
+          "pos": "Danh từ",
+          "form": "처방전이",
+          "note": "처방전을 받다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "알레르기",
+          "vi": "Dị ứng",
+          "reading": "알레르기",
+          "guide": "al-le-reu-gi",
+          "pron": "al-le-reu-gi",
+          "pos": "Danh từ",
+          "form": "알레르기가",
+          "note": "알레르기가 있다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "부작용",
+          "vi": "Tác dụng phụ",
+          "reading": "부자굥",
+          "guide": "bu-ja-gyong",
+          "pron": "bu-ja-gyong",
+          "pos": "Danh từ",
+          "form": "부작용이",
+          "note": "부작용을 문의하다",
+          "change": "Nối ㄱ",
+          "review": true
+        },
+        {
+          "ko": "운동",
+          "vi": "Tập luyện",
+          "reading": "운동",
+          "guide": "un-dong",
+          "pron": "un-dong",
+          "pos": "Danh từ",
+          "form": "운동하다",
+          "note": "운동을 하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "헬스장",
+          "vi": "Phòng gym",
+          "reading": "헬스장",
+          "guide": "hel-seu-jang",
+          "pron": "hel-seu-jang",
+          "pos": "Danh từ",
+          "form": "헬스장에",
+          "note": "헬스장에 가다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "근육",
+          "vi": "Cơ bắp",
+          "reading": "그뉵",
+          "guide": "geu-nyuk",
+          "pron": "geu-nyuk",
+          "pos": "Danh từ",
+          "form": "근육을 [그뉴글]",
+          "note": "근육을 키우다",
+          "change": "Nối ㄴ",
+          "review": true
+        },
+        {
+          "ko": "체력",
+          "vi": "Thể lực",
+          "reading": "체력",
+          "guide": "che-ryeok",
+          "pron": "che-ryeok",
+          "pos": "Danh từ",
+          "form": "체력이",
+          "note": "체력을 기르다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "근력",
+          "vi": "Sức mạnh cơ bắp",
+          "reading": "글력",
+          "guide": "geul-lyeok",
+          "pron": "geul-lyeok",
+          "pos": "Danh từ",
+          "form": "근력이",
+          "note": "근력 운동",
+          "change": "Đồng hóa ㄴ + ㄹ",
+          "review": true
+        },
+        {
+          "ko": "유산소 운동",
+          "vi": "Bài tập aerobic/cardio",
+          "reading": "유산소 운동",
+          "guide": "yu-san-so un-dong",
+          "pron": "yu-san-so un-dong",
+          "pos": "Cụm danh từ",
+          "form": "유산소 운동을",
+          "note": "유산소 운동을 하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "무게",
+          "vi": "Trọng lượng",
+          "reading": "무게",
+          "guide": "mu-ge",
+          "pron": "mu-ge",
+          "pos": "Danh từ",
+          "form": "무게를",
+          "note": "무게를 조절하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "횟수",
+          "vi": "Số lần",
+          "reading": "회쑤",
+          "guide": "hoe-ssu",
+          "pron": "hoe-ssu",
+          "pos": "Danh từ",
+          "form": "횟수를",
+          "note": "횟수를 기록하다",
+          "change": "Căng hóa; [훼쑤] cũng dùng",
+          "review": true
+        },
+        {
+          "ko": "자세",
+          "vi": "Tư thế",
+          "reading": "자세",
+          "guide": "ja-se",
+          "pron": "ja-se",
+          "pos": "Danh từ",
+          "form": "자세를",
+          "note": "자세를 확인하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "꾸준히",
+          "vi": "Đều đặn",
+          "reading": "꾸준히",
+          "guide": "kku-jun-hi",
+          "pron": "kku-jun-hi",
+          "pos": "Phó từ",
+          "form": "꾸준히 + V",
+          "note": "꾸준히 운동하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "잠",
+          "vi": "Giấc ngủ",
+          "reading": "잠",
+          "guide": "jam",
+          "pron": "jam",
+          "pos": "Danh từ",
+          "form": "잠이 [자미]",
+          "note": "잠이 오다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "수면",
+          "vi": "Giấc ngủ (trang trọng)",
+          "reading": "수면",
+          "guide": "su-myeon",
+          "pron": "su-myeon",
+          "pos": "Danh từ",
+          "form": "수면 시간",
+          "note": "수면 시간을 기록하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "잠들다",
+          "vi": "Chìm vào giấc ngủ",
+          "reading": "잠들다",
+          "guide": "jam-deul-da",
+          "pron": "jam-deul-da",
+          "pos": "Động từ",
+          "form": "잠들어요 / 잠드는",
+          "note": "늦게 잠들다",
+          "change": "ㄹ lược trước ㄴ",
+          "review": true
+        },
+        {
+          "ko": "깨다",
+          "vi": "Tỉnh giấc",
+          "reading": "깨다",
+          "guide": "kkae-da",
+          "pron": "kkae-da",
+          "pos": "Động từ",
+          "form": "깨요 / 깼어요",
+          "note": "잠에서 깨다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "졸리다",
+          "vi": "Buồn ngủ",
+          "reading": "졸리다",
+          "guide": "jol-li-da",
+          "pron": "jol-li-da",
+          "pos": "Tính từ",
+          "form": "졸려요",
+          "note": "수업 중에 졸리다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "동안",
+          "vi": "Trong khoảng thời gian",
+          "reading": "동안",
+          "guide": "dong-an",
+          "pron": "dong-an",
+          "pos": "Danh từ phụ thuộc",
+          "form": "N 동안 / V-는 동안",
+          "note": "자는 동안",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "식습관",
+          "vi": "Thói quen ăn uống",
+          "reading": "식씁꽌",
+          "guide": "sik-sseup-kkwan",
+          "pron": "sik-sseup-kkwan",
+          "pos": "Danh từ",
+          "form": "식습관을",
+          "note": "식습관을 바꾸다",
+          "change": "Căng hóa: 식습관 [식씁꽌].",
+          "review": true
+        },
+        {
+          "ko": "식단",
+          "vi": "Thực đơn / chế độ ăn",
+          "reading": "식딴",
+          "guide": "sik-ttan",
+          "pron": "sik-ttan",
+          "pos": "Danh từ",
+          "form": "식단을",
+          "note": "식단을 기록하다",
+          "change": "Căng hóa",
+          "review": true
+        },
+        {
+          "ko": "거르다",
+          "vi": "Bỏ qua bữa",
+          "reading": "거르다",
+          "guide": "geo-reu-da",
+          "pron": "geo-reu-da",
+          "pos": "Động từ",
+          "form": "걸러요 / 거르지 않아요",
+          "note": "끼니를 거르다",
+          "change": "르 bất quy tắc",
+          "review": true
+        },
+        {
+          "ko": "규칙적이다",
+          "vi": "Đều đặn, có quy luật",
+          "reading": "규칙쩌기다",
+          "guide": "gyu-chik-jjeo-gi-da",
+          "pron": "gyu-chik-jjeo-gi-da",
+          "pos": "Tính từ",
+          "form": "규칙적이에요 / 규칙적인",
+          "note": "규칙적인 식사",
+          "change": "Căng hóa; nối ㄱ",
+          "review": true
+        }
+      ],
+      "examples": [
+        {
+          "ko": "왼쪽 어깨가 아파요.",
+          "vi": "Tôi đau vai trái.",
+          "reading": "왼쪽 어깨가 아파요",
+          "guide": "oen-jjok eo-kkae-ga a-pa-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N이/가 아프다",
+          "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "몸이 안 좋으니까 약속을 다음 주로 바꿀까요?",
+          "vi": "Vì không khỏe, đổi hẹn sang tuần sau nhé?",
+          "reading": "모미 안 조으니까 약쏘글 다음 주로 바꿀까요",
+          "guide": "mo-mi an jo-eu-ni-kka yak-sso-geul da-eum ju-ro ba-kkul-kka-yo",
+          "pos": "Câu / cụm từ",
+          "form": "A-(으)니까; V-(으)ㄹ까요",
+          "change": "Nối ㅁ, ㄱ; ㅎ lược; căng hóa",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "진료 시간이 남아 있으면 예약하고 싶어요.",
+          "vi": "Nếu còn giờ khám, tôi muốn đặt lịch.",
+          "reading": "질료 시가니 나마 이쓰면 예야카고 시퍼요",
+          "guide": "jil-lyo si-ga-ni na-ma i-sseu-myeon ye-ya-ka-go si-peo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-으면; V-고 싶다",
+          "change": "Đồng hóa ㄹ; nối ㄴ, ㅁ, ㅍ; bật hơi",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "여기에서는 큰 소리로 말하지 마세요.",
+          "vi": "Xin đừng nói to ở đây.",
+          "reading": "여기에서는 큰 소리로 말하지 마세요",
+          "guide": "yeo-gi-e-seo-neun keun so-ri-ro mal-ha-ji ma-se-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-지 마세요",
+          "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "균형을 잡기 위해 자세를 연습해요.",
+          "vi": "Tôi luyện tư thế để giữ thăng bằng.",
+          "reading": "균형을 잡끼 위해 자세를 연스패요",
+          "guide": "gyun-hyeong-eul jap-kki wi-hae ja-se-reul yeon-seu-pae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-기 위해",
+          "change": "Căng hóa; bật hơi",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "기록을 확인하는 게 좋아요.",
+          "vi": "Kiểm tra ghi chép là điều tốt.",
+          "reading": "기로글 화긴하는 게 조아요",
+          "guide": "gi-ro-geul hwa-gin-ha-neun ge jo-a-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-는 게 좋아요",
+          "change": "Nối ㄱ; ㅎ lược",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "제가 쉬는 동안 친구는 책을 읽었어요.",
+          "vi": "Trong lúc tôi nghỉ, bạn đọc sách.",
+          "reading": "제가 쉬는 동안 친구는 채글 일거써요",
+          "guide": "je-ga swi-neun dong-an chin-gu-neun chae-geul il-geo-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-는 동안",
+          "change": "Nối ㄱ; ㄺ tách; nối ㅆ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "잠깐 음악을 들어 보세요.",
+          "vi": "Hãy thử nghe nhạc một lát.",
+          "reading": "잠깐 으마글 드러 보세요",
+          "guide": "jam-kkan eu-ma-geul deu-reo bo-se-yo",
+          "pos": "Câu / cụm từ",
+          "form": "듣다 → 들어 보다",
+          "change": "Nối ㄱ; ㄷ bất quy tắc",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "아침에는 커피를 마시지 않아요.",
+          "vi": "Buổi sáng tôi không uống cà phê.",
+          "reading": "아치메는 커피를 마시지 아나요",
+          "guide": "a-chi-me-neun keo-pi-reul ma-si-ji a-na-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-지 않다",
+          "change": "Nối ㅁ; ㅎ lược",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "매일 수면 시간을 기록하도록 할게요.",
+          "vi": "Tôi sẽ cố ghi thời gian ngủ mỗi ngày.",
+          "reading": "매일 수면 시가늘 기로카도록 할께요",
+          "guide": "mae-il su-myeon si-ga-neul gi-ro-ka-do-rok hal-kke-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-도록 하다",
+          "change": "Nối ㄴ; bật hơi; căng hóa",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        }
+      ],
+      "comparisons": [
+        {
+          "title": "이유·조건·목적·시간 · Lý do, điều kiện, mục đích, thời gian",
+          "tip": "Chọn mẫu theo quan hệ giữa hai vế.",
+          "items": [
+            {
+              "ko": "몸이 안 좋으니까 약속을 다음 주로 바꿀까요?",
+              "vi": "Vì không khỏe, đổi hẹn sang tuần sau nhé?",
+              "detail": "A-(으)니까; V-(으)ㄹ까요",
+              "reading": "모미 안 조으니까 약쏘글 다음 주로 바꿀까요",
+              "guide": "mo-mi an jo-eu-ni-kka yak-sso-geul da-eum ju-ro ba-kkul-kka-yo",
+              "pos": "Câu / cụm từ",
+              "form": "A-(으)니까; V-(으)ㄹ까요",
+              "change": "Nối ㅁ, ㄱ; ㅎ lược; căng hóa"
+            },
+            {
+              "ko": "진료 시간이 남아 있으면 예약하고 싶어요.",
+              "vi": "Nếu còn giờ khám, tôi muốn đặt lịch.",
+              "detail": "V-으면; V-고 싶다",
+              "reading": "질료 시가니 나마 이쓰면 예야카고 시퍼요",
+              "guide": "jil-lyo si-ga-ni na-ma i-sseu-myeon ye-ya-ka-go si-peo-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-으면; V-고 싶다",
+              "change": "Đồng hóa ㄹ; nối ㄴ, ㅁ, ㅍ; bật hơi"
+            },
+            {
+              "ko": "균형을 잡기 위해 자세를 연습해요.",
+              "vi": "Tôi luyện tư thế để giữ thăng bằng.",
+              "detail": "V-기 위해",
+              "reading": "균형을 잡끼 위해 자세를 연스패요",
+              "guide": "gyun-hyeong-eul jap-kki wi-hae ja-se-reul yeon-seu-pae-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-기 위해",
+              "change": "Căng hóa; bật hơi"
+            },
+            {
+              "ko": "제가 쉬는 동안 친구는 책을 읽었어요.",
+              "vi": "Trong lúc tôi nghỉ, bạn đọc sách.",
+              "detail": "V-는 동안",
+              "reading": "제가 쉬는 동안 친구는 채글 일거써요",
+              "guide": "je-ga swi-neun dong-an chin-gu-neun chae-geul il-geo-sseo-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-는 동안",
+              "change": "Nối ㄱ; ㄺ tách; nối ㅆ"
+            }
+          ]
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "요즘 운동 일기를 써요?",
+          "Dạo này bạn viết nhật ký tập không?"
+        ],
+        [
+          "B",
+          "네, 운동한 날과 시간을 적어요.",
+          "Có, tôi ghi ngày và thời gian đã tập."
+        ],
+        [
+          "A",
+          "어제는 어떤 운동을 했어요?",
+          "Hôm qua bạn tập gì?"
+        ],
+        [
+          "B",
+          "체력을 기르기 위해 수영했어요.",
+          "Tôi bơi để nâng thể lực."
+        ],
+        [
+          "A",
+          "오늘도 운동할 거예요?",
+          "Hôm nay cũng tập chứ?"
+        ],
+        [
+          "B",
+          "오늘은 어깨가 아프니까 쉬려고 해요.",
+          "Hôm nay đau vai nên định nghỉ."
+        ],
+        [
+          "A",
+          "쉬는 동안 뭐 할 거예요?",
+          "Trong lúc nghỉ sẽ làm gì?"
+        ],
+        [
+          "B",
+          "수면 시간과 식사 기록을 확인할 거예요.",
+          "Tôi sẽ kiểm tra nhật ký ngủ và ăn."
+        ]
+      ],
+      "dialogueMeta": [
+        {
+          "ko": "요즘 운동 일기를 써요?",
+          "reading": "요즘 운동 일기를 써요",
+          "guide": "yo-jeum un-dong il-gi-reul sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "쓰다 → 써요",
+          "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên."
+        },
+        {
+          "ko": "네, 운동한 날과 시간을 적어요.",
+          "reading": "네 운동한 날과 시가늘 저거요",
+          "guide": "ne un-dong-han nal-gwa si-ga-neul jeo-geo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-(으)ㄴ N; N과",
+          "change": "Nối ㄴ, ㄱ"
+        },
+        {
+          "ko": "어제는 어떤 운동을 했어요?",
+          "reading": "어제는 어떤 운동을 해써요",
+          "guide": "eo-je-neun eo-tteon un-dong-eul hae-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "어떤 N; 과거",
+          "change": "Nối ㅆ"
+        },
+        {
+          "ko": "체력을 기르기 위해 수영했어요.",
+          "reading": "체려글 기르기 위해 수영해써요",
+          "guide": "che-ryeo-geul gi-reu-gi wi-hae su-yeong-hae-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-기 위해",
+          "change": "Nối ㄱ, ㅆ"
+        },
+        {
+          "ko": "오늘도 운동할 거예요?",
+          "reading": "오늘도 운동할 꺼예요",
+          "guide": "o-neul-do un-dong-hal kkeo-ye-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-(으)ㄹ 거예요",
+          "change": "Căng hóa"
+        },
+        {
+          "ko": "오늘은 어깨가 아프니까 쉬려고 해요.",
+          "reading": "오느른 어깨가 아프니까 쉬려고 해요",
+          "guide": "o-neu-reun eo-kkae-ga a-peu-ni-kka swi-ryeo-go hae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "A-니까; V-려고",
+          "change": "Nối ㄹ"
+        },
+        {
+          "ko": "쉬는 동안 뭐 할 거예요?",
+          "reading": "쉬는 동안 뭐 할 꺼예요",
+          "guide": "swi-neun dong-an mwo hal kkeo-ye-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-는 동안; 미래",
+          "change": "Căng hóa"
+        },
+        {
+          "ko": "수면 시간과 식사 기록을 확인할 거예요.",
+          "reading": "수면 시간과 식싸 기로글 화긴할 꺼예요",
+          "guide": "su-myeon si-gan-gwa sik-ssa gi-ro-geul hwa-gin-hal kkeo-ye-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N과; 미래",
+          "change": "Căng hóa; nối ㄱ"
+        }
+      ],
+      "dialogueTitle": "Nhật ký tập và kế hoạch nghỉ",
+      "reading": {
+        "title": "건강과 생활 일기 · Nhật ký sinh hoạt",
+        "lines": [
+          {
+            "ko": "저는 이번 주부터 생활 일기를 쓰고 있어요.",
+            "vi": "Từ tuần này tôi viết nhật ký sinh hoạt.",
+            "reading": "저는 이번 주부터 생활 일기를 쓰고 이써요",
+            "guide": "jeo-neun i-beon ju-bu-teo saeng-hwal il-gi-reul sseu-go i-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N부터; V-고 있다",
+            "change": "Nối ㅆ",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "어제 아침에는 헬스장에 갔어요.",
+            "vi": "Sáng hôm qua tôi đến gym.",
+            "reading": "어제 아치메는 헬스장에 가써요",
+            "guide": "eo-je a-chi-me-neun hel-seu-jang-e ga-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N에; 과거",
+            "change": "Nối ㅁ, ㅆ",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "체력을 기르기 위해 러닝머신에서 걸었어요.",
+            "vi": "Tôi đi bộ trên máy để nâng thể lực.",
+            "reading": "체려글 기르기 위해 러닝머시네서 거러써요",
+            "guide": "che-ryeo-geul gi-reu-gi wi-hae reo-ning-meo-si-ne-seo geo-reo-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-기 위해; 걷다",
+            "change": "Nối ㄱ, ㄴ, ㄹ, ㅆ",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "점심시간에 쉬는 동안 친구와 이야기했어요.",
+            "vi": "Trong lúc nghỉ trưa tôi nói chuyện với bạn.",
+            "reading": "점심시가네 쉬는 동안 친구와 이야기해써요",
+            "guide": "jeom-sim-si-ga-ne swi-neun dong-an chin-gu-wa i-ya-gi-hae-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-는 동안",
+            "change": "Nối ㄴ, ㅆ",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "저녁에는 먹은 음식과 식사 시간을 적었어요.",
+            "vi": "Tối tôi ghi món đã ăn và giờ ăn.",
+            "reading": "저녀게는 머근 음식꽈 식싸 시가늘 저거써요",
+            "guide": "jeo-nyeo-ge-neun meo-geun eum-sik-kkwa sik-ssa si-ga-neul jeo-geo-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-(으)ㄴ N; N과",
+            "change": "Nối ㄱ, ㄴ; căng hóa",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "밤 열한 시에 잠들고 아침 여섯 시에 일어났어요.",
+            "vi": "Tôi ngủ lúc 11 giờ tối và dậy 6 giờ sáng.",
+            "reading": "밤 열한 시에 잠들고 아침 여섣 씨에 이러나써요",
+            "guide": "bam yeol-han si-e jam-deul-go a-chim yeo-seot ssi-e i-reo-na-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-고; 시간에",
+            "change": "Căng hóa; nối ㄹ, ㅆ",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "오늘은 목이 아프니까 오전에 진료를 예약했어요.",
+            "vi": "Hôm nay đau họng nên đặt lịch khám sáng.",
+            "reading": "오느른 모기 아프니까 오전에 질료를 예야캐써요",
+            "guide": "o-neu-reun mo-gi a-peu-ni-kka o-jeon-e jil-lyo-reul ye-ya-kae-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "A-니까; 과거",
+            "change": "Nối ㄹ, ㄱ; đồng hóa ㄹ; bật hơi",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "내일도 생활 기록을 계속 쓰도록 할 거예요.",
+            "vi": "Mai tôi cũng sẽ cố tiếp tục viết nhật ký.",
+            "reading": "내일도 생활 기로글 계속 쓰도록 할 꺼예요",
+            "guide": "nae-il-do saeng-hwal gi-ro-geul gye-sok sseu-do-rok hal kkeo-ye-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-도록 하다",
+            "change": "Nối ㄱ; căng hóa",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "Bắt đầu viết nhật ký khi nào?",
+            "answer": "Từ tuần này.",
+            "note": "저는 이번 주부터 생활 일기를 쓰고 있어요."
+          },
+          {
+            "prompt": "Mục đích đi bộ trên máy?",
+            "answer": "Nâng thể lực.",
+            "note": "체력을 기르기 위해 러닝머신에서 걸었어요."
+          },
+          {
+            "prompt": "Ngủ khoảng bao nhiêu tiếng theo mốc trong bài?",
+            "answer": "Bảy tiếng (11 giờ tối–6 giờ sáng).",
+            "note": "밤 열한 시에 잠들고 아침 여섯 시에 일어났어요."
+          },
+          {
+            "prompt": "Vì sao hôm nay đặt lịch khám?",
+            "answer": "Đau họng.",
+            "note": "오늘은 목이 아프니까 오전에 진료를 예약했어요."
+          }
+        ]
+      },
+      "listening": [
+        {
+          "ko": "지난밤부터 배가 아파요.",
+          "vi": "Từ đêm qua tôi đau bụng.",
+          "prompt": "Đau từ lúc nào?",
+          "answer": "Đêm qua.",
+          "meta": {
+            "reading": "지난밤부터 배가 아파요",
+            "guide": "ji-nan-bam-bu-teo bae-ga a-pa-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N부터; N이/가 아프다",
+            "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên."
+          }
+        },
+        {
+          "ko": "오늘 아침에는 열이 났어요.",
+          "vi": "Sáng nay tôi sốt.",
+          "prompt": "Triệu chứng nào?",
+          "answer": "Sốt.",
+          "meta": {
+            "reading": "오늘 아치메는 여리 나써요",
+            "guide": "o-neul a-chi-me-neun yeo-ri na-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N이/가 나다",
+            "change": "Nối ㅁ, ㄹ, ㅆ"
+          }
+        },
+        {
+          "ko": "오후 네 시에 진료를 받을 거예요.",
+          "vi": "Tôi sẽ khám lúc 4 giờ chiều.",
+          "prompt": "Giờ khám?",
+          "answer": "4 giờ chiều.",
+          "meta": {
+            "reading": "오후 네 시에 질료를 바들 꺼예요",
+            "guide": "o-hu ne si-e jil-lyo-reul ba-deul kkeo-ye-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-(으)ㄹ 거예요",
+            "change": "Đồng hóa ㄹ; nối ㄷ; căng hóa"
+          }
+        },
+        {
+          "ko": "약에 알레르기가 있는지 물어봤어요.",
+          "vi": "Họ hỏi có dị ứng thuốc không.",
+          "prompt": "Họ hỏi gì?",
+          "answer": "Có dị ứng thuốc không.",
+          "meta": {
+            "reading": "야게 알레르기가 인는지 무러봐써요",
+            "guide": "ya-ge al-le-reu-gi-ga in-neun-ji mu-reo-bwa-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V/A-는지 (cụm mở rộng)",
+            "change": "Nối ㄱ; mũi hóa; nối ㄹ, ㅆ"
+          }
+        },
+        {
+          "ko": "저는 헬스장에서 유산소 운동을 했어요.",
+          "vi": "Tôi tập cardio ở gym.",
+          "prompt": "Tập loại gì?",
+          "answer": "Cardio.",
+          "meta": {
+            "reading": "저는 헬스장에서 유산소 운동을 해써요",
+            "guide": "jeo-neun hel-seu-jang-e-seo yu-san-so un-dong-eul hae-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N에서; 과거",
+            "change": "Nối ㅆ"
+          }
+        },
+        {
+          "ko": "두 세트를 하고 무게를 기록했어요.",
+          "vi": "Tôi tập hai hiệp và ghi tạ.",
+          "prompt": "Tập mấy hiệp?",
+          "answer": "Hai.",
+          "meta": {
+            "reading": "두 세트를 하고 무게를 기로캐써요",
+            "guide": "du se-teu-reul ha-go mu-ge-reul gi-ro-kae-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "두 세트; V-고",
+            "change": "Bật hơi; nối ㅆ"
+          }
+        },
+        {
+          "ko": "친구가 자는 동안 저는 산책했어요.",
+          "vi": "Trong lúc bạn ngủ, tôi đi dạo.",
+          "prompt": "Người kể làm gì?",
+          "answer": "Đi dạo.",
+          "meta": {
+            "reading": "친구가 자는 동안 저는 산채캐써요",
+            "guide": "chin-gu-ga ja-neun dong-an jeo-neun san-chae-kae-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-는 동안",
+            "change": "Bật hơi; nối ㅆ"
+          }
+        },
+        {
+          "ko": "어젯밤에는 여덟 시간 동안 잤어요.",
+          "vi": "Đêm qua tôi ngủ tám tiếng.",
+          "prompt": "Ngủ bao lâu?",
+          "answer": "Tám tiếng.",
+          "meta": {
+            "reading": "어젣빠메는 여덜 씨간 동안 자써요",
+            "guide": "eo-jet-ppa-me-neun yeo-deol ssi-gan dong-an ja-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N 동안",
+            "change": "Căng hóa; nối ㅁ, ㅆ"
+          }
+        },
+        {
+          "ko": "저는 오늘 간식을 먹지 않았어요.",
+          "vi": "Hôm nay tôi không ăn vặt.",
+          "prompt": "Có ăn vặt không?",
+          "answer": "Không.",
+          "meta": {
+            "reading": "저는 오늘 간시글 먹찌 아나써요",
+            "guide": "jeo-neun o-neul gan-si-geul meok-jji a-na-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-지 않다 과거",
+            "change": "Nối ㄱ; căng hóa; ㅎ lược"
+          }
+        },
+        {
+          "ko": "저녁에는 식사 기록을 확인할 거예요.",
+          "vi": "Tối tôi sẽ xem lại nhật ký ăn.",
+          "prompt": "Tối xem lại gì?",
+          "answer": "Nhật ký bữa ăn.",
+          "meta": {
+            "reading": "저녀게는 식싸 기로글 화긴할 꺼예요",
+            "guide": "jeo-nyeo-ge-neun sik-ssa gi-ro-geul hwa-gin-hal kkeo-ye-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-(으)ㄹ 거예요",
+            "change": "Nối ㄱ; căng hóa"
+          }
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Dịch: Tôi đau mắt cá chân từ hôm qua.",
+          "answer": "어제부터 발목이 아파요.",
+          "note": "Mô tả thời gian và vị trí. · N부터; N이 아프다",
+          "meta": {
+            "reading": "어제부터 발모기 아파요",
+            "guide": "eo-je-bu-teo bal-mo-gi a-pa-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N부터; N이 아프다",
+            "change": "Nối ㄱ"
+          }
+        },
+        {
+          "prompt": "Chia 춥다 với -(으)니까.",
+          "answer": "추우니까",
+          "note": "Vì lạnh. · ㅂ bất quy tắc",
+          "meta": {
+            "reading": "추우니까",
+            "guide": "chu-u-ni-kka",
+            "pos": "Câu / cụm từ",
+            "form": "ㅂ bất quy tắc",
+            "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên."
+          }
+        },
+        {
+          "prompt": "Dịch: Nếu còn giờ trống, xin gọi cho tôi.",
+          "answer": "빈 시간이 있으면 전화해 주세요.",
+          "note": "Điều kiện. · A/V-(으)면",
+          "meta": {
+            "reading": "빈 시가니 이쓰면 전화해 주세요",
+            "guide": "bin si-ga-ni i-sseu-myeon jeon-hwa-hae ju-se-yo",
+            "pos": "Câu / cụm từ",
+            "form": "A/V-(으)면",
+            "change": "Nối ㄴ"
+          }
+        },
+        {
+          "prompt": "Sửa: 문을 열어요지 마세요.",
+          "answer": "문을 열지 마세요.",
+          "note": "Đừng mở cửa. · V-지 마세요",
+          "meta": {
+            "reading": "무늘 열지 마세요",
+            "guide": "mu-neul yeol-ji ma-se-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-지 마세요",
+            "change": "Nối ㄴ"
+          }
+        },
+        {
+          "prompt": "Dịch: Tôi học bơi để nâng thể lực.",
+          "answer": "체력을 기르기 위해 수영을 배워요.",
+          "note": "Mục đích học bơi. · V-기 위해",
+          "meta": {
+            "reading": "체려글 기르기 위해 수영을 배워요",
+            "guide": "che-ryeo-geul gi-reu-gi wi-hae su-yeong-eul bae-wo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-기 위해",
+            "change": "Nối ㄱ"
+          }
+        },
+        {
+          "prompt": "Dịch: Trong lúc đọc sách, tôi buồn ngủ.",
+          "answer": "책을 읽는 동안 졸렸어요.",
+          "note": "Trong lúc đọc. · V-는 동안",
+          "meta": {
+            "reading": "채글 잉는 동안 졸려써요",
+            "guide": "chae-geul ing-neun dong-an jol-lyeo-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-는 동안",
+            "change": "Nối ㄱ; mũi hóa; nối ㅆ"
+          }
+        },
+        {
+          "prompt": "Dịch: Tôi sẽ cố ghi lại số lần tập.",
+          "answer": "운동 횟수를 기록하도록 할게요.",
+          "note": "Cam kết ghi. · V-도록 하다",
+          "meta": {
+            "reading": "운동 회쑤를 기로카도록 할께요",
+            "guide": "un-dong hoe-ssu-reul gi-ro-ka-do-rok hal-kke-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-도록 하다",
+            "change": "Căng hóa; bật hơi"
+          }
+        },
+        {
+          "prompt": "Dịch câu tiếng Hàn sau sang tiếng Việt.",
+          "answer": "Tôi vẫn chưa ghi lại món đã ăn hôm qua.",
+          "note": "Đối chiếu nghĩa. · V-(으)ㄴ N; V-지 않다",
+          "meta": {
+            "reading": "어제 머근 음시글 아직 적찌 아나써요",
+            "guide": "eo-je meo-geun eum-si-geul a-jik jeok-jji a-na-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-(으)ㄴ N; V-지 않다",
+            "change": "Nối ㄱ; căng hóa; ㅎ lược"
+          },
+          "answerLanguage": "vi",
+          "sourceKo": "어제 먹은 음식을 아직 적지 않았어요."
+        },
+        {
+          "prompt": "Dịch đoạn: Từ sáng tôi đau đầu và mệt. Vì thấy không khỏe, tôi muốn đổi lịch hẹn với bạn. Nếu chiều nay còn giờ khám, xin báo tôi.",
+          "answer": "아침부터 머리가 아프고 피곤해요. 몸이 안 좋으니까 친구와의 약속을 바꾸고 싶어요. 오늘 오후에 진료 시간이 남아 있으면 알려 주세요.",
+          "note": "Triệu chứng, lý do và điều kiện. · A-니까; V-고 싶다; V-으면",
+          "meta": {
+            "reading": "아침부터 머리가 아프고 피곤해요 모미 안 조으니까 친구와에 약쏘글 바꾸고 시퍼요 오늘 오후에 질료 시가니 나마 이쓰면 알려 주세요",
+            "guide": "a-chim-bu-teo meo-ri-ga a-peu-go pi-gon-hae-yo mo-mi an jo-eu-ni-kka chin-gu-wa-e yak-sso-geul ba-kku-go si-peo-yo o-neul o-hu-e jil-lyo si-ga-ni na-ma i-sseu-myeon al-lyeo ju-se-yo",
+            "pos": "Câu / cụm từ",
+            "form": "A-니까; V-고 싶다; V-으면",
+            "change": "Nối ㅁ, ㄱ, ㄴ; ㅎ lược; căng hóa; đồng hóa ㄹ"
+          },
+          "multiline": true
+        },
+        {
+          "prompt": "Dịch đoạn: Tôi muốn ghi nhật ký sinh hoạt. Hôm qua tôi đi bộ để nâng thể lực. Trong lúc nghỉ tôi nghe nhạc. Hôm nay tôi chưa ghi món đã ăn, nhưng từ mai sẽ cố ghi mỗi ngày.",
+          "answer": "생활 일기를 쓰고 싶어요. 어제 체력을 기르기 위해 걸었어요. 쉬는 동안 음악을 들었어요. 오늘 먹은 음식은 아직 적지 않았지만 내일부터 매일 적도록 할게요.",
+          "note": "Mục đích, thời gian và cam kết. · V-기 위해; V-는 동안; V-지 않다; V-도록 하다",
+          "meta": {
+            "reading": "생활 일기를 쓰고 시퍼요 어제 체려글 기르기 위해 거러써요 쉬는 동안 으마글 드러써요 오늘 머근 음시근 아직 적찌 아낟찌만 내일부터 매일 적또록 할께요",
+            "guide": "saeng-hwal il-gi-reul sseu-go si-peo-yo eo-je che-ryeo-geul gi-reu-gi wi-hae geo-reo-sseo-yo swi-neun dong-an eu-ma-geul deu-reo-sseo-yo o-neul meo-geun eum-si-geun a-jik jeok-jji a-nat-jji-man nae-il-bu-teo mae-il jeok-tto-rok hal-kke-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-기 위해; V-는 동안; V-지 않다; V-도록 하다",
+            "change": "Nối ㄱ, ㄹ, ㅍ, ㅆ; căng hóa; ㅎ lược"
+          },
+          "multiline": true
+        }
+      ],
+      "speaking": [
+        "Đóng vai mô tả triệu chứng và đặt lịch khám giả định; nêu vị trí, thời gian.",
+        "Kể buổi tập và mục tiêu; sử dụng -기 위해 và số đếm.",
+        "Nói 90–120 giây về một ngày sinh hoạt giả định: ngủ, nghỉ, bữa ăn và cam kết."
+      ],
+      "application": [
+        "Viết nhật ký một ngày bằng 6 câu, dùng ít nhất 4 mẫu đã học.",
+        "Ghi 2 lỗi chia và 5 từ cần ôn.",
+        "Đây là tình huống học ngôn ngữ giả định, không phải lời khuyên chẩn đoán, dùng thuốc, dinh dưỡng hay tập luyện."
+      ],
+      "quiz": [
+        {
+          "prompt": "Đau cổ tay?",
+          "options": [
+            "손목이 아파요.",
+            "손목을 아파요.",
+            "손목이 아프다요.",
+            "손목에서 아파요."
+          ],
+          "answer": 0,
+          "explanation": "N이/가 아파요."
+        },
+        {
+          "prompt": "어지럽다 + 니까?",
+          "options": [
+            "어지러워니까",
+            "어지럽으니까",
+            "어지러우니까",
+            "어지럽니까"
+          ],
+          "answer": 2,
+          "explanation": "ㅂ bất quy tắc."
+        },
+        {
+          "prompt": "열이 나요 nghĩa?",
+          "options": [
+            "Sốt",
+            "Đói",
+            "Đau gối",
+            "Ngủ"
+          ],
+          "answer": 0,
+          "explanation": "열이 나다."
+        },
+        {
+          "prompt": "Nghe triệu chứng.",
+          "options": [
+            "Ho",
+            "Đau vai",
+            "Đau đầu",
+            "Sổ mũi"
+          ],
+          "answer": 0,
+          "explanation": "기침.",
+          "audio": "기침이 나요."
+        },
+        {
+          "prompt": "있다 + -(으)면?",
+          "options": [
+            "이으면",
+            "있면",
+            "있으면",
+            "있어요면"
+          ],
+          "answer": 2,
+          "explanation": "Có 받침 + 으면."
+        },
+        {
+          "prompt": "들어가다 + cấm?",
+          "options": [
+            "들어가고 마세요.",
+            "들어가요지 마세요.",
+            "들어가다 마세요.",
+            "들어가지 마세요."
+          ],
+          "answer": 3,
+          "explanation": "V-지 마세요."
+        },
+        {
+          "prompt": "진료 예약?",
+          "options": [
+            "Đặt phòng",
+            "Đặt lịch khám",
+            "Đặt vé",
+            "Đặt món"
+          ],
+          "answer": 1,
+          "explanation": "진료."
+        },
+        {
+          "prompt": "부작용?",
+          "options": [
+            "Thời lượng",
+            "Mục tiêu",
+            "Nghỉ ngơi",
+            "Tác dụng phụ"
+          ],
+          "answer": 3,
+          "explanation": "부작용."
+        },
+        {
+          "prompt": "V-기 위해?",
+          "options": [
+            "Mục đích",
+            "Phủ định",
+            "So sánh",
+            "Thời lượng"
+          ],
+          "answer": 0,
+          "explanation": "Để làm V."
+        },
+        {
+          "prompt": "V-는 게 좋아요?",
+          "options": [
+            "Chưa làm",
+            "Không được làm",
+            "Đã từng",
+            "Làm V là tốt"
+          ],
+          "answer": 3,
+          "explanation": "게 = 것이."
+        },
+        {
+          "prompt": "횟수 nghĩa?",
+          "options": [
+            "Bữa ăn",
+            "Tạ",
+            "Số lần",
+            "Giờ ngủ"
+          ],
+          "answer": 2,
+          "explanation": "횟수."
+        },
+        {
+          "prompt": "Nghe số lần.",
+          "options": [
+            "5",
+            "12",
+            "10",
+            "8"
+          ],
+          "answer": 3,
+          "explanation": "여덟 번.",
+          "audio": "한 세트에 여덟 번 했어요."
+        },
+        {
+          "prompt": "읽다 + trong khi?",
+          "options": [
+            "읽은 동안만",
+            "읽어요는 동안",
+            "읽는 동안",
+            "읽을 동안에만"
+          ],
+          "answer": 2,
+          "explanation": "V-는 동안."
+        },
+        {
+          "prompt": "일곱 시간 동안?",
+          "options": [
+            "Lúc 7 giờ",
+            "Trong 7 tiếng",
+            "7 lần",
+            "Từ 7 giờ"
+          ],
+          "answer": 1,
+          "explanation": "Khoảng thời gian."
+        },
+        {
+          "prompt": "끄다 + thử?",
+          "options": [
+            "끈 보세요",
+            "끄다 보세요",
+            "끄어요 보세요",
+            "꺼 보세요"
+          ],
+          "answer": 3,
+          "explanation": "ㅡ lược."
+        },
+        {
+          "prompt": "졸리다 nghĩa?",
+          "options": [
+            "Đói",
+            "Buồn ngủ",
+            "Nặng",
+            "Sốt"
+          ],
+          "answer": 1,
+          "explanation": "졸리다."
+        },
+        {
+          "prompt": "먹다 phủ định dài?",
+          "options": [
+            "먹고 안아요",
+            "먹어요지 않아요",
+            "먹지 않아요",
+            "먹다 않아요"
+          ],
+          "answer": 2,
+          "explanation": "V-지 않다."
+        },
+        {
+          "prompt": "먹다 định ngữ quá khứ?",
+          "options": [
+            "먹는",
+            "먹은",
+            "먹을",
+            "먹어요"
+          ],
+          "answer": 1,
+          "explanation": "V-(으)ㄴ N."
+        },
+        {
+          "prompt": "적다 + cam kết?",
+          "options": [
+            "적도록 할게요",
+            "적어요도록 할게요",
+            "적은도록 할게요",
+            "적다도록 할게요"
+          ],
+          "answer": 0,
+          "explanation": "Gốc + 도록 하다."
+        },
+        {
+          "prompt": "식습관 nghĩa?",
+          "options": [
+            "Tư thế",
+            "Thói quen ăn uống",
+            "Giấc ngủ",
+            "Cơ bắp"
+          ],
+          "answer": 1,
+          "explanation": "식습관."
+        }
+      ],
+      "expansion": [
+        {
+          "ko": "써요.",
+          "vi": "Viết.",
+          "reading": "써요",
+          "guide": "sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "쓰다",
+          "change": "ㅡ lược",
+          "note": "Câu gốc"
+        },
+        {
+          "ko": "일기를 써요.",
+          "vi": "Viết nhật ký.",
+          "reading": "일기를 써요",
+          "guide": "il-gi-reul sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N을/를",
+          "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
+          "note": "Đối tượng"
+        },
+        {
+          "ko": "생활을 기록하기 위해 일기를 써요.",
+          "vi": "Viết nhật ký để ghi lại sinh hoạt.",
+          "reading": "생화를 기로카기 위해 일기를 써요",
+          "guide": "saeng-hwa-reul gi-ro-ka-gi wi-hae il-gi-reul sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-기 위해",
+          "change": "Nối ㄹ; bật hơi",
+          "note": "Mục đích"
+        },
+        {
+          "ko": "생활을 기록하기 위해 매일 저녁에 일기를 써요.",
+          "vi": "Mỗi tối viết nhật ký để ghi lại sinh hoạt.",
+          "reading": "생화를 기로카기 위해 매일 저녀게 일기를 써요",
+          "guide": "saeng-hwa-reul gi-ro-ka-gi wi-hae mae-il jeo-nyeo-ge il-gi-reul sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-기 위해; N에",
+          "change": "Nối ㄹ, ㄱ; bật hơi",
+          "note": "Tần suất và thời điểm"
+        }
+      ],
+      "contentDesign": {
+        "context": "Nhật ký một ngày sinh hoạt, đặt lịch và vận động",
+        "recallPolicy": "Đề mới; tái sử dụng kiến thức có chủ đích."
+      },
+      "charts": [
+        {
+          "title": "건강 표현 · Mẫu giao tiếp trọng tâm",
+          "note": "Nghe lại sau khi làm đề.",
+          "cells": [
+            "아파요",
+            "아프니까",
+            "있으면",
+            "하지 마세요",
+            "기르기 위해",
+            "하는 게 좋아요",
+            "자는 동안",
+            "꺼 보세요",
+            "먹지 않아요",
+            "적도록 할게요"
           ],
           "audio": true
         }
@@ -6315,13 +8115,13 @@
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
-          "ko": "예약 시간이 바뀌면 전화해 주세요.",
-          "vi": "Nếu giờ hẹn thay đổi xin gọi.",
-          "reading": "예약 시가니 바뀌면 전화해 주세요",
-          "guide": "ye-yak si-ga-ni ba-kkwi-myeon jeon-hwa-hae ju-se-yo",
+          "ko": "예약을 변경하려면 접수처에 전화해 주세요.",
+          "vi": "Muốn đổi lịch, xin gọi quầy đăng ký.",
+          "reading": "예야글 변경하려면 접쑤처에 전화해 주세요",
+          "guide": "ye-ya-geul byeon-gyeong-ha-ryeo-myeon jeop-ssu-cheo-e jeon-hwa-hae ju-se-yo",
           "pos": "Câu / cụm từ",
-          "form": "V-면",
-          "change": "Nối ㄴ",
+          "form": "V-(으)려면; N에",
+          "change": "Nối ㄱ; căng hóa",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -6359,7 +8159,7 @@
         {
           "prompt": "Nếu đổi giờ hẹn thì làm gì?",
           "answer": "Gọi điện.",
-          "note": "예약 시간이 바뀌면 전화해 주세요."
+          "note": "예약을 변경하려면 접수처에 전화해 주세요."
         }
       ]
     },
@@ -6606,6 +8406,113 @@
           "prompt": "Vì sao tối không ăn vặt?",
           "answer": "Vì no.",
           "note": "저녁에는 배가 불러서 간식을 먹지 않았어요."
+        }
+      ]
+    },
+    {
+      "title": "건강과 생활 일기 · Nhật ký sinh hoạt",
+      "lines": [
+        {
+          "ko": "저는 이번 주부터 생활 일기를 쓰고 있어요.",
+          "vi": "Từ tuần này tôi viết nhật ký sinh hoạt.",
+          "reading": "저는 이번 주부터 생활 일기를 쓰고 이써요",
+          "guide": "jeo-neun i-beon ju-bu-teo saeng-hwal il-gi-reul sseu-go i-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N부터; V-고 있다",
+          "change": "Nối ㅆ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "어제 아침에는 헬스장에 갔어요.",
+          "vi": "Sáng hôm qua tôi đến gym.",
+          "reading": "어제 아치메는 헬스장에 가써요",
+          "guide": "eo-je a-chi-me-neun hel-seu-jang-e ga-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N에; 과거",
+          "change": "Nối ㅁ, ㅆ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "체력을 기르기 위해 러닝머신에서 걸었어요.",
+          "vi": "Tôi đi bộ trên máy để nâng thể lực.",
+          "reading": "체려글 기르기 위해 러닝머시네서 거러써요",
+          "guide": "che-ryeo-geul gi-reu-gi wi-hae reo-ning-meo-si-ne-seo geo-reo-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-기 위해; 걷다",
+          "change": "Nối ㄱ, ㄴ, ㄹ, ㅆ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "점심시간에 쉬는 동안 친구와 이야기했어요.",
+          "vi": "Trong lúc nghỉ trưa tôi nói chuyện với bạn.",
+          "reading": "점심시가네 쉬는 동안 친구와 이야기해써요",
+          "guide": "jeom-sim-si-ga-ne swi-neun dong-an chin-gu-wa i-ya-gi-hae-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-는 동안",
+          "change": "Nối ㄴ, ㅆ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "저녁에는 먹은 음식과 식사 시간을 적었어요.",
+          "vi": "Tối tôi ghi món đã ăn và giờ ăn.",
+          "reading": "저녀게는 머근 음식꽈 식싸 시가늘 저거써요",
+          "guide": "jeo-nyeo-ge-neun meo-geun eum-sik-kkwa sik-ssa si-ga-neul jeo-geo-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-(으)ㄴ N; N과",
+          "change": "Nối ㄱ, ㄴ; căng hóa",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "밤 열한 시에 잠들고 아침 여섯 시에 일어났어요.",
+          "vi": "Tôi ngủ lúc 11 giờ tối và dậy 6 giờ sáng.",
+          "reading": "밤 열한 시에 잠들고 아침 여섣 씨에 이러나써요",
+          "guide": "bam yeol-han si-e jam-deul-go a-chim yeo-seot ssi-e i-reo-na-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-고; 시간에",
+          "change": "Căng hóa; nối ㄹ, ㅆ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "오늘은 목이 아프니까 오전에 진료를 예약했어요.",
+          "vi": "Hôm nay đau họng nên đặt lịch khám sáng.",
+          "reading": "오느른 모기 아프니까 오전에 질료를 예야캐써요",
+          "guide": "o-neu-reun mo-gi a-peu-ni-kka o-jeon-e jil-lyo-reul ye-ya-kae-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "A-니까; 과거",
+          "change": "Nối ㄹ, ㄱ; đồng hóa ㄹ; bật hơi",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "내일도 생활 기록을 계속 쓰도록 할 거예요.",
+          "vi": "Mai tôi cũng sẽ cố tiếp tục viết nhật ký.",
+          "reading": "내일도 생활 기로글 계속 쓰도록 할 꺼예요",
+          "guide": "nae-il-do saeng-hwal gi-ro-geul gye-sok sseu-do-rok hal kkeo-ye-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-도록 하다",
+          "change": "Nối ㄱ; căng hóa",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Bắt đầu viết nhật ký khi nào?",
+          "answer": "Từ tuần này.",
+          "note": "저는 이번 주부터 생활 일기를 쓰고 있어요."
+        },
+        {
+          "prompt": "Mục đích đi bộ trên máy?",
+          "answer": "Nâng thể lực.",
+          "note": "체력을 기르기 위해 러닝머신에서 걸었어요."
+        },
+        {
+          "prompt": "Ngủ khoảng bao nhiêu tiếng theo mốc trong bài?",
+          "answer": "Bảy tiếng (11 giờ tối–6 giờ sáng).",
+          "note": "밤 열한 시에 잠들고 아침 여섯 시에 일어났어요."
+        },
+        {
+          "prompt": "Vì sao hôm nay đặt lịch khám?",
+          "answer": "Đau họng.",
+          "note": "오늘은 목이 아프니까 오전에 진료를 예약했어요."
         }
       ]
     }
