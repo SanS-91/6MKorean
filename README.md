@@ -106,3 +106,6 @@ Home restores the spacious hero and keeps two distinct Roadmap/Review paths. Six
 
 ## Phase 3C.1A — Google Korean voice preference
 - Main learning audio prefers Google 한국의 when available, independent of dialogue roles; natural pitch, Korean-only fallback, and one-main-voice dialogue option. See [Google voice update](docs/AUDIO_GOOGLE_PRIORITY.md).
+
+## Phase 3C.2 — Relationship & honorifics (Day 067–072)
+- Five new lessons and review, 90 minutes/day; 72 days published. See [batch QA](docs/PHASE_3C_2_RELEASE.md).

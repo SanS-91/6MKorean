@@ -1,0 +1,5 @@
+# Phase 3C.2 — Day 067–072
+
+Source: month-03-content-matrix.json and month-03-batch-067-072-authoring.json. Five 90-minute lessons plus review. 140 vocabulary exposures (110 teaching + 30 retrieval), 85 examples, 50 listening items, 62 dialogue turns, 31 reading sentences, 38 translation/correction tasks (12 connected paragraphs, one each direction per day), 70 quiz questions, 24 expansion steps. Named speakers, grammar-specific examples and new contexts. Day 70 사과 (apology) separated from earlier apple sense. Reuse existing sense keys for prior vocabulary with equivalent meanings. Audio standard inherited; no engine changes.
+
+QA: 569 local JS structural assertions passed, 0 overlap groups within permitted threshold. Updated published index incrementally from existing index with learning engine expand; full rebuild verification is separate. Reading forms include manually supplied annotations and conservative within-word derivation for missing readings; connected speech and Korean editorial/native listening verification remain pending. No claim of fully verified Korean phonetics. No progress reset.
