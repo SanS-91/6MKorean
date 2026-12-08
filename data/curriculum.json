@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "curriculum-design-not-lesson-content",
   "language": "vi-KR",
   "target": "TOPIK cấp 4 (aspirational)",
@@ -90,7 +90,7 @@
         "다"
       ],
       "grammar": "Ghép khối âm tiết CV",
-      "output": "Đọc 12 âm tiết đơn",
+      "output": "Đọc 12 âm tiết đơn; kiểm tra đầu vào ngắn tùy chọn (không tính điểm TOPIK)",
       "recallDays": [],
       "vocabularyTarget": null
     },
@@ -810,7 +810,11 @@
         23,
         16
       ],
-      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn"
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        29
+      ]
     },
     {
       "day": 31,
@@ -855,7 +859,7 @@
         "반찬",
         "계산"
       ],
-      "grammar": "A-아/어하다 nhận diện; N보다; 더/덜",
+      "grammar": "A-아/어하다 (cảm xúc/sở thích thích hợp, không áp dụng tùy tiện); N보다; 더/덜",
       "output": "Nhận xét khẩu vị, yêu cầu tính tiền",
       "recallDays": [
         31,
@@ -1595,7 +1599,11 @@
         53,
         46
       ],
-      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn"
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        59
+      ]
     },
     {
       "day": 61,
@@ -1797,7 +1805,7 @@
         "설레다",
         "상대"
       ],
-      "grammar": "V/A-는/-(으)ㄴ 것 같다; V-고 싶다",
+      "grammar": "V-는 것 같다; A-(으)ㄴ 것 같다; V-고 싶다",
       "output": "Nói về buổi hẹn và cảm nhận",
       "recallDays": [
         67,
@@ -2380,7 +2388,11 @@
         83,
         76
       ],
-      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn"
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        89
+      ]
     },
     {
       "day": 91,
@@ -2452,7 +2464,7 @@
         "따르다",
         "권하다"
       ],
-      "grammar": "V-(으)ㄴ 다음에; V-도록 하다",
+      "grammar": "V-(으)ㄴ 다음에; V-도록 하다 (hướng dẫn/nhắc nhở)",
       "output": "Mô phỏng bữa ăn và phép lịch sự",
       "recallDays": [
         92,
@@ -2870,7 +2882,7 @@
         "조건",
         "집주인"
       ],
-      "grammar": "V-(으)ㄴ/는지; V/A-는/(으)ㄴ지 알아보다",
+      "grammar": "V-는지; A-(으)ㄴ지; N인지; 알아보다",
       "output": "Hỏi thông tin căn nhà",
       "recallDays": [
         106,
@@ -2950,7 +2962,7 @@
         "학기",
         "장학금"
       ],
-      "grammar": "V-기 마련이다; V-느라고 ôn",
+      "grammar": "V-느라고 ôn; V-기 마련이다 (nhận diện khái quát)",
       "output": "Kể một ngày học tập",
       "recallDays": [
         111,
@@ -3165,7 +3177,11 @@
         113,
         106
       ],
-      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn"
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        119
+      ]
     },
     {
       "day": 121,
@@ -3950,7 +3966,11 @@
         143,
         136
       ],
-      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn"
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "cumulativeScope": [
+        1,
+        149
+      ]
     },
     {
       "day": 151,
@@ -4022,7 +4042,7 @@
         "선택",
         "상황"
       ],
-      "grammar": "V/A-았/었더라면; V/A-(으)ㄴ/는다면",
+      "grammar": "V/A-았/었더라면; V-ㄴ/는다면; A-다면",
       "output": "Nói cách xử lý nếu kế hoạch thay đổi",
       "recallDays": [
         152,
@@ -4735,7 +4755,26 @@
         173,
         166
       ],
-      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn"
+      "output": "Đánh giá cuối khóa tích lũy Day 001–179; nghe, đọc, viết/dịch, nói; đối chiếu đầu vào và lập kế hoạch học tiếp. Đề TOPIK II đầy đủ tính giờ riêng.",
+      "cumulativeScope": [
+        1,
+        179
+      ]
     }
-  ]
+  ],
+  "assumptions": {
+    "minutesPerDay": 90,
+    "coreVocabularySlots": 2190,
+    "coreVocabularySlotsMeaning": "planned exposures, not unique verified headwords",
+    "seedMeaning": "illustrative candidate words; expand and deduplicate at lesson-authoring stage",
+    "reviewSpacingDays": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "assessment": "Monthly cumulative spiral; Day 180 covers all 180 days. Full timed TOPIK mock is separate.",
+    "grammarNotation": "V=verb; A=descriptive verb/adjective; N=noun; combined patterns are shorthand to be expanded by conjugation and tense in lessons."
+  }
 }
