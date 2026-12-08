@@ -4859,15 +4859,15 @@
           "explanation": "Thuần Hàn."
         },
         {
-          "prompt": "Cách đọc thường dùng trong bài cho 1 kg?",
+          "prompt": "Nếu dùng hệ số Hán Hàn, đọc 1 kg như thế nào?",
           "options": [
-            "하나 킬로그램",
+            "이 킬로그램",
             "일 킬로그램",
-            "하나 킬로그램",
-            "한 개 킬로그램"
+            "삼 킬로그램",
+            "십 킬로그램"
           ],
           "answer": 1,
-          "explanation": "일 킬로그램 là dạng số Hán Hàn thường dùng; 한 킬로그램 cũng có thể gặp trong giao tiếp."
+          "explanation": "일 (1) + 킬로그램. Trong hội thoại cũng có thể gặp 한 킬로그램 (hệ số thuần Hàn), nhưng câu này yêu cầu số Hán Hàn."
         },
         {
           "prompt": "할인 nghĩa?",
@@ -4986,7 +4986,8 @@
           ],
           "audio": true
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "day": 35,
@@ -5281,7 +5282,7 @@
           "form": "늦어요 [느저요]",
           "note": "배달이 늦다",
           "change": "ㅈ cuối đọc t",
-          "review": false
+          "review": true
         },
         {
           "ko": "기다리다",
