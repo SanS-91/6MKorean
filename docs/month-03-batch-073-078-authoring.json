@@ -1,0 +1,369 @@
+[
+  {
+    "day": 73,
+    "subtitle": "Kỷ niệm thời thơ ấu",
+    "context": "Về quê thăm lại khu phố cũ và kể chuyện tuổi thơ với người thân.",
+    "roles": [
+      "지민",
+      "사촌"
+    ],
+    "grammar": [
+      [
+        "V/A-(으)ㄹ 때",
+        "Khi, vào lúc",
+        "Gốc có patchim (trừ ㄹ) + -을 때, không patchim hoặc ㄹ + -ㄹ 때 (ㄹ giữ nguyên). Danh từ + 때. -았/었을 때 nhấn mạnh sự việc đã xảy ra; thì của cả câu còn phụ thuộc ngữ cảnh.",
+        "먹다 때 → 먹을 때; 살을 때 → 살 때."
+      ],
+      [
+        "V-곤 하다",
+        "Thói quen lặp lại",
+        "Gốc động từ + -곤 하다. -곤 했어요 kể thói quen trong quá khứ; -곤 해요 diễn tả thói quen hiện tại. Không dùng cho một sự việc xảy ra duy nhất.",
+        "한 번 갔곤 했어요 → 한 번 갔어요."
+      ]
+    ],
+    "v": "어릴 때|Khi còn nhỏ|P|어릴 때 살던 집|어릴 때\n기억|Ký ức, trí nhớ|N|기억이 나다\n추억|Kỷ niệm|N|추억을 떠올리다\n자라다|Lớn lên|V|자라요\n놀이터|Sân chơi|N|놀이터에서 놀다|노리터\n고향|Quê hương|N|고향에 가다\n어린이|Trẻ em|N|어린이 공원\n옛날|Ngày xưa|N|옛날 이야기|옌날\n시골|Nông thôn|N|시골에서 살다\n동네|Khu phố|N|동네 친구\n초등학교|Trường tiểu học|N|초등학교에 다니다|초등학꾜\n친구|Bạn bè|N|친구와 놀다\n놀다|Chơi|V|놀아요\n기억하다|Nhớ|V|기억해요|기어카다\n떠올리다|Gợi nhớ, nghĩ tới|V|떠올려요\n그립다|Nhớ nhung|A|그리워요|그립따\n잊다|Quên|V|잊어요|읻따\n소중하다|Quý giá|A|소중해요\n장난감|Đồ chơi|N|장난감을 모으다\n방학|Kỳ nghỉ học|N|여름 방학\n자주|Thường xuyên|ADV|자주 만나다\n어린 시절|Thời thơ ấu|N|어린 시절의 추억",
+    "ex": "어릴 때 시골에서 살았어요.|Khi còn nhỏ tôi sống ở quê.|어릴 때 시고레서 사라써요\n학교에 갈 때 친구를 만났어요.|Khi đi học tôi gặp bạn.|학꾜에 갈 때 친구를 만나써요\n비가 올 때 집에서 놀았어요.|Khi trời mưa tôi chơi ở nhà.|비가 올 때 지베서 노라써요\n기분이 좋을 때 노래를 불러요.|Khi tâm trạng tốt tôi hát.|기부니 조을 때 노래를 불러요\n초등학생이었을 때 자전거를 배웠어요.|Khi còn là học sinh tiểu học tôi học đi xe đạp.|초등학쌩이어쓸 때 자전거를 배워써요\n방학마다 할머니 댁에 가곤 했어요.|Mỗi kỳ nghỉ tôi thường đến nhà bà.|방항마다 할머니 대게 가곤 해써요\n저녁에 가족과 산책하곤 했어요.|Buổi tối tôi thường đi dạo cùng gia đình.|저녀게 가족꽈 산채카곤 해써요\n친구들과 공을 차곤 했어요.|Tôi thường đá bóng cùng bạn.|친구들과 공을 차곤 해써요\n요즘도 옛날 사진을 보곤 해요.|Dạo này tôi vẫn thường xem ảnh cũ.|요즘도 옌날 사지늘 보곤 해요\n가끔 어린 시절을 떠올려요.|Đôi khi tôi nhớ lại tuổi thơ.|가끔 어린 시저를 떠올려요\n고향의 바다가 그리워요.|Tôi nhớ biển quê hương.|고향에 바다가 그리워요\n그날의 기억은 소중해요.|Ký ức ngày đó rất quý giá.|그나레 기어근 소중해요\n동네가 많이 변했어요.|Khu phố đã thay đổi nhiều.|동네가 마니 변해써요\n이 장난감은 아직도 가지고 있어요.|Tôi vẫn giữ món đồ chơi này.|이 장난가믄 아직또 가지고 이써요\n그때 일을 잊지 못해요.|Tôi không thể quên chuyện khi ấy.|그때 이를 읻찌 모태요",
+    "dialog": "여기 기억나요?|Bạn nhớ nơi này không?|여기 기엉나요\n네, 어릴 때 여기서 자주 놀았어요.|Có, hồi nhỏ tôi thường chơi ở đây.|네 어릴 때 여기서 자주 노라써요\n저쪽에 놀이터가 있었죠?|Phía kia từng có sân chơi nhỉ?|저쪼게 노리터가 이썯쬬\n맞아요. 학교가 끝나면 거기 가곤 했어요.|Đúng. Tan học tôi thường đến đó.|마자요 학꾜가 끈나면 거기 가곤 해써요\n여름에는 뭐 했어요?|Mùa hè bạn làm gì?|여르메는 뭐 해써요\n친구들과 강에서 놀곤 했어요.|Tôi thường chơi ở sông với bạn.|친구들과 강에서 놀곤 해써요\n그때 친구들과 아직 연락해요?|Bạn còn liên lạc với những người bạn đó không?|그때 친구들과 아직 열라캐요\n두 명과 가끔 연락해요.|Tôi đôi khi liên lạc với hai người.|두 명과 가끔 열라캐요\n다음에 함께 만나면 좋겠네요.|Lần sau cùng gặp lại thì hay nhỉ.|다으메 함께 만나면 조켄네요\n좋아요. 옛날 이야기를 나누고 싶어요.|Được. Tôi muốn trò chuyện về ngày xưa.|조아요 옌날 이야기를 나누고 시퍼요",
+    "read": "저는 바닷가 작은 마을에서 자랐어요.|Tôi lớn lên ở một làng nhỏ ven biển.|저는 바닫까 자근 마으레서 자라써요\n방학이 되면 아버지와 낚시를 하곤 했어요.|Đến kỳ nghỉ tôi thường câu cá cùng bố.|방하기 되면 아버지와 낙씨를 하곤 해써요\n고기를 못 잡을 때도 재미있었어요.|Ngay cả khi không câu được cá cũng vui.|고기를 몯 짜블 때도 재미이써써요\n지금은 다른 도시에 살아요.|Bây giờ tôi sống ở thành phố khác.|지그믄 다른 도시에 사라요\n바다를 볼 때마다 그 시절이 생각나요.|Mỗi khi nhìn biển tôi lại nhớ thời đó.|바다를 볼 때마다 그 시저리 생강나요",
+    "rq": [
+      [
+        "Người kể lớn lên ở đâu?",
+        "Làng nhỏ ven biển.",
+        0
+      ],
+      [
+        "Thường làm gì với bố vào kỳ nghỉ?",
+        "Câu cá.",
+        1
+      ],
+      [
+        "Điều gì gợi nhớ thời đó?",
+        "Nhìn thấy biển.",
+        4
+      ]
+    ],
+    "listen": "어렸을 때 강아지를 키웠어요.|Hồi nhỏ tôi nuôi chó.|어려쓸 때 강아지를 키워써요|Nuôi con gì?|Chó.\n일요일마다 시장에 가곤 했어요.|Mỗi chủ nhật tôi thường đi chợ.|이료일마다 시자네 가곤 해써요|Thói quen ngày nào?|Chủ nhật.\n열 살 때 처음 수영을 배웠어요.|Tôi học bơi lần đầu lúc mười tuổi.|열 쌀 때 처음 수영을 배워써요|Bao nhiêu tuổi?|Mười tuổi.\n저는 옛날 편지를 모았어요.|Tôi đã sưu tập thư cũ.|저는 옌날 편지를 모아써요|Sưu tập gì?|Thư cũ.\n어머니가 바쁘실 때 제가 동생을 돌봤어요.|Khi mẹ bận tôi chăm em.|어머니가 바쁘실 때 제가 동생을 돌봐써요|Ai chăm em?|Người nói.\n그 골목을 지나면 추억이 떠올라요.|Đi qua ngõ đó thì kỷ niệm hiện về.|그 골모글 지나면 추어기 떠올라요|Điều gì hiện về?|Kỷ niệm.\n겨울에는 눈사람을 만들곤 했어요.|Mùa đông tôi thường nặn người tuyết.|겨우레는 눈싸라믈 만들곤 해써요|Hoạt động gì?|Nặn người tuyết.\n졸업할 때 친구에게 사진을 줬어요.|Khi tốt nghiệp tôi tặng ảnh cho bạn.|조러팔 때 친구에게 사지늘 줘써요|Tặng gì?|Ảnh.",
+    "tr": "Khi mệt tôi thường nghe nhạc.|피곤할 때 음악을 듣곤 해요.|피곤할 때 으마글 듣꼰 해요\nHồi nhỏ tôi thường đọc truyện tranh.|어릴 때 만화책을 읽곤 했어요.|어릴 때 만화채글 일꼰 해써요\nTôi nhớ con đường đi học ngày xưa.|옛날에 학교에 가던 길이 그리워요.|옌나레 학꾜에 가던 기리 그리워요\nSửa câu: 밥을 먹다 때 전화가 왔어요.|밥을 먹을 때 전화가 왔어요.|바블 머글 때 전화가 와써요\nDịch đoạn: Khi còn nhỏ tôi sống gần công viên. Vào cuối tuần tôi thường chơi với em. Những kỷ niệm đó rất quý giá.|어릴 때 공원 근처에서 살았어요. 주말에는 동생과 놀곤 했어요. 그 추억은 정말 소중해요.|어릴 때 공원 근처에서 사라써요 주마레는 동생과 놀곤 해써요 그 추어근 정말 소중해요\nKR|초등학교에 다닐 때 매일 걸어서 집에 왔어요. 친구와 길에서 이야기를 나누곤 했어요. 지금도 그 길이 그리워요.|Khi học tiểu học tôi đi bộ về nhà mỗi ngày. Tôi thường trò chuyện với bạn trên đường. Bây giờ vẫn nhớ con đường đó.|초등학꾜에 다닐 때 매일 거러서 지베 와써요 친구와 기레서 이야기를 나누곤 해써요 지금도 그 기리 그리워요",
+    "quiz": "Khi ăn?|먹을 때|먹다 때|먹는 때|Gốc có patchim + -을 때.\nKhi sống?|살 때|살을 때|사는을 때|Gốc kết thúc ㄹ giữ ㄹ.\nThói quen quá khứ?|놀곤 했어요|한 번 놀았어요|놀고 싶어요|-곤 했다 biểu đạt lặp lại trong quá khứ.\nKỷ niệm?|추억|약속|요청|추억 là kỷ niệm.\nQuê hương?|고향|고백|공간|고향 chỉ quê hương.\nDạng 해요 của 그립다?|그리워요|그립어요|그립해요|ㅂ bất quy tắc.\nKỳ nghỉ học?|방학|방문|방향|방학 là kỳ nghỉ.\nTừ mang nghĩa lớn lên?|자라다|자다|잊다|자라다 là lớn lên.\nĐọc 옛날?|옌날|옛날|옌랄|Âm cuối ㄷ đồng hóa trước ㄴ.\nCâu kể một lần duy nhất?|어제 한 번 갔어요|매주 가곤 했어요|자주 가곤 해요|-곤 하다 không dùng cho một lần duy nhất.",
+    "speak": [
+      "Kể 90 giây về tuổi thơ: quê, trường, một người bạn và hai thói quen.",
+      "Mô tả một tấm ảnh cũ bằng -(으)ㄹ 때 và -곤 했어요.",
+      "Đặt ba câu hỏi về tuổi thơ cho người đối thoại."
+    ],
+    "exp": "놀곤 했어요.|Tôi thường chơi.|놀곤 해써요\n친구와 놀곤 했어요.|Tôi thường chơi với bạn.|친구와 놀곤 해써요\n방과 후에 친구와 놀곤 했어요.|Sau giờ học tôi thường chơi với bạn.|방과 후에 친구와 놀곤 해써요\n어릴 때 방과 후에 친구와 놀곤 했어요.|Hồi nhỏ sau giờ học tôi thường chơi với bạn.|어릴 때 방과 후에 친구와 놀곤 해써요"
+  },
+  {
+    "day": 74,
+    "subtitle": "Những lần đầu tiên",
+    "context": "Phỏng vấn sau buổi thuyết trình tiếng Hàn đầu tiên; kể trải nghiệm, kết quả và bài học.",
+    "roles": [
+      "유나",
+      "민수"
+    ],
+    "grammar": [
+      [
+        "V-(으)ㄴ 적이 있어요/없어요",
+        "Đã từng/chưa từng",
+        "Gốc động từ không patchim + -ㄴ 적, có patchim + -은 적; ㄹ rụng trước ㄴ. Diễn tả kinh nghiệm từng có, không đồng nhất với mốc thời gian của quá khứ đơn.",
+        "가다 → 간 적; 만들다 → 만든 적; 먹다 → 먹은 적."
+      ],
+      [
+        "V-게 되다",
+        "Dần trở thành, có dịp làm",
+        "Gốc động từ + -게 되다. Nhấn mạnh kết quả, hoàn cảnh hoặc quá trình dẫn đến hành động mới, khác với chủ động quyết định -기로 하다.",
+        "한국어를 배우다 → 한국어를 배우게 됐어요."
+      ]
+    ],
+    "v": "처음|Lần đầu, ban đầu|N|처음 만나다\n경험|Kinh nghiệm, trải nghiệm|N|경험을 쌓다\n도전|Thử thách|N|새로운 도전\n실패|Thất bại|N|실패를 겪다\n성공|Thành công|N|성공을 거두다\n낯설다|Xa lạ|A|낯설어요|낟썰다\n경험하다|Trải nghiệm|V|경험해요\n처음으로|Lần đầu tiên|ADV|처음으로 발표하다|처으므로\n도전하다|Thử sức|V|도전해요\n성공하다|Thành công|V|성공해요\n실패하다|Thất bại|V|실패해요\n시도하다|Thử thực hiện|V|시도해요\n떨리다|Run, hồi hộp|V|떨려요\n두렵다|Sợ hãi|A|두려워요|두렵따\n배우다|Học|V|배워요\n과정|Quá trình|N|배우는 과정\n결과|Kết quả|N|결과를 확인하다|결과\n자신감|Sự tự tin|N|자신감을 얻다\n기회|Cơ hội|N|기회를 얻다\n실수|Sai sót|N|실수를 하다|실쑤\n낯선 환경|Môi trường xa lạ|N|낯선 환경에 적응하다|낟썬 환경\n발표|Thuyết trình|N|발표를 하다",
+    "ex": "혼자 해외여행을 한 적이 있어요.|Tôi từng du lịch nước ngoài một mình.|혼자 해외여행을 한 저기 이써요\n한국 음식을 만든 적이 있어요.|Tôi từng làm món Hàn.|한궁 음시글 만든 저기 이써요\n스키를 탄 적이 없어요.|Tôi chưa từng trượt tuyết.|스키를 탄 저기 업써요\n외국인과 일한 적이 있어요.|Tôi từng làm việc với người nước ngoài.|외구긴과 일한 저기 이써요\n그 책을 읽은 적이 없어요.|Tôi chưa từng đọc cuốn sách đó.|그 채글 일근 저기 업써요\n친구 덕분에 춤을 배우게 됐어요.|Nhờ bạn tôi có dịp học nhảy.|친구 덕뿌네 추믈 배우게 돼써요\n회사에서 영어를 쓰게 됐어요.|Tôi bắt đầu dùng tiếng Anh ở công ty.|회사에서 영어를 쓰게 돼써요\n우연히 그 선생님을 만나게 됐어요.|Tình cờ tôi có dịp gặp giáo viên đó.|우연히 그 선생니믈 만나게 돼써요\n새로운 팀에서 일하게 됐어요.|Tôi có dịp làm việc ở nhóm mới.|새로운 티메서 일하게 돼써요\n처음에는 정말 떨렸어요.|Lúc đầu tôi thực sự hồi hộp.|처으메는 정말 떨려써요\n낯선 환경이 조금 두려웠어요.|Môi trường lạ khiến tôi hơi sợ.|낟썬 환경이 조금 두려워써요\n실패를 통해 많이 배웠어요.|Tôi học được nhiều qua thất bại.|실패를 통해 마니 배워써요\n작은 성공 덕분에 자신감이 생겼어요.|Nhờ thành công nhỏ tôi có tự tin.|자근 성공 덕뿌네 자신가미 생겨써요\n다른 방법을 시도해 봤어요.|Tôi thử một phương pháp khác.|다른 방버블 시도해 봐써요\n결과보다 과정이 중요해요.|Quá trình quan trọng hơn kết quả.|결과보다 과저이 중요해요",
+    "dialog": "한국어로 발표한 적이 있어요?|Bạn từng thuyết trình bằng tiếng Hàn chưa?|한구거로 발표한 저기 이써요\n오늘 처음 해 봤어요.|Hôm nay tôi thử lần đầu.|오늘 처음 해 봐써요\n어떻게 발표하게 됐어요?|Sao bạn có dịp thuyết trình?|어떠케 발표하게 돼써요\n수업에서 기회가 생겼어요.|Tôi có cơ hội trong lớp.|수어베서 기회가 생겨써요\n많이 긴장했어요?|Bạn căng thẳng nhiều không?|마니 긴장해써요\n네, 처음에 말을 잊어버렸어요.|Có, lúc đầu tôi quên mất lời.|네 처으메 마를 이저버려써요\n그다음에는 어땠어요?|Sau đó thế nào?|그다으메는 어때써요\n친구들이 도와줘서 끝까지 했어요.|Bạn bè giúp nên tôi làm đến cuối.|친구드리 도와줘서 끋까지 해써요\n다시 도전하고 싶어요?|Bạn muốn thử sức lại không?|다시 도전하고 시퍼요\n네, 다음에는 더 자연스럽게 말하고 싶어요.|Có, lần sau tôi muốn nói tự nhiên hơn.|네 다으메는 더 자연스럽께 말하고 시퍼요",
+    "read": "작년에 처음으로 혼자 여행했어요.|Năm ngoái tôi đi du lịch một mình lần đầu.|장녀네 처으므로 혼자 여행해써요\n처음에는 길을 찾기가 어려웠어요.|Ban đầu khó tìm đường.|처으메는 기를 찯끼가 어려워써요\n현지 사람에게 길을 물어봤어요.|Tôi hỏi đường người địa phương.|현지 사라메게 기를 무러봐써요\n그 경험으로 혼자서도 여행할 수 있다는 자신감이 생겼어요.|Trải nghiệm đó cho tôi tự tin có thể du lịch một mình.|그 경허므로 혼자서도 여행할 쑤 읻따는 자신가미 생겨써요\n이제는 새로운 도전을 즐기게 됐어요.|Giờ tôi dần thích thử thách mới.|이제는 새로운 도전을 즐기게 돼써요",
+    "rq": [
+      [
+        "Lần đầu du lịch một mình khi nào?",
+        "Năm ngoái.",
+        0
+      ],
+      [
+        "Ban đầu khó điều gì?",
+        "Tìm đường.",
+        1
+      ],
+      [
+        "Trải nghiệm đem lại điều gì?",
+        "Sự tự tin.",
+        3
+      ]
+    ],
+    "listen": "저는 한복을 입어 본 적이 있어요.|Tôi từng mặc hanbok.|저는 한보글 이버 본 저기 이써요|Từng thử gì?|Mặc hanbok.\n매운 음식을 먹은 적이 없어요.|Tôi chưa từng ăn món cay.|매운 음시글 머근 저기 업써요|Đã từng ăn món cay chưa?|Chưa.\n동료 덕분에 등산을 시작하게 됐어요.|Nhờ đồng nghiệp tôi bắt đầu leo núi.|동료 덕뿌네 등사늘 시자카게 돼써요|Nhờ ai?|Đồng nghiệp.\n처음에는 두 번이나 실패했어요.|Ban đầu tôi thất bại tới hai lần.|처으메는 두 버니나 실패해써요|Thất bại mấy lần?|Hai lần.\n어제는 새로운 요리를 시도했어요.|Hôm qua tôi thử nấu món mới.|어제는 새로운 요리를 시도해써요|Thử gì?|Món ăn mới.\n외국에서 산 적이 있어요.|Tôi từng sống ở nước ngoài.|외구게서 산 저기 이써요|Đã từng sống ở đâu?|Nước ngoài.\n선생님의 권유로 대회에 나가게 됐어요.|Do giáo viên khuyên, tôi có dịp thi đấu.|선생니메 궈뉴로 대회에 나가게 돼써요|Vì sao tham gia?|Giáo viên khuyên.\n결과는 좋지 않았지만 많이 배웠어요.|Kết quả không tốt nhưng tôi học được nhiều.|결과는 조치 아낟찌만 마니 배워써요|Người nói thu được gì?|Học được nhiều.",
+    "tr": "Tôi chưa từng làm bánh mì.|빵을 만든 적이 없어요.|빵을 만든 저기 업써요\nNhờ người bạn tôi bắt đầu học tiếng Hàn.|친구 덕분에 한국어를 배우게 됐어요.|친구 덕뿌네 한구거를 배우게 돼써요\nTôi từng đi tàu đêm.|밤기차를 탄 적이 있어요.|밤기차를 탄 저기 이써요\nSửa: 한국에 가는 적이 있어요 (kinh nghiệm).|한국에 간 적이 있어요.|한구게 간 저기 이써요\nDịch đoạn: Hôm nay tôi lần đầu tham gia cuộc thi. Ban đầu tôi run. Tuy thất bại nhưng tôi học được nhiều.|오늘 처음으로 대회에 참가했어요. 처음에는 떨렸어요. 실패했지만 많이 배웠어요.|오늘 처으므로 대회에 참가해써요 처으메는 떨려써요 실패핻찌만 마니 배워써요\nKR|새 직장에 들어가서 새로운 프로그램을 쓰게 됐어요. 처음에는 어려웠어요. 이제는 자신감이 생겼어요.|Sau khi vào chỗ làm mới tôi bắt đầu dùng phần mềm mới. Lúc đầu khó. Giờ tôi có tự tin.|새 직짱에 드러가서 새로운 프로그램을 쓰게 돼써요 처으메는 어려워써요 이제는 자신가미 생겨써요",
+    "quiz": "Đã từng ăn?|먹은 적이 있어요|먹는 적이 있어요|먹을 적이 있어요|Kinh nghiệm dùng -은 적.\nĐã từng sống?|산 적이 있어요|살은 적이 있어요|사는 적이 있어요|ㄹ rụng trước ㄴ.\nChưa từng đi?|간 적이 없어요|가는 적이 없어요|갈 적이 있어요|Phủ định kinh nghiệm với 없다.\nBắt đầu làm do hoàn cảnh?|일하게 됐어요|일하고 싶어요|일할 뻔했어요|-게 되다 nhấn mạnh thay đổi.\nThất bại?|실패|성공|기회|실패 là thất bại.\nTự tin?|자신감|추억|걱정|자신감 là sự tự tin.\nDạng 해요 của 두렵다?|두려워요|두렵어요|두렵해요|ㅂ bất quy tắc.\nĐọc 낯설다?|낟썰다|낯설다|나설다|Âm cuối ㄷ và căng âm ㅅ.\nCơ hội?|기회|기억|기분|기회 là cơ hội.\nĐã từng làm đồ gốm?|도자기를 만든 적이 있어요|도자기를 만들은 적이 있어요|도자기를 만드는 적이 있어요|만들다 rụng ㄹ trước ㄴ.",
+    "speak": [
+      "Kể một trải nghiệm lần đầu: hoàn cảnh, cảm xúc, kết quả, bài học.",
+      "Phỏng vấn người bạn: hỏi ba câu đã từng/chưa từng.",
+      "Nói về một việc bạn bắt đầu làm nhờ người khác hoặc hoàn cảnh."
+    ],
+    "exp": "배우게 됐어요.|Tôi bắt đầu học.|배우게 돼써요\n요리를 배우게 됐어요.|Tôi bắt đầu học nấu ăn.|요리를 배우게 돼써요\n친구 덕분에 요리를 배우게 됐어요.|Nhờ bạn tôi bắt đầu học nấu ăn.|친구 덕뿌네 요리를 배우게 돼써요\n새로운 친구 덕분에 한국 요리를 배우게 됐어요.|Nhờ bạn mới tôi bắt đầu học nấu món Hàn.|새로운 친구 덕뿌네 한궁 요리를 배우게 돼써요"
+  },
+  {
+    "day": 75,
+    "subtitle": "Sự thay đổi của bản thân",
+    "context": "So sánh thói quen trước và sau khi chuyển nơi làm việc, thích nghi và phát triển bản thân.",
+    "roles": [
+      "수현",
+      "나영"
+    ],
+    "grammar": [
+      [
+        "A-아/어지다",
+        "Trở nên, thay đổi trạng thái",
+        "Tính từ + -아/어지다: 크다 → 커지다, 좋다 → 좋아지다, 편하다 → 편해지다. Chia bất quy tắc trước nguyên âm: 춥다 → 추워지다. Không dùng -게 되다 thay cho mọi tính từ.",
+        "조용하다 → 조용해졌어요."
+      ],
+      [
+        "V-게 되다",
+        "Thay đổi hành động/thói quen",
+        "Gốc động từ + -게 되다. So sánh A-아/어지다 (trạng thái) với V-게 되다 (việc bắt đầu làm hoặc trở thành thói quen).",
+        "건강해졌어요 (trạng thái); 운동하게 됐어요 (hành động)."
+      ]
+    ],
+    "v": "변화|Sự thay đổi|N|변화가 생기다\n습관|Thói quen|N|습관을 바꾸다|습꽌\n익숙하다|Quen thuộc|A|익숙해요|익쑤카다\n달라지다|Trở nên khác|V|달라져요\n적응하다|Thích nghi|V|적응해요|저긍하다\n예전|Trước đây|N|예전과 다르다\n변하다|Thay đổi|V|변해요\n적응|Sự thích nghi|N|적응이 필요하다|저긍\n변화하다|Biến đổi|V|변화해요\n습관화하다|Biến thành thói quen|V|습관화해요|습꽌화하다\n익숙해지다|Trở nên quen|V|익숙해져요|익쑤캐지다\n예전보다|So với trước đây|ADV|예전보다 건강하다\n요즘|Dạo này|N|요즘 바쁘다\n꾸준히|Đều đặn|ADV|꾸준히 연습하다\n발전하다|Phát triển, tiến bộ|V|발전해요|발쩐하다\n개선하다|Cải thiện|V|개선해요\n줄이다|Giảm bớt|V|줄여요|주리다\n늘다|Tăng, tiến bộ|V|늘어요\n자신감|Sự tự tin|N|자신감이 생기다\n생활 방식|Lối sống|N|생활 방식을 바꾸다|생활 방식\n규칙적이다|Có tính điều độ|A|규칙적인 생활|규칙쩌기다\n건강해지다|Trở nên khỏe mạnh|V|건강해져요",
+    "ex": "요즘 날씨가 따뜻해졌어요.|Dạo này thời tiết ấm lên.|요즘 날씨가 따뜨태져써요\n예전보다 건강해졌어요.|Tôi khỏe hơn trước.|예전보다 건강해져써요\n일이 조금 쉬워졌어요.|Công việc trở nên dễ hơn một chút.|이리 조금 쉬워져써요\n방이 깨끗해졌어요.|Căn phòng sạch hơn.|방이 깨끄태져써요\n말하기가 자연스러워졌어요.|Việc nói trở nên tự nhiên hơn.|말하기가 자연스러워져써요\n매일 아침을 먹게 됐어요.|Tôi bắt đầu ăn sáng mỗi ngày.|매일 아치믈 먹께 돼써요\n퇴근 후에 책을 읽게 됐어요.|Tôi bắt đầu đọc sách sau giờ làm.|퇴근 후에 채글 일께 돼써요\n요즘 버스 대신 걸어가게 됐어요.|Dạo này tôi chuyển sang đi bộ thay xe buýt.|요즘 버스 대신 거러가게 돼써요\n한국어로 일기를 쓰게 됐어요.|Tôi bắt đầu viết nhật ký bằng tiếng Hàn.|한구거로 일기를 쓰게 돼써요\n새로운 생활 방식에 적응했어요.|Tôi đã thích nghi với lối sống mới.|새로운 생활 방시게 저긍해써요\n운동이 점점 익숙해져요.|Tôi dần quen tập thể dục.|운동이 점점 익쑤캐져요\n커피를 마시는 양을 줄였어요.|Tôi đã giảm lượng cà phê uống.|커피를 마시는 양을 주려써요\n한국어 실력이 많이 늘었어요.|Năng lực tiếng Hàn đã tiến bộ nhiều.|한구거 실려기 마니 느러써요\n잠자는 습관을 개선하고 싶어요.|Tôi muốn cải thiện thói quen ngủ.|잠자는 습꽈늘 개선하고 시퍼요\n작은 변화가 자신감을 줘요.|Thay đổi nhỏ đem lại tự tin.|자근 변화가 자신가믈 줘요",
+    "dialog": "새 회사 생활은 어때요?|Cuộc sống ở công ty mới thế nào?|새 회사 생화른 어때요\n처음보다 많이 편해졌어요.|Thoải mái hơn lúc đầu nhiều.|처음보다 마니 편해져써요\n출근 시간도 달라졌어요?|Giờ đi làm cũng thay đổi à?|출근 시간도 달라져써요\n네, 일찍 일어나게 됐어요.|Vâng, tôi bắt đầu dậy sớm.|네 일찍 이러나게 돼써요\n아침에 시간이 많아졌겠네요.|Chắc buổi sáng có nhiều thời gian hơn nhỉ.|아치메 시가니 마나젇껜네요\n그래서 간단한 운동을 해요.|Vì thế tôi tập nhẹ.|그래서 간단한 운동을 해요\n동료들과도 친해졌어요?|Bạn cũng thân hơn với đồng nghiệp rồi à?|동료들과도 친해져써요\n네, 점심을 같이 먹게 됐어요.|Vâng, chúng tôi bắt đầu ăn trưa cùng nhau.|네 점시믈 가치 먹께 돼써요\n좋은 변화가 많네요.|Có nhiều thay đổi tốt nhỉ.|조은 변화가 만네요\n맞아요. 아직 적응하는 중이지만 즐거워요.|Đúng vậy. Vẫn đang thích nghi nhưng vui.|마자요 아직 저긍하는 중이지만 즐거워요",
+    "read": "저는 예전에 밤늦게까지 휴대폰을 봤어요.|Trước đây tôi xem điện thoại đến khuya.|저는 예저네 밤늗께까지 휴대포늘 봐써요\n그래서 아침마다 피곤했어요.|Vì vậy sáng nào cũng mệt.|그래서 아침마다 피곤해써요\n한 달 전부터 잠들기 전에 책을 읽기 시작했어요.|Từ một tháng trước tôi bắt đầu đọc sách trước khi ngủ.|한 달 전부터 잠들기 저네 채글 일끼 시자캐써요\n잠자는 시간이 규칙적이게 됐어요.|Giờ ngủ đã trở nên điều độ.|잠자는 시가니 규칙쩌기게 돼써요\n지금은 아침 기분도 훨씬 좋아졌어요.|Giờ tâm trạng buổi sáng tốt hơn nhiều.|지그믄 아침 기분도 훨씬 조아져써요",
+    "rq": [
+      [
+        "Trước đây có thói quen gì?",
+        "Xem điện thoại đến khuya.",
+        0
+      ],
+      [
+        "Thay đổi bắt đầu khi nào?",
+        "Một tháng trước.",
+        2
+      ],
+      [
+        "Kết quả buổi sáng thế nào?",
+        "Tâm trạng tốt hơn.",
+        4
+      ]
+    ],
+    "listen": "이사한 뒤에 집이 넓어졌어요.|Sau khi chuyển nhà, nhà rộng hơn.|이사한 뒤에 지비 널버져써요|Điều gì rộng hơn?|Nhà.\n매주 친구와 운동하게 됐어요.|Tôi bắt đầu tập cùng bạn mỗi tuần.|매주 친구와 운동하게 돼써요|Tập với ai?|Bạn.\n겨울이 되면 해가 짧아져요.|Vào mùa đông ngày ngắn đi.|겨우리 되면 해가 짤바져요|Điều gì ngắn đi?|Thời gian ban ngày.\n예전에는 택시를 자주 탔지만 요즘은 지하철을 타요.|Trước thường đi taxi nhưng giờ đi tàu điện.|예저네는 택씨를 자주 탇찌만 요즈믄 지하처를 타요|Giờ đi bằng gì?|Tàu điện.\n연습 덕분에 발음이 좋아졌어요.|Nhờ luyện tập phát âm tốt hơn.|연습 덕뿌네 바라미 조아져써요|Nhờ gì?|Luyện tập.\n새로운 업무에 이제 익숙해졌어요.|Giờ tôi đã quen công việc mới.|새로운 엄무에 이제 익쑤캐져써요|Đã thích nghi với gì?|Công việc mới.\n한 달 동안 간식을 줄였어요.|Trong một tháng tôi giảm ăn vặt.|한 달 동안 간시글 주려써요|Giảm gì?|Đồ ăn vặt.\n요즘은 혼자서도 발표할 수 있게 됐어요.|Dạo này tôi đã có thể tự thuyết trình.|요즈믄 혼자서도 발표할 쑤 읻께 돼써요|Đã có thể làm gì?|Tự thuyết trình.",
+    "tr": "Căn bếp trở nên sáng hơn.|부엌이 밝아졌어요.|부어키 발가져써요\nTôi bắt đầu học vào buổi sáng.|아침에 공부하게 됐어요.|아치메 공부하게 돼써요\nTôi dần quen với thành phố mới.|새로운 도시에 점점 익숙해져요.|새로운 도시에 점점 익쑤캐져요\nSửa: 날씨가 춥어졌어요.|날씨가 추워졌어요.|날씨가 추워져써요\nDịch đoạn: Trước đây tôi không tập thể dục. Gần đây tôi bắt đầu đi bộ mỗi ngày. Sức khỏe tôi đã tốt hơn.|예전에는 운동하지 않았어요. 요즘은 매일 걷게 됐어요. 건강이 좋아졌어요.|예저네는 운동하지 아나써요 요즈믄 매일 걷께 돼써요 건강이 조아져써요\nKR|처음에는 회의에서 말하기가 어려웠어요. 동료들과 자주 이야기하게 됐어요. 지금은 말하기가 편해졌어요.|Lúc đầu khó phát biểu trong cuộc họp. Tôi bắt đầu thường xuyên trò chuyện với đồng nghiệp. Giờ việc nói đã thoải mái hơn.|처으메는 회의에서 말하기가 어려워써요 동료들과 자주 이야기하게 돼써요 지그믄 말하기가 편해져써요",
+    "quiz": "Trở nên to hơn?|커졌어요|크아졌어요|커게 됐어요|크다 rụng ㅡ.\nTrở nên lạnh hơn?|추워졌어요|춥어졌어요|춥게 졌어요|ㅂ bất quy tắc.\nBắt đầu đọc sách do thay đổi?|책을 읽게 됐어요|책을 읽어졌어요|책을 읽다 졌어요|V-게 되다.\nThói quen?|습관|약속|기억|습관 là thói quen.\nThích nghi?|적응하다|실패하다|거절하다|적응하다 là thích nghi.\nGiảm lượng đường?|설탕의 양을 줄여요|설탕의 양을 늘려요|설탕의 양을 잊어요|줄이다 là giảm.\nĐọc 익숙하다?|익쑤카다|익숙하다|익쑤가다|Căng âm ㅅ và ㄱ+ㅎ thành ㅋ.\nTrở nên yên tĩnh?|조용해졌어요|조용하아졌어요|조용한 졌어요|하다 → 해지다.\nSo với trước?|예전보다|처음부터|다음번에|예전보다 so sánh với trước.\nCâu chỉ thay đổi trạng thái?|건강해졌어요|운동하게 됐어요|운동하기로 했어요|A-아/어지다.",
+    "speak": [
+      "So sánh bản thân trước và sau khi học tiếng Hàn, dùng ba cặp trạng thái/hành động.",
+      "Kể một thói quen bạn đã thay đổi và tác động của nó.",
+      "Phỏng vấn đồng nghiệp về việc thích nghi ở nơi làm mới."
+    ],
+    "exp": "편해졌어요.|Đã thoải mái hơn.|편해져써요\n생활이 편해졌어요.|Cuộc sống đã thoải mái hơn.|생화리 편해져써요\n예전보다 생활이 편해졌어요.|Cuộc sống đã thoải mái hơn trước.|예전보다 생화리 편해져써요\n새 동네에 익숙해져서 예전보다 생활이 편해졌어요.|Vì đã quen khu phố mới nên cuộc sống thoải mái hơn trước.|새 동네에 익쑤캐져서 예전보다 생화리 편해져써요"
+  },
+  {
+    "day": 76,
+    "subtitle": "Dự định và ước mơ",
+    "context": "Chia sẻ kế hoạch học tiếng Hàn và mục tiêu cá nhân với bạn học; biến mục tiêu thành hành động.",
+    "roles": [
+      "서연",
+      "도윤"
+    ],
+    "grammar": [
+      [
+        "V-(으)려고",
+        "Để, định làm",
+        "Không patchim hoặc ㄹ + -려고, patchim khác ㄹ + -으려고. Dùng chỉ mục đích hoặc ý định của chủ thể; -려고 해요 là định làm. Không nhầm với -기 위해서 trong mọi ngữ cảnh.",
+        "배우다 → 배우려고; 읽다 → 읽으려고."
+      ],
+      [
+        "V-기로 하다",
+        "Quyết định, thống nhất sẽ làm",
+        "Gốc động từ + -기로 하다, thường dùng -기로 했어요 khi đã quyết định hoặc hai bên đã thống nhất. Phủ định: -지 않기로 하다. Phân biệt -려고 하다 (ý định) và -기로 하다 (quyết định).",
+        "매일 읽다 → 매일 읽기로 했어요."
+      ]
+    ],
+    "v": "꿈|Ước mơ|N|꿈을 이루다\n목표|Mục tiêu|N|목표를 세우다|목표\n이루다|Thực hiện, đạt được|V|이뤄요\n계획|Kế hoạch|N|계획을 세우다\n기대|Sự kỳ vọng|N|기대가 크다\n노력하다|Nỗ lực|V|노력해요|노려카다\n결심하다|Quyết tâm|V|결심해요|결씸하다\n실천하다|Thực hành, thực hiện|V|실천해요\n계획하다|Lên kế hoạch|V|계획해요|계훼카다\n준비하다|Chuẩn bị|V|준비해요\n미래|Tương lai|N|미래를 준비하다\n장래|Tương lai, triển vọng|N|장래 희망|장내\n희망|Hy vọng|N|희망을 갖다\n이루어지다|Được thực hiện, thành hiện thực|V|이루어져요\n열심히|Chăm chỉ|ADV|열심히 공부하다|열씸히\n꾸준하다|Đều đặn, bền bỉ|A|꾸준해요\n도전|Thử thách|N|도전을 시작하다\n과정|Quá trình|N|성장의 과정\n성취|Thành tựu|N|성취감을 느끼다\n포기하다|Từ bỏ|V|포기해요\n가능성|Khả năng, tiềm năng|N|가능성이 높다|가능썽\n목표를 세우다|Đặt mục tiêu|P|목표를 세워요",
+    "ex": "한국어를 배우려고 학원에 등록했어요.|Tôi đăng ký lớp để học tiếng Hàn.|한구거를 배우려고 하궈네 등노캐써요\n건강을 지키려고 매일 걸어요.|Để giữ sức khỏe tôi đi bộ mỗi ngày.|건강을 지키려고 매일 거러요\n책을 읽으려고 도서관에 갔어요.|Tôi đến thư viện để đọc sách.|채글 일그려고 도서과네 가써요\n돈을 모으려고 아르바이트를 해요.|Tôi làm thêm để tiết kiệm tiền.|도늘 모으려고 아르바이트를 해요\n주말에 부모님을 뵈려고 해요.|Tôi định thăm bố mẹ cuối tuần.|주마레 부모니믈 뵈려고 해요\n매일 단어를 열 개씩 외우기로 했어요.|Tôi quyết định học mười từ mỗi ngày.|매일 다너를 열 개씩 외우기로 해써요\n친구와 주말마다 만나기로 했어요.|Tôi và bạn thống nhất gặp mỗi cuối tuần.|친구와 주말마다 만나기로 해써요\n밤에는 커피를 마시지 않기로 했어요.|Tôi quyết định không uống cà phê ban đêm.|바메는 커피를 마시지 안키로 해써요\n이번 달에 시험을 보기로 했어요.|Tôi quyết định thi trong tháng này.|이번 다레 시허믈 보기로 해써요\n일단 작은 목표부터 세워요.|Trước hết đặt mục tiêu nhỏ.|일딴 자근 목표부터 세워요\n꿈을 이루려면 시간이 필요해요.|Để đạt ước mơ cần thời gian.|꾸믈 이루려면 시가니 피료해요\n계획을 실천하는 것이 중요해요.|Thực hiện kế hoạch là điều quan trọng.|계훼글 실천하는 거시 중요해요\n매일 조금씩 노력하고 있어요.|Tôi đang nỗ lực từng chút mỗi ngày.|매일 조금씩 노려카고 이써요\n성취감을 느끼고 싶어요.|Tôi muốn cảm nhận thành tựu.|성취가믈 느끼고 시퍼요\n어렵더라도 쉽게 포기하지 않을 거예요.|Dù khó tôi sẽ không dễ từ bỏ.|어렵떠라도 쉽께 포기하지 아늘 꺼예요",
+    "dialog": "올해 목표가 뭐예요?|Mục tiêu năm nay là gì?|올해 목표가 뭐예요\n한국어로 자연스럽게 말하고 싶어요.|Tôi muốn nói tiếng Hàn tự nhiên.|한구거로 자연스럽께 말하고 시퍼요\n어떤 계획을 세웠어요?|Bạn đã đặt kế hoạch gì?|어떤 계훼글 세워써요\n매일 한 시간씩 공부하기로 했어요.|Tôi quyết định học mỗi ngày một giờ.|매일 한 시간씩 공부하기로 해써요\n듣기 연습도 할 거예요?|Bạn cũng sẽ luyện nghe chứ?|듣끼 연습또 할 꺼예요\n네, 출근할 때 한국어 방송을 들으려고 해요.|Vâng, tôi định nghe chương trình tiếng Hàn khi đi làm.|네 출근할 때 한구거 방소을 드르려고 해요\n주말에는 어떻게 공부해요?|Cuối tuần bạn học thế nào?|주마레는 어떠케 공부해요\n친구와 대화 연습을 하기로 했어요.|Tôi đã thống nhất luyện hội thoại với bạn.|친구와 대화 연스블 하기로 해써요\n좋네요. 같이 꾸준히 해 봐요.|Hay nhỉ. Cùng cố gắng đều đặn nhé.|존네요 가치 꾸준히 해 봐요\n네, 작은 목표부터 이루고 싶어요.|Vâng, tôi muốn đạt từng mục tiêu nhỏ.|네 자근 목표부터 이루고 시퍼요",
+    "read": "저는 내년에 혼자 한국을 여행하려고 해요.|Tôi định năm sau du lịch Hàn Quốc một mình.|저는 내녀네 혼자 한구글 여행하려고 해요\n여행 전에 한국어를 더 배우기로 했어요.|Tôi quyết định học thêm tiếng Hàn trước chuyến đi.|여행 저네 한구거를 더 배우기로 해써요\n매주 토요일에 회화 수업을 듣기로 했어요.|Tôi quyết định học hội thoại mỗi thứ bảy.|매주 토요이레 회화 수어블 듣끼로 해써요\n집에서는 식당과 교통 표현을 연습해요.|Ở nhà tôi luyện cách nói trong nhà hàng và giao thông.|지베서는 식땅과 교통 표혀늘 연스패요\n작은 성공을 쌓아서 목표를 이루고 싶어요.|Tôi muốn tích lũy thành công nhỏ để đạt mục tiêu.|자근 성공을 싸아서 목표를 이루고 시퍼요",
+    "rq": [
+      [
+        "Mục tiêu năm sau?",
+        "Du lịch Hàn Quốc một mình.",
+        0
+      ],
+      [
+        "Học hội thoại ngày nào?",
+        "Thứ bảy.",
+        2
+      ],
+      [
+        "Ở nhà luyện chủ đề gì?",
+        "Nhà hàng và giao thông.",
+        3
+      ]
+    ],
+    "listen": "일찍 자려고 휴대폰을 껐어요.|Tôi tắt điện thoại để ngủ sớm.|일찍 자려고 휴대포늘 꺼써요|Tắt điện thoại nhằm mục đích gì?|Ngủ sớm.\n이번 주부터 수영을 배우기로 했어요.|Tôi quyết định học bơi từ tuần này.|이번 주부터 수영을 배우기로 해써요|Bắt đầu khi nào?|Tuần này.\n자격증을 따려고 공부하고 있어요.|Tôi đang học để lấy chứng chỉ.|자격쯩을 따려고 공부하고 이써요|Mục đích?|Lấy chứng chỉ.\n다음 달에는 여행을 가지 않기로 했어요.|Tôi quyết định tháng sau không đi du lịch.|다음 다레는 여행을 가지 안키로 해써요|Đã quyết định gì?|Không đi du lịch.\n미래를 위해 매달 돈을 모아요.|Tôi tiết kiệm tiền mỗi tháng cho tương lai.|미래를 위해 매달 도늘 모아요|Tần suất?|Mỗi tháng.\n친구와 내일 아홉 시에 만나기로 했어요.|Tôi và bạn hẹn gặp lúc chín giờ ngày mai.|친구와 내일 아홉 씨에 만나기로 해써요|Mấy giờ?|Chín giờ.\n건강해지려고 야식을 줄여요.|Tôi giảm ăn đêm để khỏe hơn.|건강해지려고 야시글 주려요|Giảm gì?|Ăn đêm.\n실패해도 포기하지 않을 거예요.|Dù thất bại tôi sẽ không từ bỏ.|실패해도 포기하지 아늘 꺼예요|Cam kết gì?|Không từ bỏ.",
+    "tr": "Tôi đến cửa hàng để mua quà.|선물을 사려고 가게에 갔어요.|선무를 사려고 가게에 가써요\nTôi quyết định dậy lúc sáu giờ mỗi ngày.|매일 여섯 시에 일어나기로 했어요.|매일 여섯 씨에 이러나기로 해써요\nChúng tôi thống nhất học cùng nhau.|우리는 함께 공부하기로 했어요.|우리는 함께 공부하기로 해써요\nSửa: 책을 읽려고 해요.|책을 읽으려고 해요.|채글 일그려고 해요\nDịch đoạn: Tôi muốn nâng cao tiếng Hàn. Tôi quyết định nghe mỗi ngày và nói với bạn mỗi tuần. Tôi sẽ không từ bỏ.|한국어 실력을 높이고 싶어요. 매일 듣고 매주 친구와 말하기로 했어요. 포기하지 않을 거예요.|한구거 실려글 노피고 시퍼요 매일 듣꼬 매주 친구와 말하기로 해써요 포기하지 아늘 꺼예요\nKR|저는 건강해지려고 운동을 시작했어요. 주말에는 일찍 일어나기로 했어요. 작은 목표를 꾸준히 실천하고 있어요.|Tôi bắt đầu tập thể dục để khỏe hơn. Tôi quyết định dậy sớm cuối tuần. Tôi đang kiên trì thực hiện những mục tiêu nhỏ.|저는 건강해지려고 운동을 시자캐써요 주마레는 일찍 이러나기로 해써요 자근 목표를 꾸준히 실천하고 이써요",
+    "quiz": "Để đọc?|읽으려고|읽려고|읽다려고|Patchim ㄺ + -으려고.\nĐịnh đi?|가려고 해요|가으려고 해요|가기려고 해요|Gốc không patchim + -려고.\nĐịnh sống ở Seoul?|서울에 살려고 해요|서울에 살으려고 해요|서울에 살기려고 해요|Gốc ㄹ + -려고.\nĐã quyết định học?|공부하기로 했어요|공부하려고만 해요|공부한 적이 없어요|-기로 했다 biểu thị quyết định.\nQuyết định không uống?|마시지 않기로 했어요|마시지 않으려고 했어요 (ý định)|마시지 않다기로 했어요|Phủ định với -지 않기로.\nMục tiêu?|목표|추억|격려|목표 là mục tiêu.\nĐạt ước mơ?|꿈을 이루다|꿈을 잊다|꿈을 놓치다|이루다 là đạt, thực hiện.\nTừ bỏ?|포기하다|실천하다|노력하다|포기하다 là từ bỏ.\nĐọc 노력하다?|노려카다|노력하다|노려가다|ㄱ+ㅎ thành ㅋ.\nCâu chỉ mục đích?|책을 사려고 서점에 갔어요|책을 산 적이 있어요|책이 비싸졌어요|-려고 nối mục đích với hành động.",
+    "speak": [
+      "Trình bày kế hoạch học ngoại ngữ 1–2 phút: mục tiêu, lịch, lý do và việc đã quyết định.",
+      "Thống nhất lịch luyện tập với bạn học, dùng -기로 했어요.",
+      "Nói ba việc bạn làm để đạt mục tiêu sức khỏe hoặc nghề nghiệp."
+    ],
+    "exp": "공부하기로 했어요.|Tôi quyết định học.|공부하기로 해써요\n매일 공부하기로 했어요.|Tôi quyết định học mỗi ngày.|매일 공부하기로 해써요\n매일 아침에 공부하기로 했어요.|Tôi quyết định học mỗi sáng.|매일 아치메 공부하기로 해써요\n목표를 이루려고 매일 아침에 공부하기로 했어요.|Để đạt mục tiêu tôi quyết định học mỗi sáng.|목표를 이루려고 매일 아치메 공부하기로 해써요"
+  },
+  {
+    "day": 77,
+    "subtitle": "Tiếc nuối và lời hứa",
+    "context": "Lỡ tàu vì không kiểm tra giờ, xin lỗi người bạn đang đợi và cam kết thay đổi.",
+    "roles": [
+      "태민",
+      "지수"
+    ],
+    "grammar": [
+      [
+        "V-(으)ㄹ 걸 그랬어요",
+        "Lẽ ra nên làm",
+        "Gốc có patchim (trừ ㄹ) + -을 걸 그랬다, không patchim/ㄹ + -ㄹ 걸 그랬다 (giữ ㄹ). Diễn tả tiếc nuối về việc đã không làm. -지 말 걸 그랬다: lẽ ra không nên làm.",
+        "일찍 오다 → 일찍 올 걸 그랬어요."
+      ],
+      [
+        "V-겠어요",
+        "Quyết tâm, cam kết",
+        "Gắn -겠- vào gốc động từ để diễn đạt ý chí hoặc cam kết của người nói; trang trọng hơn trong -겠습니다. Phân biệt với -겠- suy đoán đã gặp trước đây, ví dụ 맛있겠어요.",
+        "제가 확인하겠어요 / 확인하겠습니다."
+      ]
+    ],
+    "v": "후회하다|Hối tiếc|V|후회해요\n실수|Sai sót|N|실수를 인정하다|실쑤\n약속|Cuộc hẹn / lời hứa|N|약속을 지키다|약쏙\n기회|Cơ hội|N|기회를 놓치다\n아쉽다|Tiếc nuối|A|아쉬워요|아쉽따\n다시|Lại, một lần nữa|ADV|다시 시작하다\n후회|Sự hối tiếc|N|후회가 남다\n아쉬움|Sự tiếc nuối|N|아쉬움을 느끼다\n실수하다|Mắc lỗi|V|실수해요|실쑤하다\n반성하다|Tự kiểm điểm|V|반성해요\n약속하다|Hứa|V|약속해요|약쏘카다\n지키다|Giữ, tuân thủ|V|지켜요\n어기다|Vi phạm, không giữ|V|어겨요\n놓치다|Bỏ lỡ|V|놓쳐요|노치다\n다시는|Không bao giờ lại (với phủ định)|ADV|다시는 잊지 않다\n반드시|Nhất định|ADV|반드시 확인하다\n앞으로|Từ nay về sau|ADV|앞으로 조심하다|아프로\n다음번|Lần sau|N|다음번에 만나다|다음뻔\n책임|Trách nhiệm|N|책임을 지다|채김\n결정|Quyết định|N|결정을 내리다|결쩡\n선택|Lựa chọn|N|선택을 하다\n미루다|Trì hoãn|V|미뤄요",
+    "ex": "조금 더 일찍 나올 걸 그랬어요.|Lẽ ra tôi nên ra ngoài sớm hơn.|조금 더 일찍 나올 껄 그래써요\n시간표를 미리 볼 걸 그랬어요.|Lẽ ra tôi nên xem thời gian biểu trước.|시간표를 미리 볼 껄 그래써요\n우산을 가져올 걸 그랬어요.|Lẽ ra tôi nên mang ô.|우사늘 가져올 껄 그래써요\n그 말을 하지 말 걸 그랬어요.|Lẽ ra tôi không nên nói lời đó.|그 마를 하지 말 껄 그래써요\n어제 좀 쉴 걸 그랬어요.|Lẽ ra hôm qua tôi nên nghỉ một chút.|어제 좀 쉴 껄 그래써요\n앞으로 시간을 꼭 확인하겠어요.|Từ nay tôi sẽ nhất định kiểm tra giờ.|아프로 시가늘 꼭 화긴하게써요\n다시는 같은 실수를 하지 않겠습니다.|Tôi sẽ không lặp lại sai sót đó.|다시는 가튼 실쑤를 하지 안케씀니다\n제가 책임지고 처리하겠습니다.|Tôi sẽ chịu trách nhiệm xử lý.|제가 채김지고 처리하게씀니다\n다음에는 약속을 꼭 지키겠어요.|Lần sau tôi sẽ nhất định giữ lời hứa.|다으메는 약쏘글 꼭 지키게써요\n기회가 오면 반드시 도전하겠어요.|Khi có cơ hội tôi sẽ nhất định thử sức.|기회가 오면 반드시 도전하게써요\n그 선택을 조금 후회해요.|Tôi hơi hối tiếc về lựa chọn đó.|그 선태글 조금 후회해요\n기차를 놓쳐서 아쉬워요.|Tôi tiếc vì lỡ tàu.|기차를 노쳐서 아쉬워요\n약속을 어겨서 미안해요.|Tôi xin lỗi vì không giữ lời hứa.|약쏘글 어겨서 미안해요\n이번 일을 깊이 반성해요.|Tôi suy ngẫm sâu sắc về việc lần này.|이번 이를 기피 반성해요\n미루지 말고 지금 시작해요.|Đừng trì hoãn, hãy bắt đầu ngay.|미루지 말고 지금 시자캐요",
+    "dialog": "지금 어디예요?|Bây giờ bạn ở đâu?|지금 어디예요\n아직 역에 있어요.|Tôi vẫn ở ga.|아직 여게 이써요\n기차는 탔어요?|Bạn lên tàu chưa?|기차는 타써요\n아니요, 기차를 놓쳤어요.|Chưa, tôi lỡ tàu rồi.|아니요 기차를 노쳐써요\n무슨 일이 있었어요?|Có chuyện gì vậy?|무슨 이리 이써써요\n출발 시간을 잘못 봤어요.|Tôi xem nhầm giờ khởi hành.|출발 시가늘 잘몯 봐써요\n미리 확인할 걸 그랬네요.|Lẽ ra nên kiểm tra trước nhỉ.|미리 화긴할 껄 그랜네요\n맞아요. 정말 미안해요.|Đúng. Thật sự xin lỗi.|마자요 정말 미안해요\n다음 기차는 몇 시예요?|Chuyến tiếp theo mấy giờ?|다음 기차는 멷 씨예요\n세 시예요. 이번에는 꼭 확인하겠어요.|Ba giờ. Lần này tôi nhất định kiểm tra.|세 시예요 이번에는 꼭 화긴하게써요\n알겠어요. 역에서 기다릴게요.|Được. Tôi sẽ đợi ở ga.|알게써요 여게서 기다릴께요\n고마워요. 앞으로 더 조심하겠습니다.|Cảm ơn. Từ nay tôi sẽ cẩn thận hơn.|고마워요 아프로 더 조심하게씀니다",
+    "read": "지난달에 중요한 신청 기간을 놓쳤어요.|Tháng trước tôi bỏ lỡ thời hạn đăng ký quan trọng.|지난 다레 중요한 신청 기간을 노쳐써요\n나중에 하려고 계속 미뤘거든요.|Vì tôi cứ trì hoãn để làm sau.|나중에 하려고 계속 미뤋꺼든요\n하루라도 일찍 신청할 걸 그랬어요.|Lẽ ra tôi nên đăng ký sớm dù chỉ một ngày.|하루라도 일찍 신청할 껄 그래써요\n이제는 달력에 중요한 날짜를 적어요.|Giờ tôi ghi ngày quan trọng vào lịch.|이제는 달려게 중요한 날짤를 저거요\n앞으로는 마감 전에 반드시 확인하겠어요.|Từ nay nhất định tôi sẽ kiểm tra trước hạn.|아프로는 마감 저네 반드시 화긴하게써요",
+    "rq": [
+      [
+        "Bỏ lỡ việc gì?",
+        "Thời hạn đăng ký.",
+        0
+      ],
+      [
+        "Vì sao bỏ lỡ?",
+        "Liên tục trì hoãn.",
+        1
+      ],
+      [
+        "Từ nay cam kết gì?",
+        "Kiểm tra trước hạn.",
+        4
+      ]
+    ],
+    "listen": "표를 미리 살 걸 그랬어요.|Lẽ ra tôi nên mua vé trước.|표를 미리 살 껄 그래써요|Tiếc vì chưa làm gì?|Mua vé trước.\n다음부터는 늦지 않겠습니다.|Từ lần sau tôi sẽ không đến muộn.|다음부터는 늗찌 안케씀니다|Cam kết gì?|Không đến muộn.\n좀 더 자세히 물어볼 걸 그랬어요.|Lẽ ra tôi nên hỏi kỹ hơn.|좀 더 자세히 무러볼 껄 그래써요|Lẽ ra nên làm gì?|Hỏi kỹ hơn.\n친구의 생일을 잊어버려서 미안해요.|Tôi xin lỗi vì quên sinh nhật bạn.|친구에 생이를 이저버려서 미안해요|Quên gì?|Sinh nhật.\n제가 반드시 연락하겠습니다.|Tôi nhất định sẽ liên hệ.|제가 반드시 열라카게씀니다|Ai sẽ liên hệ?|Người nói.\n너무 많이 주문하지 말 걸 그랬어요.|Lẽ ra không nên gọi quá nhiều.|너무 마니 주문하지 말 껄 그래써요|Tiếc vì đã làm gì?|Gọi quá nhiều.\n이번 기회를 놓치고 싶지 않아요.|Tôi không muốn bỏ lỡ cơ hội này.|이번 기회를 노치고 십찌 아나요|Không muốn gì?|Bỏ lỡ cơ hội.\n앞으로 약속 시간을 지키겠어요.|Từ nay tôi sẽ giữ đúng giờ hẹn.|아프로 약쏙 씨가늘 지키게써요|Cam kết gì?|Đúng giờ hẹn.",
+    "tr": "Lẽ ra tôi nên mang theo áo khoác.|외투를 가져올 걸 그랬어요.|외투를 가져올 껄 그래써요\nTừ nay tôi sẽ đọc hướng dẫn cẩn thận.|앞으로 안내문을 잘 읽겠습니다.|아프로 안내무늘 잘 일께씀니다\nLẽ ra tôi không nên mua nhiều như vậy.|그렇게 많이 사지 말 걸 그랬어요.|그러케 마니 사지 말 껄 그래써요\nSửa: 일찍 가다 걸 그랬어요.|일찍 갈 걸 그랬어요.|일찍 갈 껄 그래써요\nDịch đoạn: Hôm qua tôi lỡ cuộc hẹn. Lẽ ra tôi nên kiểm tra lịch. Từ nay tôi nhất định sẽ báo trước.|어제 약속에 못 갔어요. 일정을 확인할 걸 그랬어요. 앞으로 반드시 미리 연락하겠습니다.|어제 약쏘게 몯 까써요 일쩡을 화긴할 껄 그래써요 아프로 반드시 미리 열라카게씀니다\nKR|어제 너무 늦게 잤어요. 일찍 잘 걸 그랬어요. 오늘부터는 밤에 휴대폰을 오래 보지 않겠어요.|Hôm qua tôi ngủ quá muộn. Lẽ ra nên ngủ sớm. Từ hôm nay tôi sẽ không xem điện thoại lâu vào ban đêm.|어제 너무 늗께 자써요 일찍 잘 껄 그래써요 오늘부터는 바메 휴대포늘 오래 보지 안케써요",
+    "quiz": "Lẽ ra nên ăn trước?|미리 먹을 걸 그랬어요|미리 먹다 걸 그랬어요|미리 먹은 적이 있어요|Gốc có patchim + -을 걸.\nLẽ ra nên đi?|갈 걸 그랬어요|가을 걸 그랬어요|가는 걸 그랬어요|Gốc không patchim + -ㄹ 걸.\nLẽ ra không nên nói?|말하지 말 걸 그랬어요|말하지 않을 적이 있어요|말하면 안 돼요|-지 말 걸 그랬다.\nTôi sẽ chịu trách nhiệm?|제가 책임지겠습니다|제가 책임질 걸 그랬어요|제가 책임진 적이 없어요|-겠습니다 thể hiện cam kết.\nBỏ lỡ tàu?|기차를 놓치다|기차를 지키다|기차를 이루다|놓치다 là bỏ lỡ.\nKhông giữ lời hứa?|약속을 어기다|약속을 지키다|약속을 이루다|어기다 là vi phạm.\nDạng 해요 của 아쉽다?|아쉬워요|아쉽어요|아쉽해요|ㅂ bất quy tắc.\nNhất định?|반드시|가끔|아직|반드시 nghĩa là nhất định.\nTừ nay về sau?|앞으로|옛날|처음에|앞으로 nói về tương lai.\n-겠어요 trong 제가 하겠어요 mang nghĩa?|Ý chí của người nói|Kinh nghiệm quá khứ|Tiếc nuối|-겠- ở đây biểu thị ý chí.",
+    "speak": [
+      "Kể một việc bạn tiếc nuối và hai điều lẽ ra nên làm.",
+      "Đóng vai người đến muộn: giải thích, nhận trách nhiệm và cam kết.",
+      "Nói ba cam kết cho tuần sau bằng -겠어요 hoặc -겠습니다."
+    ],
+    "exp": "확인할 걸 그랬어요.|Lẽ ra nên kiểm tra.|화긴할 껄 그래써요\n시간을 확인할 걸 그랬어요.|Lẽ ra nên kiểm tra giờ.|시가늘 화긴할 껄 그래써요\n미리 출발 시간을 확인할 걸 그랬어요.|Lẽ ra nên kiểm tra giờ khởi hành trước.|미리 출발 시가늘 화긴할 껄 그래써요\n미리 출발 시간을 확인할 걸 그랬어요. 앞으로 꼭 확인하겠습니다.|Lẽ ra nên kiểm tra giờ khởi hành trước. Từ nay tôi nhất định sẽ kiểm tra.|미리 출발 시가늘 화긴할 껄 그래써요 아프로 꼭 화긴하게씀니다"
+  },
+  {
+    "day": 78,
+    "subtitle": "Tổng ôn 11 – Kỷ niệm và kế hoạch",
+    "context": "Phỏng vấn về quá khứ, hành trình học ngoại ngữ và mục tiêu tương lai; tổng ôn trong ngữ cảnh mới.",
+    "roles": [
+      "인터뷰어",
+      "하린"
+    ],
+    "grammar": [
+      [
+        "-(으)ㄹ 때 / -곤 하다",
+        "Thời điểm và thói quen",
+        "Kể bối cảnh với -(으)ㄹ 때, kể hành động lặp lại với -곤 했어요.",
+        "어릴 때 / 자주 놀곤 했어요."
+      ],
+      [
+        "-(으)ㄴ 적이 있다/없다 / -게 되다",
+        "Trải nghiệm và thay đổi",
+        "Đã từng hay chưa từng, hoàn cảnh dẫn đến hành động mới.",
+        "읽은 적이 있어요 / 읽게 됐어요."
+      ],
+      [
+        "A-아/어지다",
+        "Thay đổi trạng thái",
+        "Chia tính từ theo -아/어지다, phân biệt với V-게 되다.",
+        "어렵다 → 어려워졌어요."
+      ],
+      [
+        "-(으)려고 / -기로 하다",
+        "Mục đích và quyết định",
+        "Mục đích hoặc dự định khác với quyết định đã chốt.",
+        "배우려고 / 배우기로 했어요."
+      ],
+      [
+        "-(으)ㄹ 걸 그랬다 / -겠어요",
+        "Tiếc nuối và cam kết",
+        "Nhìn lại việc đã qua và nêu ý chí cho tương lai.",
+        "일찍 올 걸 그랬어요 / 확인하겠습니다."
+      ]
+    ],
+    "reviewWords": [
+      "기억",
+      "추억",
+      "고향",
+      "그립다",
+      "잊다",
+      "소중하다",
+      "경험",
+      "도전",
+      "실패",
+      "성공",
+      "낯설다",
+      "자신감",
+      "기회",
+      "변화",
+      "습관",
+      "익숙하다",
+      "적응하다",
+      "줄이다",
+      "늘다",
+      "꿈",
+      "목표",
+      "이루다",
+      "계획",
+      "노력하다",
+      "실천하다",
+      "후회하다",
+      "아쉽다",
+      "놓치다",
+      "책임",
+      "선택"
+    ],
+    "ex": "어릴 때 할머니와 시장에 갔어요.|Hồi nhỏ tôi đi chợ cùng bà.|어릴 때 할머니와 시자네 가써요\n저녁마다 그림을 그리곤 했어요.|Mỗi tối tôi thường vẽ tranh.|저녁마다 그리믈 그리곤 해써요\n한국 드라마를 자막 없이 본 적이 있어요.|Tôi từng xem phim Hàn không phụ đề.|한궁 드라마를 자마겁씨 본 저기 이써요\n동아리에 들어가서 기타를 배우게 됐어요.|Vào câu lạc bộ rồi tôi bắt đầu học guitar.|동아리에 드러가서 기타를 배우게 돼써요\n연습을 해서 목소리가 더 커졌어요.|Nhờ luyện tập giọng to hơn.|연스블 해서 목쏘리가 더 커져써요\n시험을 준비하려고 일정을 정했어요.|Tôi đã định lịch để chuẩn bị thi.|시허믈 준비하려고 일쩡을 정해써요\n매주 일요일에 복습하기로 했어요.|Tôi quyết định ôn mỗi Chủ nhật.|매주 이료이레 복쓰파기로 해써요\n작년에 더 열심히 공부할 걸 그랬어요.|Lẽ ra năm ngoái nên học chăm hơn.|장녀네 더 열씸히 공부할 껄 그래써요\n앞으로는 새 표현을 꾸준히 연습하겠어요.|Từ nay tôi sẽ luyện đều các cách nói mới.|아프로는 새 표혀늘 꾸준히 연스파게써요\n예전보다 혼자 말하기가 편해졌어요.|Tôi nói một mình thoải mái hơn trước.|예전보다 혼자 말하기가 편해져써요",
+    "dialog": "어릴 때 어떤 꿈이 있었어요?|Hồi nhỏ bạn có ước mơ gì?|어릴 때 어떤 꾸미 이써써요\n다른 나라를 여행하는 꿈이 있었어요.|Tôi mơ du lịch các nước.|다른 나라를 여행하는 꾸미 이써써요\n그래서 외국어를 배우게 됐어요?|Vì vậy bạn bắt đầu học ngoại ngữ à?|그래서 외구거를 배우게 돼써요\n네, 학교에서 외국 친구를 만났거든요.|Vâng, vì tôi gặp bạn nước ngoài ở trường.|네 학꾜에서 외국 친구를 만낟꺼든요\n혼자 여행한 적도 있어요?|Bạn từng du lịch một mình chưa?|혼자 여행한 적또 이써요\n네, 그 경험으로 자신감이 생겼어요.|Có, trải nghiệm đó giúp tôi tự tin.|네 그 경허므로 자신가미 생겨써요\n아쉬운 점은 없었어요?|Có điều gì tiếc không?|아쉬운 저믄 업써써요\n더 일찍 외국어를 배울 걸 그랬어요.|Lẽ ra tôi nên học ngoại ngữ sớm hơn.|더 일찍 외구거를 배울 껄 그래써요\n앞으로 어떤 계획이 있어요?|Bạn có kế hoạch gì từ nay?|아프로 어떤 계훼기 이써요\n올해는 매주 말하기 연습을 하기로 했어요.|Năm nay tôi quyết định luyện nói mỗi tuần.|올해는 매주 말하기 연스블 하기로 해써요",
+    "read": "저는 어릴 때 가족과 캠핑을 가곤 했어요.|Hồi nhỏ tôi thường đi cắm trại với gia đình.|저는 어릴 때 가족꽈 캠핑을 가곤 해써요\n대학생이 된 뒤에 친구들과 외국을 여행한 적이 있어요.|Sau khi thành sinh viên tôi từng du lịch nước ngoài với bạn.|대학쌩이 된 뒤에 친구들과 외구글 여행한 저기 이써요\n그때 외국어의 중요성을 알게 됐어요.|Khi đó tôi nhận ra tầm quan trọng của ngoại ngữ.|그때 외구거에 중요썽을 알게 돼써요\n요즘은 퇴근 후에 외국어를 공부해요.|Dạo này tôi học ngoại ngữ sau giờ làm.|요즈믄 퇴근 후에 외구거를 공부해요\n내년에는 다른 나라에서 한 달 동안 살기로 했어요.|Năm sau tôi quyết định sống một tháng ở nước khác.|내녀네는 다른 나라에서 한 달 동안 살기로 해써요\n목표를 이루려고 매일 조금씩 노력하겠어요.|Để đạt mục tiêu tôi sẽ nỗ lực từng chút mỗi ngày.|목표를 이루려고 매일 조금씩 노려카게써요",
+    "rq": [
+      [
+        "Hồi nhỏ thường làm gì?",
+        "Cắm trại với gia đình.",
+        0
+      ],
+      [
+        "Trải nghiệm giúp nhận ra gì?",
+        "Tầm quan trọng của ngoại ngữ.",
+        2
+      ],
+      [
+        "Kế hoạch năm sau?",
+        "Sống một tháng ở nước khác.",
+        4
+      ]
+    ],
+    "listen": "어릴 때 할아버지와 낚시를 하곤 했어요.|Hồi nhỏ tôi thường câu cá cùng ông.|어릴 때 하라버지와 낙씨를 하곤 해써요|Thói quen với ai?|Ông.\n저는 해외에서 일한 적이 없어요.|Tôi chưa từng làm ở nước ngoài.|저는 해외에서 일한 저기 업써요|Đã từng chưa?|Chưa.\n이사하면서 요리를 자주 하게 됐어요.|Sau khi chuyển nhà tôi bắt đầu nấu ăn thường xuyên.|이사하면서 요리를 자주 하게 돼써요|Thói quen mới?|Nấu ăn.\n날마다 연습해서 글씨가 예뻐졌어요.|Luyện mỗi ngày nên chữ đẹp hơn.|날마다 연스패서 글씨가 예뻐져써요|Điều gì thay đổi?|Chữ viết.\n여행하려고 여권을 만들었어요.|Tôi làm hộ chiếu để du lịch.|여행하려고 여꿔늘 만드러써요|Mục đích?|Du lịch.\n동생과 매주 같이 달리기로 했어요.|Tôi thống nhất chạy cùng em mỗi tuần.|동생과 매주 가치 달리기로 해써요|Tần suất?|Mỗi tuần.\n그때 사진을 더 많이 찍을 걸 그랬어요.|Lẽ ra lúc đó nên chụp nhiều ảnh hơn.|그때 사지늘 더 마니 찌글 껄 그래써요|Tiếc về điều gì?|Không chụp nhiều ảnh hơn.\n다시는 중요한 날짜를 잊지 않겠습니다.|Tôi sẽ không quên ngày quan trọng nữa.|다시는 중요한 날짤를 읻찌 안케씀니다|Cam kết gì?|Không quên ngày quan trọng.\n친구가 바쁜 것 같아요.|Hình như bạn bận.|친구가 바쁜 걷 까타요|Suy đoán hay khẳng định?|Suy đoán.\n할머니께서 건강해지셨어요.|Bà đã khỏe hơn.|할머니께서 건강해지셔써요|Ai khỏe hơn?|Bà.",
+    "tr": "Hồi nhỏ tôi thường đi xe đạp.|어릴 때 자전거를 타곤 했어요.|어릴 때 자전거를 타곤 해써요\nTôi từng học nhảy.|춤을 배운 적이 있어요.|추믈 배운 저기 이써요\nGiọng tôi trở nên rõ hơn.|제 목소리가 더 또렷해졌어요.|제 목쏘리가 더 또려태져써요\nTôi quyết định học từ vựng mỗi tối.|매일 저녁에 단어를 외우기로 했어요.|매일 저녀게 다너를 외우기로 해써요\nLẽ ra tôi nên hỏi trước.|미리 물어볼 걸 그랬어요.|미리 무러볼 껄 그래써요\nSửa: 책을 읽는 적이 있어요.|책을 읽은 적이 있어요.|채글 일근 저기 이써요\nDịch đoạn: Hồi nhỏ tôi thường nghe nhạc Hàn. Nhờ đó tôi bắt đầu học tiếng Hàn. Từ nay tôi sẽ luyện tập mỗi ngày.|어릴 때 한국 음악을 듣곤 했어요. 그 덕분에 한국어를 배우게 됐어요. 앞으로 매일 연습하겠어요.|어릴 때 한궁 으마글 듣꼰 해써요 그 덕뿌네 한구거를 배우게 돼써요 아프로 매일 연스파게써요\nKR|예전에는 운동을 하지 않았어요. 이제 건강이 좋아져서 기뻐요. 다음 달에는 친구와 함께 달리기로 했어요.|Trước đây tôi không tập thể dục. Giờ sức khỏe tốt hơn nên tôi vui. Tháng sau tôi quyết định chạy cùng bạn.|예저네는 운동을 하지 아나써요 이제 건강이 조아져서 기뻐요 다음 다레는 친구와 함께 달리기로 해써요",
+    "quiz": "Khi còn nhỏ?|어릴 때|어리다 때|어린을 때|Gốc ㄹ + 때.\nKhi đọc sách?|책을 읽을 때|책을 읽다 때|책을 읽는 때|Có patchim + -을 때.\nThường đi dạo hồi trước?|산책하곤 했어요|한 번 산책했어요|산책하고 싶어요|-곤 했다 là thói quen cũ.\nĐã từng làm bánh?|빵을 만든 적이 있어요|빵을 만들은 적이 있어요|빵을 만드는 적이 있어요|ㄹ rụng trước ㄴ.\nChưa từng đi biển?|바다에 간 적이 없어요|바다에 가는 적이 없어요|바다에 갈 적이 없어요|Kinh nghiệm phủ định.\nBắt đầu làm do hoàn cảnh?|일하게 됐어요|일하다 졌어요|일할 걸 그랬어요|-게 되다.\nTrở nên dễ hơn?|쉬워졌어요|쉽어졌어요|쉽게 졌어요|ㅂ bất quy tắc.\nTrở nên sạch hơn?|깨끗해졌어요|깨끗하아졌어요|깨끗한 졌어요|하다 → 해지다.\nĐể học?|배우려고|배우으려고|배우다려고|Không patchim + -려고.\nĐể ăn?|먹으려고|먹려고|먹다려고|Patchim + -으려고.\nĐã quyết định ngủ sớm?|일찍 자기로 했어요|일찍 자는 적이 있어요|일찍 자다기로 했어요|-기로 했다.\nLẽ ra nên gọi?|전화할 걸 그랬어요|전화하다 걸 그랬어요|전화한 적이 있어요|-ㄹ 걸 그랬다.\nLẽ ra không nên trì hoãn?|미루지 말 걸 그랬어요|미루지 않기로 했어요|미루지 않아도 돼요|-지 말 걸 그랬다.\nCam kết kiểm tra?|확인하겠습니다|확인한 적이 있어요|확인할 걸 그랬어요|-겠습니다.\nKỷ niệm?|추억|실패|선택|추억 là kỷ niệm.\nSự tự tin?|자신감|책임|계획|자신감 là tự tin.\nGiảm bớt?|줄이다|늘다|자라다|줄이다 là giảm.\nThực hiện kế hoạch?|계획을 실천하다|계획을 잊다|계획을 놓치다|실천하다 là thực hiện.\nBỏ lỡ cơ hội?|기회를 놓치다|기회를 지키다|기회를 기억하다|놓치다 là bỏ lỡ.\nCâu diễn đạt một quyết định đã chốt?|매일 걷기로 했어요|매일 걸으려고 생각해요|매일 걸을 걸 그랬어요|-기로 했다.",
+    "speak": [
+      "Phỏng vấn 2 phút: tuổi thơ, một trải nghiệm lần đầu, một thay đổi hiện tại.",
+      "Trình bày mục tiêu 6 tháng, hai hành động đã quyết định và lý do.",
+      "Kể một điều tiếc nuối, cách khắc phục và cam kết trong tương lai."
+    ],
+    "exp": "연습하겠어요.|Tôi sẽ luyện tập.|연스파게써요\n매일 연습하겠어요.|Tôi sẽ luyện mỗi ngày.|매일 연스파게써요\n목표를 이루려고 매일 연습하겠어요.|Để đạt mục tiêu tôi sẽ luyện mỗi ngày.|목표를 이루려고 매일 연스파게써요\n실패해도 포기하지 않고 목표를 이루려고 매일 연습하겠어요.|Dù thất bại tôi sẽ không bỏ cuộc và luyện mỗi ngày để đạt mục tiêu.|실패해도 포기하지 안코 목표를 이루려고 매일 연스파게써요"
+  }
+]
