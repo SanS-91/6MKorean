@@ -6,7 +6,7 @@
 - [Machine-readable curriculum](data/curriculum.json)
 - [Lesson authoring and quality standard](docs/LESSON_STANDARD.md)
 
-Status: Phase 3A.1. Days 001–054 are implemented; Day 055–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
+Status: Phase 3A.1. Days 001–060 are implemented; Day 061–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
 90 minutes per day, 270 hours; TOPIK level 4 is an aspirational goal, not a guarantee. Everyday communication, Korean culture, travel, hobbies and relationships take priority over specialized business Korean.
 
 ## Run / preview
@@ -70,3 +70,7 @@ Status: Phase 3A.1. Days 001–054 are implemented; Day 055–180 are roadmap-on
 ## Phase 3B.4 — everyday health and exercise
 - Days 049–054: 100 focus vocabulary slots + 40 review slots, 70 contextual examples, 50 listening tasks, 50 translation tasks (7 paragraph and 6 reverse translation prompts), 70 quiz items, 48 dialogue turns, 38 reading lines in 6 passages, 24 expansion steps and 6 audio charts. 90 minutes/day.
 - Body and symptoms, appointment and pharmacy communication, exercise vocabulary and logs, sleep/rest, and eating habits. Reason, conditions, purpose, temporal clauses, polite prohibitions, suggestions and commitments. Hypothetical language practice, not medical, medication, exercise or nutrition advice. Quiz positions balanced/shuffled; representative RR-based pronunciation; independent native/device QA pending.
+
+## Phase 3B.5 — home and communication; Month 02 assessment
+- Days 055–059: 100 focus vocabulary slots, 60 contextual examples, 40 listening items, 40 writing/translation tasks, 50 quiz items, 40 dialogue turns, 30 reading lines, 20 expansion steps. Day 060: 30 objective questions (10 listening, 10 reading across five passages, 10 language), six writing tasks and three speaking tasks, separately self-scored. 90 minutes/day, cumulative scope Days 001–059, emphasis on Month 02. Objective pass 23/30, separate self-rating; not official TOPIK.
+- Home/furniture, chores, neighborhood, rescheduling, messages and promises. Review vocabulary 50 existing entries. Balanced shuffled answer positions; representative RR-based pronunciation and browser TTS; native/device QA pending. Month 02 complete at content level.

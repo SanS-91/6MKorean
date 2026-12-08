@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "status": "phase-3b.5-draft",
+  "version": "1.0.1",
+  "status": "phase-3b.5",
   "pronunciationNote": "Phiên âm Latin tách âm tiết dựa trên RR và cách đọc Hangul đại diện; biến âm ranh giới từ có thể thay đổi theo nhịp nói.",
   "lessons": [
     {
@@ -415,7 +415,7 @@
           "pos": "Tính từ",
           "form": "넓어요 [널버요] / 넓은 [널븐]",
           "note": "넓은 거실",
-          "change": "ㄼ cuối đọc l; căng hóa",
+          "change": "ㄼ cuối đọc l trong 넓다 [널따]; nối thành [널버요], [널븐].",
           "review": false
         },
         {
@@ -1070,56 +1070,56 @@
         {
           "prompt": "Đặt sofa trong phòng khách?",
           "options": [
-            "거실에 소파를 놓아요.",
             "거실을 소파에 놓아요.",
+            "거실에 소파를 놓아요.",
             "거실에서 소파가 놓아요.",
             "거실이 소파를 놓아요."
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "에 là vị trí đích."
         },
         {
           "prompt": "넓다 + định ngữ?",
           "options": [
-            "넓는",
             "넓은",
+            "넓는",
             "널은",
             "넓어요"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "A có 받침 + 은."
         },
         {
           "prompt": "길다 + định ngữ?",
           "options": [
             "길은",
-            "길는",
             "긴",
+            "길는",
             "길어요"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "ㄹ lược."
         },
         {
           "prompt": "서랍?",
           "options": [
-            "Ngăn kéo",
-            "Sofa",
             "Rèm",
+            "Sofa",
+            "Ngăn kéo",
             "Bếp"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "서랍."
         },
         {
           "prompt": "현관?",
           "options": [
-            "Lối vào nhà",
+            "Nhà thuốc",
             "Phòng ngủ",
             "Sân ga",
-            "Nhà thuốc"
+            "Lối vào nhà"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "현관."
         },
         {
@@ -1136,46 +1136,46 @@
         {
           "prompt": "책상에서 공부해요: 에서 chỉ?",
           "options": [
-            "Nơi hành động",
+            "Lý do",
             "Đích đặt đồ",
             "Thời hạn",
-            "Lý do"
+            "Nơi hành động"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "N에서."
         },
         {
           "prompt": "놓다 + 아요?",
           "options": [
-            "놓아요",
             "놓어요",
+            "놓아요",
             "놓해요",
             "놓다요"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "놓아요 [노아요]."
         },
         {
           "prompt": "Nghe vị trí.",
           "options": [
-            "Cạnh cửa sổ",
-            "Trong tủ",
             "Trước nhà",
+            "Trong tủ",
+            "Cạnh cửa sổ",
             "Bên ngoài"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "창문 옆에.",
           "audio": "창문 옆에 소파를 놓았어요."
         },
         {
           "prompt": "옷장 cách đọc?",
           "options": [
-            "오장",
-            "옷장",
             "옫짱",
+            "옷장",
+            "오장",
             "온장"
           ],
-          "answer": 2,
+          "answer": 0,
           "explanation": "Căng hóa."
         }
       ],
@@ -1651,7 +1651,7 @@
           "guide": "gae-da",
           "pron": "gae-da",
           "pos": "Động từ",
-          "form": "개어요 / 개요",
+          "form": "개요 / 개어 놓다 / 개 놓다",
           "note": "옷을 개다",
           "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
           "review": false
@@ -2319,34 +2319,34 @@
         {
           "prompt": "정리해 놓았어요?",
           "options": [
-            "Đã dọn sẵn",
-            "Đang dọn",
             "Muốn dọn",
+            "Đang dọn",
+            "Đã dọn sẵn",
             "Đừng dọn"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Trạng thái kết quả."
         },
         {
           "prompt": "V-고 나서?",
           "options": [
-            "Sau khi xong",
             "Trong khi",
+            "Sau khi xong",
             "Trước khi",
             "Để làm"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Thứ tự hoàn tất."
         },
         {
           "prompt": "설거지?",
           "options": [
-            "Rửa bát",
+            "Treo rèm",
             "Giặt đồ",
             "Quét sàn",
-            "Treo rèm"
+            "Rửa bát"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "설거지."
         },
         {
@@ -2363,12 +2363,12 @@
         {
           "prompt": "분리수거?",
           "options": [
-            "Thu gom rác phân loại",
             "Mua nội thất",
+            "Thu gom rác phân loại",
             "Gọi điện",
             "Đi chợ"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "분리수거."
         },
         {
@@ -2385,23 +2385,23 @@
         {
           "prompt": "깨끗하다?",
           "options": [
-            "Sạch",
             "Bẩn",
+            "Sạch",
             "Hẹp",
             "Cũ"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "깨끗하다."
         },
         {
           "prompt": "Nghe hành động.",
           "options": [
             "Phơi đồ",
-            "Rửa bát",
             "Vứt rác",
+            "Rửa bát",
             "Lau sàn"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "설거지.",
           "audio": "설거지를 하고 나서 쉬었어요."
         },
@@ -2410,10 +2410,10 @@
           "options": [
             "세타기",
             "세탁기",
-            "세탁끼",
-            "세당기"
+            "세당기",
+            "세탁끼"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "Căng hóa."
         }
       ],
@@ -2927,7 +2927,7 @@
           "pos": "Động từ",
           "form": "들러요 / 들를 거예요",
           "note": "마트에 들르다",
-          "change": "ㅡ lược",
+          "change": "들러요: ㅡ lược trước 어; không phải 르 bất quy tắc thêm ㄹ.",
           "review": false
         }
       ],
@@ -3166,8 +3166,8 @@
         ],
         [
           "A",
-          "이 동네는 살기 편해요?",
-          "Khu này sống tiện không?"
+          "여기에서는 장을 보기 편해요?",
+          "Ở đây mua thực phẩm có tiện không?"
         ],
         [
           "B",
@@ -3225,12 +3225,12 @@
           "change": "ㄷ bất quy tắc"
         },
         {
-          "ko": "이 동네는 살기 편해요?",
-          "reading": "이 동네는 살기 편해요",
-          "guide": "i dong-ne-neun sal-gi pyeon-hae-yo",
+          "ko": "여기에서는 장을 보기 편해요?",
+          "reading": "여기에서는 장을 보기 편해요",
+          "guide": "yeo-gi-e-seo-neun jang-eul bo-gi pyeon-hae-yo",
           "pos": "Câu / cụm từ",
           "form": "V-기 편하다",
-          "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên."
+          "change": "Không biến âm nổi bật."
         },
         {
           "ko": "네, 공원도 있고 교통도 편리해요.",
@@ -3546,56 +3546,56 @@
         {
           "prompt": "집 근처에?",
           "options": [
-            "Gần nhà",
-            "Trên nhà",
             "Trong nhà",
+            "Trên nhà",
+            "Gần nhà",
             "Xa nhà"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "근처."
         },
         {
           "prompt": "타다 + tiện làm?",
           "options": [
-            "타기 편해요",
+            "타고 편해요",
             "타요기 편해요",
             "타는 편해요",
-            "타고 편해요"
+            "타기 편해요"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Gốc + 기."
         },
         {
           "prompt": "가깝다 hiện tại?",
           "options": [
-            "가까워요",
             "가깝아요",
+            "가까워요",
             "가깝어요",
             "가까해요"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "ㅂ bất quy tắc."
         },
         {
           "prompt": "걷다 + 어서?",
           "options": [
             "걷어서",
-            "걸어서",
+            "걸으서",
             "걷아요서",
-            "걸으서"
+            "걸어서"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "ㄷ bất quy tắc."
         },
         {
           "prompt": "우체국?",
           "options": [
-            "Bưu điện",
             "Công viên",
+            "Bưu điện",
             "Thư viện",
             "Nhà ga"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "우체국."
         },
         {
@@ -3612,46 +3612,46 @@
         {
           "prompt": "역에서 집까지?",
           "options": [
-            "Từ ga đến nhà",
-            "Từ nhà tới ga",
             "Gần ga",
+            "Từ nhà tới ga",
+            "Từ ga đến nhà",
             "Đến ga"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "에서…까지."
         },
         {
           "prompt": "멀다 + định ngữ?",
           "options": [
-            "멀은",
             "먼",
+            "멀은",
             "멀는",
             "멀어요"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "ㄹ lược."
         },
         {
           "prompt": "Nghe thời gian đi bộ.",
           "options": [
             "3 phút",
-            "5 phút",
             "7 phút",
+            "5 phút",
             "10 phút"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "칠 분.",
           "audio": "걸어서 칠 분 걸려요."
         },
         {
           "prompt": "편리하다 cách đọc?",
           "options": [
-            "편리하다",
             "펼리하다",
+            "편리하다",
             "편니하다",
             "펼니하다"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "ㄴ+ㄹ→ㄹㄹ."
         }
       ],
@@ -4484,23 +4484,23 @@
         "title": "약속 변경 메시지 · Tin nhắn đổi hẹn",
         "lines": [
           {
-            "ko": "민지 씨, 이번 주 금요일에 만날 수 있어요?",
-            "vi": "Minji, thứ Sáu tuần này gặp được không?",
-            "reading": "민지 씨 이번 주 그묘이레 만날 쑤 이써요",
-            "guide": "min-ji ssi i-beon ju geu-myo-i-re man-nal ssu i-sseo-yo",
+            "ko": "민지 씨, 이번 주 금요일에 만나기로 했죠?",
+            "vi": "Minji, chúng ta đã hẹn gặp thứ Sáu tuần này nhỉ?",
+            "reading": "민지 씨 이번 주 그묘이레 만나기로 핻쬬",
+            "guide": "min-ji ssi i-beon ju geu-myo-i-re man-na-gi-ro haet-jjyo",
             "pos": "Câu / cụm từ",
-            "form": "V-(으)ㄹ 수 있다",
-            "change": "Nối ㅁ, ㄹ; căng hóa",
+            "form": "V-기로 하다; -죠 (mở rộng)",
+            "change": "Nối ㄹ; căng hóa",
             "note": "Nghe, nhắc lại rồi thay thông tin."
           },
           {
-            "ko": "원래 오후 두 시에 만날 거예요.",
-            "vi": "Ban đầu định gặp 2 giờ chiều.",
-            "reading": "월래 오후 두 시에 만날 꺼예요",
-            "guide": "wol-lae o-hu du si-e man-nal kkeo-ye-yo",
+            "ko": "원래 오후 두 시에 만나기로 했어요.",
+            "vi": "Ban đầu đã hẹn gặp lúc 2 giờ chiều.",
+            "reading": "월래 오후 두 시에 만나기로 해써요",
+            "guide": "wol-lae o-hu du si-e man-na-gi-ro hae-sseo-yo",
             "pos": "Câu / cụm từ",
-            "form": "원래; 미래",
-            "change": "Đồng hóa ㄹ; căng hóa",
+            "form": "원래; V-기로 하다",
+            "change": "Đồng hóa ㄹ; nối ㅆ",
             "note": "Nghe, nhắc lại rồi thay thông tin."
           },
           {
@@ -4548,7 +4548,7 @@
           {
             "prompt": "Giờ ban đầu?",
             "answer": "2 giờ chiều.",
-            "note": "원래 오후 두 시에 만날 거예요."
+            "note": "원래 오후 두 시에 만나기로 했어요."
           },
           {
             "prompt": "Giờ đề xuất?",
@@ -4778,7 +4778,8 @@
         "Tình huống: Thương lượng giờ, nơi hẹn và đổi lịch. Tự thay ít nhất ba thông tin.",
         "Soạn tin đổi hẹn gồm xin lỗi, lý do, phương án mới và xác nhận.",
         "Che phiên âm, nghe và ghi lỗi.",
-        "원래 = ban đầu; 지난번 = lần trước; -것 같아요 = có lẽ (cụm mở rộng). -(으)ㄹ래요 dùng giao tiếp gần gũi, không dùng máy móc khi nói với người trên."
+        "원래 = ban đầu; 지난번 = lần trước; -것 같아요 = có lẽ (cụm mở rộng). -(으)ㄹ래요 dùng giao tiếp gần gũi, không dùng máy móc khi nói với người trên.",
+        "-기로 했어요 = đã quyết định/hẹn; -죠? = xác nhận điều đã biết (cụm nhận diện)."
       ],
       "quiz": [
         {
@@ -4796,11 +4797,11 @@
           "prompt": "먹다 + hỏi ý muốn?",
           "options": [
             "먹래요?",
-            "먹을래요?",
             "먹어요래요?",
+            "먹을래요?",
             "먹는다래요?"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "받침 + 을래요."
         },
         {
@@ -4817,12 +4818,12 @@
         {
           "prompt": "다음 주로 미뤄요?",
           "options": [
-            "Dời sang tuần tới",
-            "Hẹn hôm nay",
             "Dời sớm hơn",
+            "Hẹn hôm nay",
+            "Dời sang tuần tới",
             "Hủy hẹn"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "N로 là đích chuyển."
         },
         {
@@ -4839,57 +4840,57 @@
         {
           "prompt": "한가하다?",
           "options": [
-            "Rảnh",
+            "Đói",
             "Bận",
             "Xa",
-            "Đói"
+            "Rảnh"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "한가하다."
         },
         {
           "prompt": "사정이 생겼어요?",
           "options": [
-            "Có việc phát sinh",
             "Hết giờ",
+            "Có việc phát sinh",
             "Đã tới",
             "Đã hủy"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "사정."
         },
         {
           "prompt": "Nghe giờ hẹn.",
           "options": [
             "2 giờ",
-            "3 giờ",
             "5 giờ",
+            "3 giờ",
             "7 giờ"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "다섯 시.",
           "audio": "다섯 시에 만나면 어때요?"
         },
         {
           "prompt": "평일?",
           "options": [
-            "Ngày thường",
             "Cuối tuần",
+            "Ngày thường",
             "Năm sau",
             "Hôm qua"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "평일."
         },
         {
           "prompt": "늦을 것 같아요?",
           "options": [
-            "Có lẽ sẽ muộn",
+            "Không bận",
             "Đã đến sớm",
             "Đã về",
-            "Không bận"
+            "Có lẽ sẽ muộn"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Dự đoán."
         }
       ],
@@ -4979,7 +4980,7 @@
         },
         {
           "title": "-을게요 vs -을 거예요 · Cam kết và dự định",
-          "body": "-(으)ㄹ게요 nhấn mạnh lời hứa/quyết định với người nghe; -(으)ㄹ 거예요 nêu dự định hoặc dự đoán rộng hơn. 줄게요 chỉ người nói giúp, 주세요 là nhờ người khác."
+          "body": "-(으)ㄹ게요 nhấn mạnh lời hứa/quyết định với người nghe; -(으)ㄹ 거예요 nêu dự định hoặc dự đoán rộng hơn. 줄게요 chỉ người nói giúp, 주세요 là nhờ người khác. Ví dụ 내일 전화할 거예요 (dự định) và 제가 전화할게요 (cam kết với bạn)."
         }
       ],
       "grammar": [
@@ -5045,18 +5046,8 @@
           "id": "g59-3",
           "pattern": "-을게요 vs -을 거예요",
           "title": "Cam kết và dự định",
-          "rule": "-(으)ㄹ게요 nhấn mạnh lời hứa/quyết định với người nghe; -(으)ㄹ 거예요 nêu dự định hoặc dự đoán rộng hơn. 줄게요 chỉ người nói giúp, 주세요 là nhờ người khác.",
+          "rule": "-(으)ㄹ게요 nhấn mạnh lời hứa/quyết định với người nghe; -(으)ㄹ 거예요 nêu dự định hoặc dự đoán rộng hơn. 줄게요 chỉ người nói giúp, 주세요 là nhờ người khác. Ví dụ 내일 전화할 거예요 (dự định) và 제가 전화할게요 (cam kết với bạn).",
           "examples": [
-            {
-              "ko": "메시지를 남겨 주세요.",
-              "vi": "Xin để lại tin nhắn.",
-              "reading": "메시지를 남겨 주세요",
-              "guide": "me-si-ji-reul nam-gyeo ju-se-yo",
-              "pos": "Câu / cụm từ",
-              "form": "V-아/어 주세요",
-              "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
-              "note": "Nghe, nhắc lại rồi thay thông tin."
-            },
             {
               "ko": "나중에 다시 전화할게요.",
               "vi": "Lát nữa tôi sẽ gọi lại.",
@@ -5065,6 +5056,16 @@
               "pos": "Câu / cụm từ",
               "form": "V-(으)ㄹ게요",
               "change": "Căng hóa",
+              "note": "Nghe, nhắc lại rồi thay thông tin."
+            },
+            {
+              "ko": "메시지를 남겨 주세요.",
+              "vi": "Xin để lại tin nhắn.",
+              "reading": "메시지를 남겨 주세요",
+              "guide": "me-si-ji-reul nam-gyeo ju-se-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-아/어 주세요",
+              "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
               "note": "Nghe, nhắc lại rồi thay thông tin."
             }
           ],
@@ -5584,18 +5585,8 @@
         },
         {
           "title": "-을게요 vs -을 거예요",
-          "tip": "-(으)ㄹ게요 nhấn mạnh lời hứa/quyết định với người nghe; -(으)ㄹ 거예요 nêu dự định hoặc dự đoán rộng hơn. 줄게요 chỉ người nói giúp, 주세요 là nhờ người khác.",
+          "tip": "-(으)ㄹ게요 nhấn mạnh lời hứa/quyết định với người nghe; -(으)ㄹ 거예요 nêu dự định hoặc dự đoán rộng hơn. 줄게요 chỉ người nói giúp, 주세요 là nhờ người khác. Ví dụ 내일 전화할 거예요 (dự định) và 제가 전화할게요 (cam kết với bạn).",
           "items": [
-            {
-              "ko": "메시지를 남겨 주세요.",
-              "vi": "Xin để lại tin nhắn.",
-              "detail": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
-              "reading": "메시지를 남겨 주세요",
-              "guide": "me-si-ji-reul nam-gyeo ju-se-yo",
-              "pos": "Câu / cụm từ",
-              "form": "V-아/어 주세요",
-              "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên."
-            },
             {
               "ko": "나중에 다시 전화할게요.",
               "vi": "Lát nữa tôi sẽ gọi lại.",
@@ -5605,6 +5596,16 @@
               "pos": "Câu / cụm từ",
               "form": "V-(으)ㄹ게요",
               "change": "Căng hóa"
+            },
+            {
+              "ko": "메시지를 남겨 주세요.",
+              "vi": "Xin để lại tin nhắn.",
+              "detail": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
+              "reading": "메시지를 남겨 주세요",
+              "guide": "me-si-ji-reul nam-gyeo ju-se-yo",
+              "pos": "Câu / cụm từ",
+              "form": "V-아/어 주세요",
+              "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên."
             }
           ]
         }
@@ -6022,12 +6023,12 @@
         {
           "prompt": "보내다 + cam kết giúp?",
           "options": [
-            "보내 줄게요",
+            "보낼 주세요",
             "보내요 줄게요",
             "보내다 줄게요",
-            "보낼 주세요"
+            "보내 줄게요"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "V-아/어 줄게요."
         },
         {
@@ -6044,34 +6045,34 @@
         {
           "prompt": "-(으)ㄹ게요 thường là?",
           "options": [
-            "Cam kết của người nói",
             "Mệnh lệnh",
+            "Cam kết của người nói",
             "Quá khứ",
             "Thói quen"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "Ngôi thứ nhất."
         },
         {
           "prompt": "부재중 전화?",
           "options": [
-            "Cuộc gọi nhỡ",
-            "Tin nhắn",
             "Địa chỉ",
+            "Tin nhắn",
+            "Cuộc gọi nhỡ",
             "Lịch hẹn"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "부재중 전화."
         },
         {
           "prompt": "답장?",
           "options": [
-            "Tin trả lời",
+            "Số",
             "Cuộc gọi",
             "Ảnh",
-            "Số"
+            "Tin trả lời"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "답장."
         },
         {
@@ -6122,12 +6123,12 @@
         {
           "prompt": "Nhờ gửi ảnh?",
           "options": [
-            "사진을 보내 주세요.",
-            "사진을 보내 줄게요.",
             "사진을 보낼게요.",
+            "사진을 보내 줄게요.",
+            "사진을 보내 주세요.",
             "사진을 보내요게요."
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "주세요 là nhờ người khác."
         }
       ],
@@ -6192,6 +6193,1659 @@
           "audio": true
         }
       ]
+    },
+    {
+      "day": 60,
+      "koTitle": "2개월 차 종합 평가",
+      "subtitle": "Đánh giá tổng hợp Month 02 – 60 ngày",
+      "objectives": [
+        "Đánh giá kiến thức Day 001–059, trọng tâm ứng dụng Month 02.",
+        "Nghe hội thoại/ngữ cảnh, đọc 5 đoạn, làm 10 câu ngôn ngữ.",
+        "Thực hiện 6 nhiệm vụ viết, 3 nhiệm vụ nói và xác định kỹ năng yếu."
+      ],
+      "recall": [
+        "Không xem lời giải hoặc bài cũ trước khi làm đề.",
+        "Nghe mỗi đoạn tối đa hai lần theo nguyên tắc tự học.",
+        "Ghi lỗi và lập kế hoạch trước khi chuyển Month 03."
+      ],
+      "sections": [
+        {
+          "title": "Hướng dẫn",
+          "body": "Đánh giá nội bộ tích lũy hai tháng, không phải đề TOPIK chính thức. 30 câu khách quan chấm tự động (10 nghe, 10 đọc, 10 từ vựng/ngữ pháp); viết và nói tự đối chiếu, tự chấm riêng. Mục tiêu khách quan 23/30; không tính điểm viết/nói vào ngưỡng này. Gợi ý 6/10 từng nhóm và 3/5 mỗi kỹ năng tự chấm để xác định phần cần ôn; các ngưỡng phụ không khóa điều hướng."
+        }
+      ],
+      "studyPlan": [
+        {
+          "title": "Nghe",
+          "minutes": 20,
+          "steps": [
+            {
+              "minutes": 20,
+              "task": "Nghe 10 mục, chọn đáp án."
+            }
+          ]
+        },
+        {
+          "title": "Đọc",
+          "minutes": 15,
+          "steps": [
+            {
+              "minutes": 15,
+              "task": "Đọc 5 đoạn, trả lời 10 câu."
+            }
+          ]
+        },
+        {
+          "title": "Từ vựng & ngữ pháp",
+          "minutes": 15,
+          "steps": [
+            {
+              "minutes": 15,
+              "task": "Làm 10 câu phân biệt cách dùng."
+            }
+          ]
+        },
+        {
+          "title": "Viết & dịch",
+          "minutes": 15,
+          "steps": [
+            {
+              "minutes": 15,
+              "task": "Làm 6 nhiệm vụ ngắn; không xem mẫu trước."
+            }
+          ]
+        },
+        {
+          "title": "Nói",
+          "minutes": 15,
+          "steps": [
+            {
+              "minutes": 15,
+              "task": "Thực hiện 3 nhiệm vụ, ghi âm và tự đối chiếu."
+            }
+          ]
+        },
+        {
+          "title": "Chữa lỗi",
+          "minutes": 10,
+          "steps": [
+            {
+              "minutes": 10,
+              "task": "Xem điểm từng nhóm, tự chấm và ghi kế hoạch."
+            }
+          ]
+        }
+      ],
+      "vocabMinutes": 0,
+      "exampleMinutes": 0,
+      "vocab": [
+        {
+          "ko": "한국어",
+          "vi": "Tiếng Hàn",
+          "pron": "han-gu-geo",
+          "note": "Nối âm",
+          "reading": "한구거",
+          "guide": "han-gu-geo",
+          "pos": "Danh từ",
+          "form": "한국어",
+          "change": "Nối âm ㄱ → đầu 어",
+          "review": true
+        },
+        {
+          "ko": "가족",
+          "vi": "Gia đình",
+          "reading": "가족",
+          "guide": "ga-jok",
+          "pron": "ga-jok",
+          "pos": "Danh từ",
+          "form": "가족이 [가조기]",
+          "change": "Nối ㄱ",
+          "note": "Từ trọng tâm; học cùng dạng từ và câu mẫu.",
+          "review": true
+        },
+        {
+          "ko": "시간",
+          "vi": "Thời gian",
+          "reading": "시간",
+          "guide": "si-gan",
+          "pron": "si-gan",
+          "pos": "Danh từ",
+          "form": "시간이",
+          "note": "시간이 있어요",
+          "change": "Đọc theo Hangul; xem dạng chia khi có.",
+          "review": true
+        },
+        {
+          "ko": "오늘",
+          "vi": "Hôm nay",
+          "reading": "오늘",
+          "guide": "o-neul",
+          "pron": "o-neul",
+          "pos": "Danh từ / phó từ",
+          "form": "오늘",
+          "note": "오늘 만나요",
+          "change": "ㄹ cuối",
+          "review": true
+        },
+        {
+          "ko": "내일",
+          "vi": "Ngày mai",
+          "reading": "내일",
+          "guide": "nae-il",
+          "pron": "nae-il",
+          "pos": "Danh từ / phó từ",
+          "form": "내일",
+          "note": "내일 가요",
+          "change": "ㄹ cuối",
+          "review": true
+        },
+        {
+          "ko": "친구",
+          "vi": "Bạn bè",
+          "reading": "친구",
+          "guide": "chin-gu",
+          "pron": "chin-gu",
+          "pos": "Danh từ",
+          "form": "친구예요",
+          "change": "Không 받침",
+          "note": "Từ trọng tâm; học cùng dạng từ và câu mẫu.",
+          "review": true
+        },
+        {
+          "ko": "원피스",
+          "vi": "Váy liền",
+          "reading": "원피스",
+          "guide": "won-pi-seu",
+          "pron": "won-pi-seu",
+          "pos": "Danh từ",
+          "form": "원피스를",
+          "note": "원피스를 입다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "어울리다",
+          "vi": "Hợp với",
+          "reading": "어울리다",
+          "guide": "eo-ul-li-da",
+          "pron": "eo-ul-li-da",
+          "pos": "Động từ",
+          "form": "어울려요 / 어울리는",
+          "note": "잘 어울리다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "바르다",
+          "vi": "Thoa",
+          "reading": "바르다",
+          "guide": "ba-reu-da",
+          "pron": "ba-reu-da",
+          "pos": "Động từ",
+          "form": "발라요 / 바르기",
+          "note": "크림을 바르다",
+          "change": "르 bất quy tắc",
+          "review": true
+        },
+        {
+          "ko": "교환",
+          "vi": "Đổi hàng",
+          "reading": "교환",
+          "guide": "gyo-hwan",
+          "pron": "gyo-hwan",
+          "pos": "Danh từ",
+          "form": "교환하다",
+          "note": "사이즈를 교환하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "환불",
+          "vi": "Hoàn tiền",
+          "reading": "환불",
+          "guide": "hwan-bul",
+          "pron": "hwan-bul",
+          "pos": "Danh từ",
+          "form": "환불하다 / 환불받다",
+          "note": "환불을 요청하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "품절",
+          "vi": "Hết hàng",
+          "reading": "품절",
+          "guide": "pum-jeol",
+          "pron": "pum-jeol",
+          "pos": "Danh từ",
+          "form": "품절되다",
+          "note": "상품이 품절되다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "가볍다",
+          "vi": "Nhẹ",
+          "reading": "가볍따",
+          "guide": "ga-byeop-tta",
+          "pron": "ga-byeop-tta",
+          "pos": "Tính từ",
+          "form": "가벼워요 / 가벼운",
+          "note": "가벼운 가방",
+          "change": "ㅂ bất quy tắc",
+          "review": true
+        },
+        {
+          "ko": "공항",
+          "vi": "Sân bay",
+          "reading": "공항",
+          "guide": "gong-hang",
+          "pron": "gong-hang",
+          "pos": "Danh từ",
+          "form": "공항에",
+          "note": "공항에 가다",
+          "change": "ㅇ cuối",
+          "review": true
+        },
+        {
+          "ko": "여권",
+          "vi": "Hộ chiếu",
+          "reading": "여꿘",
+          "guide": "yeo-kkwon",
+          "pron": "yeo-kkwon",
+          "pos": "Danh từ",
+          "form": "여권을",
+          "note": "여권을 보여 주다",
+          "change": "Căng hóa",
+          "review": true
+        },
+        {
+          "ko": "탑승권",
+          "vi": "Thẻ lên máy bay",
+          "reading": "탑씅꿘",
+          "guide": "tap-sseung-kkwon",
+          "pron": "tap-sseung-kkwon",
+          "pos": "Danh từ",
+          "form": "탑승권을",
+          "note": "탑승권을 받다",
+          "change": "탑승 [탑씅]; -권 đọc [꿘] trong từ này.",
+          "review": true
+        },
+        {
+          "ko": "수하물",
+          "vi": "Hành lý",
+          "reading": "수하물",
+          "guide": "su-ha-mul",
+          "pron": "su-ha-mul",
+          "pos": "Danh từ",
+          "form": "수하물을",
+          "note": "수하물을 찾다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "숙소",
+          "vi": "Chỗ ở",
+          "reading": "숙쏘",
+          "guide": "suk-sso",
+          "pron": "suk-sso",
+          "pos": "Danh từ",
+          "form": "숙소를",
+          "note": "숙소를 예약하다",
+          "change": "Căng hóa",
+          "review": true
+        },
+        {
+          "ko": "객실",
+          "vi": "Phòng khách sạn",
+          "reading": "객씰",
+          "guide": "gaek-ssil",
+          "pron": "gaek-ssil",
+          "pos": "Danh từ",
+          "form": "객실을",
+          "note": "객실을 예약하다",
+          "change": "Căng hóa",
+          "review": true
+        },
+        {
+          "ko": "예약",
+          "vi": "Đặt lịch",
+          "reading": "예약",
+          "guide": "ye-yak",
+          "pron": "ye-yak",
+          "pos": "Danh từ",
+          "form": "예약하다",
+          "note": "미용실 예약",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "환승",
+          "vi": "Chuyển tuyến",
+          "reading": "환승",
+          "guide": "hwan-seung",
+          "pron": "hwan-seung",
+          "pos": "Danh từ",
+          "form": "환승하다",
+          "note": "환승역",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "갈아타다",
+          "vi": "Đổi phương tiện",
+          "reading": "가라타다",
+          "guide": "ga-ra-ta-da",
+          "pron": "ga-ra-ta-da",
+          "pos": "Động từ",
+          "form": "갈아타요 / 갈아타려면",
+          "note": "버스로 갈아타다",
+          "change": "Nối ㄹ",
+          "review": true
+        },
+        {
+          "ko": "박물관",
+          "vi": "Bảo tàng",
+          "reading": "방물관",
+          "guide": "bang-mul-gwan",
+          "pron": "bang-mul-gwan",
+          "pos": "Danh từ",
+          "form": "박물관에",
+          "note": "박물관에 가다",
+          "change": "Mũi hóa ㄱ",
+          "review": true
+        },
+        {
+          "ko": "한복",
+          "vi": "Hanbok",
+          "reading": "한복",
+          "guide": "han-bok",
+          "pron": "han-bok",
+          "pos": "Danh từ",
+          "form": "한복을",
+          "note": "한복을 입다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "잃어버리다",
+          "vi": "Đánh mất",
+          "reading": "이러버리다",
+          "guide": "i-reo-beo-ri-da",
+          "pron": "i-reo-beo-ri-da",
+          "pos": "Động từ",
+          "form": "잃어버려요 / 잃어버렸어요",
+          "note": "여권을 잃어버리다",
+          "change": "ㅎ lược trước nguyên âm, ㄹ nối: [이러버리다].",
+          "review": true
+        },
+        {
+          "ko": "연락처",
+          "vi": "Thông tin liên hệ",
+          "reading": "열락처",
+          "guide": "yeol-lak-cheo",
+          "pron": "yeol-lak-cheo",
+          "pos": "Danh từ",
+          "form": "연락처를",
+          "note": "연락처를 남기다",
+          "change": "ㄴ + ㄹ → ㄹㄹ",
+          "review": true
+        },
+        {
+          "ko": "증상",
+          "vi": "Triệu chứng",
+          "reading": "증상",
+          "guide": "jeung-sang",
+          "pron": "jeung-sang",
+          "pos": "Danh từ",
+          "form": "증상이",
+          "note": "증상을 설명하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "기침",
+          "vi": "Ho",
+          "reading": "기침",
+          "guide": "gi-chim",
+          "pron": "gi-chim",
+          "pos": "Danh từ",
+          "form": "기침이",
+          "note": "기침이 나다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "허리",
+          "vi": "Thắt lưng",
+          "reading": "허리",
+          "guide": "heo-ri",
+          "pron": "heo-ri",
+          "pos": "Danh từ",
+          "form": "허리가",
+          "note": "허리가 아프다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "진료",
+          "vi": "Khám chữa bệnh",
+          "reading": "질료",
+          "guide": "jil-lyo",
+          "pron": "jil-lyo",
+          "pos": "Danh từ",
+          "form": "진료를",
+          "note": "진료를 받다",
+          "change": "ㄴ + ㄹ → ㄹㄹ",
+          "review": true
+        },
+        {
+          "ko": "약국",
+          "vi": "Nhà thuốc",
+          "reading": "약꾹",
+          "guide": "yak-kkuk",
+          "pos": "Danh từ",
+          "form": "약국",
+          "change": "Căng hóa ㄱ → ㄲ",
+          "pron": "yak-kkuk",
+          "note": "Từ mở rộng",
+          "review": true
+        },
+        {
+          "ko": "근력",
+          "vi": "Sức mạnh cơ bắp",
+          "reading": "글력",
+          "guide": "geul-lyeok",
+          "pron": "geul-lyeok",
+          "pos": "Danh từ",
+          "form": "근력이",
+          "note": "근력 운동",
+          "change": "Đồng hóa ㄴ + ㄹ",
+          "review": true
+        },
+        {
+          "ko": "체력",
+          "vi": "Thể lực",
+          "reading": "체력",
+          "guide": "che-ryeok",
+          "pron": "che-ryeok",
+          "pos": "Danh từ",
+          "form": "체력이",
+          "note": "체력을 기르다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "수면",
+          "vi": "Giấc ngủ (trang trọng)",
+          "reading": "수면",
+          "guide": "su-myeon",
+          "pron": "su-myeon",
+          "pos": "Danh từ",
+          "form": "수면 시간",
+          "note": "수면 시간을 기록하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "식습관",
+          "vi": "Thói quen ăn uống",
+          "reading": "식씁꽌",
+          "guide": "sik-sseup-kkwan",
+          "pron": "sik-sseup-kkwan",
+          "pos": "Danh từ",
+          "form": "식습관을",
+          "note": "식습관을 바꾸다",
+          "change": "Căng hóa: 식습관 [식씁꽌].",
+          "review": true
+        },
+        {
+          "ko": "거실",
+          "vi": "Phòng khách",
+          "reading": "거실",
+          "guide": "geo-sil",
+          "pron": "geo-sil",
+          "pos": "Danh từ",
+          "form": "거실에",
+          "note": "거실에 소파를 놓다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "가구",
+          "vi": "Đồ nội thất",
+          "reading": "가구",
+          "guide": "ga-gu",
+          "pron": "ga-gu",
+          "pos": "Danh từ",
+          "form": "가구를",
+          "note": "가구를 고르다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "넓다",
+          "vi": "Rộng",
+          "reading": "널따",
+          "guide": "neol-tta",
+          "pron": "neol-tta",
+          "pos": "Tính từ",
+          "form": "넓어요 [널버요] / 넓은 [널븐]",
+          "note": "넓은 거실",
+          "change": "ㄼ cuối đọc l trong 넓다 [널따]; nối thành [널버요], [널븐].",
+          "review": true
+        },
+        {
+          "ko": "놓다",
+          "vi": "Đặt / để",
+          "reading": "노타",
+          "guide": "no-ta",
+          "pron": "no-ta",
+          "pos": "Động từ",
+          "form": "놓아요 [노아요]",
+          "note": "문 앞에 놓다",
+          "change": "ㅎ + ㄷ → ㅌ; ㅎ lược",
+          "review": true
+        },
+        {
+          "ko": "빨래",
+          "vi": "Việc giặt / đồ giặt",
+          "reading": "빨래",
+          "guide": "ppal-lae",
+          "pron": "ppal-lae",
+          "pos": "Danh từ",
+          "form": "빨래하다",
+          "note": "빨래를 하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "설거지",
+          "vi": "Rửa bát",
+          "reading": "설거지",
+          "guide": "seol-geo-ji",
+          "pron": "seol-geo-ji",
+          "pos": "Danh từ",
+          "form": "설거지하다",
+          "note": "설거지를 하다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "분리수거",
+          "vi": "Thu gom rác phân loại",
+          "reading": "불리수거",
+          "guide": "bul-li-su-geo",
+          "pron": "bul-li-su-geo",
+          "pos": "Danh từ",
+          "form": "분리수거하다",
+          "note": "분리수거를 하다",
+          "change": "ㄴ + ㄹ → ㄹㄹ",
+          "review": true
+        },
+        {
+          "ko": "근처",
+          "vi": "Gần, vùng lân cận",
+          "reading": "근처",
+          "guide": "geun-cheo",
+          "pron": "geun-cheo",
+          "pos": "Danh từ",
+          "form": "근처에",
+          "note": "역 근처에",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "편리하다",
+          "vi": "Tiện lợi",
+          "reading": "펼리하다",
+          "guide": "pyeol-li-ha-da",
+          "pron": "pyeol-li-ha-da",
+          "pos": "Tính từ",
+          "form": "편리해요 / 편리한",
+          "note": "교통이 편리하다",
+          "change": "ㄴ + ㄹ → ㄹㄹ",
+          "review": true
+        },
+        {
+          "ko": "약속",
+          "vi": "Cuộc hẹn / lời hứa",
+          "reading": "약쏙",
+          "guide": "yak-ssok",
+          "pron": "yak-ssok",
+          "pos": "Danh từ",
+          "form": "약속이 있어요",
+          "note": "약속이 있어요",
+          "change": "Căng hóa ㅅ; 약속이 [약쏘기]",
+          "review": true
+        },
+        {
+          "ko": "일정",
+          "vi": "Lịch trình",
+          "reading": "일쩡",
+          "guide": "il-jjeong",
+          "pron": "il-jjeong",
+          "pos": "Danh từ",
+          "form": "일정을 [일쩡을]",
+          "note": "일정을 바꾸다",
+          "change": "Căng hóa",
+          "review": true
+        },
+        {
+          "ko": "미루다",
+          "vi": "Dời lại",
+          "reading": "미루다",
+          "guide": "mi-ru-da",
+          "pron": "mi-ru-da",
+          "pos": "Động từ",
+          "form": "미뤄요",
+          "note": "약속을 미루다",
+          "change": "Đọc theo âm ghi bên trên; xem cụm và dạng chia.",
+          "review": true
+        },
+        {
+          "ko": "답장",
+          "vi": "Tin trả lời",
+          "reading": "답짱",
+          "guide": "dap-jjang",
+          "pron": "dap-jjang",
+          "pos": "Danh từ",
+          "form": "답장하다",
+          "note": "답장을 보내다",
+          "change": "Căng hóa",
+          "review": true
+        },
+        {
+          "ko": "연락",
+          "vi": "Liên lạc",
+          "reading": "열락",
+          "guide": "yeol-lak",
+          "pron": "yeol-lak",
+          "pos": "Danh từ",
+          "form": "연락하다",
+          "note": "연락을 받다",
+          "change": "ㄴ + ㄹ → ㄹㄹ",
+          "review": true
+        },
+        {
+          "ko": "문자",
+          "vi": "Tin nhắn",
+          "reading": "문짜",
+          "guide": "mun-jja",
+          "pron": "mun-jja",
+          "pos": "Danh từ",
+          "form": "문자를",
+          "note": "문자를 보내다",
+          "change": "Căng hóa",
+          "review": true
+        }
+      ],
+      "examples": [
+        {
+          "ko": "집에서 역까지 걸어서 십오 분 걸려요.",
+          "vi": "Đi bộ từ nhà tới ga mất 15 phút.",
+          "reading": "지베서 역까지 거러서 시보 분 걸려요",
+          "guide": "ji-be-seo yeok-kka-ji geo-reo-seo si-bo bun geol-lyeo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N에서 N까지",
+          "change": "Nối ㅂ; ㄷ bất quy tắc",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "친구가 신는 신발이 편해 보여요.",
+          "vi": "Giày bạn đi trông thoải mái.",
+          "reading": "친구가 신는 신바리 편해 보여요",
+          "guide": "chin-gu-ga sin-neun sin-ba-ri pyeon-hae bo-yeo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-는 N; A-아/어 보여요 (mở rộng)",
+          "change": "Nối ㄹ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "마트에 가기 전에 냉장고를 확인해요.",
+          "vi": "Kiểm tra tủ lạnh trước khi đi siêu thị.",
+          "reading": "마트에 가기 전에 냉장고를 화긴해요",
+          "guide": "ma-teu-e ga-gi jeon-e naeng-jang-go-reul hwa-gin-hae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-기 전에",
+          "change": "Nối ㄱ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "공항에서 짐을 부쳐야 해요.",
+          "vi": "Phải gửi hành lý ở sân bay.",
+          "reading": "공항에서 지믈 부쳐야 해요",
+          "guide": "gong-hang-e-seo ji-meul bu-chyeo-ya hae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-아/어야",
+          "change": "Nối ㅁ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "전시를 본 적이 없어요.",
+          "vi": "Chưa từng xem triển lãm.",
+          "reading": "전시를 본 저기 업써요",
+          "guide": "jeon-si-reul bon jeo-gi eop-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-(으)ㄴ 적",
+          "change": "Nối ㄱ; ㅄ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "늦게 도착하면 전화해 주세요.",
+          "vi": "Nếu tới muộn xin gọi.",
+          "reading": "늗께 도차카면 전화해 주세요",
+          "guide": "neut-kke do-cha-ka-myeon jeon-hwa-hae ju-se-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-면",
+          "change": "Căng hóa; bật hơi",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "제가 기다리는 동안 친구는 장을 봤어요.",
+          "vi": "Trong lúc tôi đợi, bạn mua thực phẩm.",
+          "reading": "제가 기다리는 동안 친구는 장을 봐써요",
+          "guide": "je-ga gi-da-ri-neun dong-an chin-gu-neun jang-eul bwa-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-는 동안",
+          "change": "Nối ㅆ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "서랍을 열어 놓지 마세요.",
+          "vi": "Đừng để ngăn kéo mở.",
+          "reading": "서라블 여러 노치 마세요",
+          "guide": "seo-ra-beul yeo-reo no-chi ma-se-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-아/어 놓다; V-지 마세요",
+          "change": "Nối ㅂ, ㄹ; bật hơi",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "시간을 정하고 나서 연락할게요.",
+          "vi": "Chọn giờ xong tôi sẽ liên lạc.",
+          "reading": "시가늘 정하고 나서 열라칼께요",
+          "guide": "si-ga-neul jeong-ha-go na-seo yeol-la-kal-kke-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-고 나서; V-ㄹ게요",
+          "change": "Nối ㄴ; đồng hóa ㄹ; bật hơi",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "매일 한국어로 일기를 쓰도록 할게요.",
+          "vi": "Tôi sẽ cố viết nhật ký bằng tiếng Hàn mỗi ngày.",
+          "reading": "매일 한구거로 일기를 쓰도록 할께요",
+          "guide": "mae-il han-gu-geo-ro il-gi-reul sseu-do-rok hal-kke-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-도록 하다",
+          "change": "Nối ㄱ; căng hóa",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        }
+      ],
+      "grammar": [],
+      "comparisons": [],
+      "dialogue": [
+        [
+          "A",
+          "오늘 같이 집을 구경할래요?",
+          "Hôm nay cùng xem nhà nhé?"
+        ],
+        [
+          "B",
+          "좋아요. 몇 시에 만나면 어때요?",
+          "Được. Gặp lúc mấy giờ thì sao?"
+        ],
+        [
+          "A",
+          "오후 한 시에 역 앞에서 만나요.",
+          "Gặp lúc 1 giờ chiều trước ga."
+        ],
+        [
+          "B",
+          "제가 조금 늦을 것 같아요.",
+          "Có lẽ tôi hơi muộn."
+        ],
+        [
+          "A",
+          "그럼 한 시 반에 만나면 어때요?",
+          "Vậy gặp 1 giờ rưỡi thì sao?"
+        ],
+        [
+          "B",
+          "네, 도착하면 연락할게요.",
+          "Vâng, tới nơi tôi sẽ liên lạc."
+        ]
+      ],
+      "dialogueMeta": [
+        {
+          "ko": "오늘 같이 집을 구경할래요?",
+          "reading": "오늘 가치 지블 구경할래요",
+          "guide": "o-neul ga-chi ji-beul gu-gyeong-hal-lae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-ㄹ래요",
+          "change": "Vòm hóa; nối ㅂ"
+        },
+        {
+          "ko": "좋아요. 몇 시에 만나면 어때요?",
+          "reading": "조아요 멷 씨에 만나면 어때요",
+          "guide": "jo-a-yo myeot ssi-e man-na-myeon eo-ttae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-면 어때요",
+          "change": "ㅎ lược; căng hóa"
+        },
+        {
+          "ko": "오후 한 시에 역 앞에서 만나요.",
+          "reading": "오후 한 시에 여가페서 만나요",
+          "guide": "o-hu han si-e yeo-ga-pe-seo man-na-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N에; N 앞에서",
+          "change": "Nối ㄱ, ㅍ"
+        },
+        {
+          "ko": "제가 조금 늦을 것 같아요.",
+          "reading": "제가 조금 느즐 걷 까타요",
+          "guide": "je-ga jo-geum neu-jeul geot kka-ta-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-(으)ㄹ 것 같다",
+          "change": "Nối ㅈ; căng hóa; bật hơi"
+        },
+        {
+          "ko": "그럼 한 시 반에 만나면 어때요?",
+          "reading": "그럼 한 시 바네 만나면 어때요",
+          "guide": "geu-reom han si ba-ne man-na-myeon eo-ttae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-면 어때요",
+          "change": "Nối ㄴ"
+        },
+        {
+          "ko": "네, 도착하면 연락할게요.",
+          "reading": "네 도차카면 열라칼께요",
+          "guide": "ne do-cha-ka-myeon yeol-la-kal-kke-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-면; V-ㄹ게요",
+          "change": "Bật hơi; đồng hóa ㄹ; căng hóa"
+        }
+      ],
+      "dialogueTitle": "Hẹn đi xem nhà",
+      "reading": {
+        "title": "두 달의 한국어 일기 · Nhật ký hai tháng",
+        "lines": [
+          {
+            "ko": "두 달 전에는 한국어로 긴 문장을 말하기 어려웠어요.",
+            "vi": "Hai tháng trước khó nói câu dài bằng tiếng Hàn.",
+            "reading": "두 달 저네는 한구거로 긴 문장을 말하기 어려워써요",
+            "guide": "du dal jeo-ne-neun han-gu-geo-ro gin mun-jang-eul mal-ha-gi eo-ryeo-wo-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-기 어렵다",
+            "change": "Nối ㄴ, ㄱ; ㅂ bất quy tắc",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "요즘은 일상생활에 대한 문장을 매일 써요.",
+            "vi": "Dạo này mỗi ngày tôi viết câu về sinh hoạt.",
+            "reading": "요즈믄 일쌍생활에 대한 문장을 매일 써요",
+            "guide": "yo-jeu-meun il-ssang-saeng-hwal-e dae-han mun-jang-eul mae-il sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N에 대한; 매일",
+            "change": "Nối ㅁ; căng hóa",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "식당에서 주문하고 가게에서 교환을 문의할 수 있어요.",
+            "vi": "Có thể gọi món và hỏi đổi hàng.",
+            "reading": "식땅에서 주문하고 가게에서 교화늘 무늬할 쑤 이써요",
+            "guide": "sik-ttang-e-seo ju-mun-ha-go ga-ge-e-seo gyo-hwa-neul mu-nui-hal ssu i-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-(으)ㄹ 수 있다",
+            "change": "Căng hóa; nối ㄴ; nối ㅆ",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "여행할 때 필요한 표현도 조금씩 배웠어요.",
+            "vi": "Đã học dần cách nói cần khi đi du lịch.",
+            "reading": "여행할 때 피료한 표현도 조금씩 배워써요",
+            "guide": "yeo-haeng-hal ttae pi-ryo-han pyo-hyeon-do jo-geum-ssik bae-wo-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-(으)ㄹ 때; A-(으)ㄴ N",
+            "change": "Nối ㄹ; nối ㅆ",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "아직 듣기가 어려우니까 매일 짧은 대화를 듣도록 할 거예요.",
+            "vi": "Vì nghe còn khó, tôi sẽ cố nghe hội thoại ngắn mỗi ngày.",
+            "reading": "아직 듣끼가 어려우니까 매일 짤븐 대화를 듣또록 할 꺼예요",
+            "guide": "a-jik deut-kki-ga eo-ryeo-u-ni-kka mae-il jjal-beun dae-hwa-reul deut-tto-rok hal kkeo-ye-yo",
+            "pos": "Câu / cụm từ",
+            "form": "A-니까; V-도록 하다",
+            "change": "Căng hóa; ㄼ tách",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          },
+          {
+            "ko": "다음 달에는 친구와 자연스럽게 이야기하고 싶어요.",
+            "vi": "Tháng sau muốn nói chuyện tự nhiên với bạn.",
+            "reading": "다음 다레는 친구와 자연스럽께 이야기하고 시퍼요",
+            "guide": "da-eum da-re-neun chin-gu-wa ja-yeon-seu-reop-kke i-ya-gi-ha-go si-peo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-고 싶다; A-게",
+            "change": "Nối ㄹ, ㅍ; căng hóa",
+            "note": "Nghe, nhắc lại rồi thay thông tin."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "Dạo này làm gì mỗi ngày?",
+            "answer": "Viết câu về sinh hoạt.",
+            "note": "요즘은 일상생활에 대한 문장을 매일 써요."
+          },
+          {
+            "prompt": "Kỹ năng nào còn khó?",
+            "answer": "Nghe.",
+            "note": "아직 듣기가 어려우니까 매일 짧은 대화를 듣도록 할 거예요."
+          },
+          {
+            "prompt": "Tháng sau mong muốn gì?",
+            "answer": "Nói chuyện tự nhiên với bạn.",
+            "note": "다음 달에는 친구와 자연스럽게 이야기하고 싶어요."
+          }
+        ]
+      },
+      "listening": [
+        {
+          "ko": "저는 어제 여동생과 시장에 갔어요. 오늘은 혼자 집에서 쉴 거예요.",
+          "vi": "Hôm qua tôi đi chợ cùng em gái. Hôm nay sẽ nghỉ ở nhà một mình.",
+          "prompt": "Hôm nay người nói định làm gì?",
+          "answer": "Nghỉ ở nhà một mình",
+          "meta": {
+            "reading": "저는 어제 여동생과 시장에 가써요 오느른 혼자 지베서 쉴 꺼예요",
+            "guide": "jeo-neun eo-je yeo-dong-saeng-gwa si-jang-e ga-sseo-yo o-neu-reun hon-ja ji-be-seo swil kkeo-ye-yo",
+            "pos": "Câu / cụm từ",
+            "form": "과거; 미래; N과",
+            "change": "Nối ㄹ, ㅂ, ㅆ; căng hóa"
+          }
+        },
+        {
+          "ko": "아이스 아메리카노 말고 따뜻한 차 두 잔 주세요. 설탕은 넣지 말아 주세요.",
+          "vi": "Cho hai ly trà ấm thay Americano đá. Xin đừng thêm đường.",
+          "prompt": "Khách muốn gì?",
+          "answer": "Hai trà ấm không thêm đường",
+          "meta": {
+            "reading": "아이스 아메리카노 말고 따뜨탄 차 두 잔 주세요 설탕은 너치 마라 주세요",
+            "guide": "a-i-seu a-me-ri-ka-no mal-go tta-tteu-tan cha du jan ju-se-yo seol-tang-eun neo-chi ma-ra ju-se-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N 말고; V-지 말아 주세요",
+            "change": "Bật hơi; nối ㄹ"
+          }
+        },
+        {
+          "ko": "이 원피스는 예쁘지만 너무 길어요. 조금 더 짧은 원피스를 보고 싶어요.",
+          "vi": "Váy này đẹp nhưng quá dài. Tôi muốn xem váy ngắn hơn một chút.",
+          "prompt": "Vì sao khách muốn xem mẫu khác?",
+          "answer": "Váy quá dài",
+          "meta": {
+            "reading": "이 원피스는 예쁘지만 너무 기러요 조금 더 짤븐 원피스를 보고 시퍼요",
+            "guide": "i won-pi-seu-neun ye-ppeu-ji-man neo-mu gi-reo-yo jo-geum deo jjal-beun won-pi-seu-reul bo-go si-peo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "A-지만; 더; A-(으)ㄴ N",
+            "change": "Nối ㄹ, ㅍ; ㄼ tách"
+          }
+        },
+        {
+          "ko": "오늘 비행기는 오후 네 시에 출발해요. 한 시까지 공항에 도착해야 해요.",
+          "vi": "Bay 4 giờ chiều. Phải tới sân bay muộn nhất 1 giờ.",
+          "prompt": "Hạn đến sân bay trong bài?",
+          "answer": "1 giờ chiều",
+          "meta": {
+            "reading": "오늘 비행기는 오후 네 시에 출발해요 한 시까지 공항에 도차캐야 해요",
+            "guide": "o-neul bi-haeng-gi-neun o-hu ne si-e chul-bal-hae-yo han si-kka-ji gong-hang-e do-cha-kae-ya hae-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N까지; V-아/어야",
+            "change": "Bật hơi"
+          }
+        },
+        {
+          "ko": "트윈룸을 예약했어요. 조식은 포함되지 않으니까 식당에서 아침을 먹을 거예요.",
+          "vi": "Đã đặt phòng twin. Vì không có bữa sáng nên sẽ ăn ở nhà hàng.",
+          "prompt": "Thông tin đặt phòng đúng?",
+          "answer": "Phòng twin không bao gồm sáng",
+          "meta": {
+            "reading": "트윈루믈 예야캐써요 조시근 포함되지 아느니까 식땅에서 아치믈 머글 꺼예요",
+            "guide": "teu-win-ru-meul ye-ya-kae-sseo-yo jo-si-geun po-ham-doe-ji a-neu-ni-kka sik-ttang-e-seo a-chi-meul meo-geul kkeo-ye-yo",
+            "pos": "Câu / cụm từ",
+            "form": "A/V-(으)니까; 미래",
+            "change": "Nối ㅁ, ㄱ; bật hơi; căng hóa"
+          }
+        },
+        {
+          "ko": "어제부터 손목이 아파요. 오늘 오후에 진료를 받으려고 해요.",
+          "vi": "Đau cổ tay từ hôm qua. Chiều nay định đi khám.",
+          "prompt": "Chiều nay người nói định làm gì?",
+          "answer": "Đi khám",
+          "meta": {
+            "reading": "어제부터 손모기 아파요 오늘 오후에 질료를 바드려고 해요",
+            "guide": "eo-je-bu-teo son-mo-gi a-pa-yo o-neul o-hu-e jil-lyo-reul ba-deu-ryeo-go hae-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N부터; V-(으)려고",
+            "change": "Nối ㄱ, ㄷ; đồng hóa ㄹ"
+          }
+        },
+        {
+          "ko": "아침에 빨래를 했어요. 지금은 창문을 열어 놓고 거실을 청소하고 있어요.",
+          "vi": "Sáng đã giặt. Giờ để cửa sổ mở và đang dọn phòng khách.",
+          "prompt": "Hiện tại đang làm gì?",
+          "answer": "Dọn phòng khách",
+          "meta": {
+            "reading": "아치메 빨래를 해써요 지그믄 창무늘 여러 노코 거시를 청소하고 이써요",
+            "guide": "a-chi-me ppal-lae-reul hae-sseo-yo ji-geu-meun chang-mu-neul yeo-reo no-ko geo-si-reul cheong-so-ha-go i-sseo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-아/어 놓다; V-고 있다",
+            "change": "Nối ㅁ, ㄴ, ㄹ, ㅆ; bật hơi"
+          }
+        },
+        {
+          "ko": "집 근처에 공원은 있지만 은행이 없어요. 은행에 가려면 버스를 타야 해요.",
+          "vi": "Gần nhà có công viên nhưng không có ngân hàng. Muốn đến ngân hàng phải đi buýt.",
+          "prompt": "Muốn tới ngân hàng thì sao?",
+          "answer": "Đi xe buýt",
+          "meta": {
+            "reading": "집 근처에 공워는 읻찌만 은행이 업써요 은행에 가려면 버스를 타야 해요",
+            "guide": "jip geun-cheo-e gong-wo-neun it-jji-man eun-haeng-i eop-sseo-yo eun-haeng-e ga-ryeo-myeon beo-seu-reul ta-ya hae-yo",
+            "pos": "Câu / cụm từ",
+            "form": "A/V-지만; V-(으)려면",
+            "change": "Nối ㄴ, ㅆ; căng hóa"
+          }
+        },
+        {
+          "ko": "토요일 오전에는 약속이 있어요. 오후 두 시에 만나면 어때요?",
+          "vi": "Sáng thứ Bảy có hẹn. Gặp 2 giờ chiều thì sao?",
+          "prompt": "Đề xuất giờ nào?",
+          "answer": "2 giờ chiều thứ Bảy",
+          "meta": {
+            "reading": "토요일 오전에는 약쏘기 이써요 오후 두 시에 만나면 어때요",
+            "guide": "to-yo-il o-jeon-e-neun yak-sso-gi i-sseo-yo o-hu du si-e man-na-myeon eo-ttae-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-면 어때요; N에는",
+            "change": "Căng hóa; nối ㄱ, ㅆ"
+          }
+        },
+        {
+          "ko": "지금 통화하기 어려워요. 지하철에서 내리면 카페 주소를 문자로 보내 줄게요.",
+          "vi": "Giờ khó gọi. Xuống tàu điện tôi sẽ nhắn địa chỉ quán cho bạn.",
+          "prompt": "Sẽ gửi gì sau khi xuống tàu?",
+          "answer": "Địa chỉ quán",
+          "meta": {
+            "reading": "지금 통화하기 어려워요 지하처레서 내리면 카페 주소를 문짜로 보내 줄께요",
+            "guide": "ji-geum tong-hwa-ha-gi eo-ryeo-wo-yo ji-ha-cheo-re-seo nae-ri-myeon ka-pe ju-so-reul mun-jja-ro bo-nae jul-kke-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-기 어렵다; V-면; V-아/어 줄게요",
+            "change": "Nối ㄹ; căng hóa"
+          }
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Viết 4 câu về nhà và khu phố: kích cỡ, vị trí đồ, tiện ích và khoảng cách. Dùng thông tin giả định.",
+          "answer": "제 집은 작지만 거실이 넓어요. 창문 옆에 소파를 놓았어요. 집 근처에 공원이 있어요. 역까지 걸어서 십 분 걸려요.",
+          "note": "Nhà nhỏ nhưng phòng khách rộng; sofa cạnh cửa sổ, công viên gần nhà, đi bộ đến ga 10 phút. · A-지만; N에; N 근처에; N까지 · Có thể có nhiều đáp án đúng; tự đối chiếu ý, ngữ pháp và cách diễn đạt.",
+          "meta": {
+            "reading": "제 지븐 작찌만 거시리 널버요 창문 여페 소파를 노아써요 집 근처에 공워니 이써요 역까지 거러서 십 뿐 걸려요",
+            "guide": "je ji-beun jak-jji-man geo-si-ri neol-beo-yo chang-mun yeo-pe so-pa-reul no-a-sseo-yo jip geun-cheo-e gong-wo-ni i-sseo-yo yeok-kka-ji geo-reo-seo sip ppun geol-lyeo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "A-지만; N에; N 근처에; N까지",
+            "change": "Nối ㅂ, ㄹ, ㅍ, ㄴ, ㅆ; căng hóa"
+          },
+          "multiline": true
+        },
+        {
+          "prompt": "Dịch: Tôi muốn gọi một ly trà lạnh, không thêm đường. Tôi sẽ mang đi.",
+          "answer": "차가운 차 한 잔 주세요. 설탕은 넣지 말아 주세요. 포장할 거예요.",
+          "note": "Yêu cầu đồ uống và mang đi. · A-(으)ㄴ N; V-지 말아 주세요; 미래 · Có thể có nhiều đáp án đúng; tự đối chiếu ý, ngữ pháp và cách diễn đạt.",
+          "meta": {
+            "reading": "차가운 차 한 잔 주세요 설탕은 너치 마라 주세요 포장할 꺼예요",
+            "guide": "cha-ga-un cha han jan ju-se-yo seol-tang-eun neo-chi ma-ra ju-se-yo po-jang-hal kkeo-ye-yo",
+            "pos": "Câu / cụm từ",
+            "form": "A-(으)ㄴ N; V-지 말아 주세요; 미래",
+            "change": "Bật hơi; nối ㄹ; căng hóa"
+          },
+          "multiline": true
+        },
+        {
+          "prompt": "Dịch đoạn: Tôi định đi du lịch cùng bạn hai đêm. Muốn đến khách sạn phải chuyển sang tuyến 3. Tôi chưa từng tham quan bảo tàng này nên muốn thử đi.",
+          "answer": "친구와 이박 동안 여행하려고 해요. 호텔에 가려면 삼 호선으로 갈아타야 해요. 이 박물관에 가 본 적이 없어서 가 보고 싶어요.",
+          "note": "Dự định, chỉ dẫn, trải nghiệm. · V-려고; V-려면; V-아/어 본 적 · Có thể có nhiều đáp án đúng; tự đối chiếu ý, ngữ pháp và cách diễn đạt.",
+          "meta": {
+            "reading": "친구와 이박 동안 여행하려고 해요 호테레 가려면 삼 호서느로 가라타야 해요 이 방물과네 가 본 저기 업써서 가 보고 시퍼요",
+            "guide": "chin-gu-wa i-bak dong-an yeo-haeng-ha-ryeo-go hae-yo ho-te-re ga-ryeo-myeon sam ho-seo-neu-ro ga-ra-ta-ya hae-yo i bang-mul-gwa-ne ga bon jeo-gi eop-sseo-seo ga bo-go si-peo-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-려고; V-려면; V-아/어 본 적",
+            "change": "Nối ㄹ, ㄴ, ㄱ, ㅍ; mũi hóa"
+          },
+          "multiline": true
+        },
+        {
+          "prompt": "Dịch đoạn: Tôi đau vai từ hôm qua. Vì không khỏe, tôi muốn đổi lịch tập. Nếu chiều nay còn giờ khám, xin báo tôi.",
+          "answer": "어제부터 어깨가 아파요. 몸이 안 좋으니까 운동 일정을 바꾸고 싶어요. 오늘 오후에 진료 시간이 있으면 알려 주세요.",
+          "note": "Triệu chứng, lý do và điều kiện, không chẩn đoán. · N부터; A-니까; V-으면 · Có thể có nhiều đáp án đúng; tự đối chiếu ý, ngữ pháp và cách diễn đạt.",
+          "meta": {
+            "reading": "어제부터 어깨가 아파요 모미 안 조으니까 운동 일쩡을 바꾸고 시퍼요 오늘 오후에 질료 시가니 이쓰면 알려 주세요",
+            "guide": "eo-je-bu-teo eo-kkae-ga a-pa-yo mo-mi an jo-eu-ni-kka un-dong il-jjeong-eul ba-kku-go si-peo-yo o-neul o-hu-e jil-lyo si-ga-ni i-sseu-myeon al-lyeo ju-se-yo",
+            "pos": "Câu / cụm từ",
+            "form": "N부터; A-니까; V-으면",
+            "change": "Nối ㅁ, ㄴ, ㅍ; ㅎ lược; căng hóa; đồng hóa ㄹ"
+          },
+          "multiline": true
+        },
+        {
+          "prompt": "Viết tin nhắn đổi hẹn gồm xin lỗi, lý do, một giờ thay thế và lời cam kết gửi địa chỉ.",
+          "answer": "미안해요. 금요일 오후에는 다른 일정이 생겼어요. 토요일 오전 열한 시에 만나면 어때요? 제가 카페 주소를 보내 줄게요.",
+          "note": "Tin nhắn đề xuất giờ mới và hứa gửi địa chỉ. · V-면 어때요; V-아/어 줄게요 · Có thể có nhiều đáp án đúng; tự đối chiếu ý, ngữ pháp và cách diễn đạt.",
+          "meta": {
+            "reading": "미안해요 그묘일 오후에는 다른 일쩡이 생겨써요 토요일 오전 열한 시에 만나면 어때요 제가 카페 주소를 보내 줄께요",
+            "guide": "mi-an-hae-yo geu-myo-il o-hu-e-neun da-reun il-jjeong-i saeng-gyeo-sseo-yo to-yo-il o-jeon yeol-han si-e man-na-myeon eo-ttae-yo je-ga ka-pe ju-so-reul bo-nae jul-kke-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-면 어때요; V-아/어 줄게요",
+            "change": "Căng hóa; nối ㅆ"
+          },
+          "multiline": true
+        },
+        {
+          "prompt": "Dịch đoạn: Trước khi bạn đến, tôi đã dọn sẵn phòng khách. Sau khi giặt tôi phơi đồ. Trong lúc nghỉ tôi ghi lại thực đơn. Từ mai tôi sẽ cố ghi mỗi ngày.",
+          "answer": "친구가 오기 전에 거실을 정리해 놓았어요. 빨래를 하고 나서 널었어요. 쉬는 동안 식단을 기록했어요. 내일부터 매일 적도록 할게요.",
+          "note": "Kết hợp trạng thái, trình tự, khoảng thời gian và cam kết. · V-아/어 놓다; V-고 나서; V-는 동안; V-도록 하다 · Có thể có nhiều đáp án đúng; tự đối chiếu ý, ngữ pháp và cách diễn đạt.",
+          "meta": {
+            "reading": "친구가 오기 전에 거시를 정니해 노아써요 빨래를 하고 나서 너러써요 쉬는 동안 식따늘 기로캐써요 내일부터 매일 적또록 할께요",
+            "guide": "chin-gu-ga o-gi jeon-e geo-si-reul jeong-ni-hae no-a-sseo-yo ppal-lae-reul ha-go na-seo neo-reo-sseo-yo swi-neun dong-an sik-tta-neul gi-ro-kae-sseo-yo nae-il-bu-teo mae-il jeok-tto-rok hal-kke-yo",
+            "pos": "Câu / cụm từ",
+            "form": "V-아/어 놓다; V-고 나서; V-는 동안; V-도록 하다",
+            "change": "Nối ㄹ, ㄴ, ㅆ; căng hóa; bật hơi"
+          },
+          "multiline": true
+        }
+      ],
+      "speaking": [
+        "90 giây: giới thiệu bản thân, khu phố, một thói quen và mục tiêu học. Dùng ít nhất một định ngữ, một lý do và một câu quá khứ.",
+        "Đóng hai vai trong 6–8 lượt: đặt phòng hoặc đổi hàng, hỏi hai thông tin, nêu yêu cầu và xác nhận kết quả. Tự chọn thông tin giả định.",
+        "90–120 giây: kể chuyến đi hoặc ngày cuối tuần gồm dự định, trình tự, một sự cố, cách xử lý và lời cam kết. Không đọc nguyên mẫu."
+      ],
+      "application": [
+        "Sau khi chấm, ghi ít nhất 3 lỗi ngữ pháp hoặc từ vựng, 2 vấn đề nghe/phát âm.",
+        "Nếu nhóm nghe/đọc/ngôn ngữ dưới 6/10 hoặc viết/nói tự đánh giá dưới 3/5, ôn lại nhóm kỹ năng tương ứng.",
+        "Đối chiếu với điểm Day 030 để nhận diện tiến bộ, lưu ý đề hai tháng khó hơn nên điểm không hoàn toàn tương đương."
+      ],
+      "quiz": [
+        {
+          "group": "listening",
+          "prompt": "Hôm nay người nói định làm gì?",
+          "options": [
+            "Nghỉ ở nhà một mình",
+            "Đi chợ với em gái",
+            "Đi công viên",
+            "Gặp mẹ"
+          ],
+          "answer": 0,
+          "explanation": "Nghỉ ở nhà một mình · Hôm qua tôi đi chợ cùng em gái. Hôm nay sẽ nghỉ ở nhà một mình. · 저는 어제 여동생과 시장에 갔어요. 오늘은 혼자 집에서 쉴 거예요.",
+          "audio": "저는 어제 여동생과 시장에 갔어요. 오늘은 혼자 집에서 쉴 거예요."
+        },
+        {
+          "group": "listening",
+          "prompt": "Khách muốn gì?",
+          "options": [
+            "Hai cà phê đá có đường",
+            "Một trà ấm có đường",
+            "Hai trà ấm không thêm đường",
+            "Hai trà đá"
+          ],
+          "answer": 2,
+          "explanation": "Hai trà ấm không thêm đường · Cho hai ly trà ấm thay Americano đá. Xin đừng thêm đường. · 아이스 아메리카노 말고 따뜻한 차 두 잔 주세요. 설탕은 넣지 말아 주세요.",
+          "audio": "아이스 아메리카노 말고 따뜻한 차 두 잔 주세요. 설탕은 넣지 말아 주세요."
+        },
+        {
+          "group": "listening",
+          "prompt": "Vì sao khách muốn xem mẫu khác?",
+          "options": [
+            "Váy quá dài",
+            "Màu quá tối",
+            "Không còn hàng",
+            "Giá quá cao"
+          ],
+          "answer": 0,
+          "explanation": "Váy quá dài · Váy này đẹp nhưng quá dài. Tôi muốn xem váy ngắn hơn một chút. · 이 원피스는 예쁘지만 너무 길어요. 조금 더 짧은 원피스를 보고 싶어요.",
+          "audio": "이 원피스는 예쁘지만 너무 길어요. 조금 더 짧은 원피스를 보고 싶어요."
+        },
+        {
+          "group": "listening",
+          "prompt": "Hạn đến sân bay trong bài?",
+          "options": [
+            "2 giờ chiều",
+            "1 giờ chiều",
+            "3 giờ chiều",
+            "4 giờ chiều"
+          ],
+          "answer": 1,
+          "explanation": "1 giờ chiều · Bay 4 giờ chiều. Phải tới sân bay muộn nhất 1 giờ. · 오늘 비행기는 오후 네 시에 출발해요. 한 시까지 공항에 도착해야 해요.",
+          "audio": "오늘 비행기는 오후 네 시에 출발해요. 한 시까지 공항에 도착해야 해요."
+        },
+        {
+          "group": "listening",
+          "prompt": "Thông tin đặt phòng đúng?",
+          "options": [
+            "Phòng double có sáng",
+            "Phòng twin có sáng",
+            "Phòng twin không bao gồm sáng",
+            "Phòng đơn không có sáng"
+          ],
+          "answer": 2,
+          "explanation": "Phòng twin không bao gồm sáng · Đã đặt phòng twin. Vì không có bữa sáng nên sẽ ăn ở nhà hàng. · 트윈룸을 예약했어요. 조식은 포함되지 않으니까 식당에서 아침을 먹을 거예요.",
+          "audio": "트윈룸을 예약했어요. 조식은 포함되지 않으니까 식당에서 아침을 먹을 거예요."
+        },
+        {
+          "group": "listening",
+          "prompt": "Chiều nay người nói định làm gì?",
+          "options": [
+            "Đến gym",
+            "Đi khám",
+            "Đi mua thuốc",
+            "Đi du lịch"
+          ],
+          "answer": 1,
+          "explanation": "Đi khám · Đau cổ tay từ hôm qua. Chiều nay định đi khám. · 어제부터 손목이 아파요. 오늘 오후에 진료를 받으려고 해요.",
+          "audio": "어제부터 손목이 아파요. 오늘 오후에 진료를 받으려고 해요."
+        },
+        {
+          "group": "listening",
+          "prompt": "Hiện tại đang làm gì?",
+          "options": [
+            "Giặt đồ",
+            "Đóng cửa",
+            "Dọn phòng khách",
+            "Nấu ăn"
+          ],
+          "answer": 2,
+          "explanation": "Dọn phòng khách · Sáng đã giặt. Giờ để cửa sổ mở và đang dọn phòng khách. · 아침에 빨래를 했어요. 지금은 창문을 열어 놓고 거실을 청소하고 있어요.",
+          "audio": "아침에 빨래를 했어요. 지금은 창문을 열어 놓고 거실을 청소하고 있어요."
+        },
+        {
+          "group": "listening",
+          "prompt": "Muốn tới ngân hàng thì sao?",
+          "options": [
+            "Đi xe buýt",
+            "Đi bộ 5 phút",
+            "Qua công viên",
+            "Đổi tàu"
+          ],
+          "answer": 0,
+          "explanation": "Đi xe buýt · Gần nhà có công viên nhưng không có ngân hàng. Muốn đến ngân hàng phải đi buýt. · 집 근처에 공원은 있지만 은행이 없어요. 은행에 가려면 버스를 타야 해요.",
+          "audio": "집 근처에 공원은 있지만 은행이 없어요. 은행에 가려면 버스를 타야 해요."
+        },
+        {
+          "group": "listening",
+          "prompt": "Đề xuất giờ nào?",
+          "options": [
+            "2 giờ chiều thứ Bảy",
+            "Sáng thứ Bảy",
+            "2 giờ chiều Chủ nhật",
+            "Tối thứ Sáu"
+          ],
+          "answer": 0,
+          "explanation": "2 giờ chiều thứ Bảy · Sáng thứ Bảy có hẹn. Gặp 2 giờ chiều thì sao? · 토요일 오전에는 약속이 있어요. 오후 두 시에 만나면 어때요?",
+          "audio": "토요일 오전에는 약속이 있어요. 오후 두 시에 만나면 어때요?"
+        },
+        {
+          "group": "listening",
+          "prompt": "Sẽ gửi gì sau khi xuống tàu?",
+          "options": [
+            "Ảnh đồ ăn",
+            "Giờ tàu",
+            "Địa chỉ quán",
+            "Số phòng"
+          ],
+          "answer": 2,
+          "explanation": "Địa chỉ quán · Giờ khó gọi. Xuống tàu điện tôi sẽ nhắn địa chỉ quán cho bạn. · 지금 통화하기 어려워요. 지하철에서 내리면 카페 주소를 문자로 보내 줄게요.",
+          "audio": "지금 통화하기 어려워요. 지하철에서 내리면 카페 주소를 문자로 보내 줄게요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Ở khách sạn bao nhiêu đêm?",
+          "options": [
+            "Một",
+            "Hai",
+            "Ba",
+            "Bốn"
+          ],
+          "answer": 0,
+          "explanation": "일박만 예약했어요. · Cuối tuần định du lịch cùng bạn. Đi tàu sáng thứ Bảy, về tối Chủ nhật. Định ở hai đêm nhưng không có thời gian nên đặt một đêm. Giá gồm sáng.",
+          "passage": "저는 이번 주말에 친구와 여행하려고 해요. 토요일 오전에 기차를 타고 일요일 저녁에 돌아올 거예요. 호텔에 이박 동안 묵으려고 했지만 시간이 없어서 일박만 예약했어요. 조식은 가격에 포함돼요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Quyền lợi nào có trong giá?",
+          "options": [
+            "Xe đưa đón",
+            "Bữa tối",
+            "Vé tàu",
+            "Bữa sáng"
+          ],
+          "answer": 3,
+          "explanation": "조식은 가격에 포함돼요. · Cuối tuần định du lịch cùng bạn. Đi tàu sáng thứ Bảy, về tối Chủ nhật. Định ở hai đêm nhưng không có thời gian nên đặt một đêm. Giá gồm sáng.",
+          "passage": "저는 이번 주말에 친구와 여행하려고 해요. 토요일 오전에 기차를 타고 일요일 저녁에 돌아올 거예요. 호텔에 이박 동안 묵으려고 했지만 시간이 없어서 일박만 예약했어요. 조식은 가격에 포함돼요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Vì sao liên hệ shop?",
+          "options": [
+            "Chưa nhận hàng",
+            "Hàng quá đắt",
+            "Muốn mua thêm",
+            "Cỡ quá nhỏ"
+          ],
+          "answer": 3,
+          "explanation": "사이즈가 너무 작아요. · Đặt áo khoác online, nhận hôm qua nhưng quá nhỏ. Đã hỏi shop. Cỡ lớn cùng màu hết hàng, có thể đổi màu khác hoặc trả. Chưa quyết định.",
+          "passage": "온라인으로 재킷을 주문했어요. 어제 받았는데 사이즈가 너무 작아요. 쇼핑몰에 문의했어요. 같은 색의 큰 사이즈는 품절이라서 다른 색으로 교환하거나 반품할 수 있어요. 저는 아직 결정하지 않았어요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Lựa chọn nào được nêu?",
+          "options": [
+            "Chỉ đổi cỡ cùng màu",
+            "Không được trả",
+            "Phải trả phí gấp đôi",
+            "Đổi màu khác hoặc trả hàng"
+          ],
+          "answer": 3,
+          "explanation": "다른 색으로 교환하거나 반품할 수 있어요. · Đặt áo khoác online, nhận hôm qua nhưng quá nhỏ. Đã hỏi shop. Cỡ lớn cùng màu hết hàng, có thể đổi màu khác hoặc trả. Chưa quyết định.",
+          "passage": "온라인으로 재킷을 주문했어요. 어제 받았는데 사이즈가 너무 작아요. 쇼핑몰에 문의했어요. 같은 색의 큰 사이즈는 품절이라서 다른 색으로 교환하거나 반품할 수 있어요. 저는 아직 결정하지 않았어요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Đêm qua ngủ bao lâu?",
+          "options": [
+            "3 tiếng",
+            "4 tiếng",
+            "8 tiếng",
+            "5 tiếng"
+          ],
+          "answer": 3,
+          "explanation": "다섯 시간밖에 못 잤어요. · Tập ba lần mỗi tuần. Hôm qua tập sức mạnh ở gym. Đêm khó ngủ nên chỉ ngủ năm tiếng. Hôm nay mệt, định đổi lịch tập và nghỉ ở nhà.",
+          "passage": "저는 일주일에 세 번 운동해요. 어제는 헬스장에서 근력 운동을 했어요. 밤에는 잠이 잘 안 와서 다섯 시간밖에 못 잤어요. 오늘은 피곤하니까 운동 일정을 바꾸고 집에서 쉬려고 해요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Hôm nay dự định gì?",
+          "options": [
+            "Nghỉ ở nhà",
+            "Tập tạ nhiều hơn",
+            "Đổi phòng gym",
+            "Tập ba lần"
+          ],
+          "answer": 0,
+          "explanation": "집에서 쉬려고 해요. · Tập ba lần mỗi tuần. Hôm qua tập sức mạnh ở gym. Đêm khó ngủ nên chỉ ngủ năm tiếng. Hôm nay mệt, định đổi lịch tập và nghỉ ở nhà.",
+          "passage": "저는 일주일에 세 번 운동해요. 어제는 헬스장에서 근력 운동을 했어요. 밤에는 잠이 잘 안 와서 다섯 시간밖에 못 잤어요. 오늘은 피곤하니까 운동 일정을 바꾸고 집에서 쉬려고 해요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Trong phòng ngủ để gì thay tủ lớn?",
+          "options": [
+            "Sofa",
+            "Kệ sách",
+            "Bàn",
+            "Ngăn kéo nhỏ"
+          ],
+          "answer": 3,
+          "explanation": "큰 옷장 대신 작은 서랍을 두었어요. · Phòng khách rộng nhưng phòng ngủ nhỏ. Sofa cạnh cửa sổ phòng khách. Trong phòng ngủ để ngăn kéo nhỏ thay tủ lớn. Gần công viên và siêu thị, sinh hoạt tiện. Đi bộ thư viện 20 phút.",
+          "passage": "새집의 거실은 넓지만 침실은 작아요. 거실 창문 옆에 소파를 놓았어요. 침실에는 큰 옷장 대신 작은 서랍을 두었어요. 집 근처에 공원하고 마트가 있어서 생활하기 편해요. 도서관까지는 걸어서 이십 분 걸려요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Đi bộ tới thư viện bao lâu?",
+          "options": [
+            "30 phút",
+            "10 phút",
+            "5 phút",
+            "20 phút"
+          ],
+          "answer": 3,
+          "explanation": "걸어서 이십 분 걸려요. · Phòng khách rộng nhưng phòng ngủ nhỏ. Sofa cạnh cửa sổ phòng khách. Trong phòng ngủ để ngăn kéo nhỏ thay tủ lớn. Gần công viên và siêu thị, sinh hoạt tiện. Đi bộ thư viện 20 phút.",
+          "passage": "새집의 거실은 넓지만 침실은 작아요. 거실 창문 옆에 소파를 놓았어요. 침실에는 큰 옷장 대신 작은 서랍을 두었어요. 집 근처에 공원하고 마트가 있어서 생활하기 편해요. 도서관까지는 걸어서 이십 분 걸려요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Giờ hẹn mới đề xuất?",
+          "options": [
+            "Thứ Sáu 3 giờ chiều",
+            "Thứ Sáu 10 giờ sáng",
+            "Thứ Bảy 10 giờ sáng",
+            "Chủ nhật 3 giờ chiều"
+          ],
+          "answer": 2,
+          "explanation": "토요일 오전 열 시에 만나면 어때요? · Jisu, ban đầu hẹn thứ Sáu 3 giờ chiều nhỉ? Đột nhiên có lịch khác. Xin lỗi, gặp sáng thứ Bảy 10 giờ nhé? Địa điểm vẫn là quán gần ga. Nếu giờ được xin trả lời. Tôi sẽ gửi địa chỉ.",
+          "passage": "지수 씨, 원래 금요일 오후 세 시에 만나기로 했죠? 그날 갑자기 다른 일정이 생겼어요. 미안하지만 토요일 오전 열 시에 만나면 어때요? 장소는 그대로 역 근처 카페예요. 시간이 괜찮으면 답장해 주세요. 제가 주소를 보내 줄게요."
+        },
+        {
+          "group": "reading",
+          "prompt": "Thông tin nào không đổi?",
+          "options": [
+            "Ngày",
+            "Địa điểm",
+            "Giờ",
+            "Người gửi địa chỉ"
+          ],
+          "answer": 1,
+          "explanation": "장소는 그대로 역 근처 카페예요. · Jisu, ban đầu hẹn thứ Sáu 3 giờ chiều nhỉ? Đột nhiên có lịch khác. Xin lỗi, gặp sáng thứ Bảy 10 giờ nhé? Địa điểm vẫn là quán gần ga. Nếu giờ được xin trả lời. Tôi sẽ gửi địa chỉ.",
+          "passage": "지수 씨, 원래 금요일 오후 세 시에 만나기로 했죠? 그날 갑자기 다른 일정이 생겼어요. 미안하지만 토요일 오전 열 시에 만나면 어때요? 장소는 그대로 역 근처 카페예요. 시간이 괜찮으면 답장해 주세요. 제가 주소를 보내 줄게요."
+        },
+        {
+          "group": "language",
+          "prompt": "Chọn câu nói đã từng thử mặc hanbok.",
+          "options": [
+            "한복을 입어야 해요.",
+            "한복을 입어 본 적이 있어요.",
+            "한복을 입으려고 해요.",
+            "한복을 입는 동안"
+          ],
+          "answer": 1,
+          "explanation": "V-아/어 본 적 diễn đạt trải nghiệm."
+        },
+        {
+          "group": "language",
+          "prompt": "Chọn định ngữ đúng: chiếc váy dài.",
+          "options": [
+            "길은 치마",
+            "긴 치마",
+            "길는 치마",
+            "길어요 치마"
+          ],
+          "answer": 1,
+          "explanation": "길다: ㄹ lược trước ㄴ."
+        },
+        {
+          "group": "language",
+          "prompt": "Chọn câu hỏi xin phép đổi hàng.",
+          "options": [
+            "교환해도 돼요?",
+            "교환해야 해요?",
+            "교환하면 돼요?",
+            "교환하는 게 좋아요?"
+          ],
+          "answer": 0,
+          "explanation": "-아/어도 돼요? hỏi cho phép."
+        },
+        {
+          "group": "language",
+          "prompt": "Chọn dạng của 걷다 với -(으)려면.",
+          "options": [
+            "걷으려면",
+            "걸려면",
+            "걷려면",
+            "걸으려면"
+          ],
+          "answer": 3,
+          "explanation": "ㄷ bất quy tắc trước nguyên âm."
+        },
+        {
+          "group": "language",
+          "prompt": "Chọn câu nói: vì mệt nên tôi định nghỉ.",
+          "options": [
+            "피곤하면 어때요?",
+            "피곤하기 위해 쉬어요.",
+            "피곤하니까 쉬려고 해요.",
+            "피곤한 동안 쉬어요."
+          ],
+          "answer": 2,
+          "explanation": "-(으)니까 chỉ lý do."
+        },
+        {
+          "group": "language",
+          "prompt": "Điền: 친구가 오기 전에 방을 정리해 ___.",
+          "options": [
+            "보고 싶어요",
+            "놓았어요",
+            "가려면",
+            "중이에요"
+          ],
+          "answer": 1,
+          "explanation": "정리해 놓았어요: đã dọn và giữ trạng thái."
+        },
+        {
+          "group": "language",
+          "prompt": "Cách nói: muốn tới ga thì đi tuyến 2.",
+          "options": [
+            "역에 가려면 이 호선을 타야 해요.",
+            "역에 가 본 적이 있어요.",
+            "역에 가는 동안 이 호선을 타요.",
+            "역에 가기 전에 이 호선을 놓아요."
+          ],
+          "answer": 0,
+          "explanation": "-(으)려면 + điều kiện cần."
+        },
+        {
+          "group": "language",
+          "prompt": "Chọn câu nói: trong lúc tôi ngủ, bạn gọi điện.",
+          "options": [
+            "제가 자기 위해 친구가 전화했어요.",
+            "제가 자는 동안 친구가 전화했어요.",
+            "제가 자지 않아서 친구가 전화해요.",
+            "제가 잔 후에 친구가 전화할게요."
+          ],
+          "answer": 1,
+          "explanation": "V-는 동안 diễn đạt hành động đồng thời."
+        },
+        {
+          "group": "language",
+          "prompt": "Chọn cách nói: tôi sẽ gửi địa chỉ cho bạn.",
+          "options": [
+            "주소를 보내지 마세요.",
+            "주소를 보내 주세요.",
+            "주소를 보내 줄게요.",
+            "주소를 보내면 어때요?"
+          ],
+          "answer": 2,
+          "explanation": "V-아/어 줄게요 là cam kết giúp."
+        },
+        {
+          "group": "language",
+          "prompt": "Chọn cách đề xuất dời hẹn sang ngày mai.",
+          "options": [
+            "내일에 약속이 있어요.",
+            "약속을 내일로 미루면 어때요?",
+            "약속을 내일에 놓아 주세요.",
+            "약속을 내일로 갔어요."
+          ],
+          "answer": 1,
+          "explanation": "N로 là đích chuyển, -면 어때요 là đề xuất."
+        }
+      ],
+      "assessment": {
+        "scope": "Day 001–059 (trọng tâm 031–059)",
+        "objectiveGroups": {
+          "listening": "듣기 · Nghe",
+          "reading": "읽기 · Đọc",
+          "language": "어휘와 문법 · Từ vựng & ngữ pháp"
+        },
+        "objectiveMinutes": 50,
+        "writingMinutes": 15,
+        "speakingMinutes": 15,
+        "reviewMinutes": 10,
+        "objectiveTarget": 75,
+        "writingRubric": [
+          {
+            "label": "Đúng ý và hoàn thành yêu cầu",
+            "max": 2
+          },
+          {
+            "label": "Trợ từ, dạng chia và liên kết",
+            "max": 2
+          },
+          {
+            "label": "Chính tả, khoảng cách và từ vựng",
+            "max": 1
+          }
+        ],
+        "speakingRubric": [
+          {
+            "label": "Đủ nội dung, phản hồi đúng tình huống",
+            "max": 2
+          },
+          {
+            "label": "Dùng mẫu câu và từ phù hợp",
+            "max": 2
+          },
+          {
+            "label": "Phát âm dễ hiểu, nhịp nói",
+            "max": 1
+          }
+        ],
+        "speakingTasks": [
+          "90 giây: giới thiệu bản thân, khu phố, một thói quen và mục tiêu học. Dùng ít nhất một định ngữ, một lý do và một câu quá khứ.",
+          "Đóng hai vai trong 6–8 lượt: đặt phòng hoặc đổi hàng, hỏi hai thông tin, nêu yêu cầu và xác nhận kết quả. Tự chọn thông tin giả định.",
+          "90–120 giây: kể chuyến đi hoặc ngày cuối tuần gồm dự định, trình tự, một sự cố, cách xử lý và lời cam kết. Không đọc nguyên mẫu."
+        ],
+        "note": "Đánh giá nội bộ tích lũy hai tháng, không phải đề TOPIK chính thức. 30 câu khách quan chấm tự động (10 nghe, 10 đọc, 10 từ vựng/ngữ pháp); viết và nói tự đối chiếu, tự chấm riêng. Mục tiêu khách quan 23/30; không tính điểm viết/nói vào ngưỡng này. Gợi ý 6/10 từng nhóm và 3/5 mỗi kỹ năng tự chấm để xác định phần cần ôn; các ngưỡng phụ không khóa điều hướng."
+      },
+      "expansion": [
+        {
+          "ko": "말해요.",
+          "vi": "Nói.",
+          "reading": "말해요",
+          "guide": "mal-hae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "말하다",
+          "change": "Không có biến âm nổi bật trong cách đọc ghi ở trên.",
+          "note": "Câu gốc"
+        },
+        {
+          "ko": "한국어로 말해요.",
+          "vi": "Nói bằng tiếng Hàn.",
+          "reading": "한구거로 말해요",
+          "guide": "han-gu-geo-ro mal-hae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N(으)로",
+          "change": "Nối ㄱ",
+          "note": "Phương tiện"
+        },
+        {
+          "ko": "한국어로 말하기 위해 연습해요.",
+          "vi": "Luyện để nói tiếng Hàn.",
+          "reading": "한구거로 말하기 위해 연스패요",
+          "guide": "han-gu-geo-ro mal-ha-gi wi-hae yeon-seu-pae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-기 위해",
+          "change": "Nối ㄱ; bật hơi",
+          "note": "Mục đích"
+        },
+        {
+          "ko": "친구와 한국어로 말하기 위해 매일 연습해요.",
+          "vi": "Mỗi ngày luyện để nói tiếng Hàn với bạn.",
+          "reading": "친구와 한구거로 말하기 위해 매일 연스패요",
+          "guide": "chin-gu-wa han-gu-geo-ro mal-ha-gi wi-hae mae-il yeon-seu-pae-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N와; V-기 위해",
+          "change": "Nối ㄱ; bật hơi",
+          "note": "Người và tần suất"
+        }
+      ],
+      "contentDesign": {
+        "context": "Đánh giá tích lũy hai tháng trong các tình huống đời thường",
+        "recallPolicy": "Đề mới; tài liệu ôn chỉ mở sau khi làm đề."
+      }
     }
   ],
   "skillReading": [
@@ -6445,23 +8099,23 @@
       "title": "약속 변경 메시지 · Tin nhắn đổi hẹn",
       "lines": [
         {
-          "ko": "민지 씨, 이번 주 금요일에 만날 수 있어요?",
-          "vi": "Minji, thứ Sáu tuần này gặp được không?",
-          "reading": "민지 씨 이번 주 그묘이레 만날 쑤 이써요",
-          "guide": "min-ji ssi i-beon ju geu-myo-i-re man-nal ssu i-sseo-yo",
+          "ko": "민지 씨, 이번 주 금요일에 만나기로 했죠?",
+          "vi": "Minji, chúng ta đã hẹn gặp thứ Sáu tuần này nhỉ?",
+          "reading": "민지 씨 이번 주 그묘이레 만나기로 핻쬬",
+          "guide": "min-ji ssi i-beon ju geu-myo-i-re man-na-gi-ro haet-jjyo",
           "pos": "Câu / cụm từ",
-          "form": "V-(으)ㄹ 수 있다",
-          "change": "Nối ㅁ, ㄹ; căng hóa",
+          "form": "V-기로 하다; -죠 (mở rộng)",
+          "change": "Nối ㄹ; căng hóa",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
-          "ko": "원래 오후 두 시에 만날 거예요.",
-          "vi": "Ban đầu định gặp 2 giờ chiều.",
-          "reading": "월래 오후 두 시에 만날 꺼예요",
-          "guide": "wol-lae o-hu du si-e man-nal kkeo-ye-yo",
+          "ko": "원래 오후 두 시에 만나기로 했어요.",
+          "vi": "Ban đầu đã hẹn gặp lúc 2 giờ chiều.",
+          "reading": "월래 오후 두 시에 만나기로 해써요",
+          "guide": "wol-lae o-hu du si-e man-na-gi-ro hae-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "원래; 미래",
-          "change": "Đồng hóa ㄹ; căng hóa",
+          "form": "원래; V-기로 하다",
+          "change": "Đồng hóa ㄹ; nối ㅆ",
           "note": "Nghe, nhắc lại rồi thay thông tin."
         },
         {
@@ -6509,7 +8163,7 @@
         {
           "prompt": "Giờ ban đầu?",
           "answer": "2 giờ chiều.",
-          "note": "원래 오후 두 시에 만날 거예요."
+          "note": "원래 오후 두 시에 만나기로 했어요."
         },
         {
           "prompt": "Giờ đề xuất?",
@@ -6602,6 +8256,88 @@
           "prompt": "Người nhận cần gọi khi nào?",
           "answer": "Khi đến ga.",
           "note": "역에 도착하면 전화해 주세요."
+        }
+      ]
+    },
+    {
+      "title": "두 달의 한국어 일기 · Nhật ký hai tháng",
+      "lines": [
+        {
+          "ko": "두 달 전에는 한국어로 긴 문장을 말하기 어려웠어요.",
+          "vi": "Hai tháng trước khó nói câu dài bằng tiếng Hàn.",
+          "reading": "두 달 저네는 한구거로 긴 문장을 말하기 어려워써요",
+          "guide": "du dal jeo-ne-neun han-gu-geo-ro gin mun-jang-eul mal-ha-gi eo-ryeo-wo-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-기 어렵다",
+          "change": "Nối ㄴ, ㄱ; ㅂ bất quy tắc",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "요즘은 일상생활에 대한 문장을 매일 써요.",
+          "vi": "Dạo này mỗi ngày tôi viết câu về sinh hoạt.",
+          "reading": "요즈믄 일쌍생활에 대한 문장을 매일 써요",
+          "guide": "yo-jeu-meun il-ssang-saeng-hwal-e dae-han mun-jang-eul mae-il sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "N에 대한; 매일",
+          "change": "Nối ㅁ; căng hóa",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "식당에서 주문하고 가게에서 교환을 문의할 수 있어요.",
+          "vi": "Có thể gọi món và hỏi đổi hàng.",
+          "reading": "식땅에서 주문하고 가게에서 교화늘 무늬할 쑤 이써요",
+          "guide": "sik-ttang-e-seo ju-mun-ha-go ga-ge-e-seo gyo-hwa-neul mu-nui-hal ssu i-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-(으)ㄹ 수 있다",
+          "change": "Căng hóa; nối ㄴ; nối ㅆ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "여행할 때 필요한 표현도 조금씩 배웠어요.",
+          "vi": "Đã học dần cách nói cần khi đi du lịch.",
+          "reading": "여행할 때 피료한 표현도 조금씩 배워써요",
+          "guide": "yeo-haeng-hal ttae pi-ryo-han pyo-hyeon-do jo-geum-ssik bae-wo-sseo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-(으)ㄹ 때; A-(으)ㄴ N",
+          "change": "Nối ㄹ; nối ㅆ",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "아직 듣기가 어려우니까 매일 짧은 대화를 듣도록 할 거예요.",
+          "vi": "Vì nghe còn khó, tôi sẽ cố nghe hội thoại ngắn mỗi ngày.",
+          "reading": "아직 듣끼가 어려우니까 매일 짤븐 대화를 듣또록 할 꺼예요",
+          "guide": "a-jik deut-kki-ga eo-ryeo-u-ni-kka mae-il jjal-beun dae-hwa-reul deut-tto-rok hal kkeo-ye-yo",
+          "pos": "Câu / cụm từ",
+          "form": "A-니까; V-도록 하다",
+          "change": "Căng hóa; ㄼ tách",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        },
+        {
+          "ko": "다음 달에는 친구와 자연스럽게 이야기하고 싶어요.",
+          "vi": "Tháng sau muốn nói chuyện tự nhiên với bạn.",
+          "reading": "다음 다레는 친구와 자연스럽께 이야기하고 시퍼요",
+          "guide": "da-eum da-re-neun chin-gu-wa ja-yeon-seu-reop-kke i-ya-gi-ha-go si-peo-yo",
+          "pos": "Câu / cụm từ",
+          "form": "V-고 싶다; A-게",
+          "change": "Nối ㄹ, ㅍ; căng hóa",
+          "note": "Nghe, nhắc lại rồi thay thông tin."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Dạo này làm gì mỗi ngày?",
+          "answer": "Viết câu về sinh hoạt.",
+          "note": "요즘은 일상생활에 대한 문장을 매일 써요."
+        },
+        {
+          "prompt": "Kỹ năng nào còn khó?",
+          "answer": "Nghe.",
+          "note": "아직 듣기가 어려우니까 매일 짧은 대화를 듣도록 할 거예요."
+        },
+        {
+          "prompt": "Tháng sau mong muốn gì?",
+          "answer": "Nói chuyện tự nhiên với bạn.",
+          "note": "다음 달에는 친구와 자연스럽게 이야기하고 싶어요."
         }
       ]
     }
