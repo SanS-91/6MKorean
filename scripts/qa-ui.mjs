@@ -61,8 +61,15 @@ assert.ok(home.includes("270h")&&home.includes("150")&&home.includes("24"));
 assert.ok(home.includes("한국어 기초")&&home.includes("한국어 종합 실력"));
 assert.ok(!home.includes("daygrid")&&!home.includes("skill-hub"));
 loc.hash="#roadmap";await app.refresh();const roadmap=node("#main").innerHTML;
-assert.ok(roadmap.includes('class="stats"')&&roadmap.includes('class="monthhead"'));
+assert.ok(roadmap.includes('class="stats roadmap-stats"')&&roadmap.includes('class="monthhead roadmap-monthhead"'));
 assert.equal((roadmap.match(/class="day cycle-tone-/g)||[]).length,30);
 assert.equal((roadmap.match(/class="monthtab"/g)||[]).length,6);
 assert.ok(!roadmap.includes("skill-hub"));
 console.log("Expanded Home and restored Roadmap: passed.");
+
+assert.ok(roadmap.includes('class="roadmap-hero"')&&roadmap.includes('class="roadmap-ring"'));
+assert.equal((roadmap.match(/class="roadmap-mini-step"/g)||[]).length,6);
+assert.equal((roadmap.match(/class="roadmap-stat-icon"/g)||[]).length,4);
+assert.ok(roadmap.includes('class="roadmap-month-themes"')&&roadmap.includes('30 bài đã phát hành'));
+loc.hash="#home";await app.refresh();assert.ok(!node("#main").innerHTML.includes('class="roadmap-hero"'));
+console.log("Roadmap header refresh: passed.");
