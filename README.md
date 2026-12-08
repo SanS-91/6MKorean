@@ -88,3 +88,8 @@ Status: Phase 3B.6.3. Days 001–060 are implemented; Day 061–180 are roadmap-
 - Korean-only voice selection with separately saved A/B device voice preferences, six rates (0.65–1.25), 1–3 repeats and configurable pauses. Role-play silence, shadowing, contiguous passage playback and clear source/fallback labels. Recording stops model playback.
 - Fixed MP3-ready manifest and opt-in Azure Speech generation script; SunHiNeural (A), InJoonNeural (B). No credentials configured and no paid synthesis performed; manifest initially empty, browser TTS remains actual playback. Run `node scripts/generate-audio.mjs` for a free local inventory dry run; see [Audio Upgrade](docs/AUDIO_UPGRADE.md).
 - Deterministic audio tests: `node scripts/qa-audio.mjs`. Native audio and real-device verification pending.
+
+## Phase 3B.6.4 — UI/UX & Performance
+- Startup data now uses a compact published index; on-demand six-day batches. Raw startup JSON 435,620 bytes vs 3,068,673 bytes (85.8% reduction); real network timings not measured.
+- Home learning task, mobile navigation, section checklist, compact audio settings, batch-filtered skill review, month/section progress, validated JSON backup restore. No cross-device automatic synchronization.
+- After changing lessons, regenerate the index: `node scripts/build-index.mjs`; check with `node scripts/build-index.mjs --check`. Run `node scripts/qa-ui.mjs` for mock regression checks. See [UI/UX & Performance](docs/UI_UX_PERFORMANCE.md). Device and native audio QA pending.
