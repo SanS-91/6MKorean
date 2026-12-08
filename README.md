@@ -6,7 +6,7 @@
 - [Machine-readable curriculum](data/curriculum.json)
 - [Lesson authoring and quality standard](docs/LESSON_STANDARD.md)
 
-Status: Phase 3B.6.1. Days 001–060 are implemented; Day 061–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
+Status: Phase 3B.6.2. Days 001–060 are implemented; Day 061–180 are roadmap-only. Spaced repetition is implemented; fixed neural audio is not yet implemented.
 90 minutes per day, 270 hours; TOPIK level 4 is an aspirational goal, not a guarantee. Everyday communication, Korean culture, travel, hobbies and relationships take priority over specialized business Korean.
 
 ## Run / preview
@@ -77,3 +77,9 @@ Status: Phase 3B.6.1. Days 001–060 are implemented; Day 061–180 are roadmap-
 
 ## Phase 3B.6.1 — Content QA
 - Days 001–060 static audit: 56 exercise annotations filled, 5 titles aligned, two review labels corrected, Day 034 quiz repaired with versioned scoring. No new lesson days. See [QA report](docs/CONTENT_QA_001_060.md); run `node scripts/qa-content.mjs`. Independent native editorial and real-device audio QA pending.
+
+## Phase 3B.6.2 — Learning Engine
+- Sense-aware index: 842 learning entries from 830 distinct Korean spellings in Day 001–060. Explicit IDs and curated aliases distinguish homographs and merge known equivalent glosses. Existing bundled 배, 밤 and 눈 entries display separately with context.
+- Four-grade flashcards, 1/3/7/14/30-day intervals, 10-minute retry and one-day hard review; only completed-day vocabulary or explicitly reviewed/marked entries are scheduled. Legacy weak markers migrate conservatively to every corresponding sense; original completion, scores, notes and answers preserved. Existing completed-day items initially due.
+- Home/Progress due summary; Review due/weak/unscheduled/all queues; Library search, month/topic/POS/status filters, source days and pagination (48 entries). Browser-local storage only. No device synchronization or actual native/device QA yet.
+- Run `node scripts/qa-learning.mjs` for deterministic engine and full-dataset tests. See [Learning Engine](docs/LEARNING_ENGINE.md).
