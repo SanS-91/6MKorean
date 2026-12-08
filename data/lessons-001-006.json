@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "phase-2-pilot",
   "lessons": [
     {
@@ -99,6 +99,23 @@
             "타"
           ],
           "audio": true
+        },
+        {
+          "title": "Nghe 10 nguyên âm trong âm tiết có ㅇ",
+          "cells": [
+            "아",
+            "야",
+            "어",
+            "여",
+            "오",
+            "요",
+            "우",
+            "유",
+            "으",
+            "이"
+          ],
+          "audio": true,
+          "note": "Nghe và đọc theo từng âm tiết; chú ý eo/eu không có cách tương đương hoàn toàn trong tiếng Việt."
         }
       ],
       "vocab": [
@@ -369,6 +386,24 @@
             "싸"
           ],
           "audio": true
+        },
+        {
+          "title": "Nghe nguyên âm mở rộng trong âm tiết có ㅇ",
+          "cells": [
+            "애",
+            "얘",
+            "에",
+            "예",
+            "와",
+            "왜",
+            "외",
+            "워",
+            "웨",
+            "위",
+            "의"
+          ],
+          "audio": true,
+          "note": "Một số giọng TTS phát âm gần giống nhau; tập trung nhận diện chữ viết."
         }
       ],
       "vocab": [
@@ -623,7 +658,8 @@
             "압",
             "앙"
           ],
-          "audio": true
+          "audio": true,
+          "note": "Các âm tiết này dùng minh họa âm cuối, không phải tất cả đều là từ độc lập. TTS có thể đọc không tự nhiên; ưu tiên từ thật bên dưới."
         }
       ],
       "vocab": [
@@ -692,7 +728,7 @@
         {
           "ko": "밥을",
           "vi": "Cơm (tân ngữ)",
-          "prompt": "Chép chữ viết; cách đọc 바블.",
+          "prompt": "Chép cụm nghe được (cơm + tiểu từ tân ngữ).",
           "answer": "밥을"
         },
         {
@@ -797,7 +833,7 @@
           "explanation": "[한구거]."
         },
         {
-          "prompt": "Nghe rồi chọn chữ viết của cụm nghĩa 'hoa (chủ ngữ)'.",
+          "prompt": "Nghe và chọn cụm chữ viết tương ứng.",
           "options": [
             "꽃이",
             "꽃을",
