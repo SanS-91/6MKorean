@@ -1,11 +1,11 @@
 # 6MKorean — Revised delivery roadmap (proposal)
-Status: approved for phased implementation; Phase 3A.1 completed at content/source level. 180 days, 90 minutes/day, 150 lesson days, 24 review days, 6 assessments. Focus on everyday Korean, social relationships, travel, culture, entertainment and general topics. TOPIK 4 aspirational. Preserve 180-day topic map and Korean-first titles.
+Status: approved for phased implementation; Phase 3A.2 completed at content/source level. 180 days, 90 minutes/day, 150 lesson days, 24 review days, 6 assessments. Focus on everyday Korean, social relationships, travel, culture, entertainment and general topics. TOPIK 4 aspirational. Preserve 180-day topic map and Korean-first titles.
 
 | Phase | Scope | Exit gate |
 |---|---|---|
 | 1 | Curriculum 180 days | Completed design |
 | 2 | UI, pilot Days 001–006 | Implemented, 2.3 pronunciation standard; real-browser/audio acceptance pending |
-| 3A | Days 007–030 | 007–012 implemented; next 013–018, then 019–024 and 025–030 |
+| 3A | Days 007–030 | 007–018 implemented; next 019–024, then 025–030 |
 | 3B | Days 031–060 | Everyday communication; listening/reading/roleplay and TOPIK I practice |
 | 4A | Days 061–090 | Natural communication; social topics, speech levels, stories |
 | 4B | Days 091–120 | Korean life/culture; connected reading/listening, dialogues |

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "phase-3a.2",
   "lessons": [
     {
@@ -107,7 +107,7 @@
               "note": "Đọc từng cụm."
             }
           ],
-          "error": "보다 → 보아요/봐요 (봐요 tự nhiên); 먹다 → 먹어요, không 먹아요"
+          "error": "먹다 → 먹어요, không 먹아요; 보다 → 봐요 (dạng rút gọn phổ biến)."
         },
         {
           "id": "g13-3",
@@ -563,14 +563,14 @@
           "note": "Tự nói điều mình thích."
         },
         {
-          "ko": "매일 자요.",
-          "vi": "Tôi ngủ mỗi ngày.",
-          "reading": "매일 자요",
-          "guide": "mae-il ja-yo",
+          "ko": "매일 우유를 마셔요.",
+          "vi": "Tôi uống sữa mỗi ngày.",
+          "reading": "매일 우유를 마셔요",
+          "guide": "mae-il u-yu-reul ma-syeo-yo",
           "pos": "Câu / cụm từ",
-          "form": "매일 + 자다 → 자요",
-          "change": "Không biến âm nổi bật",
-          "note": "Mẫu không cần tân ngữ."
+          "form": "매일 + 우유 + 를; 마시다 → 마셔요",
+          "change": "ㅣ + 어 → 여",
+          "note": "Nêu tần suất; thay 우유 bằng 물."
         }
       ],
       "comparisons": [
@@ -1277,7 +1277,7 @@
               "note": "Nơi hành động, không phải vị trí tồn tại."
             }
           ],
-          "error": "학교에서 가요 không diễn đạt đích đến trường"
+          "error": "Muốn nói đích đến trường: 학교에 가요, không dùng 학교에서 thay 에."
         },
         {
           "id": "g14-3",
@@ -2395,7 +2395,7 @@
           "id": "g15-1",
           "pattern": "Số Hán Hàn",
           "title": "Cách ghép số",
-          "rule": "십/백/천/만 là các đơn vị 10/100/1.000/10.000. Không nói 일십, 일백, 일천, 일만 trong cách đọc số thông thường.",
+          "rule": "십/백/천/만 là các đơn vị 10/100/1.000/10.000. Không nói 일십, 일백, 일천, 일만 trong cách đọc số thông thường. Dùng khoảng trắng theo đơn vị 만 khi viết số lớn bằng chữ; đọc hàng trăm/chục còn lại theo thứ tự.",
           "examples": [
             {
               "ko": "삼천 원이에요.",
@@ -2424,7 +2424,7 @@
           "id": "g15-2",
           "pattern": "N원 / N번",
           "title": "Giá và mã số",
-          "rule": "Dùng số Hán Hàn trước 원 và số thứ tự trước 번. Viết số Arab trong thực tế; khi nghe đọc thành tiếng bằng số Hàn.",
+          "rule": "Dùng số Hán Hàn trước 원 và số thứ tự trước 번. Viết số Arab trong thực tế; khi nghe đọc thành tiếng bằng số Hàn. Phân biệt số thứ tự 삼 번 (số 3) với số lần 세 번 (ba lần).",
           "examples": [
             {
               "ko": "칠백 원이에요.",
@@ -2643,7 +2643,7 @@
           "pos": "Số từ Hán Hàn",
           "form": "사",
           "note": "사 번 — số 4",
-          "change": "Không 변 âm",
+          "change": "Không biến âm nổi bật",
           "review": false
         },
         {
@@ -2774,7 +2774,7 @@
           "pron": "beon",
           "pos": "Danh từ đơn vị",
           "form": "번",
-          "note": "삼 번 — số 3",
+          "note": "삼 번 — số 3; 세 번 — ba lần (số lần dùng thuần Hàn).",
           "change": "ㄴ cuối",
           "review": false
         },
@@ -3229,16 +3229,16 @@
           }
         },
         {
-          "ko": "공일공 사이삼오 육칠팔구",
-          "vi": "010-4235-6789 (số minh họa).",
-          "prompt": "Ghi dãy số nghe được.",
-          "answer": "010-4235-6789",
+          "ko": "공오이 사삼칠",
+          "vi": "Mã minh họa 052-437.",
+          "prompt": "Ghi lại mã 6 chữ số, giữ số 0 đầu.",
+          "answer": "052437 (hoặc 052-437).",
           "meta": {
-            "reading": "공일공 사이사모 육칠팔구",
-            "guide": "gong-il-gong sa-i-sa-mo yuk-chil-pal-gu",
-            "pos": "Câu / cụm từ",
-            "form": "Đọc từng chữ số",
-            "change": "삼오 nối ㅁ"
+            "reading": "공오이 사삼칠",
+            "guide": "gong-o-i sa-sam-chil",
+            "pos": "Mã số",
+            "form": "공 + 오 + 이 + 사 + 삼 + 칠",
+            "change": "Đọc từng chữ số, không đọc thành một số lớn."
           }
         },
         {
@@ -3284,7 +3284,7 @@
         {
           "prompt": "Viết 16.000 won.",
           "answer": "만 육천 원",
-          "note": "16.000 won. · Dùng 만; dạng liền 숫자 16000.",
+          "note": "16.000 won · 만 육천 원; chữ số 16,000원.",
           "meta": {
             "reading": "만 육천 원",
             "guide": "man yuk-cheon won",
@@ -3369,7 +3369,7 @@
       "speaking": [
         "Đọc giá 1.200, 7.500, 23.000 won không nhìn đáp án.",
         "Đóng vai khách và nhân viên; hỏi giá 3 món khác.",
-        "Đọc mã minh họa 018-2468-1357 từng chữ số, không dùng số thật."
+        "Đọc mã minh họa 018-2468 từng chữ số, không dùng thông tin liên hệ thật."
       ],
       "application": [
         "Tình huống: Đọc bảng giá và mã số tại cửa hàng. Tự nói ít nhất 4 câu khác ví dụ.",
@@ -3534,7 +3534,45 @@
       "contentDesign": {
         "context": "Đọc bảng giá và mã số tại cửa hàng",
         "recallPolicy": "Tái sử dụng kiến thức, không sao chép nguyên văn ngữ liệu luyện tập."
-      }
+      },
+      "charts": [
+        {
+          "title": "한자어 수 · 0–10",
+          "note": "Nghe các số Hán Hàn theo thứ tự. 공 dùng phổ biến khi đọc số 0 trong mã/số điện thoại.",
+          "cells": [
+            "영",
+            "공",
+            "일",
+            "이",
+            "삼",
+            "사",
+            "오",
+            "육",
+            "칠",
+            "팔",
+            "구",
+            "십"
+          ],
+          "audio": true
+        },
+        {
+          "title": "십·백·천·만 · Hàng số",
+          "note": "Bảng đơn vị: 10, 100, 1.000, 10.000. Nghe rồi tự đọc các số ghép.",
+          "cells": [
+            "십",
+            "백",
+            "천",
+            "만",
+            "십일",
+            "이십",
+            "백오",
+            "천오백",
+            "이만",
+            "삼만오천"
+          ],
+          "audio": true
+        }
+      ]
     },
     {
       "day": 16,
@@ -3641,13 +3679,13 @@
               "note": "권 đếm sách."
             }
           ],
-          "error": "커피 두 개 → 커피 두 잔 khi đếm ly"
+          "error": "Khi đếm ly cà phê: 커피 두 잔; 개 là lượng từ chung, không phải lựa chọn chuyên biệt cho ly."
         },
         {
           "id": "g16-3",
           "pattern": "N살 / 몇",
           "title": "Tuổi và số lượng",
-          "rule": "Tuổi thường dùng số thuần Hàn + 살; 몇 đứng trước lượng từ để hỏi số lượng. vài số lớn ngoài phạm vi bài.",
+          "rule": "Tuổi thường dùng số thuần Hàn + 살; 몇 đứng trước lượng từ để hỏi số lượng. Số lớn hơn được giới thiệu trong bảng mở rộng.",
           "examples": [
             {
               "ko": "저는 스무 살이에요.",
@@ -4115,8 +4153,8 @@
           "guide": "chae-gi yeol gwon i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "책 + 이; 열 권",
-          "change": "Nối ㄱ",
-          "note": "Không thêm 이 nếu dùng 열 권 있어요."
+          "change": "Nối ㄱ trong 책이; nối ㅆ trong 있어요.",
+          "note": "Nói số lượng; có thể dùng 책이 열 권 있어요 hoặc 책 열 권이 있어요."
         }
       ],
       "comparisons": [
@@ -4556,7 +4594,8 @@
       "application": [
         "Tình huống: Gọi đồ uống, đếm sách và người. Tự nói ít nhất 4 câu khác ví dụ.",
         "Tự đếm đồ vật, chọn đúng lượng từ, đổi số lượng trong lời yêu cầu.",
-        "Che phiên âm khi đọc lại; ghi một lỗi âm và một lỗi ngữ pháp."
+        "Che phiên âm khi đọc lại; ghi một lỗi âm và một lỗi ngữ pháp.",
+        "Khi nghe số + lượng từ, có thể có biến thể âm ở ranh giới từ; ưu tiên nhận diện số lượng và giữ đúng chính tả."
       ],
       "quiz": [
         {
@@ -4716,7 +4755,56 @@
       "contentDesign": {
         "context": "Gọi đồ uống, đếm sách và người",
         "recallPolicy": "Tái sử dụng kiến thức, không sao chép nguyên văn ngữ liệu luyện tập."
-      }
+      },
+      "charts": [
+        {
+          "title": "고유어 수 · 1–10",
+          "note": "Nghe số đứng riêng; trước lượng từ nhớ biến đổi 1–4.",
+          "cells": [
+            "하나",
+            "둘",
+            "셋",
+            "넷",
+            "다섯",
+            "여섯",
+            "일곱",
+            "여덟",
+            "아홉",
+            "열"
+          ],
+          "audio": true
+        },
+        {
+          "title": "수 관형사 · Số trước lượng từ",
+          "note": "한, 두, 세, 네 và 스무 dùng trước lượng từ; 21–29 vẫn dùng 스물 + số lẻ.",
+          "cells": [
+            "한 개",
+            "두 명",
+            "세 잔",
+            "네 권",
+            "다섯 병",
+            "스무 살",
+            "스물한 살",
+            "스물두 살"
+          ],
+          "audio": true
+        },
+        {
+          "title": "20–90 · Số hàng chục thuần Hàn",
+          "note": "Kiến thức mở rộng: tuổi thường dùng số thuần Hàn; không bắt buộc nhớ hết ngay.",
+          "cells": [
+            "스물",
+            "서른",
+            "마흔",
+            "쉰",
+            "예순",
+            "일흔",
+            "여든",
+            "아흔"
+          ],
+          "audio": true
+        }
+      ]
     },
     {
       "day": 17,
@@ -5750,7 +5838,8 @@
       "application": [
         "Tình huống: Thống nhất thời gian gặp bạn. Tự nói ít nhất 4 câu khác ví dụ.",
         "Tự lập lịch hai ngày, dùng cả giờ/phút và khoảng thời gian.",
-        "Che phiên âm khi đọc lại; ghi một lỗi âm và một lỗi ngữ pháp."
+        "Che phiên âm khi đọc lại; ghi một lỗi âm và một lỗi ngữ pháp.",
+        "Cụm số + 시 có thể thay đổi độ căng âm theo nhịp nói; đọc từng từ rõ trước khi luyện nhanh."
       ],
       "quiz": [
         {
@@ -5910,7 +5999,48 @@
       "contentDesign": {
         "context": "Thống nhất thời gian gặp bạn",
         "recallPolicy": "Tái sử dụng kiến thức, không sao chép nguyên văn ngữ liệu luyện tập."
-      }
+      },
+      "charts": [
+        {
+          "title": "시와 분 · Giờ và phút",
+          "note": "Giờ dùng số thuần Hàn, phút dùng Hán Hàn. Nghe và tự chuyển sang giờ số.",
+          "cells": [
+            "한 시",
+            "두 시",
+            "세 시 반",
+            "네 시 십오 분",
+            "다섯 시 이십 분",
+            "열두 시"
+          ],
+          "audio": true
+        },
+        {
+          "title": "요일 · Ngày trong tuần",
+          "note": "Nghe thứ trong tuần, chú ý 월요일, 목요일, 금요일, 일요일.",
+          "cells": [
+            "월요일",
+            "화요일",
+            "수요일",
+            "목요일",
+            "금요일",
+            "토요일",
+            "일요일"
+          ],
+          "audio": true
+        },
+        {
+          "title": "월과 일 · Ngày tháng",
+          "note": "6월 = 유월, 10월 = 시월. Nghe từng mốc ngày tháng.",
+          "cells": [
+            "삼월",
+            "유월",
+            "시월",
+            "유월 삼 일",
+            "시월 십이 일"
+          ],
+          "audio": true
+        }
+      ]
     },
     {
       "day": 18,
@@ -7412,7 +7542,22 @@
       "contentDesign": {
         "context": "Kết hợp lịch hẹn, mua sắm và sinh hoạt cuối tuần",
         "recallPolicy": "Đề tổng ôn mới; từ vựng cũ được dùng trong tình huống khác."
-      }
+      },
+      "charts": [
+        {
+          "title": "두 가지 수 체계 · Hai hệ số",
+          "note": "So sánh số tiền, số lượng, giờ, phút. Các cụm được đọc theo Hangul gốc.",
+          "cells": [
+            "삼천 원",
+            "세 개",
+            "세 시",
+            "삼 분",
+            "스무 살",
+            "이만 원"
+          ],
+          "audio": true
+        }
+      ]
     }
   ],
   "skillReading": [
@@ -7803,5 +7948,6 @@
         }
       ]
     }
-  ]
+  ],
+  "pronunciationNote": "Phiên âm Latin tách âm tiết dựa trên cách đọc Hangul ghi trong bài. Với các cụm số + lượng từ, nối âm/căng hóa giữa từ có thể khác theo tốc độ và cách ngắt; không coi một phiên âm cụm là cách đọc duy nhất. NIKL: https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=261&pageIndex=1&qna_seq=320607"
 }
