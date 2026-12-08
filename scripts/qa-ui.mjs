@@ -52,3 +52,17 @@ assert.ok(node("#main").innerHTML.includes("Thử giọng A"));
 assert.ok(node("#main").innerHTML.includes("Thử giọng B"));
 assert.ok(node("#main").innerHTML.includes("role-A")&&node("#main").innerHTML.includes("role-B"));
 console.log('Home/Roadmap/Review separation and Day 010 role controls: passed.');
+
+loc.hash="#home";await app.refresh();const home=node("#main").innerHTML;
+assert.ok(home.includes('class="hero"'));
+assert.equal((home.match(/class="home-month"/g)||[]).length,6);
+assert.equal((home.match(/data-home-month="/g)||[]).length,6);
+assert.ok(home.includes("270h")&&home.includes("150")&&home.includes("24"));
+assert.ok(home.includes("한국어 기초")&&home.includes("한국어 종합 실력"));
+assert.ok(!home.includes("daygrid")&&!home.includes("skill-hub"));
+loc.hash="#roadmap";await app.refresh();const roadmap=node("#main").innerHTML;
+assert.ok(roadmap.includes('class="stats"')&&roadmap.includes('class="monthhead"'));
+assert.equal((roadmap.match(/class="day cycle-tone-/g)||[]).length,30);
+assert.equal((roadmap.match(/class="monthtab"/g)||[]).length,6);
+assert.ok(!roadmap.includes("skill-hub"));
+console.log("Expanded Home and restored Roadmap: passed.");
