@@ -6,7 +6,7 @@
 - [Machine-readable curriculum](data/curriculum.json)
 - [Lesson authoring and quality standard](docs/LESSON_STANDARD.md)
 
-Status: Phase 3A.1. Days 001–030 are implemented; Day 031–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
+Status: Phase 3A.1. Days 001–036 are implemented; Day 037–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
 90 minutes per day, 270 hours; TOPIK level 4 is an aspirational goal, not a guarantee. Everyday communication, Korean culture, travel, hobbies and relationships take priority over specialized business Korean.
 
 ## Run / preview
@@ -54,3 +54,7 @@ Status: Phase 3A.1. Days 001–030 are implemented; Day 031–180 are roadmap-on
 - Days 025–029 cover ordering food, shopping, directions, invitations and connecting sentences; independent practice, 100 vocabulary slots, 60 contextual examples, 40 listening prompts, 40 transfer tasks, 50 quiz items, 30 dialogue turns, 5 reading passages and 20 expansion steps.
 - Day 030 is a dedicated 90-minute cumulative internal assessment: 30 objective items (10 listening, 10 reading, 10 vocabulary/grammar incl. pronunciation), 6 writing tasks, 3 speaking tasks, separate self-assessment rubrics and local saved skill scores. Objective target 23/30; writing/speaking self-rated, not automatically scored. Review material collapsed until opened. Not an official TOPIK exam.
 - Browser ko-KR TTS, native-language editorial and physical-device validation still pending.
+
+## Phase 3B.1 — food and everyday ordering
+- Days 031–036: 100 focus vocabulary slots and 38 review slots; 70 examples, 50 listening tasks, 50 writing/translation tasks (7 short paragraph prompts and 6 reverse-translation prompts), 70 objective items, 48 dialogue turns, 38 reading lines, 24 expansion steps and 6 audio charts. Each day 90 minutes. Everyday scenarios only.
+- Added multiline paragraph input, saved locally, plus Korean-source display and answer-side audio for reverse translation. Listening/reading/dialogue/writing examples authored separately; exact overlap checked. RR-based annotated pronunciation; device/native QA pending. Browser TTS remains in use.

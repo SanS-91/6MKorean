@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "phase-3b.1",
   "pronunciationNote": "Phiên âm Latin tách âm tiết theo cách đọc Hangul đại diện, dựa trên RR; ngữ điệu và biến âm giữa từ có thể thay đổi. Giữ chính tả gốc khi viết.",
   "lessons": [
@@ -152,11 +152,11 @@
         },
         {
           "title": "Ví dụ & vận dụng",
-          "minutes": 15,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 15,
-              "task": "Đọc 12 câu, luyện mở rộng và tự thay thông tin."
+              "minutes": 10,
+              "task": "Đọc 12 câu, luyện 4 bước mở rộng và tự thay thông tin."
             }
           ]
         },
@@ -182,11 +182,11 @@
         },
         {
           "title": "Translation",
-          "minutes": 5,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 5,
-              "task": "Làm 1 đoạn dịch ngắn và 2 bài trọng tâm; còn lại luyện thêm."
+              "minutes": 10,
+              "task": "Dịch đoạn ngắn, dịch ngược và làm 2 bài trọng tâm; phần còn lại luyện thêm."
             }
           ]
         },
@@ -212,7 +212,7 @@
         }
       ],
       "vocabMinutes": 20,
-      "exampleMinutes": 15,
+      "exampleMinutes": 10,
       "vocab": [
         {
           "ko": "카페",
@@ -690,8 +690,8 @@
         ],
         [
           "A",
-          "매장에서 드세요?",
-          "Quý khách dùng tại quán ạ?"
+          "매장에서 드실 거예요?",
+          "Quý khách sẽ dùng tại quán ạ?"
         ],
         [
           "B",
@@ -749,12 +749,12 @@
           "change": "Không biến âm nổi bật trong cách đọc ghi bên trên."
         },
         {
-          "ko": "매장에서 드세요?",
-          "reading": "매장에서 드세요",
-          "guide": "mae-jang-e-seo deu-se-yo",
+          "ko": "매장에서 드실 거예요?",
+          "reading": "매장에서 드실 꺼예요",
+          "guide": "mae-jang-e-seo deu-sil kkeo-ye-yo",
           "pos": "Câu / cụm từ",
-          "form": "드시다 = dạng kính ngữ của 먹다/마시다",
-          "change": "Không biến âm nổi bật trong cách đọc ghi bên trên."
+          "form": "드시다 + ㄹ 거예요",
+          "change": "Căng hóa ㄱ; 드시다 là dạng kính ngữ của 먹다/마시다."
         },
         {
           "ko": "아니요, 포장해 주세요.",
@@ -770,14 +770,14 @@
         "title": "카페 주문 메모 · Ghi chú gọi đồ uống",
         "lines": [
           {
-            "ko": "저는 아침마다 카페에 가요.",
-            "vi": "Sáng nào tôi cũng đến quán.",
-            "reading": "저는 아침마다 카페에 가요",
-            "guide": "jeo-neun a-chim-ma-da ka-pe-e ga-yo",
+            "ko": "저는 아침에 자주 카페에 가요.",
+            "vi": "Tôi thường đến quán vào buổi sáng.",
+            "reading": "저는 아치메 자주 카페에 가요",
+            "guide": "jeo-neun a-chi-me ja-ju ka-pe-e ga-yo",
             "pos": "Câu / cụm từ",
-            "form": "N마다 (gặp trước Day 034)",
-            "change": "Không biến âm nổi bật trong cách đọc ghi bên trên.",
-            "note": "Tự thay thông tin theo tình huống."
+            "form": "아침 + 에; 자주 = thường xuyên",
+            "change": "Nối ㅁ",
+            "note": "Thói quen buổi sáng."
           },
           {
             "ko": "오늘은 아이스 커피 말고 따뜻한 차를 주문했어요.",
@@ -810,14 +810,14 @@
             "note": "Tự thay thông tin theo tình huống."
           },
           {
-            "ko": "그래서 시럽은 빼 달라고 했어요.",
-            "vi": "Vì vậy bạn đã nhờ bỏ siro.",
-            "reading": "그래서 시러븐 빼 달라고 해써요",
-            "guide": "geu-rae-seo si-reo-beun ppae dal-la-go hae-sseo-yo",
+            "ko": "그래서 친구는 시럽 없이 라테를 주문했어요.",
+            "vi": "Vì vậy bạn gọi latte không siro.",
+            "reading": "그래서 친구는 시럽 업씨 라테를 주문해써요",
+            "guide": "geu-rae-seo chin-gu-neun si-reop eop-ssi ra-te-reul ju-mun-hae-sseo-yo",
             "pos": "Câu / cụm từ",
-            "form": "빼 달라고 하다 (cụm tường thuật mở rộng)",
-            "change": "Nối ㅂ, ㅆ",
-            "note": "Tự thay thông tin theo tình huống."
+            "form": "N 없이 = không có N (cụm mở rộng)",
+            "change": "없이 [업씨]; nối ㅆ",
+            "note": "Nhận diện cụm 없이, chưa cần học sâu."
           },
           {
             "ko": "우리는 매장에서 음료를 마셨어요.",
@@ -837,9 +837,9 @@
             "note": "오늘은 아이스 커피 말고 따뜻한 차를 주문했어요."
           },
           {
-            "prompt": "Tại sao bạn yêu cầu bỏ siro?",
+            "prompt": "Vì sao bạn gọi latte không siro?",
             "answer": "Không thích đồ uống ngọt.",
-            "note": "저는 아침마다 카페에 가요. 오늘은 아이스 커피 말고 따뜻한 차를 주문했어요. 친구는 라테를 주문했어요. 친구는 단 음료를 안 좋아해요. 그래서 시럽은 빼 달라고 했어요. 우리는 매장에서 음료를 마셨어요."
+            "note": "친구는 단 음료를 안 좋아해요. 그래서 친구는 시럽 없이 라테를 주문했어요."
           },
           {
             "prompt": "Hai người mang đi không?",
@@ -1028,9 +1028,9 @@
           }
         },
         {
-          "prompt": "Dịch ngược sang Việt: 얼음 말고 물을 더 넣어 주세요.",
+          "prompt": "Dịch câu tiếng Hàn sau sang tiếng Việt.",
           "answer": "Xin cho thêm nước thay vì đá.",
-          "note": "Nước thay đá. · N 말고; 넣다",
+          "note": "Đáp án mẫu; đối chiếu ý nghĩa và sắc thái.",
           "meta": {
             "reading": "어름 말고 무를 더 너어 주세요",
             "guide": "eo-reum mal-go mu-reul deo neo-eo ju-se-yo",
@@ -1038,7 +1038,8 @@
             "form": "N 말고; 넣다",
             "change": "Nối ㄹ; ㅎ lược"
           },
-          "answerLanguage": "vi"
+          "answerLanguage": "vi",
+          "sourceKo": "얼음 말고 물을 더 넣어 주세요."
         },
         {
           "prompt": "Dịch đoạn: Cho tôi một latte đá. Xin bỏ siro và đổi sữa thành sữa đậu nành. Tôi sẽ mang đi.",
@@ -1063,7 +1064,7 @@
         "Tình huống: Gọi đồ uống theo nhiệt độ, độ ngọt và loại sữa. Tự thay ít nhất 3 thông tin.",
         "Lập đơn gọi đồ uống với loại sữa, độ ngọt, số lượng và nhiệt độ.",
         "Che phiên âm và tự ghi lỗi sau khi nghe.",
-        "Cụm mở rộng: 드릴까요? = tôi phục vụ/đưa gì cho quý khách?; 드세요? = quý khách dùng?; 조금만 = chỉ một chút; -마다 và -달라고 하다 sẽ học kỹ sau. Nắm nghĩa trước."
+        "Cụm mở rộng: 드릴까요? = tôi phục vụ gì cho quý khách?; 드실 거예요? = quý khách sẽ dùng?; 조금만 = chỉ một chút; 없이 = không có."
       ],
       "quiz": [
         {
@@ -1246,7 +1247,7 @@
       "koTitle": "식당과 입맛",
       "subtitle": "Nhà hàng và khẩu vị",
       "objectives": [
-        "Mô tả 5 vị và so sánh hai món",
+        "Mô tả 6 cách nói vị và so sánh hai món",
         "Phân biệt 싫다 và 싫어하다",
         "Yêu cầu phục vụ và tính tiền"
       ],
@@ -1335,7 +1336,7 @@
               "note": "Ví dụ mở rộng về cảm xúc, không phải vị món ăn."
             }
           ],
-          "error": "친구는 매운 음식을 싫어해요 (tân ngữ 을/를)"
+          "error": "친구는 매운 음식이 싫어해요 → 친구는 매운 음식을 싫어해요."
         },
         {
           "id": "g32-3",
@@ -1400,11 +1401,11 @@
         },
         {
           "title": "Ví dụ & vận dụng",
-          "minutes": 15,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 15,
-              "task": "Đọc 12 câu, luyện mở rộng và tự thay thông tin."
+              "minutes": 10,
+              "task": "Đọc 12 câu, luyện 4 bước mở rộng và tự thay thông tin."
             }
           ]
         },
@@ -1430,11 +1431,11 @@
         },
         {
           "title": "Translation",
-          "minutes": 5,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 5,
-              "task": "Làm 1 đoạn dịch ngắn và 2 bài trọng tâm; còn lại luyện thêm."
+              "minutes": 10,
+              "task": "Dịch đoạn ngắn, dịch ngược và làm 2 bài trọng tâm; phần còn lại luyện thêm."
             }
           ]
         },
@@ -1460,7 +1461,7 @@
         }
       ],
       "vocabMinutes": 20,
-      "exampleMinutes": 15,
+      "exampleMinutes": 10,
       "vocab": [
         {
           "ko": "식당",
@@ -1675,7 +1676,7 @@
           "pos": "Tính từ",
           "form": "싫어요 / 싫어하다",
           "note": "매운 음식이 싫어요",
-          "change": "ㄹ + ㅎ + ㄷ → ㅌ; 싫어요 [시러요]",
+          "change": "ㄶ/ㅀ: ㅎ kết hợp ㄷ thành ㅌ; 싫어요 [시러요] do ㅎ lược, ㄹ nối.",
           "review": false
         },
         {
@@ -2226,14 +2227,14 @@
           }
         },
         {
-          "prompt": "Sửa: 친구는 매운 음식이 싫어해요.",
-          "answer": "친구는 매운 음식을 싫어해요.",
-          "note": "Bạn không thích món cay. · N을/를 싫어하다",
+          "prompt": "Sửa: 동생은 짠 음식이 싫어해요.",
+          "answer": "동생은 짠 음식을 싫어해요.",
+          "note": "Em tôi không thích đồ mặn. · N을/를 싫어하다.",
           "meta": {
-            "reading": "친구는 매운 음시글 시러해요",
-            "guide": "chin-gu-neun mae-un eum-si-geul si-reo-hae-yo",
+            "reading": "동생은 짠 음시글 시러해요",
+            "guide": "dong-saeng-eun jjan eum-si-geul si-reo-hae-yo",
             "pos": "Câu / cụm từ",
-            "form": "N을/를 싫어하다",
+            "form": "짠 음식 + 을; 싫어하다",
             "change": "Nối ㄱ; ㅎ lược"
           }
         },
@@ -2286,9 +2287,9 @@
           }
         },
         {
-          "prompt": "Dịch ngược: 이 반찬은 좀 짜지만 맛있어요.",
+          "prompt": "Dịch câu tiếng Hàn sau sang tiếng Việt.",
           "answer": "Món ăn kèm này hơi mặn nhưng ngon.",
-          "note": "Mặn nhưng ngon. · A-지만",
+          "note": "Đáp án mẫu; đối chiếu ý nghĩa và sắc thái.",
           "meta": {
             "reading": "이 반차는 좀 짜지만 마시써요",
             "guide": "i ban-cha-neun jom jja-ji-man ma-si-sseo-yo",
@@ -2296,7 +2297,8 @@
             "form": "A-지만",
             "change": "Nối ㄴ, ㅆ"
           },
-          "answerLanguage": "vi"
+          "answerLanguage": "vi",
+          "sourceKo": "이 반찬은 좀 짜지만 맛있어요."
         },
         {
           "prompt": "Dịch đoạn: Tôi ăn cơm trộn hôm nay. Món này ít cay hơn kimchi. Tôi muốn xốt để riêng. Xin tính tiền.",
@@ -2653,11 +2655,11 @@
         },
         {
           "title": "Ví dụ & vận dụng",
-          "minutes": 15,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 15,
-              "task": "Đọc 12 câu, luyện mở rộng và tự thay thông tin."
+              "minutes": 10,
+              "task": "Đọc 12 câu, luyện 4 bước mở rộng và tự thay thông tin."
             }
           ]
         },
@@ -2683,11 +2685,11 @@
         },
         {
           "title": "Translation",
-          "minutes": 5,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 5,
-              "task": "Làm 1 đoạn dịch ngắn và 2 bài trọng tâm; còn lại luyện thêm."
+              "minutes": 10,
+              "task": "Dịch đoạn ngắn, dịch ngược và làm 2 bài trọng tâm; phần còn lại luyện thêm."
             }
           ]
         },
@@ -2713,7 +2715,7 @@
         }
       ],
       "vocabMinutes": 20,
-      "exampleMinutes": 15,
+      "exampleMinutes": 10,
       "vocab": [
         {
           "ko": "재료",
@@ -3529,9 +3531,9 @@
           }
         },
         {
-          "prompt": "Dịch ngược: 당근을 썰고 나서 양념을 넣어요.",
+          "prompt": "Dịch câu tiếng Hàn sau sang tiếng Việt.",
           "answer": "Thái cà rốt rồi cho gia vị.",
-          "note": "Thái rồi thêm gia vị. · V-고 나서",
+          "note": "Đáp án mẫu; đối chiếu ý nghĩa và sắc thái.",
           "meta": {
             "reading": "당그늘 썰고 나서 양녀믈 너어요",
             "guide": "dang-geu-neul sseol-go na-seo yang-nyeo-meul neo-eo-yo",
@@ -3539,7 +3541,8 @@
             "form": "V-고 나서",
             "change": "Nối ㄴ, ㅁ; ㅎ lược"
           },
-          "answerLanguage": "vi"
+          "answerLanguage": "vi",
+          "sourceKo": "당근을 썰고 나서 양념을 넣어요."
         },
         {
           "prompt": "Dịch đoạn: Tôi rửa rau rồi cắt. Tôi cho dầu vào chảo. Sau khi xào rau, tôi thêm chút muối.",
@@ -3896,11 +3899,11 @@
         },
         {
           "title": "Ví dụ & vận dụng",
-          "minutes": 15,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 15,
-              "task": "Đọc 12 câu, luyện mở rộng và tự thay thông tin."
+              "minutes": 10,
+              "task": "Đọc 12 câu, luyện 4 bước mở rộng và tự thay thông tin."
             }
           ]
         },
@@ -3926,11 +3929,11 @@
         },
         {
           "title": "Translation",
-          "minutes": 5,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 5,
-              "task": "Làm 1 đoạn dịch ngắn và 2 bài trọng tâm; còn lại luyện thêm."
+              "minutes": 10,
+              "task": "Dịch đoạn ngắn, dịch ngược và làm 2 bài trọng tâm; phần còn lại luyện thêm."
             }
           ]
         },
@@ -3956,7 +3959,7 @@
         }
       ],
       "vocabMinutes": 20,
-      "exampleMinutes": 15,
+      "exampleMinutes": 10,
       "vocab": [
         {
           "ko": "장보다",
@@ -4087,7 +4090,7 @@
           "pos": "Danh từ",
           "form": "할인율이",
           "note": "할인율이 높다",
-          "change": "Nối ㄹ; ㄴ chèn trước 율",
+          "change": "할인 [하린]; sau ㄴ, 율 đọc [뉼] trong từ này.",
           "review": false
         },
         {
@@ -4772,9 +4775,9 @@
           }
         },
         {
-          "prompt": "Dịch ngược: 신선한 채소가 별로 없어요.",
+          "prompt": "Dịch câu tiếng Hàn sau sang tiếng Việt.",
           "answer": "Không có nhiều rau tươi.",
-          "note": "Không có nhiều rau tươi. · 별로 + phủ định",
+          "note": "Đáp án mẫu; đối chiếu ý nghĩa và sắc thái.",
           "meta": {
             "reading": "신선한 채소가 별로 업써요",
             "guide": "sin-seon-han chae-so-ga byeol-lo eop-sseo-yo",
@@ -4782,7 +4785,8 @@
             "form": "별로 + phủ định",
             "change": "ㅄ"
           },
-          "answerLanguage": "vi"
+          "answerLanguage": "vi",
+          "sourceKo": "신선한 채소가 별로 없어요."
         },
         {
           "prompt": "Dịch đoạn: Tôi có 10.000 won thôi. Tôi mua một túi táo giá 4.000 won và hai hộp sữa giá 6.000 won (tổng). Không còn tiền.",
@@ -4855,15 +4859,15 @@
           "explanation": "Thuần Hàn."
         },
         {
-          "prompt": "1 kg?",
+          "prompt": "Cách đọc thường dùng trong bài cho 1 kg?",
           "options": [
-            "한 킬로그램",
+            "하나 킬로그램",
             "일 킬로그램",
             "하나 킬로그램",
             "한 개 킬로그램"
           ],
           "answer": 1,
-          "explanation": "Đơn vị đo thường Hán Hàn."
+          "explanation": "일 킬로그램 là dạng số Hán Hàn thường dùng; 한 킬로그램 cũng có thể gặp trong giao tiếp."
         },
         {
           "prompt": "할인 nghĩa?",
@@ -5133,11 +5137,11 @@
         },
         {
           "title": "Ví dụ & vận dụng",
-          "minutes": 15,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 15,
-              "task": "Đọc 12 câu, luyện mở rộng và tự thay thông tin."
+              "minutes": 10,
+              "task": "Đọc 12 câu, luyện 4 bước mở rộng và tự thay thông tin."
             }
           ]
         },
@@ -5163,11 +5167,11 @@
         },
         {
           "title": "Translation",
-          "minutes": 5,
+          "minutes": 10,
           "steps": [
             {
-              "minutes": 5,
-              "task": "Làm 1 đoạn dịch ngắn và 2 bài trọng tâm; còn lại luyện thêm."
+              "minutes": 10,
+              "task": "Dịch đoạn ngắn, dịch ngược và làm 2 bài trọng tâm; phần còn lại luyện thêm."
             }
           ]
         },
@@ -5193,7 +5197,7 @@
         }
       ],
       "vocabMinutes": 20,
-      "exampleMinutes": 15,
+      "exampleMinutes": 10,
       "vocab": [
         {
           "ko": "배달",
@@ -5661,8 +5665,8 @@
         ],
         [
           "A",
-          "얼마나 더 기다려요?",
-          "Còn phải chờ bao lâu?"
+          "얼마나 더 기다려야 해요?",
+          "Tôi còn phải đợi bao lâu?"
         ],
         [
           "B",
@@ -5714,12 +5718,12 @@
           "change": "Nối ㄹ, ㄴ, ㅆ"
         },
         {
-          "ko": "얼마나 더 기다려요?",
-          "reading": "얼마나 더 기다려요",
-          "guide": "eol-ma-na deo gi-da-ryeo-yo",
+          "ko": "얼마나 더 기다려야 해요?",
+          "reading": "얼마나 더 기다려야 해요",
+          "guide": "eol-ma-na deo gi-da-ryeo-ya hae-yo",
           "pos": "Câu / cụm từ",
-          "form": "얼마나; 기다리다",
-          "change": "Không biến âm nổi bật trong cách đọc ghi bên trên."
+          "form": "기다리다 → 기다려야 해요 (cụm nghĩa phải đợi)",
+          "change": "Dạng rút gọn ㅣ + 어 → 여."
         },
         {
           "ko": "십 분 정도 기다려 주세요.",
@@ -6009,9 +6013,9 @@
           }
         },
         {
-          "prompt": "Dịch ngược: 배달이 늦어서 식당에 연락했어요.",
+          "prompt": "Dịch câu tiếng Hàn sau sang tiếng Việt.",
           "answer": "Vì giao hàng muộn nên tôi liên hệ nhà hàng.",
-          "note": "Liên hệ vì giao muộn. · 늦다 → 늦어서; 연락하다",
+          "note": "Đáp án mẫu; đối chiếu ý nghĩa và sắc thái.",
           "meta": {
             "reading": "배다리 느저서 식땅에 열라캐써요",
             "guide": "bae-da-ri neu-jeo-seo sik-ttang-e yeol-la-kae-sseo-yo",
@@ -6019,7 +6023,8 @@
             "form": "늦다 → 늦어서; 연락하다",
             "change": "Nối ㄹ, ㅈ; căng hóa; bật hơi"
           },
-          "answerLanguage": "vi"
+          "answerLanguage": "vi",
+          "sourceKo": "배달이 늦어서 식당에 연락했어요."
         },
         {
           "prompt": "Dịch đoạn: Tôi đã đặt cơm và nước. Cơm đã tới nhưng thiếu nước. Bạn gửi lại nước giúp tôi được không?",
@@ -6044,7 +6049,8 @@
         "Tình huống: Theo dõi đơn giao hàng và xử lý món bị thiếu. Tự thay ít nhất 3 thông tin.",
         "Viết tin nhắn về đơn bị thiếu, yêu cầu hỗ trợ lịch sự.",
         "Che phiên âm và tự ghi lỗi sau khi nghe.",
-        "Cụm mở rộng: N 때문에 = vì N; 정도 = khoảng; -면 = khi/nếu; -다고 했어요 = đã nói rằng. Học theo cụm, ngữ pháp chi tiết ở tháng sau."
+        "Cụm mở rộng: N 때문에 = vì N; 정도 = khoảng; -면 = khi/nếu; -다고 했어요 = đã nói rằng. Học theo cụm, ngữ pháp chi tiết ở tháng sau.",
+        "Cụm 기다려야 해요 = phải đợi; 벌써 = đã/rồi; dùng như cụm giao tiếp mở rộng."
       ],
       "quiz": [
         {
@@ -7115,8 +7121,8 @@
         ],
         [
           "B",
-          "좋아요. 재료가 뭐가 있어요?",
-          "Được. Có nguyên liệu gì?"
+          "좋아요. 어떤 재료가 있어요?",
+          "Được. Có những nguyên liệu nào?"
         ],
         [
           "A",
@@ -7159,12 +7165,12 @@
           "change": "Nối ㄱ; vòm hóa"
         },
         {
-          "ko": "좋아요. 재료가 뭐가 있어요?",
-          "reading": "조아요 재료가 뭐가 이써요",
-          "guide": "jo-a-yo jae-ryo-ga mwo-ga i-sseo-yo",
+          "ko": "좋아요. 어떤 재료가 있어요?",
+          "reading": "조아요 어떤 재료가 이써요",
+          "guide": "jo-a-yo eo-tteon jae-ryo-ga i-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "좋다; 있다",
-          "change": "ㅎ lược; nối ㅆ"
+          "form": "어떤 + N; 있다",
+          "change": "ㅎ lược; nối ㅆ."
         },
         {
           "ko": "양파하고 감자가 있어요.",
@@ -7390,13 +7396,13 @@
           }
         },
         {
-          "ko": "매주 금요일마다 장봐요.",
+          "ko": "금요일마다 장봐요.",
           "vi": "Mỗi thứ Sáu tôi đi chợ.",
           "prompt": "Đi chợ ngày nào?",
           "answer": "Thứ Sáu.",
           "meta": {
-            "reading": "매주 그묘일마다 장봐요",
-            "guide": "mae-ju geu-myo-il-ma-da jang-bwa-yo",
+            "reading": "그묘일마다 장봐요",
+            "guide": "geu-myo-il-ma-da jang-bwa-yo",
             "pos": "Câu / cụm từ",
             "form": "N마다",
             "change": "Nối ㅁ"
@@ -7541,9 +7547,9 @@
           }
         },
         {
-          "prompt": "Dịch ngược: 배달원이 아직 안 와서 기다리고 있어요.",
+          "prompt": "Dịch câu tiếng Hàn sau sang tiếng Việt.",
           "answer": "Vì người giao chưa tới nên tôi đang chờ.",
-          "note": "Chưa tới nên đang chờ. · 아직; -아/어서; -고 있다",
+          "note": "Đáp án mẫu; đối chiếu ý nghĩa và sắc thái.",
           "meta": {
             "reading": "배다뤄니 아직 안 와서 기다리고 이써요",
             "guide": "bae-da-rwo-ni a-jik an wa-seo gi-da-ri-go i-sseo-yo",
@@ -7551,7 +7557,8 @@
             "form": "아직; -아/어서; -고 있다",
             "change": "Nối ㄹ, ㄴ, ㅆ"
           },
-          "answerLanguage": "vi"
+          "answerLanguage": "vi",
+          "sourceKo": "배달원이 아직 안 와서 기다리고 있어요."
         },
         {
           "prompt": "Dịch đoạn: Tôi có 15.000 won thôi. Tôi mua hai túi rau, mỗi túi 3.000 won. Tôi còn 9.000 won.",
@@ -7567,15 +7574,15 @@
           "multiline": true
         },
         {
-          "prompt": "Dịch đoạn: Tôi đang chờ đơn. Tôi đã đặt một latte nóng và một trà lạnh. Nếu thiếu trà, xin gửi lại giúp tôi.",
-          "answer": "주문한 음식을 기다리고 있어요. 따뜻한 라테 한 잔하고 차가운 차 한 잔을 주문했어요. 차가 없으면 다시 보내 주세요.",
+          "prompt": "Dịch đoạn: Tôi đang chờ đồ ăn. Tôi đã đặt một latte ấm và một trà lạnh. Nếu thiếu trà, xin gửi lại giúp tôi.",
+          "answer": "음식을 기다리고 있어요. 따뜻한 라테 한 잔하고 차가운 차 한 잔을 주문했어요. 차가 없으면 다시 보내 주세요.",
           "note": "Đợi đơn và yêu cầu nếu thiếu trà. · 주문한 (định ngữ quá khứ mở rộng); -고 있다; -(으)면",
           "meta": {
-            "reading": "주문한 음시글 기다리고 이써요 따뜨탄 라테 한 잔하고 차가운 차 한 자늘 주문해써요 차가 업쓰면 다시 보내 주세요",
-            "guide": "ju-mun-han eum-si-geul gi-da-ri-go i-sseo-yo tta-tteu-tan ra-te han jan-ha-go cha-ga-un cha han ja-neul ju-mun-hae-sseo-yo cha-ga eop-sseu-myeon da-si bo-nae ju-se-yo",
+            "reading": "음시글 기다리고 이써요 따뜨탄 라테 한 잔하고 차가운 차 한 자늘 주문해써요 차가 업쓰면 다시 보내 주세요",
+            "guide": "eum-si-geul gi-da-ri-go i-sseo-yo tta-tteu-tan ra-te han jan-ha-go cha-ga-un cha han ja-neul ju-mun-hae-sseo-yo cha-ga eop-sseu-myeon da-si bo-nae ju-se-yo",
             "pos": "Câu / cụm từ",
-            "form": "주문한 (định ngữ quá khứ mở rộng); -고 있다; -(으)면",
-            "change": "Nối ㄱ, ㄴ, ㅆ; bật hơi"
+            "form": "-고 있다; -(으)ㄴ N; -(으)면 (mở rộng)",
+            "change": "Nối ㄱ, ㄴ, ㅆ; bật hơi."
           },
           "multiline": true
         }
@@ -7588,7 +7595,8 @@
       "application": [
         "Ghi lại 5 từ hay quên và 2 mẫu còn nhầm.",
         "Viết một đoạn 5 câu về bữa ăn hoặc đi chợ thực tế.",
-        "Làm đề mới rồi tự sửa; 15/20 là mục tiêu nội bộ."
+        "Làm đề mới rồi tự sửa; 15/20 là mục tiêu nội bộ.",
+        "Cụm mở rộng: -(으)면 = nếu/khi; 샐러드 = salad; 식사 = bữa ăn. Chưa yêu cầu chia mới thành thạo."
       ],
       "quiz": [
         {
@@ -7883,14 +7891,14 @@
       "title": "카페 주문 메모 · Ghi chú gọi đồ uống",
       "lines": [
         {
-          "ko": "저는 아침마다 카페에 가요.",
-          "vi": "Sáng nào tôi cũng đến quán.",
-          "reading": "저는 아침마다 카페에 가요",
-          "guide": "jeo-neun a-chim-ma-da ka-pe-e ga-yo",
+          "ko": "저는 아침에 자주 카페에 가요.",
+          "vi": "Tôi thường đến quán vào buổi sáng.",
+          "reading": "저는 아치메 자주 카페에 가요",
+          "guide": "jeo-neun a-chi-me ja-ju ka-pe-e ga-yo",
           "pos": "Câu / cụm từ",
-          "form": "N마다 (gặp trước Day 034)",
-          "change": "Không biến âm nổi bật trong cách đọc ghi bên trên.",
-          "note": "Tự thay thông tin theo tình huống."
+          "form": "아침 + 에; 자주 = thường xuyên",
+          "change": "Nối ㅁ",
+          "note": "Thói quen buổi sáng."
         },
         {
           "ko": "오늘은 아이스 커피 말고 따뜻한 차를 주문했어요.",
@@ -7923,14 +7931,14 @@
           "note": "Tự thay thông tin theo tình huống."
         },
         {
-          "ko": "그래서 시럽은 빼 달라고 했어요.",
-          "vi": "Vì vậy bạn đã nhờ bỏ siro.",
-          "reading": "그래서 시러븐 빼 달라고 해써요",
-          "guide": "geu-rae-seo si-reo-beun ppae dal-la-go hae-sseo-yo",
+          "ko": "그래서 친구는 시럽 없이 라테를 주문했어요.",
+          "vi": "Vì vậy bạn gọi latte không siro.",
+          "reading": "그래서 친구는 시럽 업씨 라테를 주문해써요",
+          "guide": "geu-rae-seo chin-gu-neun si-reop eop-ssi ra-te-reul ju-mun-hae-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "빼 달라고 하다 (cụm tường thuật mở rộng)",
-          "change": "Nối ㅂ, ㅆ",
-          "note": "Tự thay thông tin theo tình huống."
+          "form": "N 없이 = không có N (cụm mở rộng)",
+          "change": "없이 [업씨]; nối ㅆ",
+          "note": "Nhận diện cụm 없이, chưa cần học sâu."
         },
         {
           "ko": "우리는 매장에서 음료를 마셨어요.",
@@ -7950,9 +7958,9 @@
           "note": "오늘은 아이스 커피 말고 따뜻한 차를 주문했어요."
         },
         {
-          "prompt": "Tại sao bạn yêu cầu bỏ siro?",
+          "prompt": "Vì sao bạn gọi latte không siro?",
           "answer": "Không thích đồ uống ngọt.",
-          "note": "저는 아침마다 카페에 가요. 오늘은 아이스 커피 말고 따뜻한 차를 주문했어요. 친구는 라테를 주문했어요. 친구는 단 음료를 안 좋아해요. 그래서 시럽은 빼 달라고 했어요. 우리는 매장에서 음료를 마셨어요."
+          "note": "친구는 단 음료를 안 좋아해요. 그래서 친구는 시럽 없이 라테를 주문했어요."
         },
         {
           "prompt": "Hai người mang đi không?",
