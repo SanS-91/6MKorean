@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "phase-3a.4",
   "lessons": [
     {
@@ -773,14 +773,14 @@
             "note": "Đọc và tự thay thông tin."
           },
           {
-            "ko": "친구는 김치를 더 먹고 싶어요.",
-            "vi": "Bạn muốn ăn thêm kimchi.",
-            "reading": "친구는 김치를 더 먹꼬 시퍼요",
-            "guide": "chin-gu-neun gim-chi-reul deo meok-kko si-peo-yo",
+            "ko": "친구는 김치를 더 주문했어요.",
+            "vi": "Bạn tôi gọi thêm kimchi.",
+            "reading": "친구는 김치를 더 주문해써요",
+            "guide": "chin-gu-neun gim-chi-reul deo ju-mun-hae-sseo-yo",
             "pos": "Câu / cụm từ",
-            "form": "먹다 + 고 싶어요",
-            "change": "Căng hóa; nối ㅍ",
-            "note": "Đọc và tự thay thông tin."
+            "form": "김치 + 를; 더; 주문하다 → 주문했어요",
+            "change": "Nối ㅆ",
+            "note": "Kể hành động đã xảy ra."
           }
         ],
         "questions": [
@@ -795,9 +795,9 @@
             "note": "물 두 잔을 주문했어요."
           },
           {
-            "prompt": "Bạn muốn thêm gì?",
+            "prompt": "Bạn gọi thêm gì?",
             "answer": "Kimchi.",
-            "note": "친구는 김치를 더 먹고 싶어요."
+            "note": "친구는 김치를 더 주문했어요."
           }
         ]
       },
@@ -2202,7 +2202,8 @@
         "Tình huống: Chọn quần áo và thanh toán trong cửa hàng. Tự tạo ít nhất 4 câu không đọc nguyên mẫu.",
         "So sánh hai lựa chọn: giá, màu, kích cỡ; giải thích quyết định.",
         "Che phiên âm, nghe lại và tự ghi lỗi.",
-        "Cụm mở rộng: 싼 옷 = đồ rẻ; 어떤 = loại nào; 이걸로 = bằng/cái này; định ngữ được học kỹ ở Month 02."
+        "Cụm mở rộng: 싼 옷 = đồ rẻ; 어떤 = loại nào; 이걸로 = bằng/cái này; định ngữ được học kỹ ở Month 02.",
+        "Cụm 예쁘고 = đẹp và… xuất hiện trong đoạn đọc; học quy tắc -고 ở Day 029."
       ],
       "quiz": [
         {
@@ -2493,7 +2494,7 @@
               "note": "Đọc và tự thay thông tin."
             }
           ],
-          "error": "역에 내리세요 → 역에서 내리세요 (nói nơi xuống xe)"
+          "error": "Khi nói nơi xuống xe trong chỉ dẫn này, dùng 역에서 내리세요."
         }
       ],
       "studyPlan": [
@@ -3908,7 +3909,7 @@
           "pron": "ga-neung-ha-da",
           "pos": "Tính từ",
           "form": "가능하다 → 가능해요",
-          "note": "토요일이 가능해요",
+          "note": "토요일에 만나는 것이 가능해요 (cụm mở rộng) — có thể gặp vào thứ Bảy.",
           "change": "Đọc theo Hangul; xem dạng chia khi có.",
           "review": false
         },
@@ -4848,7 +4849,7 @@
           "id": "g29-3",
           "pattern": "V/A-아/어서",
           "title": "Nguyên nhân cơ bản",
-          "rule": "Chia gốc như -아/어요 rồi bỏ 요 và thêm 서: 피곤해서, 배고파서, 와서. Ở mức này dùng với câu kể; không dùng để giải thích nguyên nhân cho mệnh lệnh/đề xuất.",
+          "rule": "Với nghĩa nguyên nhân, gắn -아/어서 theo quy tắc chia 아/어요 (bỏ 요 rồi thêm 서): 피곤해서, 배고파서, 와서. Trong bài này ưu tiên câu kể. Khi đề nghị/mệnh lệnh kèm lý do, thường dùng -(으)니까 (học sau).",
           "examples": [
             {
               "ko": "배고파서 밥을 먹어요.",
@@ -5062,7 +5063,7 @@
           "pos": "Tính từ",
           "form": "목마르다 → 목말라요",
           "note": "목말라서 마시다",
-          "change": "Mũi hóa; 르 bất quy tắc",
+          "change": "Mũi hóa ㄱ trước ㅁ; 르 bất quy tắc → 목말라요.",
           "review": false
         },
         {
@@ -6850,7 +6851,7 @@
         {
           "prompt": "Viết 4 câu tự giới thiệu: tên, quốc tịch, vai trò, gia đình. Dùng thông tin giả định nếu muốn.",
           "answer": "제 이름은 유나예요. 저는 베트남 사람이에요. 저는 학생이에요. 저는 동생이 있어요.",
-          "note": "Mẫu: tên Yuna, người Việt, sinh viên, có em. · 은/는; 이에요/예요; 이/가 있다",
+          "note": "Mẫu: tên Yuna, người Việt, sinh viên, có em. · 은/는; 이에요/예요; 이/가 있다 Có thể thay bằng thông tin thật hoặc giả định; không chấm so khớp nguyên văn.",
           "meta": {
             "reading": "제 이르믄 유나예요 저는 베트남 사라미에요 저는 학쌩이에요 저는 동생이 이써요",
             "guide": "je i-reu-meun yu-na-ye-yo jeo-neun be-teu-nam sa-ra-mi-e-yo jeo-neun hak-ssaeng-i-e-yo jeo-neun dong-saeng-i i-sseo-yo",
@@ -7356,7 +7357,7 @@
           "Đóng vai khách gọi món, hỏi giá và nhờ điều chỉnh một món (4 lượt).",
           "Kể một việc hôm qua, một kế hoạch ngày mai và lý do trong 60 giây."
         ],
-        "note": "Đây là đánh giá nội bộ cuối tháng, không phải đề TOPIK chính thức. 30 câu khách quan được chấm tự động; viết/nói tự đối chiếu và tự đánh giá riêng. Điểm viết/nói không tính vào ngưỡng 75% quiz."
+        "note": "Đây là đánh giá nội bộ cuối tháng, không phải đề TOPIK chính thức. 30 câu khách quan được chấm tự động; viết/nói tự đối chiếu và tự đánh giá riêng. Điểm viết/nói không tính vào ngưỡng 75% quiz. Đạt 75% tương ứng tối thiểu 23/30 câu đúng."
       },
       "expansion": [
         {
@@ -7441,14 +7442,14 @@
           "note": "Đọc và tự thay thông tin."
         },
         {
-          "ko": "친구는 김치를 더 먹고 싶어요.",
-          "vi": "Bạn muốn ăn thêm kimchi.",
-          "reading": "친구는 김치를 더 먹꼬 시퍼요",
-          "guide": "chin-gu-neun gim-chi-reul deo meok-kko si-peo-yo",
+          "ko": "친구는 김치를 더 주문했어요.",
+          "vi": "Bạn tôi gọi thêm kimchi.",
+          "reading": "친구는 김치를 더 주문해써요",
+          "guide": "chin-gu-neun gim-chi-reul deo ju-mun-hae-sseo-yo",
           "pos": "Câu / cụm từ",
-          "form": "먹다 + 고 싶어요",
-          "change": "Căng hóa; nối ㅍ",
-          "note": "Đọc và tự thay thông tin."
+          "form": "김치 + 를; 더; 주문하다 → 주문했어요",
+          "change": "Nối ㅆ",
+          "note": "Kể hành động đã xảy ra."
         }
       ],
       "questions": [
@@ -7463,9 +7464,9 @@
           "note": "물 두 잔을 주문했어요."
         },
         {
-          "prompt": "Bạn muốn thêm gì?",
+          "prompt": "Bạn gọi thêm gì?",
           "answer": "Kimchi.",
-          "note": "친구는 김치를 더 먹고 싶어요."
+          "note": "친구는 김치를 더 주문했어요."
         }
       ]
     },

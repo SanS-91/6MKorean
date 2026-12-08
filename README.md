@@ -6,7 +6,7 @@
 - [Machine-readable curriculum](data/curriculum.json)
 - [Lesson authoring and quality standard](docs/LESSON_STANDARD.md)
 
-Status: Phase 3A.1. Days 001–024 are implemented; Day 025–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
+Status: Phase 3A.1. Days 001–030 are implemented; Day 031–180 are roadmap-only. Fixed neural audio and automated spaced repetition are not yet implemented.
 90 minutes per day, 270 hours; TOPIK level 4 is an aspirational goal, not a guarantee. Everyday communication, Korean culture, travel, hobbies and relationships take priority over specialized business Korean.
 
 ## Run / preview
@@ -49,3 +49,8 @@ Status: Phase 3A.1. Days 001–024 are implemented; Day 025–180 are roadmap-on
 ## Phase 3A.3 — weather, experiences, plans, hobbies and ability
 - Days 019–024: 5 learning days and 1 review; 136 vocabulary slots (including 36 review slots; not unique new lemmas), 72 contextual examples, 50 listening prompts, 50 transfer tasks, 70 quiz items, 36 dialogue turns, 6 reading passages, 24 expansion steps, 6 audible reference charts. Each day 90 minutes of guided study.
 - Independent listening and reading; exact example overlap checked per day. Grammar includes adjective conjugation, short negation, ㅂ/ㄷ irregulars, past, future, desire, ability and 못. Browser TTS remains the audio engine; real-device and independent native-language QA pending.
+
+## Phase 3A.4 — Month 01 complete
+- Days 025–029 cover ordering food, shopping, directions, invitations and connecting sentences; independent practice, 100 vocabulary slots, 60 contextual examples, 40 listening prompts, 40 transfer tasks, 50 quiz items, 30 dialogue turns, 5 reading passages and 20 expansion steps.
+- Day 030 is a dedicated 90-minute cumulative internal assessment: 30 objective items (10 listening, 10 reading, 10 vocabulary/grammar incl. pronunciation), 6 writing tasks, 3 speaking tasks, separate self-assessment rubrics and local saved skill scores. Objective target 23/30; writing/speaking self-rated, not automatically scored. Review material collapsed until opened. Not an official TOPIK exam.
+- Browser ko-KR TTS, native-language editorial and physical-device validation still pending.
