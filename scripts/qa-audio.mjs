@@ -23,3 +23,15 @@ const old=spoken.at(-1).onend;player.cancel();old();assert.equal(tasks.size,0);
 player.play(['가','나'],{repeat:2,shadow:true});let start=spoken.length;spoken.at(-1).onend();assert.ok([...tasks.values()][0].ms>=1500);tick();assert.equal(spoken.length,start+1);player.cancel();
 player.play([{text:'안녕',silent:true},{text:'네',role:'B'}]);start=spoken.length;tick();tick();assert.equal(spoken.length,start+1);assert.equal(spoken.at(-1).voice.voiceURI,'in');player.cancel();
 console.log('Audio engine: all assertions passed.');
+
+assert.equal(A.choose(voices,{voiceA:'sun',voiceB:'sun'}).b.voiceURI,'in');
+const single=A.choose([voices[2]]);
+assert.equal(A.rolePitch(single,'A'),1.12);
+assert.equal(A.rolePitch(single,'B'),.82);
+assert.equal(A.rolePitch(single,'B',false),1);
+assert.equal(A.rolePitch(A.choose(voices),'B'),1);
+env.synth.getVoices=()=>[voices[2]];
+player.play([{text:'안녕',role:'A'},{text:'네',role:'B'}]);
+assert.equal(spoken.at(-1).pitch,1.12);spoken.at(-1).onend();tick();
+assert.equal(spoken.at(-1).pitch,.82);player.cancel();
+console.log('Single voice fallback and duplicate voice selection: passed.');
