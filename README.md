@@ -37,3 +37,7 @@ Status: Phase 3A.1. Days 001–012 are implemented; Day 013–180 are roadmap-on
 - Published Day 007–012 as a separate batch JSON: 5 lessons, 1 review, 90 vocabulary slots plus 28 review slots, 75 annotated examples, 24 sentence expansion steps, 36 dialogue lines, 50 listening prompts, 50 translation tasks and 70 quiz questions.
 - Structured grammar cards and reading comprehension passages per lesson; integrated 8 skill review routes, automatically generated published range and Review Day links. RR-based hyphenated reading guides follow annotated Hangul.
 - Audio remains browser ko-KR TTS; native voice playback and physical-device QA pending. SRS not yet implemented. Library flashcard keys currently group identical spelling, including some multiple senses; lesson metadata distinguishes senses.
+
+## Phase 3A.1 content diversity revision
+- Audited all Days 001–012. Replaced repetitive drill subsets in Days 001–006; rewrote independent listening, transfer exercises, contextual dialogue, connected reading and review quiz in Days 007–012. New content keeps RR-based annotated reading. Intentional recall and beginner phonology repetitions retained.
+- Revision keys isolate changed prompts from old saved answers; previous completion stays intact. Day 012 quiz version 2 is scored separately from the previous result. Real-browser/audio and independent native-language validation remain pending.

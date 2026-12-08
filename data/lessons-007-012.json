@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "status": "phase-3a.1",
   "lessons": [
     {
@@ -779,12 +779,14 @@
           {
             "prompt": "Tên người kể?",
             "answer": "Somin.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "안녕하세요. 제 이름은 소민이에요.",
+            "rev": 2
           },
           {
             "prompt": "Bạn của người kể là sinh viên nước nào?",
             "answer": "Hàn Quốc.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "제 친구는 한국 학생이에요.",
+            "rev": 2
           }
         ]
       },
@@ -800,7 +802,8 @@
             "pos": "Câu / cụm từ",
             "form": "지민 + 이에요",
             "change": "Nối ㄴ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "제 이름은 하늘이에요.",
@@ -813,7 +816,8 @@
             "pos": "Câu / cụm từ",
             "form": "이름 + 은; 하늘 + 이에요",
             "change": "Nối ㅁ, ㄹ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 한국 학생이에요.",
@@ -826,7 +830,8 @@
             "pos": "Câu / cụm từ",
             "form": "한국 학생 + 이에요",
             "change": "Căng hóa ㅅ trong 학생"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저 사람은 베트남 사람이에요.",
@@ -839,7 +844,8 @@
             "pos": "Câu / cụm từ",
             "form": "저 사람 + 은; 사람 + 이에요",
             "change": "Nối ㅁ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 민지입니다.",
@@ -852,7 +858,8 @@
             "pos": "Câu / cụm từ",
             "form": "민지 + 입니다",
             "change": "Mũi hóa ㅂ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "친구예요.",
@@ -865,7 +872,8 @@
             "pos": "Câu / cụm từ",
             "form": "친구 + 예요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "제 이름은 준이에요.",
@@ -878,7 +886,8 @@
             "pos": "Câu / cụm từ",
             "form": "이름 + 은; 준 + 이에요",
             "change": "Nối ㅁ, ㄴ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "이 사람은 학생이에요.",
@@ -891,7 +900,8 @@
             "pos": "Câu / cụm từ",
             "form": "사람 + 은; 학생 + 이에요",
             "change": "Nối ㅁ; căng hóa ㅅ"
-          }
+          },
+          "rev": 2
         }
       ],
       "practice": [
@@ -905,7 +915,8 @@
             "pos": "Câu / cụm từ",
             "form": "이름 + 은; 지수 + 예요",
             "change": "Nối ㅁ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Sửa lỗi: 저는 민호이에요.",
@@ -917,7 +928,8 @@
             "pos": "Câu / cụm từ",
             "form": "민호 + 예요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Tôi là người Việt Nam (trang trọng).",
@@ -929,7 +941,8 @@
             "pos": "Câu / cụm từ",
             "form": "사람 + 입니다",
             "change": "Nối ㅁ; mũi hóa"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Đổi 저는 학생이에요 sang dạng trang trọng.",
@@ -941,7 +954,8 @@
             "pos": "Câu / cụm từ",
             "form": "학생 + 입니다",
             "change": "Căng hóa; mũi hóa"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Ghép từ: 제 / 이름 / 은 / 서연 / 이에요.",
@@ -953,7 +967,8 @@
             "pos": "Câu / cụm từ",
             "form": "이름 + 은; 서연 + 이에요",
             "change": "Nối ㅁ, ㄴ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Người kia là bạn tôi.",
@@ -965,7 +980,8 @@
             "pos": "Câu / cụm từ",
             "form": "사람 + 은; 제 친구 + 예요",
             "change": "Nối ㅁ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Điền đuôi: 저는 민준__ (lịch sự).",
@@ -977,7 +993,8 @@
             "pos": "Câu / cụm từ",
             "form": "민준 + 이에요",
             "change": "Nối ㄴ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Tự giới thiệu tên giả định Hana, lịch sự.",
@@ -989,7 +1006,8 @@
             "pos": "Câu / cụm từ",
             "form": "하나 + 예요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         }
       ],
       "speaking": [
@@ -1946,12 +1964,14 @@
           {
             "prompt": "Rina làm nghề gì?",
             "answer": "Ca sĩ.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "저는 미국 사람이에요. 저는 가수예요.",
+            "rev": 2
           },
           {
             "prompt": "Bạn của Rina là người nước nào và làm nghề gì?",
             "answer": "Trung Quốc, diễn viên.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "제 친구는 가수가 아니에요. 배우예요.",
+            "rev": 2
           }
         ]
       },
@@ -1967,7 +1987,8 @@
             "pos": "Câu / cụm từ",
             "form": "간호사 + 예요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 가수가 아니에요.",
@@ -1980,7 +2001,8 @@
             "pos": "Câu / cụm từ",
             "form": "가수 + 가; 아니다",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 미국 사람이에요.",
@@ -1993,7 +2015,8 @@
             "pos": "Câu / cụm từ",
             "form": "미국 사람 + 이에요",
             "change": "Nối ㅁ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "배우입니까?",
@@ -2006,7 +2029,8 @@
             "pos": "Câu / cụm từ",
             "form": "배우 + 입니까",
             "change": "Mũi hóa ㅂ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 경찰이에요.",
@@ -2019,7 +2043,8 @@
             "pos": "Câu / cụm từ",
             "form": "경찰 + 이에요",
             "change": "Nối ㄹ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 일본 사람이 아니에요.",
@@ -2032,7 +2057,8 @@
             "pos": "Câu / cụm từ",
             "form": "일본 사람 + 이; 아니다",
             "change": "Nối ㅁ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "요리사예요?",
@@ -2045,7 +2071,8 @@
             "pos": "Câu / cụm từ",
             "form": "요리사 + 예요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "아니요, 대학생이에요.",
@@ -2058,7 +2085,8 @@
             "pos": "Câu / cụm từ",
             "form": "대학생 + 이에요",
             "change": "Căng hóa ㅅ"
-          }
+          },
+          "rev": 2
         }
       ],
       "practice": [
@@ -2072,7 +2100,8 @@
             "pos": "Câu / cụm từ",
             "form": "경찰 + 이; 아니다",
             "change": "Nối ㄹ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Tôi không phải điều dưỡng.",
@@ -2084,7 +2113,8 @@
             "pos": "Câu / cụm từ",
             "form": "간호사 + 가",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Đổi thành câu hỏi trang trọng: 의사예요.",
@@ -2096,7 +2126,8 @@
             "pos": "Câu / cụm từ",
             "form": "의사 + 입니까",
             "change": "Mũi hóa ㅂ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Điền: 저는 요리사___. (trang trọng)",
@@ -2108,7 +2139,8 @@
             "pos": "Câu / cụm từ",
             "form": "요리사 + 입니다",
             "change": "Mũi hóa ㅂ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Hỏi xác nhận người đó là người Mỹ.",
@@ -2120,7 +2152,8 @@
             "pos": "Câu / cụm từ",
             "form": "사람 + 이에요",
             "change": "Nối ㅁ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Tôi là diễn viên.",
@@ -2132,7 +2165,8 @@
             "pos": "Câu / cụm từ",
             "form": "배우 + 예요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Sửa lỗi: 저는 가수가 아니예요.",
@@ -2144,7 +2178,8 @@
             "pos": "Câu / cụm từ",
             "form": "아니다 → 아니에요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Ghép: 직업 / 은 / 뭐 / 예요.",
@@ -2156,7 +2191,8 @@
             "pos": "Câu / cụm từ",
             "form": "직업 + 은; 뭐 + 예요",
             "change": "Nối ㄱ, ㅂ"
-          }
+          },
+          "rev": 2
         }
       ],
       "speaking": [
@@ -3112,12 +3148,14 @@
           {
             "prompt": "Người kể có vở không?",
             "answer": "Có.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "저는 연필이 있어요. 공책이 있어요.",
+            "rev": 2
           },
           {
             "prompt": "Hai vật nào không có?",
             "answer": "Ví và kính.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "휴대폰은 있어요. 지갑은 없어요. 안경도 없어요.",
+            "rev": 2
           }
         ]
       },
@@ -3133,7 +3171,8 @@
             "pos": "Câu / cụm từ",
             "form": "이것 + 은; 공책 + 이에요",
             "change": "Nối ㅅ, ㄱ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "그것은 지갑이에요.",
@@ -3146,7 +3185,8 @@
             "pos": "Câu / cụm từ",
             "form": "그것 + 은; 지갑 + 이에요",
             "change": "Nối ㅅ, ㅂ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저것은 안경이에요.",
@@ -3159,7 +3199,8 @@
             "pos": "Câu / cụm từ",
             "form": "저것 + 은; 안경 + 이에요",
             "change": "Nối ㅅ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "열쇠가 없어요.",
@@ -3172,7 +3213,8 @@
             "pos": "Câu / cụm từ",
             "form": "열쇠 + 가; 없다 → 없어요",
             "change": "Căng hóa; ㅄ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "공책이 있어요?",
@@ -3185,7 +3227,8 @@
             "pos": "Câu / cụm từ",
             "form": "공책 + 이; 있다 → 있어요",
             "change": "Nối ㄱ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 안경이 있어요.",
@@ -3198,7 +3241,8 @@
             "pos": "Câu / cụm từ",
             "form": "저 + 는; 안경 + 이",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "이 연필은 제 연필이에요.",
@@ -3211,7 +3255,8 @@
             "pos": "Câu / cụm từ",
             "form": "연필 + 은/이에요",
             "change": "Nối ㄹ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "물은 없어요.",
@@ -3224,7 +3269,8 @@
             "pos": "Câu / cụm từ",
             "form": "물 + 은; 없다 → 없어요",
             "change": "Nối ㄹ; ㅄ"
-          }
+          },
+          "rev": 2
         }
       ],
       "practice": [
@@ -3238,7 +3284,8 @@
             "pos": "Câu / cụm từ",
             "form": "이것 + 은",
             "change": "Nối ㅅ, ㄱ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Điền: 안경__ 없어요.",
@@ -3250,7 +3297,8 @@
             "pos": "Câu / cụm từ",
             "form": "안경 + 이; 없다",
             "change": "ㅄ trước 어"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Đổi có thành không: 지갑이 있어요.",
@@ -3262,7 +3310,8 @@
             "pos": "Câu / cụm từ",
             "form": "지갑 + 이; 없다",
             "change": "Nối ㅂ; ㅄ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Chỉ chiếc túi gần bạn: 'Túi này'.",
@@ -3274,7 +3323,8 @@
             "pos": "Câu / cụm từ",
             "form": "이 + 가방",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Hỏi có chìa khóa không.",
@@ -3286,7 +3336,8 @@
             "pos": "Câu / cụm từ",
             "form": "열쇠 + 가; 있다",
             "change": "Căng hóa; nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Cái đó là bút chì.",
@@ -3298,7 +3349,8 @@
             "pos": "Câu / cụm từ",
             "form": "그것 + 은; 연필 + 이에요",
             "change": "Nối ㅅ, ㄹ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Ghép: 저 / 는 / 공책 / 이 / 있어요.",
@@ -3310,7 +3362,8 @@
             "pos": "Câu / cụm từ",
             "form": "공책 + 이; 있다",
             "change": "Nối ㄱ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Chỉ cái ví xa cả hai, chỉ viết cụm danh từ.",
@@ -3322,7 +3375,8 @@
             "pos": "Câu / cụm từ",
             "form": "저 + 지갑",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         }
       ],
       "speaking": [
@@ -4291,12 +4345,14 @@
           {
             "prompt": "Mẹ và bố làm nghề gì?",
             "answer": "Điều dưỡng và cảnh sát.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "우리 어머니는 간호사예요. 우리 아버지는 경찰이에요.",
+            "rev": 2
           },
           {
             "prompt": "Em trai là ai về vai trò?",
             "answer": "Học sinh.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "저는 남동생이 있어요. 제 남동생은 학생이에요.",
+            "rev": 2
           }
         ]
       },
@@ -4312,7 +4368,8 @@
             "pos": "Câu / cụm từ",
             "form": "우리 엄마 + 는; 의사 + 예요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "우리 아빠는 요리사예요.",
@@ -4325,7 +4382,8 @@
             "pos": "Câu / cụm từ",
             "form": "우리 아빠 + 는",
             "change": "ㅃ căng"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 언니가 있어요.",
@@ -4338,7 +4396,8 @@
             "pos": "Câu / cụm từ",
             "form": "언니 + 가",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "제 남편은 회사원이에요.",
@@ -4351,7 +4410,8 @@
             "pos": "Câu / cụm từ",
             "form": "남편 + 은; 회사원 + 이에요",
             "change": "Nối ㄴ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "제 아내는 선생님이에요.",
@@ -4364,7 +4424,8 @@
             "pos": "Câu / cụm từ",
             "form": "아내 + 는; 선생님 + 이에요",
             "change": "Nối ㅁ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 형이 없어요.",
@@ -4377,7 +4438,8 @@
             "pos": "Câu / cụm từ",
             "form": "형 + 이; 없다 → 없어요",
             "change": "ㅄ trước 어"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "할머니하고 할아버지예요.",
@@ -4390,7 +4452,8 @@
             "pos": "Câu / cụm từ",
             "form": "할머니 + 하고; 할아버지 + 예요",
             "change": "Nối ㄹ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "우리 부모님이에요.",
@@ -4403,7 +4466,8 @@
             "pos": "Câu / cụm từ",
             "form": "부모님 + 이에요",
             "change": "Nối ㅁ"
-          }
+          },
+          "rev": 2
         }
       ],
       "practice": [
@@ -4417,7 +4481,8 @@
             "pos": "Câu / cụm từ",
             "form": "언니 + 가; 있다",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Bạn là nam, nói có chị gái.",
@@ -4429,7 +4494,8 @@
             "pos": "Câu / cụm từ",
             "form": "누나 + 가; 있다",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Sửa lỗi: 저는 남동생가 있어요.",
@@ -4441,7 +4507,8 @@
             "pos": "Câu / cụm từ",
             "form": "남동생 + 이",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Nối hai danh từ: mẹ và bà.",
@@ -4453,7 +4520,8 @@
             "pos": "Câu / cụm từ",
             "form": "어머니 + 하고",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Viết 'tên của bạn bè' dùng 의.",
@@ -4465,7 +4533,8 @@
             "pos": "Câu / cụm từ",
             "form": "친구 + 의",
             "change": "Trợ từ 의 có thể đọc [에]"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Đổi 저의 thành dạng rút gọn: 저의 가족.",
@@ -4477,7 +4546,8 @@
             "pos": "Câu / cụm từ",
             "form": "저의 → 제",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Bố tôi là bác sĩ.",
@@ -4489,7 +4559,8 @@
             "pos": "Câu / cụm từ",
             "form": "아버지 + 는; 의사 + 예요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Tôi không có em gái.",
@@ -4501,7 +4572,8 @@
             "pos": "Câu / cụm từ",
             "form": "여동생 + 이; 없다",
             "change": "ㅄ trước 어"
-          }
+          },
+          "rev": 2
         }
       ],
       "speaking": [
@@ -5457,12 +5529,14 @@
           {
             "prompt": "Bàn ở đâu?",
             "answer": "Trước cửa sổ.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "책상은 창문 앞에 있어요.",
+            "rev": 2
           },
           {
             "prompt": "Túi ở đâu?",
             "answer": "Dưới giường.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "가방은 침대 밑에 있어요.",
+            "rev": 2
           }
         ]
       },
@@ -5478,7 +5552,8 @@
             "pos": "Câu / cụm từ",
             "form": "연필 + 은; 가방 안 + 에",
             "change": "Nối ㄹ, ㄴ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "안경은 책상 위에 있어요.",
@@ -5491,7 +5566,8 @@
             "pos": "Câu / cụm từ",
             "form": "안경 + 은; 책상 위 + 에",
             "change": "Căng hóa; nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "공책은 침대 아래에 있어요.",
@@ -5504,7 +5580,8 @@
             "pos": "Câu / cụm từ",
             "form": "공책 + 은; 침대 아래 + 에",
             "change": "Nối ㄱ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "의자는 책상 뒤에 있어요.",
@@ -5517,7 +5594,8 @@
             "pos": "Câu / cụm từ",
             "form": "책상 뒤 + 에",
             "change": "Căng hóa; nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "가방은 방 안에 있어요.",
@@ -5530,7 +5608,8 @@
             "pos": "Câu / cụm từ",
             "form": "방 안 + 에",
             "change": "Nối ㄴ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "열쇠가 어디에 있어요?",
@@ -5543,7 +5622,8 @@
             "pos": "Câu / cụm từ",
             "form": "열쇠 + 가; 어디 + 에",
             "change": "Căng hóa; nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "문 밖에 있어요.",
@@ -5556,7 +5636,8 @@
             "pos": "Câu / cụm từ",
             "form": "문 밖 + 에",
             "change": "Nối ㄲ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "책상 밑에 없어요.",
@@ -5569,7 +5650,8 @@
             "pos": "Câu / cụm từ",
             "form": "책상 밑 + 에; 없다",
             "change": "Căng hóa; nối ㅌ; ㅄ"
-          }
+          },
+          "rev": 2
         }
       ],
       "practice": [
@@ -5583,7 +5665,8 @@
             "pos": "Câu / cụm từ",
             "form": "방 + 에; 있다",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Đổi 위 thành 밑: 책은 책상 위에 있어요.",
@@ -5595,7 +5678,8 @@
             "pos": "Câu / cụm từ",
             "form": "책상 밑 + 에",
             "change": "Nối ㄱ, ㅌ, ㅆ; căng hóa"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Hỏi: Kính ở đâu?",
@@ -5607,7 +5691,8 @@
             "pos": "Câu / cụm từ",
             "form": "안경 + 이; 어디 + 에",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Ví ở trên giường.",
@@ -5619,7 +5704,8 @@
             "pos": "Câu / cụm từ",
             "form": "지갑 + 은; 침대 위 + 에",
             "change": "Nối ㅂ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Ghép: 문 / 뒤 / 에 / 있어요.",
@@ -5631,7 +5717,8 @@
             "pos": "Câu / cụm từ",
             "form": "문 뒤 + 에",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Đổi câu 가방 안에 있어요 sang phủ định.",
@@ -5643,7 +5730,8 @@
             "pos": "Câu / cụm từ",
             "form": "안 + 에; 없다",
             "change": "Nối ㄴ; ㅄ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Điện thoại ở cạnh cửa sổ.",
@@ -5655,7 +5743,8 @@
             "pos": "Câu / cụm từ",
             "form": "휴대폰 + 은; 창문 옆 + 에",
             "change": "Nối ㄴ, ㅍ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Tôi đang ở trường.",
@@ -5667,7 +5756,8 @@
             "pos": "Câu / cụm từ",
             "form": "학교 + 에; 있다",
             "change": "Căng hóa; nối ㅆ"
-          }
+          },
+          "rev": 2
         }
       ],
       "speaking": [
@@ -6884,17 +6974,20 @@
           {
             "prompt": "Bạn của Seo-a làm nghề gì?",
             "answer": "Đầu bếp.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "제 친구는 베트남 사람이에요. 요리사예요.",
+            "rev": 2
           },
           {
             "prompt": "Trên bàn có những gì?",
             "answer": "Điện thoại và kính.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "책상 위에 휴대폰하고 안경이 있어요.",
+            "rev": 2
           },
           {
             "prompt": "Seo-a là người nước nào?",
             "answer": "Hàn Quốc.",
-            "note": "Đối chiếu thông tin trong đoạn đọc."
+            "note": "제 이름은 서아예요. 저는 한국 사람이에요.",
+            "rev": 2
           }
         ]
       },
@@ -6910,7 +7003,8 @@
             "pos": "Câu / cụm từ",
             "form": "이름 + 은; 소라 + 예요",
             "change": "Nối ㅁ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 중국 학생이에요.",
@@ -6923,7 +7017,8 @@
             "pos": "Câu / cụm từ",
             "form": "중국 학생 + 이에요",
             "change": "Căng hóa"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 배우가 아니에요.",
@@ -6936,7 +7031,8 @@
             "pos": "Câu / cụm từ",
             "form": "배우 + 가; 아니다",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "이것은 열쇠예요.",
@@ -6949,7 +7045,8 @@
             "pos": "Câu / cụm từ",
             "form": "이것 + 은; 열쇠 + 예요",
             "change": "Nối ㅅ; căng hóa"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 지갑이 없어요.",
@@ -6962,7 +7059,8 @@
             "pos": "Câu / cụm từ",
             "form": "지갑 + 이; 없다",
             "change": "Nối ㅂ; ㅄ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "제 동생은 간호사예요.",
@@ -6975,7 +7073,8 @@
             "pos": "Câu / cụm từ",
             "form": "동생 + 은; 간호사 + 예요",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저는 누나가 있어요.",
@@ -6988,7 +7087,8 @@
             "pos": "Câu / cụm từ",
             "form": "누나 + 가; 있다",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "휴대폰은 가방 밖에 있어요.",
@@ -7001,7 +7101,8 @@
             "pos": "Câu / cụm từ",
             "form": "휴대폰 + 은; 밖 + 에",
             "change": "Nối ㄴ, ㄲ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "친구는 학교에 있어요.",
@@ -7014,7 +7115,8 @@
             "pos": "Câu / cụm từ",
             "form": "친구 + 는; 학교 + 에",
             "change": "Căng hóa; nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "ko": "저것은 뭐예요?",
@@ -7027,7 +7129,8 @@
             "pos": "Câu / cụm từ",
             "form": "저것 + 은; 뭐 + 예요",
             "change": "Nối ㅅ"
-          }
+          },
+          "rev": 2
         }
       ],
       "practice": [
@@ -7041,7 +7144,8 @@
             "pos": "Câu / cụm từ",
             "form": "이름 + 은; 다은 + 이에요",
             "change": "Nối ㅁ, ㄴ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Đổi sang câu trang trọng: 저는 회사원이에요.",
@@ -7053,7 +7157,8 @@
             "pos": "Câu / cụm từ",
             "form": "회사원 + 입니다",
             "change": "Nối ㄴ; mũi hóa"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Sửa lỗi: 저는 배우이 아니에요.",
@@ -7065,7 +7170,8 @@
             "pos": "Câu / cụm từ",
             "form": "배우 + 가; 아니다",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Hỏi có kính không.",
@@ -7077,7 +7183,8 @@
             "pos": "Câu / cụm từ",
             "form": "안경 + 이; 있다",
             "change": "Nối ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Chỉ cái bút xa cả hai.",
@@ -7089,7 +7196,8 @@
             "pos": "Câu / cụm từ",
             "form": "저 + 연필",
             "change": "Không biến âm đặc biệt"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Nữ nói: Tôi không có anh trai.",
@@ -7101,7 +7209,8 @@
             "pos": "Câu / cụm từ",
             "form": "오빠 + 가; 없다",
             "change": "ㅄ trước 어"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Nối: bố và ông.",
@@ -7113,7 +7222,8 @@
             "pos": "Câu / cụm từ",
             "form": "아버지 + 하고",
             "change": "Nối ㄹ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Bà tôi ở nhà.",
@@ -7125,7 +7235,8 @@
             "pos": "Câu / cụm từ",
             "form": "집 + 에; 있다",
             "change": "Nối ㅂ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Hỏi: Vở ở đâu?",
@@ -7137,7 +7248,8 @@
             "pos": "Câu / cụm từ",
             "form": "공책 + 이; 어디 + 에",
             "change": "Nối ㄱ, ㅆ"
-          }
+          },
+          "rev": 2
         },
         {
           "prompt": "Dịch: Chìa khóa ở dưới ghế.",
@@ -7149,7 +7261,8 @@
             "pos": "Câu / cụm từ",
             "form": "열쇠 + 는; 의자 아래 + 에",
             "change": "Căng hóa; nối ㅆ"
-          }
+          },
+          "rev": 2
         }
       ],
       "speaking": [
@@ -7396,7 +7509,8 @@
           "Đọc hiểu ngữ cảnh"
         ],
         "recallPolicy": "Từ và mẫu ngữ pháp được lặp có chủ đích; ngữ liệu luyện tập thay đổi."
-      }
+      },
+      "quizVersion": 2
     }
   ],
   "skillReading": [
@@ -7444,12 +7558,14 @@
         {
           "prompt": "Tên người kể?",
           "answer": "Somin.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "안녕하세요. 제 이름은 소민이에요.",
+          "rev": 2
         },
         {
           "prompt": "Bạn của người kể là sinh viên nước nào?",
           "answer": "Hàn Quốc.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "제 친구는 한국 학생이에요.",
+          "rev": 2
         }
       ]
     },
@@ -7497,12 +7613,14 @@
         {
           "prompt": "Rina làm nghề gì?",
           "answer": "Ca sĩ.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "저는 미국 사람이에요. 저는 가수예요.",
+          "rev": 2
         },
         {
           "prompt": "Bạn của Rina là người nước nào và làm nghề gì?",
           "answer": "Trung Quốc, diễn viên.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "제 친구는 가수가 아니에요. 배우예요.",
+          "rev": 2
         }
       ]
     },
@@ -7550,12 +7668,14 @@
         {
           "prompt": "Người kể có vở không?",
           "answer": "Có.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "저는 연필이 있어요. 공책이 있어요.",
+          "rev": 2
         },
         {
           "prompt": "Hai vật nào không có?",
           "answer": "Ví và kính.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "휴대폰은 있어요. 지갑은 없어요. 안경도 없어요.",
+          "rev": 2
         }
       ]
     },
@@ -7603,12 +7723,14 @@
         {
           "prompt": "Mẹ và bố làm nghề gì?",
           "answer": "Điều dưỡng và cảnh sát.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "우리 어머니는 간호사예요. 우리 아버지는 경찰이에요.",
+          "rev": 2
         },
         {
           "prompt": "Em trai là ai về vai trò?",
           "answer": "Học sinh.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "저는 남동생이 있어요. 제 남동생은 학생이에요.",
+          "rev": 2
         }
       ]
     },
@@ -7656,12 +7778,14 @@
         {
           "prompt": "Bàn ở đâu?",
           "answer": "Trước cửa sổ.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "책상은 창문 앞에 있어요.",
+          "rev": 2
         },
         {
           "prompt": "Túi ở đâu?",
           "answer": "Dưới giường.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "가방은 침대 밑에 있어요.",
+          "rev": 2
         }
       ]
     },
@@ -7709,17 +7833,20 @@
         {
           "prompt": "Bạn của Seo-a làm nghề gì?",
           "answer": "Đầu bếp.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "제 친구는 베트남 사람이에요. 요리사예요.",
+          "rev": 2
         },
         {
           "prompt": "Trên bàn có những gì?",
           "answer": "Điện thoại và kính.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "책상 위에 휴대폰하고 안경이 있어요.",
+          "rev": 2
         },
         {
           "prompt": "Seo-a là người nước nào?",
           "answer": "Hàn Quốc.",
-          "note": "Đối chiếu thông tin trong đoạn đọc."
+          "note": "제 이름은 서아예요. 저는 한국 사람이에요.",
+          "rev": 2
         }
       ]
     }
