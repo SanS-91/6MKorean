@@ -1,0 +1,5 @@
+# Phase 3C.3 — Day 073–078
+
+Five 90-minute lessons plus review. 140 vocabulary exposures (110 teaching + 30 retrieval), 85 examples, 50 listening items, 62 dialogue turns, 31 reading sentences, 38 translation/correction tasks (12 connected paragraphs), 70 quiz questions, 24 expansion steps. New contexts follow Month 03 matrix. Reuse existing sense keys for equivalent prior vocabulary; separate repeated exposures from newly indexed entries. Audio standard inherited; no engine change.
+
+QA: 569 local JS structural assertions passed; 0 example-overlap groups within permitted threshold. All sentence readings authored in Hangul, converted to syllable-separated RR-based guide; representative readings and sound notes, not exhaustive native phonetic verification. Full index rebuild and UI QA follow. No progress reset.
