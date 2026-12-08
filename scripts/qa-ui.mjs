@@ -76,10 +76,13 @@ console.log("Roadmap header refresh: passed.");
 
 const idx=JSON.parse(read("data/published-index.json"));
 const allDays=idx.batches.flatMap(b=>JSON.parse(read(b.path)).lessons);
-function inspectRoute(label){const h=node("#main").innerHTML;assert.ok(h.length>500&&!h.includes("Chưa tải được nhóm bài")&&!h.includes("Bài học chưa phát hành"),label);const ids=[...h.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length,label+" duplicate HTML IDs");return h}
+let audioControls=0;
+function inspectRoute(label){const h=node("#main").innerHTML;assert.ok(h.length>500&&!h.includes("Chưa tải được nhóm bài")&&!h.includes("Bài học chưa phát hành"),label);const ids=[...h.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length,label+" duplicate HTML IDs");for(const match of h.matchAll(/data-(?:speak|sequence)="([^"]*)"/g)){assert.ok(match[1].length>0,label+" empty audio control");audioControls++;}return h}
 for(const d of allDays){loc.hash="#day-"+String(d.day).padStart(3,"0");await app.refresh();const h=inspectRoute(loc.hash);assert.ok(h.includes('id="quizform"')&&h.includes('id="section-progress-label"'));assert.equal(app.quizPass(d,{correct:Math.ceil(d.quiz.length*.75),total:d.quiz.length,version:d.quizVersion||1}),true);assert.equal(app.quizPass(d,{correct:Math.ceil(d.quiz.length*.75)-1,total:d.quiz.length,version:d.quizVersion||1,pct:100}),false);assert.equal(app.quizPass(d,{correct:d.quiz.length,total:d.quiz.length+1,version:d.quizVersion||1}),false);assert.equal(app.quizPass(d,{correct:d.quiz.length,total:d.quiz.length,version:(d.quizVersion||1)+1}),false);}
 for(let i=0;i<idx.batches.length;i++){app.setBatch(i);for(const g of app.skillGroups.filter(g=>!["vocab","topics"].includes(g.id))){loc.hash="#skill-"+g.id;await app.refresh();inspectRoute(loc.hash+" batch "+i)}}
 for(let i=1;i<=6;i++){app.setMonth(i);loc.hash="#roadmap";await app.refresh();const h=inspectRoute(loc.hash+" month "+i);assert.equal((h.match(/class="day cycle-tone-/g)||[]).length,30);assert.ok(!h.includes("skill-hub"));}
 assert.throws(()=>B.restore({done:{},notes:{},scores:{1:{correct:1,total:10,pct:100}}},app.clean(),L));
 assert.equal(B.restore({done:{},notes:{},scores:{1:{correct:2,total:3,pct:67}}},app.clean(),L).scores[1].pct,67);
 console.log("Full coverage:",allDays.length,"lessons,",idx.batches.length*6,"batch-specific skill routes, 6 roadmap months; threshold and backup guards passed.");
+
+assert.equal(app.clean().rate,"auto");assert.equal(B.restore({done:{},scores:{},notes:{},rate:"auto",audioStandard:1},app.clean(),L).rate,"auto");assert.ok(audioControls>0);console.log("Rendered audio controls:",audioControls);

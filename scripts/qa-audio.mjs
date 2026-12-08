@@ -69,7 +69,7 @@ tried=[];const denied=A.create({...env,appleMobile:true,synth:fallbackSynth});de
 console.log('Auto fallback on errors, silent start and missing voice list: passed.');
 
 const iosDefault={name:'Yuna',lang:'ko-KR',voiceURI:'ios-default',default:true},iosOther={name:'Korean Premium',lang:'ko-KR',voiceURI:'ios-other'};
-assert.equal(A.legacyVoice([iosOther,iosDefault]).voiceURI,'ios-default');assert.equal(A.legacyVoice([iosOther,iosDefault,google]).voiceURI,google.voiceURI);
+assert.equal(A.legacyVoice([iosOther,iosDefault]).voiceURI,'ios-default');assert.equal(A.legacyVoice([iosOther,iosDefault,google]).voiceURI,'ios-default');
 let iosCalls=[],iosCancel=0;const iosSynth={getVoices:()=>[iosOther,iosDefault],speak:u=>iosCalls.push(u),cancel:()=>iosCancel++};const ios=A.createLegacy({...env,synth:iosSynth});
 ios.play('안녕하세요.');assert.equal(iosCancel,1);assert.equal(iosCalls[0].text,'안녕하세요.');assert.equal(iosCalls[0].voice.voiceURI,'ios-default');assert.equal(iosCalls[0].lang,'ko-KR');assert.equal(iosCalls[0].pitch,undefined);assert.equal(tasks.size,0);iosCalls[0].onstart();iosCalls[0].onend();assert.equal(ios.isActive(),false);
 ios.play(['가','나'],{rate:.75});assert.equal(iosCalls.at(-1).rate,.75);iosCalls.at(-1).onend();tick();assert.equal(iosCalls.at(-1).text,'나');ios.cancel();
@@ -77,3 +77,11 @@ ios.play('안녕');iosCalls.at(-1).onerror({error:'voice-unavailable'});assert.e
 iosSynth.getVoices=()=>[];ios.play('안녕');assert.equal(iosCalls.at(-1).voice,undefined);assert.equal(iosCalls.at(-1).lang,'ko-KR');ios.cancel();
 iosSynth.getVoices=()=>[iosOther];ios.play([{text:'가',silent:true},{text:'나',role:'M'}]);tick();tick();assert.equal(iosCalls.at(-1).text,'나');ios.cancel();
 console.log('Phase 2 direct Apple mobile compatibility path: passed.');
+
+assert.equal(A.choose([google,alt],{appleMobile:true}).main.voiceURI,'yuna');
+assert.equal(A.legacyVoice([google,alt]).voiceURI,'yuna');
+for(let m=1;m<=6;m++){const day=(m-1)*30+1;assert.equal(A.effectiveRate(google,{day}),A.speedProfiles.google[m-1]);assert.equal(A.effectiveRate(alt,{day}),A.speedProfiles.yuna[m-1]);assert.equal(A.effectiveRate(heami,{day}),A.speedProfiles.other[m-1]);assert.equal(A.effectiveRate(google,{day,rate:.75,shadow:true}),.75);}
+assert.equal(A.effectiveRate(google,{day:62,skill:'vocab'}),.8);assert.equal(A.effectiveRate(alt,{day:62,skill:'vocab'}),.95);assert.equal(A.effectiveRate(google,{day:62,shadow:true}),.75);assert.equal(A.effectiveRate(alt,{day:62,shadow:true}),.85);
+env.synth.getVoices=()=>[google];player.play('안녕',{day:62,rate:'auto'});assert.equal(spoken.at(-1).rate,.85);player.cancel();
+iosSynth.getVoices=()=>[google,iosDefault];const freshIos=A.createLegacy({...env,synth:iosSynth});freshIos.play('안녕',{day:62,rate:'auto'});assert.equal(iosCalls.at(-1).voice.voiceURI,'ios-default');assert.equal(iosCalls.at(-1).rate,1);freshIos.cancel();
+console.log('Six-month adaptive rate and device voice policy: passed.');
