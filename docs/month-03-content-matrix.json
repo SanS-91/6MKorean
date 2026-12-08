@@ -1,0 +1,4305 @@
+{
+  "version": "1.0.0",
+  "status": "editorial-planning-only",
+  "baseline": "Phase 3B.6.5 / 138c872",
+  "note": "Exact spelling matching against published index; final lemma+POS+sense review is mandatory. Candidate lists are not finalized vocabulary counts; multiword expressions need editorial review.",
+  "targets": {
+    "dailyMinutes": 90,
+    "vocabulary": [
+      20,
+      25
+    ],
+    "examples": [
+      15,
+      18
+    ],
+    "listening": [
+      8,
+      10
+    ],
+    "dialogueTurns": [
+      10,
+      14
+    ],
+    "readingSentences": [
+      4,
+      8
+    ],
+    "translationParagraphs": 2
+  },
+  "days": [
+    {
+      "day": 61,
+      "id": "day-061",
+      "type": "lesson",
+      "koTitle": "기본 감정과 기분",
+      "theme": "Cảm xúc & kết bạn",
+      "grammar": "A-아/어 보여요; A-아/어하다",
+      "grammarProgression": "new: -아/어 보이다; deepen: -아/어하다 (32)",
+      "prerequisiteDays": "19,32,49",
+      "recallDays": [
+        58,
+        47,
+        31
+      ],
+      "scenario": "시험 결과를 듣는 친구 / 일기",
+      "output": "Miêu tả cảm xúc của mình và người khác",
+      "vocabularyCandidates": [
+        {
+          "ko": "기쁘다",
+          "foundationDays": [
+            29
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "슬프다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "속상하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "설레다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "긴장하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "마음",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "기분",
+          "foundationDays": [
+            19,
+            24
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "행복하다",
+          "foundationDays": [
+            19
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "우울하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "불안하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "답답하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "외롭다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "뿌듯하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "당황하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "실망하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "감정",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "표현하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "표정",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "눈물",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "웃음",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "이유",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "상태",
+          "foundationDays": [
+            35
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "안심하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 62,
+      "id": "day-062",
+      "type": "lesson",
+      "koTitle": "친구 이야기",
+      "theme": "Cảm xúc & kết bạn",
+      "grammar": "V-는 편이다; A-(으)ㄴ 편이다",
+      "grammarProgression": "new: -는/(으)ㄴ 편이다",
+      "prerequisiteDays": "19,37,41",
+      "recallDays": [
+        61,
+        59,
+        55,
+        32
+      ],
+      "scenario": "동아리 친구 소개 / 친구 인터뷰",
+      "output": "Mô tả tính cách bạn thân",
+      "vocabularyCandidates": [
+        {
+          "ko": "친하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "성격",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "사귀다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "믿다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "다정하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "배려",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "친구",
+          "foundationDays": [
+            7,
+            12,
+            21,
+            30,
+            60
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "친절하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "활발하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "조용하다",
+          "foundationDays": [
+            29,
+            52
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "솔직하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "꼼꼼하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "낙천적이다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "내성적이다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "성실하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "장점",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "단점",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "사이",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "우정",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "닮다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "의지하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "연락하다",
+          "foundationDays": [
+            35
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        }
+      ]
+    },
+    {
+      "day": 63,
+      "id": "day-063",
+      "type": "lesson",
+      "koTitle": "첫 만남과 대화",
+      "theme": "Cảm xúc & kết bạn",
+      "grammar": "V-는군요/A-군요; V/A-네요",
+      "grammarProgression": "new: -군요, -네요",
+      "prerequisiteDays": "5,19,29",
+      "recallDays": [
+        62,
+        56,
+        49,
+        33
+      ],
+      "scenario": "언어 교환 모임 / 첫인상 메시지",
+      "output": "Trò chuyện với người mới gặp",
+      "vocabularyCandidates": [
+        {
+          "ko": "처음",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "인상",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "관심",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "공통점",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "소개",
+          "foundationDays": [
+            7
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "어색하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "만나다",
+          "foundationDays": [
+            13,
+            20,
+            24,
+            28
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "자기소개",
+          "foundationDays": [
+            7
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "대화",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "질문",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "대답",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "분위기",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "자연스럽다",
+          "foundationDays": [
+            39
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "편하다",
+          "foundationDays": [
+            37,
+            41
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "낯설다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "공감하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "관심사",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "취향",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "직업",
+          "foundationDays": [
+            8,
+            12
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "고향",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "먼저",
+          "foundationDays": [
+            28
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "말문",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 64,
+      "id": "day-064",
+      "type": "lesson",
+      "koTitle": "칭찬과 대답",
+      "theme": "Cảm xúc & kết bạn",
+      "grammar": "V/A-네요; N 덕분에",
+      "grammarProgression": "new: N 덕분에; reinforce -네요 (63)",
+      "prerequisiteDays": "19,29,59",
+      "recallDays": [
+        63,
+        61,
+        57,
+        50,
+        34
+      ],
+      "scenario": "작품 전시회 / 칭찬 카드",
+      "output": "Khen và phản hồi tự nhiên",
+      "vocabularyCandidates": [
+        {
+          "ko": "멋지다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "예쁘다",
+          "foundationDays": [
+            26
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "잘하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "대단하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "칭찬",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "겸손",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "칭찬하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "칭찬받다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "훌륭하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "뛰어나다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "실력",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "노력",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "덕분",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "감사하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "부끄럽다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "자랑스럽다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "어울리다",
+          "foundationDays": [
+            37,
+            42,
+            60
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "센스",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "재능",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "인정하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "진심",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "결과",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 65,
+      "id": "day-065",
+      "type": "lesson",
+      "koTitle": "초대와 수락, 거절",
+      "theme": "Cảm xúc & kết bạn",
+      "grammar": "V-(으)실래요?; V-기는 하지만",
+      "grammarProgression": "new: -기는 하지만, honorific invitation; reinforce 35/58",
+      "prerequisiteDays": "25,35,58",
+      "recallDays": [
+        64,
+        62,
+        58,
+        51,
+        35
+      ],
+      "scenario": "주말 모임 초대 / 일정 충돌",
+      "output": "Nhận lời hoặc từ chối lịch sự",
+      "vocabularyCandidates": [
+        {
+          "ko": "초대",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "참석하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "거절하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "부담",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "괜찮다",
+          "foundationDays": [
+            28,
+            58
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "아쉽다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "초대하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "수락하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "약속",
+          "foundationDays": [
+            17,
+            21,
+            28,
+            58,
+            60
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "일정",
+          "foundationDays": [
+            47,
+            48,
+            58,
+            60
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "모임",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "가능하다",
+          "foundationDays": [
+            28,
+            50,
+            58
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "어렵다",
+          "foundationDays": [
+            29
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "사정",
+          "foundationDays": [
+            58
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "미리",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "다음번",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "제안",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "정중하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "참석",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "불참",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "양해",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "시간",
+          "foundationDays": [
+            28,
+            58,
+            60
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        }
+      ]
+    },
+    {
+      "day": 66,
+      "id": "day-066",
+      "type": "review",
+      "koTitle": "복습 · 감정과 친구",
+      "theme": "Cảm xúc & kết bạn",
+      "grammarProgression": "retrieval",
+      "prerequisiteDays": "61–65",
+      "recallDays": [
+        65,
+        63,
+        59,
+        52
+      ],
+      "scenario": "새 동아리 모임 종합",
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "vocabularyCandidates": []
+    },
+    {
+      "day": 67,
+      "id": "day-067",
+      "type": "lesson",
+      "koTitle": "가족과 높임말",
+      "theme": "Quan hệ & kính ngữ",
+      "grammar": "-(으)시-; 계시다/드시다/주무시다",
+      "grammarProgression": "systematize -(으)시- and lexical honorifics (5/27/35 exposure)",
+      "prerequisiteDays": "5,10,27,35",
+      "recallDays": [
+        64,
+        53,
+        37
+      ],
+      "scenario": "명절 전화 / 가족 안부",
+      "output": "Hỏi thăm người lớn tuổi",
+      "vocabularyCandidates": [
+        {
+          "ko": "어르신",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "할머니",
+          "foundationDays": [
+            10
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "할아버지",
+          "foundationDays": [
+            10
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "댁",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "말씀",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "생신",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "높임말",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "존댓말",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "반말",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "연세",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "성함",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "진지",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "여쭙다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "드리다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "모시다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "뵙다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "계시다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "주무시다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "드시다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "돌아가시다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "부모님",
+          "foundationDays": [
+            10,
+            12,
+            30
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "안부",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 68,
+      "id": "day-068",
+      "type": "lesson",
+      "koTitle": "연애와 데이트",
+      "theme": "Quan hệ & kính ngữ",
+      "grammar": "V-는 것 같다; A-(으)ㄴ 것 같다; V-고 싶다",
+      "grammarProgression": "new: conjecture -는/(으)ㄴ 것 같다; reinforce -고 싶다 (22)",
+      "prerequisiteDays": "22,37,46",
+      "recallDays": [
+        67,
+        65,
+        61,
+        38
+      ],
+      "scenario": "카페에서 첫 데이트 / 후기",
+      "output": "Nói về buổi hẹn và cảm nhận",
+      "vocabularyCandidates": [
+        {
+          "ko": "데이트",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "연애",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "고백",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "마음에 들다",
+          "foundationDays": [
+            41,
+            42
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "설레다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            61
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "상대",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "사귀다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            62
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "소개팅",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "호감",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "고백하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "좋아하다",
+          "foundationDays": [
+            13,
+            22,
+            32
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "사랑하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "연인",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "약속",
+          "foundationDays": [
+            17,
+            21,
+            28,
+            58,
+            60
+          ],
+          "plannedEarlierDays": [
+            65
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "분위기",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            63
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "기대하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "설렘",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "첫인상",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "매력",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "연락하다",
+          "foundationDays": [
+            35
+          ],
+          "plannedEarlierDays": [
+            62
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "상대방",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "진지하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 69,
+      "id": "day-069",
+      "type": "lesson",
+      "koTitle": "관심과 위로",
+      "theme": "Quan hệ & kính ngữ",
+      "grammar": "V-지 않아도 돼요; V-아/어 봐요",
+      "grammarProgression": "new: -지 않아도 되다; reinforce -아/어 보다 (46)",
+      "prerequisiteDays": "39,40,52,59",
+      "recallDays": [
+        68,
+        62,
+        55,
+        39
+      ],
+      "scenario": "힘든 동료와 산책 / 응원 메시지",
+      "output": "An ủi bạn khi gặp chuyện khó",
+      "vocabularyCandidates": [
+        {
+          "ko": "걱정",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "위로",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "힘들다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "응원하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "괜찮다",
+          "foundationDays": [
+            28,
+            58
+          ],
+          "plannedEarlierDays": [
+            65
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "기운",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "위로하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "걱정하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "응원",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "격려하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "격려",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "용기",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "힘내다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "지치다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "스트레스",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "쉬다",
+          "foundationDays": [
+            14,
+            18,
+            21
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "털어놓다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "들어주다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "도와주다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "마음고생",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "회복하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "혼자",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 70,
+      "id": "day-070",
+      "type": "lesson",
+      "koTitle": "오해와 화해",
+      "theme": "Quan hệ & kính ngữ",
+      "grammar": "V/A-다고 생각하다; -거든요",
+      "grammarProgression": "new: indirect opinion and -거든요",
+      "prerequisiteDays": "29,49,63",
+      "recallDays": [
+        69,
+        67,
+        63,
+        56,
+        40
+      ],
+      "scenario": "약속 시간 오해 / 사과 문자",
+      "output": "Giải thích hiểu lầm và xin lỗi",
+      "vocabularyCandidates": [
+        {
+          "ko": "오해",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "사과하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "다투다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "서운하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "화해하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "솔직하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            62
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "오해하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "미안하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "실수",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "이유",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            61
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "설명하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "이해하다",
+          "foundationDays": [
+            23
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "사과",
+          "foundationDays": [
+            2,
+            6
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "갈등",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "다툼",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "인정하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            64
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "용서하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "풀다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "풀리다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "화나다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "대화",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            63
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "솔직히",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 71,
+      "id": "day-071",
+      "type": "lesson",
+      "koTitle": "개인적인 경계와 정중한 부탁",
+      "theme": "Quan hệ & kính ngữ",
+      "grammar": "V-아/어 주셨으면 좋겠어요; V-기 어렵다",
+      "grammarProgression": "new: -아/어 주셨으면 좋겠다; extend -기 어렵다 from 57",
+      "prerequisiteDays": "25,35,57,59,67",
+      "recallDays": [
+        70,
+        68,
+        64,
+        57,
+        41
+      ],
+      "scenario": "룸메이트 소음 / 정중한 요청",
+      "output": "Bày tỏ nhu cầu một cách lịch sự",
+      "vocabularyCandidates": [
+        {
+          "ko": "부탁",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "부담스럽다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "존중하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "불편하다",
+          "foundationDays": [
+            41
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "사정",
+          "foundationDays": [
+            58
+          ],
+          "plannedEarlierDays": [
+            65
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "양해",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            65
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "부탁하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "요청하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "허락",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "거절하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            65
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "존중",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "개인적이다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "조심스럽다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "민감하다",
+          "foundationDays": [
+            38,
+            42
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "가능하다",
+          "foundationDays": [
+            28,
+            50,
+            58
+          ],
+          "plannedEarlierDays": [
+            65
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "양해하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "배려하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "공간",
+          "foundationDays": [
+            55
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "조용히",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "원하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "곤란하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "예의",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 72,
+      "id": "day-072",
+      "type": "review",
+      "koTitle": "복습 · 관계와 높임말",
+      "theme": "Quan hệ & kính ngữ",
+      "grammarProgression": "retrieval",
+      "prerequisiteDays": "67–71",
+      "recallDays": [
+        71,
+        69,
+        65,
+        58
+      ],
+      "scenario": "가족 방문과 친구 갈등 종합",
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "vocabularyCandidates": []
+    },
+    {
+      "day": 73,
+      "id": "day-073",
+      "type": "lesson",
+      "koTitle": "어린 시절의 추억",
+      "theme": "Kỷ niệm & kế hoạch",
+      "grammar": "V/A-(으)ㄹ 때; V-곤 하다",
+      "grammarProgression": "new: -(으)ㄹ 때 and -곤 하다",
+      "prerequisiteDays": "17,20,38",
+      "recallDays": [
+        70,
+        59,
+        43
+      ],
+      "scenario": "고향 방문 / 어린 시절 일기",
+      "output": "Kể một kỷ niệm tuổi thơ",
+      "vocabularyCandidates": [
+        {
+          "ko": "어릴 때",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "기억",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "추억",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "자라다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "놀이터",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "고향",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            63
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "어린이",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "옛날",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "시골",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "동네",
+          "foundationDays": [
+            57
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "초등학교",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "친구",
+          "foundationDays": [
+            7,
+            12,
+            21,
+            30,
+            60
+          ],
+          "plannedEarlierDays": [
+            62
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "놀다",
+          "foundationDays": [
+            28
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "기억하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "떠올리다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "그립다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "잊다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "소중하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "장난감",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "방학",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "자주",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "어린 시절",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 74,
+      "id": "day-074",
+      "type": "lesson",
+      "koTitle": "첫 경험",
+      "theme": "Kỷ niệm & kế hoạch",
+      "grammar": "V-(으)ㄴ 적이 있다/없다; V-게 되다",
+      "grammarProgression": "deepen both patterns from 46/47",
+      "prerequisiteDays": "46,47",
+      "recallDays": [
+        73,
+        71,
+        67,
+        44
+      ],
+      "scenario": "첫 한국어 발표 / 경험담",
+      "output": "Kể trải nghiệm lần đầu",
+      "vocabularyCandidates": [
+        {
+          "ko": "처음",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            63
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "경험",
+          "foundationDays": [
+            46
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "도전",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "실패",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "성공",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "낯설다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            63
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "경험하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "처음으로",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "도전하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "성공하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "실패하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "시도하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "떨리다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "두렵다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "배우다",
+          "foundationDays": [
+            22,
+            24,
+            30
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "과정",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "결과",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            64
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "자신감",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "기회",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "실수",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            70
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "낯선 환경",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 75,
+      "id": "day-075",
+      "type": "lesson",
+      "koTitle": "나의 변화",
+      "theme": "Kỷ niệm & kế hoạch",
+      "grammar": "A-아/어지다; V-게 되다",
+      "grammarProgression": "new: A-아/어지다; deepen -게 되다 (47/74)",
+      "prerequisiteDays": "19,47",
+      "recallDays": [
+        74,
+        68,
+        61,
+        45
+      ],
+      "scenario": "새 직장 적응 / 전후 비교",
+      "output": "So sánh bản thân trước và nay",
+      "vocabularyCandidates": [
+        {
+          "ko": "변화",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "습관",
+          "foundationDays": [
+            53
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "익숙하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "달라지다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "적응하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "예전",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "변하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "적응",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "변화하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "습관화하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "익숙해지다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "예전보다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "요즘",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "꾸준히",
+          "foundationDays": [
+            51,
+            54
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "발전하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "개선하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "줄이다",
+          "foundationDays": [
+            53
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "늘다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "자신감",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            74
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "생활 방식",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 76,
+      "id": "day-076",
+      "type": "lesson",
+      "koTitle": "계획과 꿈",
+      "theme": "Kỷ niệm & kế hoạch",
+      "grammar": "V-(으)려고; V-기로 하다",
+      "grammarProgression": "new: -기로 하다; reinforce -(으)려고 (44)",
+      "prerequisiteDays": "21,44,51",
+      "recallDays": [
+        75,
+        73,
+        69,
+        62,
+        46
+      ],
+      "scenario": "한국어 목표 / 실천 계획",
+      "output": "Chia sẻ mục tiêu cá nhân",
+      "vocabularyCandidates": [
+        {
+          "ko": "꿈",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "목표",
+          "foundationDays": [
+            51
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "이루다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "계획",
+          "foundationDays": [
+            21,
+            24
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "기대",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "노력하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "결심하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "실천하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "계획하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "준비하다",
+          "foundationDays": [
+            21,
+            24
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "미래",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "장래",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "희망",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "이루어지다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "열심히",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "꾸준하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "도전",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            74
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "과정",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            74
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "성취",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "포기하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "가능성",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "목표를 세우다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 77,
+      "id": "day-077",
+      "type": "lesson",
+      "koTitle": "후회와 약속",
+      "theme": "Kỷ niệm & kế hoạch",
+      "grammar": "V-(으)ㄹ 걸 그랬다; V-겠어요",
+      "grammarProgression": "new: -(으)ㄹ 걸 그랬다, volitional -겠- vs 59",
+      "prerequisiteDays": "20,59",
+      "recallDays": [
+        76,
+        74,
+        70,
+        63,
+        47
+      ],
+      "scenario": "놓친 기차 / 다음 약속",
+      "output": "Nói tiếc nuối và quyết tâm",
+      "vocabularyCandidates": [
+        {
+          "ko": "후회하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "실수",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            70,
+            74
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "약속",
+          "foundationDays": [
+            17,
+            21,
+            28,
+            58,
+            60
+          ],
+          "plannedEarlierDays": [
+            65,
+            68
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "기회",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            74
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "아쉽다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            65
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "다시",
+          "foundationDays": [
+            35
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "후회",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "아쉬움",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "실수하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "반성하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "약속하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "지키다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "어기다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "놓치다",
+          "foundationDays": [
+            45,
+            48
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "다시는",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "반드시",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "앞으로",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "다음번",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            65
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "책임",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "결정",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "선택",
+          "foundationDays": [
+            41
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        }
+      ]
+    },
+    {
+      "day": 78,
+      "id": "day-078",
+      "type": "review",
+      "koTitle": "복습 · 추억과 계획",
+      "theme": "Kỷ niệm & kế hoạch",
+      "grammarProgression": "retrieval",
+      "prerequisiteDays": "73–77",
+      "recallDays": [
+        77,
+        75,
+        71,
+        64
+      ],
+      "scenario": "경험 인터뷰 종합",
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "vocabularyCandidates": []
+    },
+    {
+      "day": 79,
+      "id": "day-079",
+      "type": "lesson",
+      "koTitle": "음악 취향",
+      "theme": "Giải trí & sở thích",
+      "grammar": "V-는 것을 좋아하다; V-다가",
+      "grammarProgression": "nominalization -는 것; deepen -다가 (45)",
+      "prerequisiteDays": "22,45",
+      "recallDays": [
+        76,
+        65,
+        49
+      ],
+      "scenario": "공연 티켓 / 음악 추천",
+      "output": "Chia sẻ gu âm nhạc",
+      "vocabularyCandidates": [
+        {
+          "ko": "노래",
+          "foundationDays": [
+            22
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "가수",
+          "foundationDays": [
+            8
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "공연",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "가사",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "멜로디",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "듣다",
+          "foundationDays": [
+            13,
+            18,
+            20,
+            23,
+            24,
+            30
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "음악",
+          "foundationDays": [
+            13,
+            22
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "감상하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "장르",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "발라드",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "재즈",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "음악회",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "콘서트",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "연주",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "악기",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "리듬",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "음반",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "듣기",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "즐기다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "흥얼거리다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "분위기",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            63,
+            68
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "스트리밍",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 80,
+      "id": "day-080",
+      "type": "lesson",
+      "koTitle": "영화와 예능",
+      "theme": "Giải trí & sở thích",
+      "grammar": "V-는 중이다; V/A-더라고요",
+      "grammarProgression": "new: -는 중이다, -더라고요",
+      "prerequisiteDays": "35,46,73",
+      "recallDays": [
+        79,
+        77,
+        73,
+        50
+      ],
+      "scenario": "영화 관람 후 / 감상평",
+      "output": "Kể về bộ phim đã xem",
+      "vocabularyCandidates": [
+        {
+          "ko": "드라마",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "배우",
+          "foundationDays": [
+            8
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "장면",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "줄거리",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "감동",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "결말",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "영화",
+          "foundationDays": [
+            13,
+            22
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "예능",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "등장인물",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "주인공",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "감독",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "연기",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "이야기",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "내용",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "반전",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "감동하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "재미있다",
+          "foundationDays": [
+            20,
+            29
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "지루하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "평가",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "추천하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "기억에 남다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 81,
+      "id": "day-081",
+      "type": "lesson",
+      "koTitle": "책과 팟캐스트",
+      "theme": "Giải trí & sở thích",
+      "grammar": "V/A-다고 하다; N(이)라고 하다",
+      "grammarProgression": "new: quoted statement V-ㄴ/는다고, A-다고, N-(이)라고",
+      "prerequisiteDays": "7,13,20,70",
+      "recallDays": [
+        80,
+        74,
+        67,
+        51
+      ],
+      "scenario": "팟캐스트 추천 / 전달 요약",
+      "output": "Giới thiệu nội dung đã đọc/nghe",
+      "vocabularyCandidates": [
+        {
+          "ko": "책",
+          "foundationDays": [
+            3,
+            9,
+            30
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "소설",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "작가",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "이야기",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            80
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "추천",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "내용",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            80
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "독서",
+          "foundationDays": [
+            22
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "읽다",
+          "foundationDays": [
+            13,
+            18,
+            21,
+            23
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "출판",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "소설가",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "주제",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "요약하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "줄거리",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            80
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "방송",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "진행자",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "에피소드",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "듣다",
+          "foundationDays": [
+            13,
+            18,
+            20,
+            23,
+            24,
+            30
+          ],
+          "plannedEarlierDays": [
+            79
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "소개하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "인상적이다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "의견",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "추천하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            80
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "메시지",
+          "foundationDays": [
+            59
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        }
+      ]
+    },
+    {
+      "day": 82,
+      "id": "day-082",
+      "type": "lesson",
+      "koTitle": "소셜 미디어와 메시지",
+      "theme": "Giải trí & sở thích",
+      "grammar": "V-냐고/느냐고 하다; V-자고 하다",
+      "grammarProgression": "new: quoted questions and proposals; sequence after 81",
+      "prerequisiteDays": "28,58,81",
+      "recallDays": [
+        81,
+        79,
+        75,
+        68,
+        52
+      ],
+      "scenario": "단체 채팅 / 질문과 제안 전달",
+      "output": "Thuật lại câu hỏi và lời rủ",
+      "vocabularyCandidates": [
+        {
+          "ko": "게시물",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "댓글",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "공유하다",
+          "foundationDays": [
+            59
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "구독",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "팔로우",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "알림",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "메시지",
+          "foundationDays": [
+            59
+          ],
+          "plannedEarlierDays": [
+            81
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "문자",
+          "foundationDays": [
+            59,
+            60
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "보내다",
+          "foundationDays": [
+            35,
+            36,
+            40
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "답장하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "확인하다",
+          "foundationDays": [
+            35,
+            36,
+            50
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "올리다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "삭제하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "계정",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "사진",
+          "foundationDays": [
+            20,
+            39,
+            46,
+            59
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "영상",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "온라인",
+          "foundationDays": [
+            40
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "설정하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "팔로우하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "구독하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "댓글을 달다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 83,
+      "id": "day-083",
+      "type": "lesson",
+      "koTitle": "사진과 추억",
+      "theme": "Giải trí & sở thích",
+      "grammar": "V-아/어 두다; V-(으)ㄹ 만하다",
+      "grammarProgression": "new: -아/어 두다, -(으)ㄹ 만하다; contrast 56",
+      "prerequisiteDays": "56,74",
+      "recallDays": [
+        82,
+        80,
+        76,
+        69,
+        53
+      ],
+      "scenario": "여행 사진 정리 / 사진 설명",
+      "output": "Kể một bức ảnh đáng nhớ",
+      "vocabularyCandidates": [
+        {
+          "ko": "풍경",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "사진첩",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "추억",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            73
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "남기다",
+          "foundationDays": [
+            59
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "찍다",
+          "foundationDays": [
+            20,
+            24,
+            46
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "간직하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "사진",
+          "foundationDays": [
+            20,
+            39,
+            46,
+            59
+          ],
+          "plannedEarlierDays": [
+            82
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "촬영하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "카메라",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "앨범",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "배경",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "추억하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "저장하다",
+          "foundationDays": [
+            59
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "인화하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "여행지",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "순간",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "표정",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            61
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "포즈",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "기록하다",
+          "foundationDays": [
+            51
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "아름답다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "소중하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            73
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "다시 보다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 84,
+      "id": "day-084",
+      "type": "review",
+      "koTitle": "복습 · 여가와 취미",
+      "theme": "Giải trí & sở thích",
+      "grammarProgression": "retrieval",
+      "prerequisiteDays": "79–83",
+      "recallDays": [
+        83,
+        81,
+        77,
+        70
+      ],
+      "scenario": "문화 모임 종합",
+      "output": "Ôn từ, ngữ pháp, nghe không phụ đề, dịch, nói theo tình huống; chữa lỗi",
+      "vocabularyCandidates": []
+    },
+    {
+      "day": 85,
+      "id": "day-085",
+      "type": "lesson",
+      "koTitle": "사계절과 날씨",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "grammar": "V/A-(으)면; V/A-기 때문에",
+      "grammarProgression": "deepen -(으)면 (50); new -기 때문에",
+      "prerequisiteDays": "19,29,49,50",
+      "recallDays": [
+        82,
+        71,
+        55
+      ],
+      "scenario": "계절별 여행 계획 / 예보",
+      "output": "Mô tả mùa và sở thích",
+      "vocabularyCandidates": [
+        {
+          "ko": "계절",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "봄",
+          "foundationDays": [
+            19
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "여름",
+          "foundationDays": [
+            19
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "가을",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "겨울",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "장마",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "기온",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "습도",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "일교차",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "따뜻하다",
+          "foundationDays": [
+            19,
+            24,
+            31,
+            36
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "선선하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "쌀쌀하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "무덥다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "건조하다",
+          "foundationDays": [
+            38,
+            42
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "습하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "눈",
+          "foundationDays": [
+            19
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "비",
+          "foundationDays": [
+            19,
+            29
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "태풍",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "단풍",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "계절별",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "예보",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "꽃이 피다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 86,
+      "id": "day-086",
+      "type": "lesson",
+      "koTitle": "자연과 나들이",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "grammar": "V-느라고; V-면서",
+      "grammarProgression": "new: -느라고, -면서; contrast cause 29/49/85",
+      "prerequisiteDays": "29,45,52",
+      "recallDays": [
+        85,
+        83,
+        79,
+        56
+      ],
+      "scenario": "산책 중 준비 부족 / 나들이 후기",
+      "output": "Kể chuyến đi ngoài trời",
+      "vocabularyCandidates": [
+        {
+          "ko": "산",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "바다",
+          "foundationDays": [
+            1,
+            21
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "숲",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "캠핑",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "등산",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "햇빛",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "나들이",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "야외",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "산책하다",
+          "foundationDays": [
+            14,
+            18
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "등산하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "캠핑하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "텐트",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "숲길",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "계곡",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "정상",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "풍경",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            83
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "공기",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "맑다",
+          "foundationDays": [
+            19,
+            24
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "바람",
+          "foundationDays": [
+            19
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "쉬다",
+          "foundationDays": [
+            14,
+            18,
+            21
+          ],
+          "plannedEarlierDays": [
+            69
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "준비물",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "바람이 불다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 87,
+      "id": "day-087",
+      "type": "lesson",
+      "koTitle": "비 오는 날과 작은 문제",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "grammar": "V/A-는/(으)ㄴ데; V-다가",
+      "grammarProgression": "new: background V-는데/A-(으)ㄴ데/N인데; deepen -다가 (45)",
+      "prerequisiteDays": "29,45,50",
+      "recallDays": [
+        86,
+        80,
+        73,
+        57
+      ],
+      "scenario": "비 오는 출근길 / 지각 안내",
+      "output": "Giải thích sự cố bất ngờ",
+      "vocabularyCandidates": [
+        {
+          "ko": "우산",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "젖다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "미끄럽다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "고장",
+          "foundationDays": [
+            47
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "불편하다",
+          "foundationDays": [
+            41
+          ],
+          "plannedEarlierDays": [
+            71
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "갑자기",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "빗물",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "넘어지다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "미끄러지다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "지각하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "늦다",
+          "foundationDays": [
+            29,
+            35,
+            58
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "수리하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "빌리다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "우비",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "물웅덩이",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "조심하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "사고",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "해결하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "비가 오다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "비에 젖다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "길이 막히다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "고장 나다",
+          "foundationDays": [
+            47,
+            48
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        }
+      ]
+    },
+    {
+      "day": 88,
+      "id": "day-088",
+      "type": "lesson",
+      "koTitle": "생일 준비",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "grammar": "V-(으)ㄹ까 하다; V-아/어 주다",
+      "grammarProgression": "new: -(으)ㄹ까 하다; deepen -아/어 주다 (59)",
+      "prerequisiteDays": "28,35,58,59",
+      "recallDays": [
+        87,
+        85,
+        81,
+        74,
+        58
+      ],
+      "scenario": "깜짝 생일 준비 / 역할 분담",
+      "output": "Lên kế hoạch sinh nhật",
+      "vocabularyCandidates": [
+        {
+          "ko": "생일",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "케이크",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "선물",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "축하",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "깜짝",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "준비",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "생일파티",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "축하하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "선물하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "초대장",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "예약하다",
+          "foundationDays": [
+            21,
+            24
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "꾸미다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "장식",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "촛불",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "켜다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "끄다",
+          "foundationDays": [
+            52
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "계획하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            76
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "몰래",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "놀라다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "준비물",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            86
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "모임",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            65
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "소원을 빌다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        }
+      ]
+    },
+    {
+      "day": 89,
+      "id": "day-089",
+      "type": "lesson",
+      "koTitle": "특별한 하루",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "grammar": "V-(으)ㄴ 덕분에; V/A-았/었으면 좋겠다",
+      "grammarProgression": "extend V-(으)ㄴ 덕분에 (64); reinforce wish construction (71)",
+      "prerequisiteDays": "64,71,75",
+      "recallDays": [
+        88,
+        86,
+        82,
+        75,
+        59
+      ],
+      "scenario": "기념일 회고 / 소원 편지",
+      "output": "Kể lại và bày tỏ mong ước",
+      "vocabularyCandidates": [
+        {
+          "ko": "기념일",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "특별하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "기억나다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "기쁘다",
+          "foundationDays": [
+            29
+          ],
+          "plannedEarlierDays": [
+            61
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "감동하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            80
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "함께",
+          "foundationDays": [
+            28
+          ],
+          "plannedEarlierDays": [],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "기념하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "추억하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            83
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "행복하다",
+          "foundationDays": [
+            19
+          ],
+          "plannedEarlierDays": [
+            61
+          ],
+          "status": "foundation-spelling-review"
+        },
+        {
+          "ko": "감동적이다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "감사하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            64
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "소중하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            73,
+            83
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "함께하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "바라다",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "소원",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "축하하다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            88
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "덕분",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            64
+          ],
+          "status": "month3-planned-retrieval"
+        },
+        {
+          "ko": "오래오래",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "특별한 순간",
+          "foundationDays": [],
+          "plannedEarlierDays": [],
+          "status": "candidate-new-spelling"
+        },
+        {
+          "ko": "기억에 남다",
+          "foundationDays": [],
+          "plannedEarlierDays": [
+            80
+          ],
+          "status": "month3-planned-retrieval"
+        }
+      ]
+    },
+    {
+      "day": 90,
+      "id": "day-090",
+      "type": "assessment",
+      "koTitle": "3개월 차 종합 평가",
+      "theme": "Thiên nhiên & dịp đặc biệt",
+      "grammarProgression": "assessment",
+      "prerequisiteDays": "001–089",
+      "recallDays": [
+        89,
+        87,
+        83,
+        76
+      ],
+      "scenario": "90일 누적 평가",
+      "output": "Đánh giá tích lũy nghe, đọc, viết/dịch, nói; phân tích lỗi và lập kế hoạch ôn",
+      "vocabularyCandidates": []
+    }
+  ],
+  "summary": {
+    "foundationIndexSenseEntries": 842,
+    "foundationDistinctSpellings": 830,
+    "candidateCounts": {
+      "foundation-spelling-review": 98,
+      "candidate-new-spelling": 405,
+      "month3-planned-retrieval": 40
+    },
+    "lessonDays": 25,
+    "reviewDays": 4,
+    "assessmentDays": 1
+  }
+}
