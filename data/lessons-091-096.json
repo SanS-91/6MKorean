@@ -228,8 +228,8 @@
           "guide": "ye-jeol",
           "pron": "ye-jeol",
           "pos": "Danh từ",
-          "form": "예저를 지키다",
-          "note": "예저를 지키다",
+          "form": "예절을 지키다",
+          "note": "예절을 지키다",
           "change": "Giữ nhịp âm tiết; luyện cụm từ và dạng chia.",
           "review": false
         },
@@ -4010,41 +4010,41 @@
             {
               "ko": "떡국을 비롯해 여러 가지 음식을 준비해요.",
               "vi": "Chuẩn bị nhiều món, tiêu biểu là canh bánh gạo.",
-              "reading": "떡꾸글 비롣해 여러 가지 음시글 준비해요",
-              "guide": "tteok-kku-geul bi-rot-hae yeo-reo ga-ji eum-si-geul jun-bi-hae-yo",
+              "reading": "떡꾸글 비로태 여러 가지 음시글 준비해요",
+              "guide": "tteok-kku-geul bi-ro-tae yeo-reo ga-ji eum-si-geul jun-bi-hae-yo",
               "pos": "Câu / cụm từ",
               "form": "N을/를 비롯해",
-              "change": "떡국을 → [떡꾸글]; 비롯해 → [비롣해]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "떡국을 → [떡꾸글]; 비롯해 → [비로태]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
             },
             {
               "ko": "송편을 비롯한 명절 음식을 소개해요.",
               "vi": "Giới thiệu món lễ, gồm Songpyeon.",
-              "reading": "송펴늘 비롣한 명절 음시글 소개해요",
-              "guide": "song-pyeo-neul bi-rot-han myeong-jeol eum-si-geul so-gae-hae-yo",
+              "reading": "송펴늘 비로탄 명절 음시글 소개해요",
+              "guide": "song-pyeo-neul bi-ro-tan myeong-jeol eum-si-geul so-gae-hae-yo",
               "pos": "Câu / cụm từ",
               "form": "N을/를 비롯해",
-              "change": "송편을 → [송펴늘]; 비롯한 → [비롣한]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "송편을 → [송펴늘]; 비롯한 → [비로탄]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
             },
             {
               "ko": "가족을 비롯해 가까운 사람들과 덕담을 나눠요.",
               "vi": "Trao lời chúc với người thân thiết, gồm gia đình.",
-              "reading": "가조글 비롣해 가까운 사람들과 덕따믈 나눠요",
-              "guide": "ga-jo-geul bi-rot-hae ga-kka-un sa-ram-deul-gwa deok-tta-meul na-nwo-yo",
+              "reading": "가조글 비로태 가까운 사람들과 덕따믈 나눠요",
+              "guide": "ga-jo-geul bi-ro-tae ga-kka-un sa-ram-deul-gwa deok-tta-meul na-nwo-yo",
               "pos": "Câu / cụm từ",
               "form": "N을/를 비롯해",
-              "change": "가족을 → [가조글]; 비롯해 → [비롣해]; 덕담을 → [덕따믈]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "가족을 → [가조글]; 비롯해 → [비로태]; 덕담을 → [덕따믈]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
             },
             {
               "ko": "윷놀이를 비롯해 다양한 놀이를 즐길 수 있어요.",
               "vi": "Có thể thưởng thức nhiều trò chơi, gồm Yut.",
-              "reading": "윤노리를 비롣해 다양한 노리를 즐길 쑤 이써요",
-              "guide": "yun-no-ri-reul bi-rot-hae da-yang-han no-ri-reul jeul-gil ssu i-sseo-yo",
+              "reading": "윤노리를 비로태 다양한 노리를 즐길 쑤 이써요",
+              "guide": "yun-no-ri-reul bi-ro-tae da-yang-han no-ri-reul jeul-gil ssu i-sseo-yo",
               "pos": "Câu / cụm từ",
               "form": "N을/를 비롯해",
-              "change": "윷놀이를 → [윤노리를]; 비롯해 → [비롣해]; 놀이를 → [노리를]; 수 → [쑤]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "윷놀이를 → [윤노리를]; 비롯해 → [비로태]; 놀이를 → [노리를]; 수 → [쑤]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
             }
           ]
@@ -4464,51 +4464,51 @@
         {
           "ko": "떡국을 비롯해 여러 가지 음식을 준비해요.",
           "vi": "Chuẩn bị nhiều món, tiêu biểu là canh bánh gạo.",
-          "reading": "떡꾸글 비롣해 여러 가지 음시글 준비해요",
-          "guide": "tteok-kku-geul bi-rot-hae yeo-reo ga-ji eum-si-geul jun-bi-hae-yo",
+          "reading": "떡꾸글 비로태 여러 가지 음시글 준비해요",
+          "guide": "tteok-kku-geul bi-ro-tae yeo-reo ga-ji eum-si-geul jun-bi-hae-yo",
           "pos": "Câu / cụm từ",
           "form": "N을/를 비롯해",
-          "change": "떡국을 → [떡꾸글]; 비롯해 → [비롣해]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+          "change": "떡국을 → [떡꾸글]; 비롯해 → [비로태]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
           "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
         },
         {
           "ko": "송편을 비롯한 명절 음식을 소개해요.",
           "vi": "Giới thiệu món lễ, gồm Songpyeon.",
-          "reading": "송펴늘 비롣한 명절 음시글 소개해요",
-          "guide": "song-pyeo-neul bi-rot-han myeong-jeol eum-si-geul so-gae-hae-yo",
+          "reading": "송펴늘 비로탄 명절 음시글 소개해요",
+          "guide": "song-pyeo-neul bi-ro-tan myeong-jeol eum-si-geul so-gae-hae-yo",
           "pos": "Câu / cụm từ",
           "form": "N을/를 비롯해",
-          "change": "송편을 → [송펴늘]; 비롯한 → [비롣한]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+          "change": "송편을 → [송펴늘]; 비롯한 → [비로탄]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
           "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
         },
         {
           "ko": "가족을 비롯해 가까운 사람들과 덕담을 나눠요.",
           "vi": "Trao lời chúc với người thân thiết, gồm gia đình.",
-          "reading": "가조글 비롣해 가까운 사람들과 덕따믈 나눠요",
-          "guide": "ga-jo-geul bi-rot-hae ga-kka-un sa-ram-deul-gwa deok-tta-meul na-nwo-yo",
+          "reading": "가조글 비로태 가까운 사람들과 덕따믈 나눠요",
+          "guide": "ga-jo-geul bi-ro-tae ga-kka-un sa-ram-deul-gwa deok-tta-meul na-nwo-yo",
           "pos": "Câu / cụm từ",
           "form": "N을/를 비롯해",
-          "change": "가족을 → [가조글]; 비롯해 → [비롣해]; 덕담을 → [덕따믈]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+          "change": "가족을 → [가조글]; 비롯해 → [비로태]; 덕담을 → [덕따믈]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
           "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
         },
         {
           "ko": "윷놀이를 비롯해 다양한 놀이를 즐길 수 있어요.",
           "vi": "Có thể thưởng thức nhiều trò chơi, gồm Yut.",
-          "reading": "윤노리를 비롣해 다양한 노리를 즐길 쑤 이써요",
-          "guide": "yun-no-ri-reul bi-rot-hae da-yang-han no-ri-reul jeul-gil ssu i-sseo-yo",
+          "reading": "윤노리를 비로태 다양한 노리를 즐길 쑤 이써요",
+          "guide": "yun-no-ri-reul bi-ro-tae da-yang-han no-ri-reul jeul-gil ssu i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "N을/를 비롯해",
-          "change": "윷놀이를 → [윤노리를]; 비롯해 → [비롣해]; 놀이를 → [노리를]; 수 → [쑤]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+          "change": "윷놀이를 → [윤노리를]; 비롯해 → [비로태]; 놀이를 → [노리를]; 수 → [쑤]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
           "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
         },
         {
           "ko": "설날과 추석을 비롯한 전통 명절을 배워요.",
           "vi": "Học các lễ truyền thống, gồm Seollal và Chuseok.",
-          "reading": "설랄과 추서글 비롣한 전통 명저를 배워요",
-          "guide": "seol-lal-gwa chu-seo-geul bi-rot-han jeon-tong myeong-jeo-reul bae-wo-yo",
+          "reading": "설랄과 추서글 비로탄 전통 명저를 배워요",
+          "guide": "seol-lal-gwa chu-seo-geul bi-ro-tan jeon-tong myeong-jeo-reul bae-wo-yo",
           "pos": "Câu / cụm từ",
           "form": "N을/를 비롯해",
-          "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비롣한]; 명절을 → [명저를]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+          "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비로탄]; 명절을 → [명저를]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
           "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
         },
         {
@@ -4620,44 +4620,44 @@
             {
               "ko": "떡국을 비롯해 여러 가지 음식을 준비해요.",
               "vi": "Chuẩn bị nhiều món, tiêu biểu là canh bánh gạo.",
-              "reading": "떡꾸글 비롣해 여러 가지 음시글 준비해요",
-              "guide": "tteok-kku-geul bi-rot-hae yeo-reo ga-ji eum-si-geul jun-bi-hae-yo",
+              "reading": "떡꾸글 비로태 여러 가지 음시글 준비해요",
+              "guide": "tteok-kku-geul bi-ro-tae yeo-reo ga-ji eum-si-geul jun-bi-hae-yo",
               "pos": "Câu / cụm từ",
               "form": "N을/를 비롯해",
-              "change": "떡국을 → [떡꾸글]; 비롯해 → [비롣해]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "떡국을 → [떡꾸글]; 비롯해 → [비로태]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin.",
               "detail": "Chuẩn bị nhiều món, tiêu biểu là canh bánh gạo. · 송편 비롯해 → 송편을 비롯해."
             },
             {
               "ko": "송편을 비롯한 명절 음식을 소개해요.",
               "vi": "Giới thiệu món lễ, gồm Songpyeon.",
-              "reading": "송펴늘 비롣한 명절 음시글 소개해요",
-              "guide": "song-pyeo-neul bi-rot-han myeong-jeol eum-si-geul so-gae-hae-yo",
+              "reading": "송펴늘 비로탄 명절 음시글 소개해요",
+              "guide": "song-pyeo-neul bi-ro-tan myeong-jeol eum-si-geul so-gae-hae-yo",
               "pos": "Câu / cụm từ",
               "form": "N을/를 비롯해",
-              "change": "송편을 → [송펴늘]; 비롯한 → [비롣한]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "송편을 → [송펴늘]; 비롯한 → [비로탄]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin.",
               "detail": "Giới thiệu món lễ, gồm Songpyeon. · 송편 비롯해 → 송편을 비롯해."
             },
             {
               "ko": "가족을 비롯해 가까운 사람들과 덕담을 나눠요.",
               "vi": "Trao lời chúc với người thân thiết, gồm gia đình.",
-              "reading": "가조글 비롣해 가까운 사람들과 덕따믈 나눠요",
-              "guide": "ga-jo-geul bi-rot-hae ga-kka-un sa-ram-deul-gwa deok-tta-meul na-nwo-yo",
+              "reading": "가조글 비로태 가까운 사람들과 덕따믈 나눠요",
+              "guide": "ga-jo-geul bi-ro-tae ga-kka-un sa-ram-deul-gwa deok-tta-meul na-nwo-yo",
               "pos": "Câu / cụm từ",
               "form": "N을/를 비롯해",
-              "change": "가족을 → [가조글]; 비롯해 → [비롣해]; 덕담을 → [덕따믈]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "가족을 → [가조글]; 비롯해 → [비로태]; 덕담을 → [덕따믈]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin.",
               "detail": "Trao lời chúc với người thân thiết, gồm gia đình. · 송편 비롯해 → 송편을 비롯해."
             },
             {
               "ko": "윷놀이를 비롯해 다양한 놀이를 즐길 수 있어요.",
               "vi": "Có thể thưởng thức nhiều trò chơi, gồm Yut.",
-              "reading": "윤노리를 비롣해 다양한 노리를 즐길 쑤 이써요",
-              "guide": "yun-no-ri-reul bi-rot-hae da-yang-han no-ri-reul jeul-gil ssu i-sseo-yo",
+              "reading": "윤노리를 비로태 다양한 노리를 즐길 쑤 이써요",
+              "guide": "yun-no-ri-reul bi-ro-tae da-yang-han no-ri-reul jeul-gil ssu i-sseo-yo",
               "pos": "Câu / cụm từ",
               "form": "N을/를 비롯해",
-              "change": "윷놀이를 → [윤노리를]; 비롯해 → [비롣해]; 놀이를 → [노리를]; 수 → [쑤]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "윷놀이를 → [윤노리를]; 비롯해 → [비로태]; 놀이를 → [노리를]; 수 → [쑤]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin.",
               "detail": "Có thể thưởng thức nhiều trò chơi, gồm Yut. · 송편 비롯해 → 송편을 비롯해."
             }
@@ -4815,11 +4815,11 @@
           {
             "ko": "설날과 추석을 비롯한 명절의 음식과 풍습을 조사했어요.",
             "vi": "Tôi tìm hiểu món và phong tục lễ, gồm Seollal và Chuseok.",
-            "reading": "설랄과 추서글 비롣한 명저릐 음식꽈 풍스블 조사해써요",
-            "guide": "seol-lal-gwa chu-seo-geul bi-rot-han myeong-jeo-rui eum-sik-kkwa pung-seu-beul jo-sa-hae-sseo-yo",
+            "reading": "설랄과 추서글 비로탄 명저릐 음식꽈 풍스블 조사해써요",
+            "guide": "seol-lal-gwa chu-seo-geul bi-ro-tan myeong-jeo-rui eum-sik-kkwa pung-seu-beul jo-sa-hae-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다고 / A-다고 알려져 있다; N을/를 비롯해",
-            "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비롣한]; 명절의 → [명저릐]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+            "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비로탄]; 명절의 → [명저릐]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
             "note": "Đọc theo cụm ý; tóm tắt bằng lời của bạn."
           },
           {
@@ -4984,15 +4984,15 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch: Được biết Seollal có phong tục ăn canh bánh gạo.",
-          "answer": "설날에는 떡국을 먹는 풍습이 있다고 알려져 있어요.",
-          "note": "Đáp án mẫu; đối chiếu ý, trợ từ và cách chia.",
+          "prompt": "Dịch: Được biết nhiều gia đình trao lời chúc năm mới vào Seollal.",
+          "answer": "설날에는 많은 가족이 새해 덕담을 나눈다고 알려져 있어요.",
+          "note": "Danh từ hóa thông tin bằng lời dẫn gián tiếp -ㄴ/는다고; không nói mọi gia đình.",
           "meta": {
-            "reading": "설라레는 떡꾸글 멍는 풍스비 읻따고 알려져 이써요",
-            "guide": "seol-la-re-neun tteok-kku-geul meong-neun pung-seu-bi it-tta-go al-lyeo-jyeo i-sseo-yo",
+            "reading": "설라레는 마는 가조기 새해 덕따믈 나눈다고 알려져 이써요",
+            "guide": "seol-la-re-neun ma-neun ga-jo-gi sae-hae deok-tta-meul na-nun-da-go al-lyeo-jyeo i-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다고 / A-다고 알려져 있다; N을/를 비롯해",
-            "change": "설날에는 → [설라레는]; 떡국을 → [떡꾸글]; 먹는 → [멍는]; 풍습이 → [풍스비]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động."
+            "change": "많은 → [마는] (lược ㅎ); 덕담을 → [덕따믈] (căng âm và nối âm)."
           }
         },
         {
@@ -5000,23 +5000,23 @@
           "answer": "송편을 비롯한 명절 음식을 조사해요.",
           "note": "Đáp án mẫu; đối chiếu ý, trợ từ và cách chia.",
           "meta": {
-            "reading": "송펴늘 비롣한 명절 음시글 조사해요",
-            "guide": "song-pyeo-neul bi-rot-han myeong-jeol eum-si-geul jo-sa-hae-yo",
+            "reading": "송펴늘 비로탄 명절 음시글 조사해요",
+            "guide": "song-pyeo-neul bi-ro-tan myeong-jeol eum-si-geul jo-sa-hae-yo",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다고 / A-다고 알려져 있다; N을/를 비롯해",
-            "change": "송편을 → [송펴늘]; 비롯한 → [비롣한]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động."
+            "change": "송편을 → [송펴늘]; 비롯한 → [비로탄]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động."
           }
         },
         {
-          "prompt": "Dịch: Mỗi gia đình đón lễ theo cách khác nhau.",
-          "answer": "가족마다 명절을 보내는 방식이 달라요.",
-          "note": "Đáp án mẫu; đối chiếu ý, trợ từ và cách chia.",
+          "prompt": "Dịch: Phong tục ngày lễ thay đổi tùy vùng miền.",
+          "answer": "지역에 따라 명절 풍습이 달라요.",
+          "note": "Ôn N에 따라 từ Day 091; dùng khi nêu tiêu chí thay đổi.",
           "meta": {
-            "reading": "가종마다 명저를 보내는 방시기 달라요",
-            "guide": "ga-jong-ma-da myeong-jeo-reul bo-nae-neun bang-si-gi dal-la-yo",
+            "reading": "지여게 따라 명절 풍스비 달라요",
+            "guide": "ji-yeo-ge tta-ra myeong-jeol pung-seu-bi dal-la-yo",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다고 / A-다고 알려져 있다; N을/를 비롯해",
-            "change": "가족마다 → [가종마다]; 명절을 → [명저를]; 방식이 → [방시기]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động."
+            "change": "지역에 → [지여게], 풍습이 → [풍스비]: nối âm."
           }
         },
         {
@@ -5036,8 +5036,8 @@
           "answer": "저는 추석에 관한 발표를 준비하고 있어요. 추석은 한국의 대표적인 명절이라고 알려져 있어요. 송편을 비롯한 명절 음식이 자주 소개돼요. 하지만 가족마다 명절을 보내는 방식이 달라요. 그런 다양성도 설명하고 싶어요.",
           "note": "Đáp án mẫu; đối chiếu ý, trợ từ và cách chia.",
           "meta": {
-            "reading": "저는 추서게 관한 발표를 준비하고 이써요 추서근 한구긔 대표저긴 명저리라고 알려져 이써요 송펴늘 비롣한 명절 음시기 자주 소개돼요 하지만 가종마다 명저를 보내는 방시기 달라요 그런 다양성도 설명하고 시퍼요",
-            "guide": "jeo-neun chu-seo-ge gwan-han bal-pyo-reul jun-bi-ha-go i-sseo-yo chu-seo-geun han-gu-gui dae-pyo-jeo-gin myeong-jeo-ri-ra-go al-lyeo-jyeo i-sseo-yo song-pyeo-neul bi-rot-han myeong-jeol eum-si-gi ja-ju so-gae-dwae-yo ha-ji-man ga-jong-ma-da myeong-jeo-reul bo-nae-neun bang-si-gi dal-la-yo geu-reon da-yang-seong-do seol-myeong-ha-go si-peo-yo",
+            "reading": "저는 추서게 관한 발표를 준비하고 이써요 추서근 한구긔 대표저긴 명저리라고 알려져 이써요 송펴늘 비로탄 명절 음시기 자주 소개돼요 하지만 가종마다 명저를 보내는 방시기 달라요 그런 다양성도 설명하고 시퍼요",
+            "guide": "jeo-neun chu-seo-ge gwan-han bal-pyo-reul jun-bi-ha-go i-sseo-yo chu-seo-geun han-gu-gui dae-pyo-jeo-gin myeong-jeo-ri-ra-go al-lyeo-jyeo i-sseo-yo song-pyeo-neul bi-ro-tan myeong-jeol eum-si-gi ja-ju so-gae-dwae-yo ha-ji-man ga-jong-ma-da myeong-jeo-reul bo-nae-neun bang-si-gi dal-la-yo geu-reon da-yang-seong-do seol-myeong-ha-go si-peo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다고 / A-다고 알려져 있다; N을/를 비롯해",
             "change": "추석에 → [추서게]; 있어요 → [이써요]; 추석은 → [추서근]; 한국의 → [한구긔]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động."
@@ -5198,21 +5198,21 @@
         {
           "ko": "설날과 추석을 비롯한 한국의 명절을 배워요.",
           "vi": "Tôi học lễ Hàn, gồm Seollal và Chuseok.",
-          "reading": "설랄과 추서글 비롣한 한구긔 명저를 배워요",
-          "guide": "seol-lal-gwa chu-seo-geul bi-rot-han han-gu-gui myeong-jeo-reul bae-wo-yo",
+          "reading": "설랄과 추서글 비로탄 한구긔 명저를 배워요",
+          "guide": "seol-lal-gwa chu-seo-geul bi-ro-tan han-gu-gui myeong-jeo-reul bae-wo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-ㄴ/는다고 / A-다고 알려져 있다; N을/를 비롯해",
-          "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비롣한]; 한국의 → [한구긔]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+          "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비로탄]; 한국의 → [한구긔]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
           "note": "Vận dụng ngữ pháp"
         },
         {
           "ko": "설날과 추석을 비롯한 한국의 명절을 배우고 가족마다 다른 풍습도 알아봐요.",
           "vi": "Tôi học lễ Hàn, gồm Seollal và Chuseok, và tìm hiểu phong tục khác nhau tùy gia đình.",
-          "reading": "설랄과 추서글 비롣한 한구긔 명저를 배우고 가종마다 다른 풍습또 아라봐요",
-          "guide": "seol-lal-gwa chu-seo-geul bi-rot-han han-gu-gui myeong-jeo-reul bae-u-go ga-jong-ma-da da-reun pung-seup-tto a-ra-bwa-yo",
+          "reading": "설랄과 추서글 비로탄 한구긔 명저를 배우고 가종마다 다른 풍습또 아라봐요",
+          "guide": "seol-lal-gwa chu-seo-geul bi-ro-tan han-gu-gui myeong-jeo-reul bae-u-go ga-jong-ma-da da-reun pung-seup-tto a-ra-bwa-yo",
           "pos": "Câu / cụm từ",
           "form": "V-ㄴ/는다고 / A-다고 알려져 있다; N을/를 비롯해",
-          "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비롣한]; 한국의 → [한구긔]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+          "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비로탄]; 한국의 → [한구긔]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
           "note": "Nối ý và phát triển"
         }
       ],
@@ -6740,11 +6740,11 @@
             {
               "ko": "떡국을 비롯해 여러 가지 음식을 준비해요.",
               "vi": "Chuẩn bị nhiều món, tiêu biểu là canh bánh gạo.",
-              "reading": "떡꾸글 비롣해 여러 가지 음시글 준비해요",
-              "guide": "tteok-kku-geul bi-rot-hae yeo-reo ga-ji eum-si-geul jun-bi-hae-yo",
+              "reading": "떡꾸글 비로태 여러 가지 음시글 준비해요",
+              "guide": "tteok-kku-geul bi-ro-tae yeo-reo ga-ji eum-si-geul jun-bi-hae-yo",
               "pos": "Câu / cụm từ",
               "form": "N을/를 비롯해",
-              "change": "떡국을 → [떡꾸글]; 비롯해 → [비롣해]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "떡국을 → [떡꾸글]; 비롯해 → [비로태]; 음식을 → [음시글]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
             }
           ]
@@ -6870,8 +6870,8 @@
           "guide": "ye-jeol",
           "pron": "ye-jeol",
           "pos": "Danh từ",
-          "form": "예저를 지키다",
-          "note": "예저를 지키다",
+          "form": "예절을 지키다",
+          "note": "예절을 지키다",
           "change": "Giữ nhịp âm tiết; luyện cụm từ và dạng chia.",
           "review": true
         },
@@ -7300,11 +7300,11 @@
         {
           "ko": "떡국과 송편을 비롯해 여러 음식이 있어요.",
           "vi": "Có nhiều món, gồm canh bánh gạo và Songpyeon.",
-          "reading": "떡꾹꽈 송펴늘 비롣해 여러 음시기 이써요",
-          "guide": "tteok-kkuk-kkwa song-pyeo-neul bi-rot-hae yeo-reo eum-si-gi i-sseo-yo",
+          "reading": "떡꾹꽈 송펴늘 비로태 여러 음시기 이써요",
+          "guide": "tteok-kkuk-kkwa song-pyeo-neul bi-ro-tae yeo-reo eum-si-gi i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "Ôn Day 091–095: tùy tình huống, tương phản, mục đích, bổ sung, trình tự, hướng dẫn, thông tin được biết, trải nghiệm và đánh giá.",
-          "change": "떡국과 → [떡꾹꽈]; 송편을 → [송펴늘]; 비롯해 → [비롣해]; 음식이 → [음시기]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+          "change": "떡국과 → [떡꾹꽈]; 송편을 → [송펴늘]; 비롯해 → [비로태]; 음식이 → [음시기]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
           "note": "Nghe, nhắc lại theo cụm rồi thay thông tin."
         },
         {
@@ -7455,11 +7455,11 @@
             {
               "ko": "떡국과 송편을 비롯해 여러 음식이 있어요.",
               "vi": "Có nhiều món, gồm canh bánh gạo và Songpyeon.",
-              "reading": "떡꾹꽈 송펴늘 비롣해 여러 음시기 이써요",
-              "guide": "tteok-kkuk-kkwa song-pyeo-neul bi-rot-hae yeo-reo eum-si-gi i-sseo-yo",
+              "reading": "떡꾹꽈 송펴늘 비로태 여러 음시기 이써요",
+              "guide": "tteok-kkuk-kkwa song-pyeo-neul bi-ro-tae yeo-reo eum-si-gi i-sseo-yo",
               "pos": "Câu / cụm từ",
               "form": "Ôn Day 091–095: tùy tình huống, tương phản, mục đích, bổ sung, trình tự, hướng dẫn, thông tin được biết, trải nghiệm và đánh giá.",
-              "change": "떡국과 → [떡꾹꽈]; 송편을 → [송펴늘]; 비롯해 → [비롣해]; 음식이 → [음시기]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+              "change": "떡국과 → [떡꾹꽈]; 송편을 → [송펴늘]; 비롯해 → [비로태]; 음식이 → [음시기]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
               "note": "Nghe, nhắc lại theo cụm rồi thay thông tin.",
               "detail": "Có nhiều món, gồm canh bánh gạo và Songpyeon. · 송편 비롯해 → 송편을 비롯해."
             }
@@ -8478,11 +8478,11 @@
         {
           "ko": "설날과 추석을 비롯한 명절의 음식과 풍습을 조사했어요.",
           "vi": "Tôi tìm hiểu món và phong tục lễ, gồm Seollal và Chuseok.",
-          "reading": "설랄과 추서글 비롣한 명저릐 음식꽈 풍스블 조사해써요",
-          "guide": "seol-lal-gwa chu-seo-geul bi-rot-han myeong-jeo-rui eum-sik-kkwa pung-seu-beul jo-sa-hae-sseo-yo",
+          "reading": "설랄과 추서글 비로탄 명저릐 음식꽈 풍스블 조사해써요",
+          "guide": "seol-lal-gwa chu-seo-geul bi-ro-tan myeong-jeo-rui eum-sik-kkwa pung-seu-beul jo-sa-hae-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-ㄴ/는다고 / A-다고 알려져 있다; N을/를 비롯해",
-          "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비롣한]; 명절의 → [명저릐]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
+          "change": "설날과 → [설랄과]; 추석을 → [추서글]; 비롯한 → [비로탄]; 명절의 → [명저릐]. Gợi ý đọc theo cụm; phiên âm câu có hỗ trợ tự động.",
           "note": "Đọc theo cụm ý; tóm tắt bằng lời của bạn."
         },
         {
