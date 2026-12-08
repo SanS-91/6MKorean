@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "provider": "Azure Speech (optional offline generation)",
+  "voices": {
+    "A": "ko-KR-SunHiNeural",
+    "B": "ko-KR-InJoonNeural"
+  },
+  "clips": {}
+}
