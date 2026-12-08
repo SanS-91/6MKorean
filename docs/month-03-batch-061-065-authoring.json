@@ -1,0 +1,242 @@
+[
+  {
+    "day": 61,
+    "subtitle": "Cảm xúc và tâm trạng",
+    "context": "Bạn bè trò chuyện sau một buổi thi; phân biệt cảm xúc trực tiếp và quan sát",
+    "grammar": [
+      [
+        "A-아/어 보여요",
+        "Trông có vẻ",
+        "Chia tính từ theo -아/어, thêm 보이다. Đây là nhận xét từ biểu hiện bên ngoài, không khẳng định nội tâm.",
+        "슬프다 보여요 → 슬퍼 보여요"
+      ],
+      [
+        "A-아/어하다",
+        "Biểu hiện cảm xúc",
+        "Dùng với các tính từ cảm xúc phù hợp như 기쁘다, 슬프다, 무섭다, 속상하다 để diễn tả biểu hiện của người khác. Không tự động áp dụng cho mọi tính từ. Có thể dùng chủ ngữ ngôi thứ nhất khi kể hành vi của mình.",
+        "친구가 기쁘하다 → 친구가 기뻐하다"
+      ]
+    ],
+    "v": "기분|Tâm trạng|N||기분이 좋다\n기쁘다|Vui mừng|A||기뻐요\n슬프다|Buồn|A||슬퍼요\n속상하다|Buồn lòng|A|속쌍하다|속상해요\n설레다|Háo hức, xao xuyến|V||설레요\n긴장하다|Căng thẳng|V||긴장해요\n마음|Lòng, tâm trí|N||마음이 편하다\n행복하다|Hạnh phúc|A|행보카다|행복해요\n우울하다|U sầu|A||우울해요\n불안하다|Bất an|A||불안해요\n답답하다|Bức bối|A|답따파다|답답해요\n외롭다|Cô đơn|A||외로워요\n뿌듯하다|Tự hào, mãn nguyện|A|뿌드타다|뿌듯해요\n당황하다|Bối rối|V||당황해요\n실망하다|Thất vọng|V||실망해요\n감정|Cảm xúc|N||감정을 표현하다\n표정|Nét mặt|N||표정이 밝다\n눈물|Nước mắt|N||눈물이 나다\n웃음|Tiếng cười|N|우슴|웃음이 나다\n안심하다|Yên tâm|V||안심해요\n걱정|Lo lắng|N|걱쩡|걱정이 되다\n피곤하다|Mệt mỏi|A||피곤해요",
+    "ex": "오늘은 기뻐요.|Hôm nay tôi vui.|오느른 기뻐요\n친구가 기뻐해요.|Bạn tỏ ra vui mừng.\n조금 슬퍼 보여요.|Trông hơi buồn.\n아이가 무서워해요.|Đứa trẻ tỏ ra sợ.\n표정이 밝아 보여요.|Nét mặt trông tươi sáng.|표정이 발가 보여요\n저는 마음이 편해요.|Tôi thấy lòng thoải mái.|저는 마으미 편해요\n동생이 속상해해요.|Em tỏ ra buồn lòng.|동생이 속쌍해해요\n오늘은 정말 설레요.|Hôm nay tôi thực sự háo hức.|오느른 정말 설레요\n그 소식을 듣고 실망했어요.|Nghe tin đó tôi thất vọng.|그 소시글 듣꼬 실망해써요\n왜 불안해 보여요?|Sao trông có vẻ bất an?\n혼자 있으면 외로워요.|Ở một mình thì cô đơn.|혼자 이쓰면 외로워요\n저는 조금 당황했어요.|Tôi hơi bối rối.|저는 조금 당황해써요\n결과가 좋아서 뿌듯해요.|Kết quả tốt nên tôi mãn nguyện.|결과가 조아서 뿌드태요\n언니가 피곤해 보여요.|Chị trông có vẻ mệt.\n기분이 나아졌어요.|Tâm trạng đã khá hơn.|기부니 나아져써요",
+    "dialog": "오늘 시험은 어땠어요?|Bài thi hôm nay thế nào?|오늘 시허믄 어때써요\n생각보다 어려웠어요.|Khó hơn tôi nghĩ.|생각뽀다 어려워써요\n많이 긴장했어요?|Bạn căng thẳng nhiều không?|마니 긴장해써요\n네, 조금 당황했어요.|Vâng, tôi hơi bối rối.|네 조금 당황해써요\n그래서 표정이 어두워 보여요.|Vậy nên nét mặt trông u buồn.\n문제 두 개를 못 풀었어요.|Tôi không giải được hai câu.|문제 두 개를 몯 푸러써요\n그래도 끝까지 열심히 했잖아요.|Dù vậy bạn đã cố gắng đến cuối mà.|그래도 끋까지 열씨미 핻짜나요\n그렇게 말해 줘서 고마워요.|Cảm ơn bạn đã nói vậy.|그러케 말해 줘서 고마워요\n따뜻한 차를 마실까요?|Uống trà ấm nhé?|따뜨탄 차를 마실까요\n좋아요. 이제 좀 안심이 돼요.|Được. Giờ tôi thấy yên tâm hơn.|조아요 이제 좀 안시미 돼요",
+    "read": "오늘 아침에 발표가 있었어요.|Sáng nay tôi có buổi thuyết trình.|오늘 아치메 발표가 이써써요\n처음에는 많이 떨렸어요.|Ban đầu tôi rất run.|처으메는 마니 떨려써요\n동료들이 웃으면서 들어 줬어요.|Đồng nghiệp mỉm cười lắng nghe.|동료드리 우스면서 드러 줘써요\n발표가 끝나고 마음이 편해졌어요.|Thuyết trình xong tôi thấy nhẹ lòng.|발표가 끈나고 마으미 편해져써요\n집에 와서 일기를 썼어요.|Về nhà tôi viết nhật ký.|지베 와서 일기를 써써요",
+    "rq": [
+      [
+        "Sáng nay có việc gì?",
+        "Buổi thuyết trình.",
+        0
+      ],
+      [
+        "Đồng nghiệp phản ứng thế nào?",
+        "Mỉm cười và lắng nghe.",
+        2
+      ],
+      [
+        "Về nhà người viết làm gì?",
+        "Viết nhật ký.",
+        4
+      ]
+    ],
+    "listen": "내일 여행이라서 설레요.|Háo hức vì mai đi du lịch.|내일 여행이라서 설레요|Vì sao háo hức?|Mai đi du lịch.\n민수 씨가 조금 우울해 보여요.|Min-su trông hơi u sầu.||Nhận xét hay lời tự kể?|Nhận xét về Min-su.\n아기가 엄마를 보고 기뻐해요.|Em bé thấy mẹ thì vui.||Ai vui?|Em bé.\n결과를 아직 몰라서 불안해요.|Chưa biết kết quả nên bất an.|결과를 아직 몰라서 불안해요|Vì sao bất an?|Chưa biết kết quả.\n혼자 밥을 먹으니 외로워요.|Ăn một mình nên cô đơn.|혼자 바블 머그니 외로워요|Nghe và viết từ chỉ cảm xúc.|외로워요\n일이 잘돼서 마음이 놓여요.|Việc thuận lợi nên nhẹ lòng.|이리 잘돼서 마으미 노여요|Cảm xúc tích cực hay tiêu cực?|Tích cực.\n어제는 많이 속상했어요.|Hôm qua rất buồn lòng.|어제는 마니 속쌍해써요|Khi nào?|Hôm qua.\n아무도 다치지 않아서 다행이에요.|May là không ai bị thương.|아무도 다치지 아나서 다행이에요|Vì sao thấy may?|Không ai bị thương.",
+    "tr": "Tôi rất vui khi nghe tin đó.|그 소식을 듣고 기뻤어요.|그 소시글 듣꼬 기뻐써요\nChị trông hơi bất an.|언니가 조금 불안해 보여요.\nEm bé tỏ ra buồn.|아이가 슬퍼해요.\nSửa: 피곤하다 보여요.|피곤해 보여요.\nDịch đoạn: Hôm nay tôi có cuộc phỏng vấn. Ban đầu tôi căng thẳng. Bây giờ tôi thấy yên tâm.|오늘 면접이 있었어요. 처음에는 긴장했어요. 이제 안심이 돼요.|오늘 면저비 이써써요 처으메는 긴장해써요 이제 안시미 돼요\nKR|친구가 늦게 왔어요. 저는 조금 속상했어요. 친구가 사과해서 기분이 풀렸어요.|Bạn đến muộn. Tôi hơi buồn lòng. Bạn xin lỗi nên tôi đã nguôi ngoai.|친구가 늗께 와써요 저는 조금 속쌍해써요 친구가 사과해서 기부니 풀려써요",
+    "quiz": "Trông có vẻ vui?|기뻐 보여요|기쁘다 보여요|기뻐요 보여요\nĐứa trẻ biểu hiện buồn?|아이가 슬퍼해요|아이가 슬프해요|아이가 슬프다 해요\n속상하다 nghĩa gì?|Buồn lòng|Háo hức|Yên tâm\n외롭다 dạng 해요?|외로워요|외롭어요|외롭해요\nMãn nguyện vì thành quả?|뿌듯하다|당황하다|우울하다\nBất an?|불안하다|안심하다|기쁘다\nNét mặt?|표정|감정|눈물\nDạng quá khứ 실망하다?|실망했어요|실망해요|실망할 거예요\nTự kể cảm xúc hiện tại?|저는 슬퍼요|저는 슬프다요|저는 슬퍼다\nCách đọc 속상하다?|속쌍하다|속상하다|소상하다",
+    "speak": [
+      "Kể 5 cảm xúc hôm nay, nêu nguyên nhân bằng -아/어서.",
+      "Quan sát hai nhân vật giả định; dùng -아/어 보여요 và -아/어하다.",
+      "Nói 1 phút về một việc làm bạn vui hoặc buồn."
+    ]
+  },
+  {
+    "day": 62,
+    "subtitle": "Bạn bè và tính cách",
+    "context": "Giới thiệu bạn cùng câu lạc bộ, mô tả điểm mạnh và thói quen",
+    "grammar": [
+      [
+        "V-는 편이다",
+        "Có xu hướng làm",
+        "Động từ hiện tại + -는 편이다, nói về xu hướng tương đối. Gốc ㄹ bỏ ㄹ trước 는: 살다 → 사는 편이다.",
+        "듣는 편이에요 (không phải 듣은 편이에요)"
+      ],
+      [
+        "A-(으)ㄴ 편이다",
+        "Khá, thuộc kiểu",
+        "Tính từ có 받침 + 은; không 받침 + ㄴ; ㄹ lược; ㅂ bất quy tắc: 낙천적이다 → 낙천적인, 조용하다 → 조용한.",
+        "조용하는 편 → 조용한 편"
+      ]
+    ],
+    "v": "친구|Bạn bè|N||친구를 만나다\n친하다|Thân thiết|A|친하다|친해요\n성격|Tính cách|N||성격이 좋다\n사귀다|Kết bạn, hẹn hò|V||사귀어요\n믿다|Tin tưởng|V|믿따|믿어요\n다정하다|Ân cần|A||다정해요\n배려|Sự quan tâm, nghĩ cho người khác|N||배려하다\n친절하다|Tử tế|A||친절해요\n활발하다|Năng động|A||활발해요\n조용하다|Yên tĩnh, trầm|A||조용해요\n솔직하다|Thẳng thắn|A|솔찌카다|솔직해요\n꼼꼼하다|Tỉ mỉ|A||꼼꼼해요\n낙천적이다|Lạc quan|A|낙천저기다|낙천적이에요\n내성적이다|Hướng nội|A|내성저기다|내성적이에요\n성실하다|Chăm chỉ, tận tâm|A||성실해요\n장점|Ưu điểm|N|장쩜|장점이 있다\n단점|Nhược điểm|N|단쩜|단점이 있다\n사이|Mối quan hệ, khoảng giữa|N||사이가 좋다\n우정|Tình bạn|N||우정이 깊다\n닮다|Giống|V|담따|닮아요\n의지하다|Dựa vào, trông cậy|V||의지해요\n연락하다|Liên lạc|V|열라카다|연락해요",
+    "ex": "저는 조용한 편이에요.|Tôi thuộc kiểu khá trầm.\n친구는 활발한 편이에요.|Bạn tôi khá năng động.\n저는 약속을 잘 지키는 편이에요.|Tôi thường giữ lời hẹn.|저는 약쏘글 잘 지키는 펴니에요\n동생은 말이 적은 편이에요.|Em tôi khá ít nói.|동생은 마리 저근 펴니에요\n그 사람은 다정한 편이에요.|Người đó khá ân cần.|그 사라믄 다정한 펴니에요\n저는 먼저 연락하는 편이에요.|Tôi thường chủ động liên lạc.|저는 먼저 열라카는 펴니에요\n두 사람은 성격이 달라요.|Tính cách hai người khác nhau.|두 사라믄 성껴기 달라요\n친구의 말을 잘 믿어요.|Tôi tin lời bạn.|친구에 마를 잘 미더요\n우리는 사이가 좋아요.|Chúng tôi có quan hệ tốt.|우리는 사이가 조아요\n언니와 성격이 닮았어요.|Tính cách giống chị.|언니와 성껴기 달마써요\n친구는 일을 꼼꼼하게 해요.|Bạn làm việc tỉ mỉ.|친구는 이를 꼼꼼하게 해요\n저는 새로운 친구를 사귀고 싶어요.|Tôi muốn kết bạn mới.|저는 새로운 친구를 사귀고 시퍼요\n그 친구는 솔직하지만 친절해요.|Bạn ấy thẳng thắn nhưng tử tế.|그 친구는 솔찌카지만 친절해요\n힘들 때 친구에게 의지해요.|Khi khó khăn tôi dựa vào bạn.\n저는 웃음이 많은 편이에요.|Tôi thuộc kiểu hay cười.|저는 우스미 마는 펴니에요",
+    "dialog": "새 동아리는 어때요?|Câu lạc bộ mới thế nào?|새 동아리는 어때요\n좋아요. 친한 친구도 생겼어요.|Tốt. Tôi cũng có bạn thân mới.|조아요 친한 친구도 생겨써요\n어떤 사람이에요?|Người thế nào?|어떤 사라미에요\n활발하고 다정한 편이에요.|Khá năng động và ân cần.|활발하고 다정한 펴니에요\n먼저 말을 걸어요?|Bạn ấy chủ động bắt chuyện à?|먼저 마를 거러요\n네, 저는 내성적인 편이거든요.|Vâng, tôi khá hướng nội mà.|네 저는 내성저긴 펴니거든요\n두 사람은 취미도 비슷해요?|Hai người có sở thích giống nhau không?|두 사라믄 취미도 비스태요\n네, 둘 다 등산을 좋아해요.|Vâng, cả hai thích leo núi.|네 둘 다 등사늘 조아해요\n주말에도 자주 만나요?|Cuối tuần cũng thường gặp à?\n한 달에 두 번 정도 만나요.|Khoảng hai lần một tháng.|한 다레 두 번 정도 만나요",
+    "read": "제 친구 지수는 대학에서 만났어요.|Tôi gặp bạn Ji-su ở đại học.|제 친구 지수는 대하게서 만나써요\n지수는 사람들과 잘 어울려요.|Ji-su hòa đồng với mọi người.|지수는 사람들과 잘 어울려요\n저는 혼자 책을 읽는 편이에요.|Tôi thường đọc sách một mình.|저는 혼자 채글 잉는 펴니에요\n성격은 다르지만 취미가 비슷해요.|Tính cách khác nhưng sở thích tương tự.|성껴근 다르지만 취미가 비스태요\n그래서 지금도 자주 연락해요.|Vì thế bây giờ vẫn thường liên lạc.|그래서 지금도 자주 열라캐요",
+    "rq": [
+      [
+        "Hai người gặp ở đâu?",
+        "Đại học.",
+        0
+      ],
+      [
+        "Người viết thường làm gì một mình?",
+        "Đọc sách.",
+        2
+      ],
+      [
+        "Vì sao họ vẫn liên lạc?",
+        "Sở thích tương tự.",
+        3
+      ]
+    ],
+    "listen": "수진 씨는 일찍 일어나는 편이에요.|Su-jin thường dậy sớm.|수진 씨는 일찌기러나는 펴니에요|Thói quen gì?|Dậy sớm.\n저는 사람들 앞에서 말하기가 어려워요.|Tôi khó nói trước mọi người.|저는 사람들 아페서 말하기가 어려워요|Khó làm gì?|Nói trước mọi người.\n친구는 항상 약속 시간에 와요.|Bạn luôn đến đúng giờ hẹn.|친구는 항상 약쏙 시가네 와요|Ưu điểm nào?|Đúng giờ.\n형은 낙천적인 편이에요.|Anh khá lạc quan.|형은 낙천저긴 펴니에요|Tính cách gì?|Lạc quan.\n동료가 제 이야기를 잘 들어 줘요.|Đồng nghiệp chịu khó nghe tôi nói.|동료가 제 이야기를 잘 드러 줘요|Đồng nghiệp làm gì?|Lắng nghe.\n저는 계획을 꼼꼼하게 세워요.|Tôi lên kế hoạch tỉ mỉ.|저는 계회글 꼼꼼하게 세워요|Từ chỉ cách làm?|꼼꼼하게\n우리는 초등학교 때부터 친구예요.|Chúng tôi là bạn từ tiểu học.|우리는 초등학꾜 때부터 친구예요|Từ khi nào?|Tiểu học.\n그 친구는 자기 생각을 솔직하게 말해요.|Bạn ấy nói thẳng suy nghĩ.|그 친구는 자기 생가글 솔찌카게 말해요|Bạn ấy nói thế nào?|Thẳng thắn.",
+    "tr": "Tôi thường đến sớm.|저는 일찍 오는 편이에요.|저는 일찌고는 펴니에요\nBạn tôi khá tận tâm.|제 친구는 성실한 편이에요.|제 친구는 성실한 펴니에요\nChúng tôi có mối quan hệ tốt.|우리는 사이가 좋아요.|우리는 사이가 조아요\nSửa: 활발하는 편이에요.|활발한 편이에요.|활발한 펴니에요\nDịch đoạn: Tôi có một người bạn thân. Bạn ấy khá vui vẻ. Chúng tôi thường đi bộ vào cuối tuần.|친한 친구가 있어요. 그 친구는 밝은 편이에요. 우리는 주말에 자주 산책해요.|친한 친구가 이써요 그 친구는 발근 펴니에요 우리는 주마레 자주 산채캐요\nKR|저는 말을 많이 하지 않아요. 친구는 활발해요. 그래도 우리는 잘 지내요.|Tôi không nói nhiều. Bạn tôi năng động. Dù vậy chúng tôi hòa hợp.|저는 마를 마니 하지 아나요 친구는 활발해요 그래도 우리는 잘 지내요",
+    "quiz": "Khá trầm?|조용한 편이에요|조용하는 편이에요|조용하다 편이에요\nThường đọc sách?|책을 읽는 편이에요|책을 읽은 편이에요|책을 읽다 편이에요\nTỉ mỉ?|꼼꼼하다|외롭다|설레다\nƯu điểm?|장점|단점|사이\nHướng nội?|내성적이다|활발하다|다정하다\n믿다 chia hiện tại?|믿어요|미러요|믿해요\nLiên lạc?|연락하다|닮다|사귀다\nGốc 살다 + 는 편?|사는 편|살는 편|살은 편\nKhá ân cần?|다정한 편|다정하는 편|다정하다 편\nCách đọc 연락하다?|열라카다|연락하다|연나카다",
+    "speak": [
+      "Giới thiệu một bạn thân bằng 6 câu.",
+      "So sánh hai tính cách, dùng -는 편 và -(으)ㄴ 편.",
+      "Nói 1–2 phút về điều bạn trân trọng trong tình bạn."
+    ]
+  },
+  {
+    "day": 63,
+    "subtitle": "Làm quen và trò chuyện",
+    "context": "Gặp người mới tại nhóm trao đổi ngôn ngữ",
+    "grammar": [
+      [
+        "V-는군요 / A-군요 / N(이)군요",
+        "À ra vậy",
+        "Thể hiện mới nhận ra thông tin; V hiện tại + 는군요; A + 군요; N + (이)군요. Với quá khứ dùng -았/었군요.",
+        "가군요 (hiện tại) → 가는군요"
+      ],
+      [
+        "V/A-네요 / N(이)네요",
+        "Ồ, thật là",
+        "Diễn đạt nhận xét mới, ngạc nhiên hoặc đồng cảm. Gốc ㄹ lược trước ㄴ: 멀다 → 머네요. N có 받침 + 이네요, không 받침 + 네요.",
+        "좋으네요 → 좋네요"
+      ]
+    ],
+    "v": "처음|Lần đầu|N||처음 만나다\n인상|Ấn tượng|N||첫인상\n관심|Sự quan tâm|N||관심이 있다\n공통점|Điểm chung|N|공통쩜|공통점이 있다\n소개|Giới thiệu|N||자기소개\n어색하다|Ngượng ngùng|A|어새카다|어색해요\n만나다|Gặp|V||만나요\n대화|Hội thoại|N||대화를 나누다\n질문|Câu hỏi|N||질문하다\n대답|Câu trả lời|N||대답하다\n분위기|Bầu không khí|N||분위기가 좋다\n자연스럽다|Tự nhiên|A|자연스럽따|자연스러워요\n편하다|Thoải mái|A||편해요\n낯설다|Xa lạ|A|낟썰다|낯설어요\n공감하다|Đồng cảm|V||공감해요\n관심사|Mối quan tâm|N||관심사가 비슷하다\n취향|Gu, sở thích|N||취향이 같다\n직업|Nghề nghiệp|N|지겁|직업이 뭐예요\n고향|Quê hương|N||고향이 어디예요\n먼저|Trước, chủ động|D||먼저 인사하다\n소개하다|Giới thiệu|V||소개해요\n모임|Buổi gặp mặt|N||모임에 가다",
+    "ex": "한국어를 배우는군요.|À, bạn học tiếng Hàn.\n정말 재미있네요.|Thật thú vị nhỉ.|정말 재미인네요\n학생이군요.|À, bạn là sinh viên.|학쌩이군요\n여기가 처음이네요.|Đây là lần đầu bạn đến nhỉ.|여기가 처으미네요\n음악을 좋아하는군요.|À, bạn thích âm nhạc.|으마글 조아하는군요\n고향이 멀군요.|À, quê bạn xa.\n분위기가 좋네요.|Không khí tốt thật.|분위기가 존네요\n한국에서 왔군요.|À, bạn đến từ Hàn Quốc.|한구게서 왇꾼요\n말을 잘하네요.|Bạn nói giỏi nhỉ.|마를 잘하네요\n취향이 비슷하네요.|Gu chúng ta khá giống nhỉ.|취향이 비스타네요\n오늘 사람이 많네요.|Hôm nay đông người thật.|오늘 사라미 만네요\n이름이 예쁘네요.|Tên đẹp nhỉ.|이르미 예쁘네요\n저와 공통점이 있군요.|À, có điểm chung với tôi.|저와 공통쩌미 읻꾼요\n직업이 다양하네요.|Nghề nghiệp đa dạng nhỉ.|지거비 다양하네요\n벌써 시간이 됐네요.|Đã đến giờ rồi nhỉ.|벌써 시가니 된네요",
+    "dialog": "안녕하세요. 처음 뵙겠어요.|Xin chào. Rất vui lần đầu gặp.|안녕하세요 처음 뵙께써요\n안녕하세요. 저는 유나예요.|Xin chào. Tôi là Yu-na.\n저는 준호예요. 어디에서 왔어요?|Tôi là Jun-ho. Bạn từ đâu đến?|저는 준호예요 어디에서 와써요\n베트남에서 왔어요.|Tôi đến từ Việt Nam.|베트나메서 와써요\n베트남 사람이군요. 한국어를 잘하네요.|À, bạn là người Việt. Nói tiếng Hàn giỏi nhỉ.|베트남 사라미군요 한구거를 잘하네요\n아직 많이 배워야 해요.|Tôi vẫn phải học nhiều.|아직 마니 배워야 해요\n어떤 취미가 있어요?|Bạn có sở thích gì?|어떤 취미가 이써요\n저는 영화 보는 걸 좋아해요.|Tôi thích xem phim.|저는 영화 보는 걸 조아해요\n저도요. 취향이 비슷하네요.|Tôi cũng vậy. Gu giống nhau nhỉ.|저도요 취향이 비스타네요\n다음에 같이 이야기해요.|Lần sau cùng trò chuyện nhé.|다으메 가치 이야기해요",
+    "read": "토요일마다 언어 교환 모임이 있어요.|Mỗi thứ bảy có buổi trao đổi ngôn ngữ.|토요일마다 어너 교환 모이미 이써요\n저는 지난주에 처음 갔어요.|Tuần trước tôi đến lần đầu.|저는 지난주에 처음 가써요\n처음에는 조금 어색했어요.|Ban đầu hơi ngượng.|처으메는 조금 어새캐써요\n한 사람이 먼저 인사를 했어요.|Một người chủ động chào hỏi.|한 사라미 먼저 인사를 해써요\n우리는 여행 이야기를 오래 나눴어요.|Chúng tôi nói chuyện du lịch khá lâu.|우리는 여행 이야기를 오래 나눠써요",
+    "rq": [
+      [
+        "Buổi gặp diễn ra khi nào?",
+        "Mỗi thứ bảy.",
+        0
+      ],
+      [
+        "Ban đầu người viết cảm thấy gì?",
+        "Hơi ngượng.",
+        2
+      ],
+      [
+        "Họ nói về gì?",
+        "Du lịch.",
+        4
+      ]
+    ],
+    "listen": "아, 서울에서 일하는군요.|À, bạn làm việc ở Seoul.|아 서울에서 일하는군요|Người nói vừa biết thông tin gì?|Người kia làm ở Seoul.\n여기 음악이 좋네요.|Nhạc ở đây hay nhỉ.|여기 으마기 존네요|Người nói nhận xét gì?|Nhạc hay.\n처음에는 이름을 몰랐어요.|Ban đầu không biết tên.|처으메는 이르믈 몰라써요|Chưa biết gì?|Tên.\n제 취미는 요리예요.|Sở thích của tôi là nấu ăn.||Sở thích gì?|Nấu ăn.\n두 분은 같은 회사에 다니는군요.|À, hai vị làm cùng công ty.|두 부는 가튼 회사에 다니는군요|Điểm chung gì?|Cùng công ty.\n저는 관심사가 비슷한 사람을 만나고 싶어요.|Tôi muốn gặp người cùng mối quan tâm.|저는 관심사가 비스탄 사라믈 만나고 시퍼요|Muốn gặp ai?|Người cùng mối quan tâm.\n오늘 이야기가 즐겁네요.|Cuộc trò chuyện hôm nay vui nhỉ.|오늘 이야기가 즐검네요|Cảm nhận?|Vui.\n저쪽에 빈 자리가 있네요.|Ồ, phía kia có chỗ trống.|저쪼게 빈 자리가 인네요|Phát hiện gì?|Chỗ trống.",
+    "tr": "À, bạn làm ở Busan.|부산에서 일하는군요.\nQuán cà phê yên tĩnh thật.|카페가 조용하네요.\nÀ, bạn là giáo viên.|선생님이군요.\nSửa: 기분이 좋으네요.|기분이 좋네요.|기부니 존네요\nDịch đoạn: Hôm nay tôi gặp một người mới. Bạn ấy thích du lịch. Ồ, chúng tôi có sở thích giống nhau.|오늘 새로운 사람을 만났어요. 그 사람은 여행을 좋아해요. 취미가 비슷하네요.|오늘 새로운 사라믈 만나써요 그 사라믄 여행을 조아해요 취미가 비스타네요\nKR|처음에는 어색했어요. 먼저 질문을 했어요. 대화가 자연스러워졌어요.|Ban đầu hơi ngượng. Tôi chủ động hỏi trước. Cuộc trò chuyện trở nên tự nhiên hơn.|처으메는 어새캐써요 먼저 질무늘 해써요 대화가 자연스러워져써요",
+    "quiz": "À, bạn đọc sách (V hiện tại)?|책을 읽는군요|책을 읽군요|책을 읽은군요\nPhòng đẹp nhỉ?|방이 예쁘네요|방이 예쁘다네요|방이 예쁜네요\nÀ, là bác sĩ?|의사군요|의사이군요|의사는군요\nĐiểm chung?|공통점|인상|대답\nNgượng ngùng?|어색하다|공감하다|만나다\n멀다 + 네요?|머네요|멀으네요|멀네다\nCâu hỏi?|질문|대답|관심\nMới biết đã đến?|왔군요|오는군요|갈 거예요\nGu sở thích?|취향|직업|고향\nCách đọc 공통점?|공통쩜|공통점|공통첨",
+    "speak": [
+      "Tự giới thiệu với người mới bằng 5 câu.",
+      "Hỏi ba câu mở và phản hồi bằng -군요 hoặc -네요.",
+      "Mô phỏng gặp người bạn học tại nhóm trao đổi ngôn ngữ."
+    ]
+  },
+  {
+    "day": 64,
+    "subtitle": "Khen ngợi và đáp lời",
+    "context": "Thăm triển lãm nhỏ của bạn; khen cụ thể và đáp lời chân thành",
+    "grammar": [
+      [
+        "V/A-네요",
+        "Khen dựa trên điều nhận thấy",
+        "Dùng -네요 với nhận xét cụ thể, tự nhiên; phân biệt lời khen với nhận xét tiêu cực. Không ghép -아요 trước -네요.",
+        "잘해요네요 → 잘하네요"
+      ],
+      [
+        "N 덕분에",
+        "Nhờ vào",
+        "N 덕분에 + kết quả tích cực hoặc biết ơn; đối chiếu N 때문에 là nguyên nhân trung tính hoặc bất lợi tùy ngữ cảnh. Có thể nói 덕분이에요.",
+        "친구 덕분을 → 친구 덕분에"
+      ]
+    ],
+    "v": "멋지다|Tuyệt, phong độ|A|먿찌다|멋져요\n예쁘다|Đẹp|A||예뻐요\n잘하다|Làm giỏi|V||잘해요\n대단하다|Đáng nể|A||대단해요\n칭찬|Lời khen|N||칭찬을 받다\n겸손|Khiêm tốn|N||겸손하다\n훌륭하다|Xuất sắc|A||훌륭해요\n뛰어나다|Nổi trội|A||뛰어나요\n실력|Năng lực|N|실력|실력이 늘다\n노력|Nỗ lực|N||노력하다\n덕분|Nhờ công, nhờ sự giúp đỡ|N|덕뿐|덕분에\n감사하다|Biết ơn|V||감사해요\n부끄럽다|Ngượng, xấu hổ|A|부끄럽따|부끄러워요\n자랑스럽다|Tự hào|A|자랑스럽따|자랑스러워요\n어울리다|Hợp, hòa hợp|V||어울려요\n센스|Sự tinh tế|N||센스가 있다\n재능|Tài năng|N||재능이 있다\n인정하다|Công nhận|V||인정해요\n진심|Tấm lòng, chân thành|N||진심으로\n결과|Kết quả|N||결과가 좋다\n칭찬하다|Khen|V||칭찬해요\n도움|Sự giúp đỡ|N||도움이 되다",
+    "ex": "옷이 정말 잘 어울리네요.|Áo thật hợp với bạn.|오시 정말 잘 어울리네요\n사진이 멋지네요.|Ảnh tuyệt thật.|사지니 먿찌네요\n그림을 정말 잘 그리네요.|Bạn vẽ giỏi thật.|그리믈 정말 잘 그리네요\n발표가 훌륭하네요.|Bài thuyết trình xuất sắc.\n선생님 덕분에 많이 배웠어요.|Nhờ thầy cô tôi học được nhiều.|선생님 덕뿌네 마니 배워써요\n친구 덕분에 웃었어요.|Nhờ bạn tôi đã cười.|친구 덕뿌네 우서써요\n모두 덕분이에요.|Nhờ mọi người cả.|모두 덕뿌니에요\n진심으로 감사해요.|Tôi chân thành cảm ơn.|진시므로 감사해요\n칭찬을 받으니 기분이 좋아요.|Được khen nên vui.|칭차늘 바드니 기부니 조아요\n아직 배울 게 많아요.|Tôi còn nhiều điều phải học.|아직 배울 께 마나요\n색이 잘 어울리네요.|Màu sắc hợp thật.|새기 잘 어울리네요\n정말 자랑스러워요.|Tôi thực sự tự hào.\n덕분에 좋은 결과가 나왔어요.|Nhờ vậy có kết quả tốt.|덕뿌네 조은 결과가 나와써요\n연습을 많이 했군요.|À, bạn luyện tập nhiều rồi.|연스블 마니 핻꾼요\n정말 대단하네요.|Thật đáng nể nhỉ.",
+    "dialog": "와, 이 그림은 직접 그렸어요?|Ồ, bức này bạn tự vẽ à?|와 이 그리믄 직쩝 그려써요\n네, 지난달에 그렸어요.|Vâng, tôi vẽ tháng trước.|네 지난다레 그려써요\n색깔이 정말 예쁘네요.|Màu sắc đẹp thật.|색까리 정말 예쁘네요\n고마워요. 색을 고르기 어려웠어요.|Cảm ơn. Chọn màu khó lắm.|고마워요 새글 고르기 어려워써요\n그래도 아주 잘 어울리네요.|Nhưng rất hài hòa nhỉ.\n친구가 많이 도와줬어요.|Bạn tôi đã giúp nhiều.|친구가 마니 도와줘써요\n그 친구 덕분에 완성했군요.|À, nhờ bạn ấy mà hoàn thành.|그 친구 덕뿌네 완성핻꾼요\n맞아요. 혼자서는 어려웠어요.|Đúng. Làm một mình thì khó.|마자요 혼자서는 어려워써요\n다음 작품도 기대할게요.|Tôi sẽ mong chờ tác phẩm tiếp theo.|다음 작뿜도 기대할께요\n응원해 줘서 정말 감사해요.|Thực sự cảm ơn vì đã động viên.",
+    "read": "지난주에 회사에서 작은 행사가 열렸어요.|Tuần trước ở công ty có sự kiện nhỏ.|지난주에 회사에서 자근 행사가 열려써요\n저는 동료들과 사진을 준비했어요.|Tôi chuẩn bị ảnh với đồng nghiệp.|저는 동료들과 사지늘 준비해써요\n많은 사람이 사진을 보고 칭찬했어요.|Nhiều người xem ảnh và khen.|마는 사라미 사지늘 보고 칭찬해써요\n동료 덕분에 준비를 잘 끝냈어요.|Nhờ đồng nghiệp tôi chuẩn bị xong tốt đẹp.|동료 덕뿌네 준비를 잘 끈내써요\n저는 모두에게 감사 인사를 했어요.|Tôi cảm ơn mọi người.|저는 모두에게 감사 인사를 해써요",
+    "rq": [
+      [
+        "Sự kiện ở đâu?",
+        "Công ty.",
+        0
+      ],
+      [
+        "Mọi người khen gì?",
+        "Ảnh.",
+        2
+      ],
+      [
+        "Nhờ ai mà chuẩn bị xong?",
+        "Đồng nghiệp.",
+        3
+      ]
+    ],
+    "listen": "목소리가 정말 좋네요.|Giọng thật hay.|목쏘리가 정말 존네요|Khen điều gì?|Giọng nói.\n부모님 덕분에 공부를 계속했어요.|Nhờ cha mẹ tôi tiếp tục học.|부모님 덕뿌네 공부를 계소캐써요|Nhờ ai?|Cha mẹ.\n새 안경이 잘 어울려요.|Kính mới rất hợp.|새 안경이 잘 어울려요|Khen vật gì?|Kính mới.\n팀원들의 도움 덕분에 끝냈어요.|Nhờ đồng đội giúp tôi hoàn thành.|티뭔드레 도움 덕뿌네 끈내써요|Nhờ điều gì?|Sự giúp đỡ của đồng đội.\n칭찬해 주셔서 감사합니다.|Cảm ơn vì đã khen.|칭찬해 주셔서 감사함니다|Mục đích lời nói?|Cảm ơn lời khen.\n정말 실력이 늘었네요.|Năng lực tiến bộ thật.|정말 실려기 느런네요|Nhận xét gì?|Tiến bộ.\n제 동생이 자랑스러워요.|Tôi tự hào về em.||Ai được tự hào?|Em.\n아직 부족하지만 계속 노력할게요.|Còn thiếu sót nhưng sẽ cố gắng tiếp.|아직 부조카지만 계속 노려칼께요|Dự định gì?|Tiếp tục cố gắng.",
+    "tr": "Nhờ bạn tôi đến đúng giờ.|친구 덕분에 제시간에 왔어요.|친구 덕뿌네 제시가네 와써요\nBạn nấu ăn giỏi thật.|요리를 잘하네요.\nTôi chân thành cảm ơn mọi người.|모두에게 진심으로 감사해요.|모두에게 진시므로 감사해요\nSửa: 선생님 덕분을 배웠어요.|선생님 덕분에 배웠어요.|선생님 덕뿌네 배워써요\nDịch đoạn: Bạn tôi giúp tôi luyện tiếng Hàn. Nhờ bạn, tôi đã tiến bộ. Tôi rất biết ơn.|친구가 한국어 연습을 도와줬어요. 친구 덕분에 실력이 늘었어요. 정말 감사해요.|친구가 한구거 연스블 도와줘써요 친구 덕뿌네 실려기 느러써요 정말 감사해요\nKR|오늘 새 옷을 입었어요. 동료가 잘 어울린다고 했어요. 기분이 좋았어요.|Hôm nay tôi mặc áo mới. Đồng nghiệp nói rất hợp. Tôi thấy vui.|오늘 새 오슬 이버써요 동료가 잘 어울린다고 해써요 기부니 조아써요",
+    "quiz": "Nhờ bạn?|친구 덕분에|친구 덕분을|친구 덕분에서\nThật tuyệt nhỉ?|멋지네요|멋지다네요|멋지는네요\nSự khiêm tốn?|겸손|재능|결과\nNăng lực?|실력|노력|진심\nDạng 부끄럽다?|부끄러워요|부끄럽어요|부끄럽해요\nKhen cụ thể áo hợp?|옷이 잘 어울리네요|옷을 잘 어울리네요|옷에 잘 어울리네요\nChân thành?|진심으로|진심에서|진심을로\nNhờ vào kết quả tích cực?|덕분에|밖에|까지\nCách đọc 덕분?|덕뿐|더분|덕분\nLời khen?|칭찬|공통점|걱정",
+    "speak": [
+      "Khen ba người giả định, mỗi lời khen có lý do cụ thể.",
+      "Đáp lời khen bằng cảm ơn và nhắc tới sự hỗ trợ.",
+      "Nói một phút về người giúp bạn đạt kết quả tốt."
+    ]
+  },
+  {
+    "day": 65,
+    "subtitle": "Mời, nhận lời và từ chối",
+    "context": "Mời bạn đến buổi gặp cuối tuần, xử lý xung đột lịch",
+    "grammar": [
+      [
+        "V-(으)실래요?",
+        "Mời hoặc hỏi ý muốn lịch sự",
+        "Gốc có 받침 + 으실래요, không 받침 + 실래요; gốc ㄹ bỏ ㄹ. Dùng hỏi ý muốn người nghe với kính ngữ, không phải mọi hoàn cảnh trang trọng.",
+        "먹다 → 먹으실래요?; 만들다 → 만드실래요?"
+      ],
+      [
+        "V/A-기는 하지만",
+        "Công nhận rồi đối lập",
+        "Gốc V/A + 기는 하지만; N이기는 하지만. Dùng thừa nhận một điểm trước khi giải thích trở ngại. Có thể dùng -긴 하지만 trong hội thoại.",
+        "가기는 하지만 시간이 없어요 (không phải 가요기는 하지만)"
+      ]
+    ],
+    "v": "초대|Lời mời|N||초대하다\n참석하다|Tham dự|V|참서카다|참석해요\n거절하다|Từ chối|V||거절해요\n부담|Gánh nặng, áp lực|N||부담이 되다\n괜찮다|Ổn, không sao|A|괜찬타|괜찮아요\n아쉽다|Tiếc nuối|A|아쉽따|아쉬워요\n초대하다|Mời|V||초대해요\n수락하다|Chấp nhận|V|수라카다|수락해요\n약속|Cuộc hẹn, lời hứa|N|약쏙|약속이 있다\n일정|Lịch trình|N|일쩡|일정을 바꾸다\n모임|Buổi gặp|N||모임에 참석하다\n가능하다|Có thể|A||가능해요\n어렵다|Khó|A|어렵따|어려워요\n사정|Hoàn cảnh, lý do riêng|N||개인 사정\n미리|Trước|D||미리 알려 주다\n다음번|Lần sau|N|다음뻔|다음번에\n제안|Đề xuất|N||제안하다\n정중하다|Lịch sự, nhã nhặn|A||정중해요\n참석|Sự tham dự|N||참석 여부\n불참|Vắng mặt|N||불참하다\n양해|Sự thông cảm|N||양해를 구하다\n시간|Thời gian|N||시간이 되다",
+    "ex": "같이 점심 드실래요?|Bạn dùng bữa trưa cùng không?|가치 점심 드실래요\n커피 한 잔 하실래요?|Bạn uống một tách cà phê nhé?\n주말에 만나실래요?|Cuối tuần gặp nhau nhé?|주마레 만나실래요\n이쪽에 앉으실래요?|Bạn ngồi phía này nhé?|이쪼게 안즈실래요\n같이 산책하실래요?|Bạn đi dạo cùng không?|가치 산채카실래요\n좋기는 하지만 시간이 없어요.|Thích thì thích nhưng không có thời gian.|조키는 하지만 시가니 업써요\n가고 싶기는 하지만 약속이 있어요.|Muốn đi nhưng có hẹn.|가고 십끼는 하지만 약쏘기 이써요\n멀기는 하지만 갈 수 있어요.|Xa nhưng có thể đi.|멀기는 하지만 갈 쑤 이써요\n조금 어렵기는 하지만 해 볼게요.|Hơi khó nhưng tôi sẽ thử.|조금 어렵끼는 하지만 해 볼께요\n토요일은 괜찮아요.|Thứ bảy thì được.|토요이른 괜차나요\n일요일에는 참석하기 어려워요.|Chủ nhật khó tham gia.|이료이레는 참서카기 어려워요\n다음번에 꼭 갈게요.|Lần sau nhất định tôi sẽ đi.|다음뻐네 꼭 갈께요\n초대해 줘서 고마워요.|Cảm ơn đã mời.\n미리 알려 주세요.|Vui lòng báo trước.\n혹시 다른 날은 가능해요?|Ngày khác có được không?|혹씨 다른 나른 가능해요",
+    "dialog": "이번 토요일에 집에 오실래요?|Thứ bảy này đến nhà tôi nhé?|이번 토요이레 지베 오실래요\n무슨 모임이에요?|Buổi gặp gì vậy?|무슨 모이미에요\n친구들과 저녁을 먹을 거예요.|Tôi sẽ ăn tối với bạn bè.|친구들과 저녀글 머글 꺼예요\n재미있겠네요. 몇 시에 시작해요?|Có vẻ vui nhỉ. Bắt đầu mấy giờ?|재미읻껜네요 멷 씨에 시자캐요\n저녁 여섯 시쯤이에요.|Khoảng sáu giờ tối.|저녁 여섣 씨쯔미에요\n가고 싶기는 하지만 그날 일이 있어요.|Muốn đi nhưng hôm đó tôi có việc.|가고 십끼는 하지만 그날 이리 이써요\n아쉽네요. 다음 주는 어때요?|Tiếc nhỉ. Tuần sau thế nào?|아쉼네요 다음 주는 어때요\n다음 주에는 시간이 돼요.|Tuần sau tôi có thời gian.|다음 주에는 시가니 돼요\n그럼 일정을 다시 정해요.|Vậy đặt lại lịch nhé.|그럼 일쩡을 다시 정해요\n좋아요. 초대해 줘서 고마워요.|Được. Cảm ơn đã mời.|조아요 초대해 줘서 고마워요",
+    "read": "수요일에 친구에게 초대를 받았어요.|Thứ tư tôi nhận lời mời từ bạn.|수요이레 친구에게 초대를 바다써요\n친구는 금요일에 저녁 모임을 열어요.|Bạn tổ chức gặp mặt tối thứ sáu.|친구는 그묘이레 저녁 모이믈 여러요\n가고 싶기는 하지만 그날 야근을 해요.|Tôi muốn đi nhưng hôm đó làm thêm.|가고 십끼는 하지만 그날 야그늘 해요\n그래서 미리 친구에게 연락했어요.|Vì thế tôi liên lạc trước với bạn.|그래서 미리 친구에게 열라캐써요\n다음 주에 따로 만나기로 했어요.|Chúng tôi quyết định gặp riêng tuần sau.|다음 주에 따로 만나기로 해써요",
+    "rq": [
+      [
+        "Nhận lời mời ngày nào?",
+        "Thứ tư.",
+        0
+      ],
+      [
+        "Vì sao không thể đi?",
+        "Làm thêm tối thứ sáu.",
+        2
+      ],
+      [
+        "Hẹn lại khi nào?",
+        "Tuần sau.",
+        4
+      ]
+    ],
+    "listen": "내일 저녁에 영화 보실래요?|Tối mai xem phim nhé?|내일 저녀게 영화 보실래요|Mời làm gì?|Xem phim.\n수요일은 조금 어려워요.|Thứ tư hơi khó.|수요이른 조금 어려워요|Ngày nào không thuận tiện?|Thứ tư.\n저는 이미 다른 약속이 있어요.|Tôi đã có hẹn khác.|저는 이미 다른 약쏘기 이써요|Lý do từ chối?|Có hẹn khác.\n오후 세 시는 가능해요.|Ba giờ chiều thì được.||Giờ nào được?|15 giờ.\n맛있기는 하지만 너무 매워요.|Ngon nhưng quá cay.|마싣끼는 하지만 너무 매워요|Điểm bất lợi?|Quá cay.\n초대해 주셔서 감사해요.|Cảm ơn vì đã mời.||Chức năng lời nói?|Cảm ơn.\n이번에는 참석하지 못해요.|Lần này không tham dự được.|이버네는 참서카지 모태요|Tham dự hay không?|Không.\n다음번에는 꼭 만나요.|Lần sau nhất định gặp.|다음뻐네는 꼭 만나요|Người nói đề xuất gì?|Gặp lần sau.",
+    "tr": "Bạn dùng trà cùng không?|같이 차 드실래요?|가치 차 드실래요\nTôi muốn đi nhưng hôm đó bận.|가고 싶기는 하지만 그날 바빠요.|가고 십끼는 하지만 그날 바빠요\nTôi sẽ báo trước.|미리 알려 줄게요.|미리 알려 줄께요\nSửa: 먹실래요?|먹으실래요?|머그실래요\nDịch đoạn: Cảm ơn bạn đã mời. Tôi rất muốn tham gia nhưng đã có hẹn. Lần sau chúng ta gặp nhau nhé.|초대해 줘서 고마워요. 참석하고 싶기는 하지만 이미 약속이 있어요. 다음번에 만나요.|초대해 줘서 고마워요 참서카고 십끼는 하지만 이미 약쏘기 이써요 다음뻐네 만나요\nKR|친구가 토요일에 저를 초대했어요. 토요일은 괜찮아요. 그래서 같이 저녁을 먹을 거예요.|Bạn mời tôi vào thứ bảy. Thứ bảy tôi rảnh. Vì thế chúng tôi sẽ cùng ăn tối.|친구가 토요이레 저를 초대해써요 토요이른 괜차나요 그래서 가치 저녀글 머글 꺼예요",
+    "quiz": "Mời ăn lịch sự?|먹으실래요?|먹실래요?|먹어요실래요?\nMời cùng đi?|같이 가실래요?|같이 가으실래요?|같이 가요실래요?\nThích nhưng bận?|좋기는 하지만 바빠요|좋아요기는 하지만 바빠요|좋다기는 하지만 바빠요\nTừ chối?|거절하다|초대하다|수락하다\nTiếc nuối?|아쉽다|기쁘다|활발하다\nDạng 아쉽다?|아쉬워요|아쉽어요|아쉽해요\nBáo trước?|미리 알려 주세요|먼저 알려 주다요|미리 알다 주세요\nTham gia?|참석하다|불참하다|거절하다\nGốc 만들다 + kính ngữ hỏi ý muốn?|만드실래요?|만들으실래요?|만들실래요?\nCách đọc 참석하다?|참서카다|참석하다|참서하다",
+    "speak": [
+      "Mời một người đến ăn tối, nêu giờ và địa điểm.",
+      "Từ chối lịch sự do có hẹn; đề xuất ngày khác.",
+      "Đóng hai vai trong cuộc hội thoại 1–2 phút."
+    ]
+  }
+]
