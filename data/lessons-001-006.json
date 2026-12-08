@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "status": "phase-2-pilot",
   "lessons": [
     {
@@ -18,32 +18,112 @@
         {
           "title": "Bảng phụ âm",
           "minutes": 15,
-          "body": "14 phụ âm cơ bản: ㄱ 기역, ㄴ 니은, ㄷ 디귿, ㄹ 리을, ㅁ 미음, ㅂ 비읍, ㅅ 시옷, ㅇ 이응, ㅈ 지읒, ㅊ 치읓, ㅋ 키읔, ㅌ 티읕, ㅍ 피읖, ㅎ 히읗. ㅇ ở đầu âm tiết không có âm; ở cuối đọc gần ng. ㄹ ở đầu/giữa thường gần r/l tùy vị trí. Không gán cứng âm tiếng Việt."
+          "body": "14 phụ âm cơ bản: ㄱ 기역, ㄴ 니은, ㄷ 디귿, ㄹ 리을, ㅁ 미음, ㅂ 비읍, ㅅ 시옷, ㅇ 이응, ㅈ 지읒, ㅊ 치읓, ㅋ 키읔, ㅌ 티읕, ㅍ 피읖, ㅎ 히읗. ㅇ ở đầu âm tiết không có âm; ở cuối đọc gần ng. ㄹ ở đầu/giữa thường gần r/l tùy vị trí. Không gán cứng âm tiếng Việt.",
+          "steps": [
+            {
+              "minutes": 4,
+              "task": "Nhìn bảng 14 phụ âm, đọc tên chữ theo hướng dẫn; khoanh ㅇ và ㄹ."
+            },
+            {
+              "minutes": 5,
+              "task": "Luyện theo bảng âm tiết 14 phụ âm + ㅏ, mỗi âm nghe rồi lặp 3 lần."
+            },
+            {
+              "minutes": 6,
+              "task": "Viết mỗi phụ âm 2 lần; che bảng và viết lại ít nhất 10 chữ."
+            }
+          ]
         },
         {
           "title": "Nguyên âm cơ bản",
           "minutes": 15,
-          "body": "10 nguyên âm: ㅏ a, ㅑ ya, ㅓ eo, ㅕ yeo, ㅗ o, ㅛ yo, ㅜ u, ㅠ yu, ㅡ eu, ㅣ i. Nhóm đứng ㅏㅑㅓㅕㅣ đặt bên phải phụ âm; nhóm ngang ㅗㅛㅜㅠㅡ đặt bên dưới. eo, eu là ký hiệu Latin, không phải cách đánh vần tiếng Việt."
+          "body": "10 nguyên âm: ㅏ a, ㅑ ya, ㅓ eo, ㅕ yeo, ㅗ o, ㅛ yo, ㅜ u, ㅠ yu, ㅡ eu, ㅣ i. Nhóm đứng ㅏㅑㅓㅕㅣ đặt bên phải phụ âm; nhóm ngang ㅗㅛㅜㅠㅡ đặt bên dưới. eo, eu là ký hiệu Latin, không phải cách đánh vần tiếng Việt.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Nhìn hình dạng 10 nguyên âm, chia nhóm đứng/ngang."
+            },
+            {
+              "minutes": 5,
+              "task": "Phát từng cặp ㅓ/ㅗ, ㅡ/ㅜ, ㅏ/ㅑ trong Audio Lab; lặp 3 lần, chú ý môi."
+            },
+            {
+              "minutes": 5,
+              "task": "Viết từ trí nhớ 10 nguyên âm, kiểm tra và sửa."
+            }
+          ]
         },
         {
           "title": "Ghép khối âm tiết",
           "minutes": 15,
-          "body": "ㄱ + ㅏ = 가; ㄴ + ㅏ = 나; ㄷ + ㅗ = 도; ㅁ + ㅜ = 무; ㅇ + ㅏ = 아; ㅇ + ㅣ = 이. Viết từng khối, không viết phụ âm và nguyên âm thành chuỗi tách rời. Tập viết 가 나 다 라 마 바 사 아 자 차 카 타 파 하, mỗi chữ 3 lần."
+          "body": "ㄱ + ㅏ = 가; ㄴ + ㅏ = 나; ㄷ + ㅗ = 도; ㅁ + ㅜ = 무; ㅇ + ㅏ = 아; ㅇ + ㅣ = 이. Viết từng khối, không viết phụ âm và nguyên âm thành chuỗi tách rời. Tập viết 가 나 다 라 마 바 사 아 자 차 카 타 파 하, mỗi chữ 3 lần.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Đọc 6 mẫu ghép trong bài; xác định vị trí nguyên âm."
+            },
+            {
+              "minutes": 5,
+              "task": "Tự ghép 8 âm tiết ở Luyện viết & dịch, chưa xem đáp án."
+            },
+            {
+              "minutes": 5,
+              "task": "Đọc bảng 14 âm tiết theo hàng, rồi chỉ ngẫu nhiên 12 chữ."
+            }
+          ]
         },
         {
           "title": "Đọc từ và nghe",
           "minutes": 15,
-          "body": "Đọc theo từng âm tiết rồi đọc liền từ. Nghe trước, nhìn sau; không dùng phiên âm để thay Hangul. Các ví dụ có âm cuối ở ngày sau chỉ nhận diện theo mẫu, không cần phân tích."
+          "body": "Đọc theo từng âm tiết rồi đọc liền từ. Nghe trước, nhìn sau; không dùng phiên âm để thay Hangul. Các ví dụ có âm cuối ở ngày sau chỉ nhận diện theo mẫu, không cần phân tích.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Nghe mỗi từ trong danh sách 2 lượt, sau đó đọc từng khối."
+            },
+            {
+              "minutes": 5,
+              "task": "Luyện 5 từ với ví dụ thực tế; đọc tiếng Hàn, kiểm tra nghĩa."
+            },
+            {
+              "minutes": 5,
+              "task": "Làm 4 bài nghe đầu, mỗi bài nghe tối đa 3 lần; mở đáp án sau khi viết."
+            }
+          ]
         },
         {
           "title": "Luyện viết và phản xạ",
           "minutes": 20,
-          "body": "Tự viết từ nghe được; tự ghép ㄴ+ㅗ, ㅂ+ㅏ, ㅅ+ㅜ, ㅇ+ㅓ. Đọc thành tiếng 12 âm tiết trong phần luyện tập, lặp 2 lượt. Dùng mục tự kiểm tra để phát hiện cặp nhầm."
+          "body": "Tự viết từ nghe được; tự ghép ㄴ+ㅗ, ㅂ+ㅏ, ㅅ+ㅜ, ㅇ+ㅓ. Đọc thành tiếng 12 âm tiết trong phần luyện tập, lặp 2 lượt. Dùng mục tự kiểm tra để phát hiện cặp nhầm.",
+          "steps": [
+            {
+              "minutes": 8,
+              "task": "Làm các bài viết còn lại, sửa bằng đáp án mẫu."
+            },
+            {
+              "minutes": 7,
+              "task": "Nghe 4 bài còn lại và ghi Hangul; ghi lại cặp âm dễ nhầm."
+            },
+            {
+              "minutes": 5,
+              "task": "Ghi âm 12 âm tiết và 6 từ, tự nghe lại."
+            }
+          ]
         },
         {
           "title": "Tổng kết",
           "minutes": 10,
-          "body": "Làm quiz không nhìn bảng, sửa câu sai. Tự đánh dấu các chữ cần ôn ngày mai. Mục tiêu: đọc đúng ít nhất 10/12 âm tiết mẫu."
+          "body": "Làm quiz không nhìn bảng, sửa câu sai. Tự đánh dấu các chữ cần ôn ngày mai. Mục tiêu: đọc đúng ít nhất 10/12 âm tiết mẫu.",
+          "steps": [
+            {
+              "minutes": 6,
+              "task": "Làm 10 câu kiểm tra; không nhìn bảng."
+            },
+            {
+              "minutes": 4,
+              "task": "Ghi chú lỗi và đánh dấu từ cần ôn; hoàn thành khi đạt ≥75%."
+            }
+          ]
         }
       ],
       "charts": [
@@ -83,7 +163,7 @@
           ]
         },
         {
-          "title": "12 âm tiết luyện đọc",
+          "title": "14 âm tiết luyện đọc",
           "cells": [
             "가",
             "나",
@@ -96,7 +176,9 @@
             "자",
             "차",
             "카",
-            "타"
+            "타",
+            "파",
+            "하"
           ],
           "audio": true
         },
@@ -186,6 +268,30 @@
           "vi": "Biển",
           "prompt": "Chép từ nghe được.",
           "answer": "바다"
+        },
+        {
+          "ko": "모자",
+          "vi": "Mũ",
+          "prompt": "Chép từ nghe được.",
+          "answer": "모자"
+        },
+        {
+          "ko": "오이",
+          "vi": "Dưa leo",
+          "prompt": "Chép từ nghe được.",
+          "answer": "오이"
+        },
+        {
+          "ko": "아기",
+          "vi": "Em bé",
+          "prompt": "Chép từ nghe được.",
+          "answer": "아기"
+        },
+        {
+          "ko": "누",
+          "vi": "nu",
+          "prompt": "Chép âm tiết.",
+          "answer": "누"
         }
       ],
       "practice": [
@@ -218,6 +324,36 @@
           "prompt": "Viết Hangul cho từ uyu (sữa).",
           "answer": "우유",
           "note": "Cả hai âm tiết bắt đầu bằng ㅇ."
+        },
+        {
+          "prompt": "ㅈ + ㅓ",
+          "answer": "저",
+          "note": "ㅓ đứng bên phải."
+        },
+        {
+          "prompt": "ㅎ + ㅗ",
+          "answer": "호",
+          "note": "ㅗ nằm dưới."
+        },
+        {
+          "prompt": "ㄷ + ㅣ",
+          "answer": "디",
+          "note": "ㅣ đứng bên phải."
+        },
+        {
+          "prompt": "ㅇ + ㅠ",
+          "answer": "유",
+          "note": "ㅇ không phát âm đầu."
+        },
+        {
+          "prompt": "Viết Hangul: biển.",
+          "answer": "바다",
+          "note": "바 + 다."
+        },
+        {
+          "prompt": "Viết Hangul: mũ.",
+          "answer": "모자",
+          "note": "모 + 자."
         }
       ],
       "speaking": [
@@ -292,7 +428,169 @@
           ],
           "answer": 2,
           "explanation": "이 gồm ㅇ + ㅣ."
+        },
+        {
+          "prompt": "ㅜ đặt ở đâu trong 무?",
+          "options": [
+            "Trên",
+            "Dưới ㅁ",
+            "Bên phải ㅁ",
+            "Không có"
+          ],
+          "answer": 1,
+          "explanation": "ㅜ là nguyên âm ngang."
+        },
+        {
+          "prompt": "ㅓ thuộc nhóm nguyên âm nào?",
+          "options": [
+            "Đứng",
+            "Ngang",
+            "Phụ âm",
+            "Âm cuối"
+          ],
+          "answer": 0,
+          "explanation": "ㅓ đặt bên phải phụ âm."
+        },
+        {
+          "prompt": "Nghe và chọn từ.",
+          "options": [
+            "모자",
+            "오이",
+            "바다",
+            "아기"
+          ],
+          "answer": 2,
+          "explanation": "바다.",
+          "audio": "바다"
+        },
+        {
+          "prompt": "ㅇ + ㅠ thành?",
+          "options": [
+            "유",
+            "우",
+            "야",
+            "이"
+          ],
+          "answer": 0,
+          "explanation": "유."
         }
+      ],
+      "comparisons": [
+        {
+          "title": "ㅓ và ㅗ — vị trí môi",
+          "tip": "ㅓ môi không tròn rõ, ㅗ tròn môi. Nghe từng âm ở tốc độ 1× rồi 0.75×; nói theo, không ép âm giống tiếng Việt.",
+          "items": [
+            {
+              "ko": "어",
+              "vi": "eo",
+              "detail": "Môi ít tròn"
+            },
+            {
+              "ko": "오",
+              "vi": "o",
+              "detail": "Môi tròn"
+            },
+            {
+              "ko": "서",
+              "vi": "seo",
+              "detail": "ㅅ + ㅓ"
+            },
+            {
+              "ko": "소",
+              "vi": "so",
+              "detail": "ㅅ + ㅗ"
+            }
+          ]
+        },
+        {
+          "title": "ㅡ và ㅜ",
+          "tip": "ㅡ môi không tròn; ㅜ môi tròn. Thử đọc chậm trước gương.",
+          "items": [
+            {
+              "ko": "으",
+              "vi": "eu",
+              "detail": "Môi ngang"
+            },
+            {
+              "ko": "우",
+              "vi": "u",
+              "detail": "Môi tròn"
+            },
+            {
+              "ko": "그",
+              "vi": "geu",
+              "detail": "ㄱ + ㅡ"
+            },
+            {
+              "ko": "구",
+              "vi": "gu",
+              "detail": "ㄱ + ㅜ"
+            }
+          ]
+        },
+        {
+          "title": "ㅏ / ㅑ và ㅓ / ㅕ",
+          "tip": "Thêm nét ngắn tạo nhóm có âm lướt y. Nghe rồi đọc hai cặp.",
+          "items": [
+            {
+              "ko": "아",
+              "vi": "a",
+              "detail": "ㅏ"
+            },
+            {
+              "ko": "야",
+              "vi": "ya",
+              "detail": "ㅑ"
+            },
+            {
+              "ko": "어",
+              "vi": "eo",
+              "detail": "ㅓ"
+            },
+            {
+              "ko": "여",
+              "vi": "yeo",
+              "detail": "ㅕ"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "ko": "나무",
+          "vi": "Cây",
+          "note": "Đọc 나 + 무; nhìn cây và nói từ."
+        },
+        {
+          "ko": "바다",
+          "vi": "Biển",
+          "note": "Đọc 바 + 다; không thêm âm cuối."
+        },
+        {
+          "ko": "우유",
+          "vi": "Sữa",
+          "note": "Đọc 우 + 유; phân biệt ㅜ/ㅠ."
+        },
+        {
+          "ko": "오이",
+          "vi": "Dưa leo",
+          "note": "Hai âm tiết đều có ㅇ đầu."
+        },
+        {
+          "ko": "모자",
+          "vi": "Mũ",
+          "note": "Đọc 모 + 자."
+        },
+        {
+          "ko": "아기",
+          "vi": "Em bé",
+          "note": "Đọc 아 + 기."
+        }
+      ],
+      "application": [
+        "Nhìn các đồ vật quen thuộc: cây, mũ, sữa. Đọc tên bằng Hangul.",
+        "Chọn 3 từ trong bài, tách khối âm tiết rồi viết lại không nhìn.",
+        "Tự kiểm: 10/12 âm tiết đọc được; nếu còn nhầm ㅓ/ㅗ, ôn nhóm so sánh trước khi sang ngày 2."
       ]
     },
     {
@@ -312,32 +610,108 @@
         {
           "title": "Ôn nhanh",
           "minutes": 5,
-          "body": "Đọc 6 âm tiết và 2 từ ngày 1, ghi lại lỗi."
+          "body": "Đọc 6 âm tiết và 2 từ ngày 1, ghi lại lỗi.",
+          "steps": [
+            {
+              "minutes": 3,
+              "task": "Đọc bảng âm tiết Day 001 từ trí nhớ."
+            },
+            {
+              "minutes": 2,
+              "task": "Viết 나무 và 우유, kiểm tra lại."
+            }
+          ]
         },
         {
           "title": "11 nguyên âm mở rộng",
           "minutes": 20,
-          "body": "ㅐ ae, ㅒ yae, ㅔ e, ㅖ ye, ㅘ wa, ㅙ wae, ㅚ oe, ㅝ wo, ㅞ we, ㅟ wi, ㅢ ui. ㅐ/ㅔ thường gần như giống nhau trong cách nói Seoul hiện đại. ㅚ thường nghe gần we; ㅙ/ㅞ/ㅚ có thể rất gần nhau. ㅢ thay đổi theo vị trí và chức năng; hôm nay học 의 đứng đầu từ theo mẫu."
+          "body": "ㅐ ae, ㅒ yae, ㅔ e, ㅖ ye, ㅘ wa, ㅙ wae, ㅚ oe, ㅝ wo, ㅞ we, ㅟ wi, ㅢ ui. ㅐ/ㅔ thường gần như giống nhau trong cách nói Seoul hiện đại. ㅚ thường nghe gần we; ㅙ/ㅞ/ㅚ có thể rất gần nhau. ㅢ thay đổi theo vị trí và chức năng; hôm nay học 의 đứng đầu từ theo mẫu.",
+          "steps": [
+            {
+              "minutes": 6,
+              "task": "Nhận diện 11 nguyên âm mở rộng theo bảng, ghép ㅗ/ㅜ/ㅡ với nguyên âm còn lại."
+            },
+            {
+              "minutes": 7,
+              "task": "Nghe các cặp 애/에, 와/워, 위/의; không cố phân biệt âm đã hòa nhập ở nhiều người Seoul."
+            },
+            {
+              "minutes": 7,
+              "task": "Viết mỗi chữ 2 lần và làm bài ghép ㅘ, ㅝ, ㅟ, ㅢ."
+            }
+          ]
         },
         {
           "title": "5 phụ âm đôi",
           "minutes": 15,
-          "body": "ㄲ ㄸ ㅃ ㅆ ㅉ là phụ âm căng. So sánh 가–카–까, 다–타–따, 바–파–빠, 자–차–짜, 사–싸. Âm bật hơi có luồng hơi rõ; âm căng ngắn, chắc, không cố gồng cổ. TTS chỉ hỗ trợ đối chiếu, không thay thế người bản xứ."
+          "body": "ㄲ ㄸ ㅃ ㅆ ㅉ là phụ âm căng. So sánh 가–카–까, 다–타–따, 바–파–빠, 자–차–짜, 사–싸. Âm bật hơi có luồng hơi rõ; âm căng ngắn, chắc, không cố gồng cổ. TTS chỉ hỗ trợ đối chiếu, không thay thế người bản xứ.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Xem nhóm thường – bật hơi – căng; thả lỏng hàm, thử luồng hơi trên tay."
+            },
+            {
+              "minutes": 5,
+              "task": "Nghe từng bộ 3 âm với tốc độ thường, sau đó chậm."
+            },
+            {
+              "minutes": 5,
+              "task": "Đọc từ thật trong nhóm so sánh, ghi âm một lượt."
+            }
+          ]
         },
         {
           "title": "Đọc từ",
           "minutes": 15,
-          "body": "Tập nhận diện nguyên âm theo hình dạng: ㅗ+ㅏ=ㅘ, ㅜ+ㅓ=ㅝ, ㅜ+ㅣ=ㅟ, ㅡ+ㅣ=ㅢ. Đọc theo khối."
+          "body": "Tập nhận diện nguyên âm theo hình dạng: ㅗ+ㅏ=ㅘ, ㅜ+ㅓ=ㅝ, ㅜ+ㅣ=ㅟ, ㅡ+ㅣ=ㅢ. Đọc theo khối.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Đọc 10 từ trong Vocabulary, chú ý âm tiết ghép."
+            },
+            {
+              "minutes": 5,
+              "task": "Ghép chữ và đọc 5 ví dụ đời thường."
+            },
+            {
+              "minutes": 5,
+              "task": "Lật flashcard, đánh dấu từ khó."
+            }
+          ]
         },
         {
           "title": "Nghe phân biệt",
           "minutes": 15,
-          "body": "Nghe từng bộ 3 âm, thử che chữ. Với ㅐ/ㅔ không yêu cầu phân biệt tuyệt đối bằng tai; học chính tả qua từ."
+          "body": "Nghe từng bộ 3 âm, thử che chữ. Với ㅐ/ㅔ không yêu cầu phân biệt tuyệt đối bằng tai; học chính tả qua từ.",
+          "steps": [
+            {
+              "minutes": 7,
+              "task": "Làm 4 câu nghe đầu, mỗi câu 2–3 lượt."
+            },
+            {
+              "minutes": 8,
+              "task": "Làm các câu nghe còn lại; đối chiếu chính tả, không dựa Latin."
+            }
+          ]
         },
         {
           "title": "Viết, nói và kiểm tra",
           "minutes": 20,
-          "body": "Viết 8 từ mẫu, đọc lại từng từ, luyện câu chào như cụm cố định. Làm quiz và đánh dấu cặp âm khó."
+          "body": "Viết 8 từ mẫu, đọc lại từng từ, luyện câu chào như cụm cố định. Làm quiz và đánh dấu cặp âm khó.",
+          "steps": [
+            {
+              "minutes": 8,
+              "task": "Làm bài luyện viết còn lại; kiểm tra lỗi."
+            },
+            {
+              "minutes": 5,
+              "task": "Ghi âm 4 nhóm phụ âm đối chiếu và đọc câu mẫu."
+            },
+            {
+              "minutes": 7,
+              "task": "Làm quiz, sửa lỗi và ghi chú."
+            }
+          ]
         }
       ],
       "charts": [
@@ -492,6 +866,30 @@
           "vi": "Táo",
           "prompt": "Viết từ nghe được.",
           "answer": "사과"
+        },
+        {
+          "ko": "돼지",
+          "vi": "Heo",
+          "prompt": "Chép từ.",
+          "answer": "돼지"
+        },
+        {
+          "ko": "뽀뽀",
+          "vi": "Nụ hôn",
+          "prompt": "Chép từ.",
+          "answer": "뽀뽀"
+        },
+        {
+          "ko": "기차",
+          "vi": "Tàu hỏa",
+          "prompt": "Chép từ.",
+          "answer": "기차"
+        },
+        {
+          "ko": "꼬리",
+          "vi": "Đuôi",
+          "prompt": "Chép từ.",
+          "answer": "꼬리"
         }
       ],
       "practice": [
@@ -524,6 +922,36 @@
           "prompt": "Đọc 가–카–까 rồi viết ba âm tiết.",
           "answer": "가, 카, 까",
           "note": "Không đánh đồng phụ âm thường và căng."
+        },
+        {
+          "prompt": "ㅁ + ㅝ",
+          "answer": "뭐",
+          "note": "ㅜ + ㅓ = ㅝ."
+        },
+        {
+          "prompt": "ㅇ + ㅢ",
+          "answer": "의",
+          "note": "ㅡ + ㅣ = ㅢ."
+        },
+        {
+          "prompt": "ㅆ + ㅏ",
+          "answer": "싸",
+          "note": "Phụ âm căng."
+        },
+        {
+          "prompt": "Viết 'tàu hỏa'.",
+          "answer": "기차",
+          "note": "ㅊ bật hơi."
+        },
+        {
+          "prompt": "Viết 'táo'.",
+          "answer": "사과",
+          "note": "과 chứa ㅘ."
+        },
+        {
+          "prompt": "Phân loại ㄱ, ㅋ, ㄲ.",
+          "answer": "Thường – bật hơi – căng",
+          "note": "Không đánh đồng ㅋ và ㄲ."
         }
       ],
       "speaking": [
@@ -598,7 +1026,230 @@
           ],
           "answer": 1,
           "explanation": "Chính tả vẫn cần học theo từ."
+        },
+        {
+          "prompt": "ㅃ thuộc nhóm nào?",
+          "options": [
+            "Thường",
+            "Bật hơi",
+            "Căng",
+            "Nguyên âm"
+          ],
+          "answer": 2,
+          "explanation": "ㅃ là phụ âm đôi/căng."
+        },
+        {
+          "prompt": "ㅜ + ㅓ thành?",
+          "options": [
+            "ㅘ",
+            "ㅝ",
+            "ㅟ",
+            "ㅢ"
+          ],
+          "answer": 1,
+          "explanation": "ㅝ."
+        },
+        {
+          "prompt": "Nghe và chọn từ.",
+          "options": [
+            "사과",
+            "돼지",
+            "꼬리",
+            "기차"
+          ],
+          "answer": 2,
+          "explanation": "꼬리.",
+          "audio": "꼬리"
+        },
+        {
+          "prompt": "Từ nào chứa ㅊ bật hơi?",
+          "options": [
+            "짜다",
+            "기차",
+            "뽀뽀",
+            "의자"
+          ],
+          "answer": 1,
+          "explanation": "기차."
         }
+      ],
+      "comparisons": [
+        {
+          "title": "Âm thường – bật hơi – căng",
+          "tip": "Đặt tay trước miệng, nghe cả ba âm; chú ý âm bật hơi và âm căng. Âm thường khác theo vị trí.",
+          "items": [
+            {
+              "ko": "가",
+              "vi": "ga",
+              "detail": "Thường ㄱ"
+            },
+            {
+              "ko": "카",
+              "vi": "ka",
+              "detail": "Bật hơi ㅋ"
+            },
+            {
+              "ko": "까",
+              "vi": "kka",
+              "detail": "Căng ㄲ"
+            },
+            {
+              "ko": "다",
+              "vi": "da",
+              "detail": "Thường ㄷ"
+            },
+            {
+              "ko": "타",
+              "vi": "ta",
+              "detail": "Bật hơi ㅌ"
+            },
+            {
+              "ko": "따",
+              "vi": "tta",
+              "detail": "Căng ㄸ"
+            }
+          ]
+        },
+        {
+          "title": "ㅂ/ㅍ/ㅃ và ㅈ/ㅊ/ㅉ",
+          "tip": "Luyện từng bộ ba, đọc theo nhịp chậm rồi tự nhiên.",
+          "items": [
+            {
+              "ko": "바",
+              "vi": "ba",
+              "detail": "Thường"
+            },
+            {
+              "ko": "파",
+              "vi": "pa",
+              "detail": "Bật hơi"
+            },
+            {
+              "ko": "빠",
+              "vi": "ppa",
+              "detail": "Căng"
+            },
+            {
+              "ko": "자",
+              "vi": "ja",
+              "detail": "Thường"
+            },
+            {
+              "ko": "차",
+              "vi": "cha",
+              "detail": "Bật hơi"
+            },
+            {
+              "ko": "짜",
+              "vi": "jja",
+              "detail": "Căng"
+            }
+          ]
+        },
+        {
+          "title": "Từ thật khác nghĩa",
+          "tip": "Nghe từng từ và ghi lại nghĩa để tránh luyện âm rời quá nhiều.",
+          "items": [
+            {
+              "ko": "달",
+              "vi": "Trăng",
+              "detail": "ㄷ thường"
+            },
+            {
+              "ko": "탈",
+              "vi": "Mặt nạ / sự cố",
+              "detail": "ㅌ bật hơi"
+            },
+            {
+              "ko": "딸",
+              "vi": "Con gái",
+              "detail": "ㄸ căng"
+            },
+            {
+              "ko": "불",
+              "vi": "Lửa",
+              "detail": "ㅂ thường"
+            },
+            {
+              "ko": "풀",
+              "vi": "Cỏ",
+              "detail": "ㅍ bật hơi"
+            },
+            {
+              "ko": "뿔",
+              "vi": "Sừng",
+              "detail": "ㅃ căng"
+            }
+          ]
+        },
+        {
+          "title": "Nguyên âm dễ nhầm",
+          "tip": "Một số nguyên âm nhập âm trong tiếng Seoul hiện đại: tập trung chính tả với 애/에, 왜/웨/외.",
+          "items": [
+            {
+              "ko": "애",
+              "vi": "ae",
+              "detail": "ㅐ"
+            },
+            {
+              "ko": "에",
+              "vi": "e",
+              "detail": "ㅔ"
+            },
+            {
+              "ko": "와",
+              "vi": "wa",
+              "detail": "ㅘ"
+            },
+            {
+              "ko": "워",
+              "vi": "wo",
+              "detail": "ㅝ"
+            },
+            {
+              "ko": "위",
+              "vi": "wi",
+              "detail": "ㅟ"
+            },
+            {
+              "ko": "의",
+              "vi": "ui",
+              "detail": "ㅢ"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "ko": "사과 주세요.",
+          "vi": "Cho tôi táo.",
+          "note": "Cụm yêu cầu học trước; tập trung 과."
+        },
+        {
+          "ko": "커피 주세요.",
+          "vi": "Cho tôi cà phê.",
+          "note": "ㅋ, ㅍ bật hơi; chưa phân tích 주세요."
+        },
+        {
+          "ko": "기차예요.",
+          "vi": "Là tàu hỏa.",
+          "note": "Tập đọc 기차, câu mẫu học trước."
+        },
+        {
+          "ko": "의자예요.",
+          "vi": "Là ghế.",
+          "note": "Tập trung 의; câu cố định."
+        },
+        {
+          "ko": "왜요?",
+          "vi": "Tại sao vậy?",
+          "note": "왜 + 요, câu hỏi lịch sự ngắn."
+        }
+      ],
+      "application": [
+        "Tình huống quán cà phê: đọc 커피 và nói 커피 주세요 như cụm.",
+        "Nhìn từ 사과, 의자, 기차; tìm nguyên âm mở rộng và phụ âm bật hơi.",
+        "Tự kiểm: đọc 4 bộ ba phụ âm; viết 8 từ, đánh dấu cặp âm chưa chắc."
       ]
     },
     {
@@ -618,32 +1269,104 @@
         {
           "title": "Khối CVC",
           "minutes": 10,
-          "body": "받침 là phụ âm cuối: 밥=ㅂ+ㅏ+ㅂ, 책=ㅊ+ㅐ+ㄱ, 옷=ㅇ+ㅗ+ㅅ. Âm cuối thường không bật hơi mạnh."
+          "body": "받침 là phụ âm cuối: 밥=ㅂ+ㅏ+ㅂ, 책=ㅊ+ㅐ+ㄱ, 옷=ㅇ+ㅗ+ㅅ. Âm cuối thường không bật hơi mạnh.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Viết 밥, 책, 옷 thành từng thành phần; chỉ vị trí 받침."
+            },
+            {
+              "minutes": 5,
+              "task": "Đọc 가/각, 나/난, 바/밥; dừng nhẹ ở âm cuối."
+            }
+          ]
         },
         {
           "title": "7 nhóm âm cuối",
           "minutes": 20,
-          "body": "ㄱ [k̚]: ㄱㅋㄲ; ㄴ [n]; ㄷ [t̚]: ㄷㅅㅆㅈㅊㅌㅎ (ở cuối từ); ㄹ [l]; ㅁ [m]; ㅂ [p̚]: ㅂㅍ; ㅇ [ŋ]. Đây là quy tắc cơ bản cho 받침 đơn cuối từ; trước phụ âm/ nguyên âm có thể đổi. 받침 kép và ㅎ có quy tắc riêng."
+          "body": "ㄱ [k̚]: ㄱㅋㄲ; ㄴ [n]; ㄷ [t̚]: ㄷㅅㅆㅈㅊㅌㅎ (ở cuối từ); ㄹ [l]; ㅁ [m]; ㅂ [p̚]: ㅂㅍ; ㅇ [ŋ]. Đây là quy tắc cơ bản cho 받침 đơn cuối từ; trước phụ âm/ nguyên âm có thể đổi. 받침 kép và ㅎ có quy tắc riêng.",
+          "steps": [
+            {
+              "minutes": 7,
+              "task": "Xem 7 nhóm âm cuối, đọc từ thật trong bảng so sánh."
+            },
+            {
+              "minutes": 7,
+              "task": "Tập từng nhóm với 2 từ; âm tắc cuối không bật thêm nguyên âm."
+            },
+            {
+              "minutes": 6,
+              "task": "Tự phân loại 옷, 꽃, 손, 달, 밤, 방, 앞, 밖."
+            }
+          ]
         },
         {
           "title": "Nối âm 연음",
           "minutes": 20,
-          "body": "Trước tiểu từ/đuôi bắt đầu bằng nguyên âm, 받침 thường chuyển sang đầu âm tiết sau: 밥을 [바블], 책을 [채글], 옷을 [오슬], 꽃이 [꼬치], 한국어 [한구거]. ㅇ cuối vẫn là [ŋ], không chuyển thành ㅇ đầu. Với 읽어요 [일거요], ㄺ tách ㄹ cuối và ㄱ đầu; học ví dụ riêng, chưa tổng quát mọi 받침 kép."
+          "body": "Trước tiểu từ/đuôi bắt đầu bằng nguyên âm, 받침 thường chuyển sang đầu âm tiết sau: 밥을 [바블], 책을 [채글], 옷을 [오슬], 꽃이 [꼬치], 한국어 [한구거]. ㅇ cuối vẫn là [ŋ], không chuyển thành ㅇ đầu. Với 읽어요 [일거요], ㄺ tách ㄹ cuối và ㄱ đầu; học ví dụ riêng, chưa tổng quát mọi 받침 kép.",
+          "steps": [
+            {
+              "minutes": 7,
+              "task": "Đọc riêng từ rồi đọc với tiểu từ 을/이; nghe đối chiếu."
+            },
+            {
+              "minutes": 7,
+              "task": "Luyện 6 cặp nối âm và đọc mẫu 읽어요."
+            },
+            {
+              "minutes": 6,
+              "task": "Viết 5 dạng phát âm trong phần luyện tập, giải thích bằng lời."
+            }
+          ]
         },
         {
           "title": "Từ và cụm thực tế",
           "minutes": 15,
-          "body": "Đọc từ riêng rồi cụm có tiểu từ. 을/를 ở đây chỉ làm mẫu âm thanh; ngữ pháp chi tiết học sau."
+          "body": "Đọc từ riêng rồi cụm có tiểu từ. 을/를 ở đây chỉ làm mẫu âm thanh; ngữ pháp chi tiết học sau.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Ôn từ và cụm; chú ý không viết theo âm biến đổi."
+            },
+            {
+              "minutes": 5,
+              "task": "Đọc 5 ví dụ, gạch dưới từ có 받침."
+            },
+            {
+              "minutes": 5,
+              "task": "Lật flashcard và tự nhớ nghĩa."
+            }
+          ]
         },
         {
           "title": "Nghe và viết",
           "minutes": 15,
-          "body": "Nghe từ có 받침, xác định nhóm âm cuối. So sánh cách đọc khi đứng riêng và khi nối âm; viết đúng chính tả."
+          "body": "Nghe từ có 받침, xác định nhóm âm cuối. So sánh cách đọc khi đứng riêng và khi nối âm; viết đúng chính tả.",
+          "steps": [
+            {
+              "minutes": 7,
+              "task": "Nghe 4 câu đầu, ghi chính tả."
+            },
+            {
+              "minutes": 8,
+              "task": "Nghe câu còn lại, đối chiếu đáp án và đọc lại."
+            }
+          ]
         },
         {
           "title": "Tổng kết",
           "minutes": 10,
-          "body": "Tự viết 7 nhóm âm cuối và làm quiz. Đọc 6 cụm không dựa phiên âm."
+          "body": "Tự viết 7 nhóm âm cuối và làm quiz. Đọc 6 cụm không dựa phiên âm.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Ghi âm 6 cụm nối âm."
+            },
+            {
+              "minutes": 5,
+              "task": "Làm quiz, ghi chú lỗi và hoàn thành."
+            }
+          ]
         }
       ],
       "charts": [
@@ -658,8 +1381,8 @@
             "압",
             "앙"
           ],
-          "audio": true,
-          "note": "Các âm tiết này dùng minh họa âm cuối, không phải tất cả đều là từ độc lập. TTS có thể đọc không tự nhiên; ưu tiên từ thật bên dưới."
+          "audio": false,
+          "note": "Đây là âm tiết minh họa, nghe từ thật trong Audio Lab để tránh TTS đọc âm tiết không tự nhiên."
         }
       ],
       "vocab": [
@@ -748,6 +1471,30 @@
           "vi": "Tiếng Hàn",
           "prompt": "Chép từ.",
           "answer": "한국어"
+        },
+        {
+          "ko": "옷을",
+          "vi": "Quần áo (tân ngữ)",
+          "prompt": "Viết chính tả.",
+          "answer": "옷을"
+        },
+        {
+          "ko": "읽어요",
+          "vi": "Đọc",
+          "prompt": "Viết chính tả.",
+          "answer": "읽어요"
+        },
+        {
+          "ko": "밥을 먹어요.",
+          "vi": "Tôi ăn cơm.",
+          "prompt": "Chép câu mẫu đã học.",
+          "answer": "밥을 먹어요."
+        },
+        {
+          "ko": "책을 읽어요.",
+          "vi": "Tôi đọc sách.",
+          "prompt": "Chép câu mẫu đã học.",
+          "answer": "책을 읽어요."
         }
       ],
       "practice": [
@@ -780,6 +1527,36 @@
           "prompt": "읽어요 đọc?",
           "answer": "[일거요]",
           "note": "ㄺ tách trong ví dụ này."
+        },
+        {
+          "prompt": "손 thuộc nhóm âm cuối nào?",
+          "answer": "ㄴ",
+          "note": "Âm mũi n."
+        },
+        {
+          "prompt": "방 thuộc nhóm nào?",
+          "answer": "ㅇ",
+          "note": "Âm ng."
+        },
+        {
+          "prompt": "앞 đứng riêng đọc?",
+          "answer": "[압]",
+          "note": "ㅍ cuối → ㅂ."
+        },
+        {
+          "prompt": "밖 đứng riêng đọc?",
+          "answer": "[박]",
+          "note": "ㄲ cuối → ㄱ."
+        },
+        {
+          "prompt": "입어요 đọc?",
+          "answer": "[이버요]",
+          "note": "Nối ㅂ."
+        },
+        {
+          "prompt": "먹어요 đọc?",
+          "answer": "[머거요]",
+          "note": "Nối ㄱ."
         }
       ],
       "speaking": [
@@ -854,7 +1631,199 @@
           ],
           "answer": 2,
           "explanation": "ㅇ cuối là ng."
+        },
+        {
+          "prompt": "앞 đứng riêng đọc?",
+          "options": [
+            "압",
+            "앋",
+            "악",
+            "암"
+          ],
+          "answer": 0,
+          "explanation": "ㅍ cuối đọc như ㅂ."
+        },
+        {
+          "prompt": "옷을 đọc?",
+          "options": [
+            "오슬",
+            "오틀",
+            "옫을",
+            "오을"
+          ],
+          "answer": 0,
+          "explanation": "Nối ㅅ sang 을."
+        },
+        {
+          "prompt": "읽어요 đọc?",
+          "options": [
+            "이거요",
+            "일거요",
+            "일어요",
+            "읽어요 (không đổi)"
+          ],
+          "answer": 1,
+          "explanation": "ㄺ tách trước 어."
+        },
+        {
+          "prompt": "Nghe và chọn nghĩa.",
+          "options": [
+            "Sách",
+            "Cơm",
+            "Tay",
+            "Phòng"
+          ],
+          "answer": 3,
+          "explanation": "방.",
+          "audio": "방"
         }
+      ],
+      "comparisons": [
+        {
+          "title": "Không có âm cuối / có âm cuối",
+          "tip": "Nghe từng cặp, khép âm cuối nhẹ; không thêm ơ hay u vào sau.",
+          "items": [
+            {
+              "ko": "가",
+              "vi": "ga",
+              "detail": "Không 받침"
+            },
+            {
+              "ko": "각",
+              "vi": "gak",
+              "detail": "ㄱ cuối"
+            },
+            {
+              "ko": "나",
+              "vi": "na",
+              "detail": "Không 받침"
+            },
+            {
+              "ko": "난",
+              "vi": "nan",
+              "detail": "ㄴ cuối"
+            },
+            {
+              "ko": "바",
+              "vi": "ba",
+              "detail": "Không 받침"
+            },
+            {
+              "ko": "밥",
+              "vi": "Cơm",
+              "detail": "ㅂ cuối"
+            }
+          ]
+        },
+        {
+          "title": "7 âm cuối qua từ thật",
+          "tip": "Đọc mỗi từ 2 lần. Tập trung vị trí kết thúc âm, không chỉ nhìn phiên âm.",
+          "items": [
+            {
+              "ko": "책",
+              "vi": "Sách",
+              "detail": "ㄱ"
+            },
+            {
+              "ko": "손",
+              "vi": "Tay",
+              "detail": "ㄴ"
+            },
+            {
+              "ko": "옷",
+              "vi": "Áo quần",
+              "detail": "ㄷ [옫]"
+            },
+            {
+              "ko": "달",
+              "vi": "Trăng",
+              "detail": "ㄹ"
+            },
+            {
+              "ko": "밤",
+              "vi": "Đêm",
+              "detail": "ㅁ"
+            },
+            {
+              "ko": "밥",
+              "vi": "Cơm",
+              "detail": "ㅂ"
+            },
+            {
+              "ko": "방",
+              "vi": "Phòng",
+              "detail": "ㅇ"
+            }
+          ]
+        },
+        {
+          "title": "Đọc riêng và nối âm",
+          "tip": "Phát lần lượt từ riêng, rồi từ có tiểu từ. Audio đọc chữ gốc; dạng phát âm được ghi ở dòng hướng dẫn.",
+          "items": [
+            {
+              "ko": "밥",
+              "vi": "Cơm",
+              "detail": "[밥]"
+            },
+            {
+              "ko": "밥을",
+              "vi": "Cơm (tân ngữ)",
+              "detail": "[바블]"
+            },
+            {
+              "ko": "옷",
+              "vi": "Quần áo",
+              "detail": "[옫]"
+            },
+            {
+              "ko": "옷을",
+              "vi": "Quần áo (tân ngữ)",
+              "detail": "[오슬]"
+            },
+            {
+              "ko": "꽃",
+              "vi": "Hoa",
+              "detail": "[꼳]"
+            },
+            {
+              "ko": "꽃이",
+              "vi": "Hoa (chủ ngữ)",
+              "detail": "[꼬치]"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "ko": "밥을 먹어요.",
+          "vi": "Tôi ăn cơm.",
+          "note": "밥을 [바블]; 먹어요 [머거요]. Cụm học trước."
+        },
+        {
+          "ko": "책을 읽어요.",
+          "vi": "Tôi đọc sách.",
+          "note": "책을 [채글]; 읽어요 [일거요]."
+        },
+        {
+          "ko": "옷을 입어요.",
+          "vi": "Tôi mặc quần áo.",
+          "note": "옷을 [오슬]; 입어요 [이버요]."
+        },
+        {
+          "ko": "꽃이 예뻐요.",
+          "vi": "Hoa đẹp.",
+          "note": "꽃이 [꼬치]."
+        },
+        {
+          "ko": "한국어를 읽어요.",
+          "vi": "Tôi đọc tiếng Hàn.",
+          "note": "한국어 [한구거]."
+        }
+      ],
+      "application": [
+        "Tình huống sinh hoạt: ăn cơm, đọc sách, mặc quần áo. Đọc ba câu mẫu, tập trung nối âm.",
+        "Đọc từ riêng rồi thêm tiểu từ; giữ chính tả gốc.",
+        "Tự kiểm: phân loại đúng 6/7 nhóm âm cuối và đọc 5 cặp nối âm."
       ]
     },
     {
@@ -874,32 +1843,112 @@
         {
           "title": "Ôn nối âm",
           "minutes": 10,
-          "body": "Đọc lại 책을, 옷을, 꽃이. Phân biệt nối âm với đổi âm phụ âm."
+          "body": "Đọc lại 책을, 옷을, 꽃이. Phân biệt nối âm với đổi âm phụ âm.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Đọc lại 밥을, 책을, 꽃이 và 한국어."
+            },
+            {
+              "minutes": 5,
+              "task": "Tự phân biệt chữ viết với cách đọc."
+            }
+          ]
         },
         {
           "title": "Căng hóa 경음화",
           "minutes": 15,
-          "body": "Sau một số 받침, phụ âm đầu sau được căng hóa: 학교 [학꾜], 식당 [식땅], 국밥 [국빱]. Học quy tắc phổ biến sau âm tắc cuối; không suy ra mọi trường hợp."
+          "body": "Sau một số 받침, phụ âm đầu sau được căng hóa: 학교 [학꾜], 식당 [식땅], 국밥 [국빱]. Học quy tắc phổ biến sau âm tắc cuối; không suy ra mọi trường hợp.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Xem công thức căng hóa và 3 ví dụ."
+            },
+            {
+              "minutes": 5,
+              "task": "Phát từng cặp từ gốc / cụm, nghe rồi lặp."
+            },
+            {
+              "minutes": 5,
+              "task": "Tự dự đoán cách đọc 국밥, 식당."
+            }
+          ]
         },
         {
           "title": "Vòm hóa 구개음화",
           "minutes": 15,
-          "body": "ㄷ/ㅌ trước tiểu từ hoặc hậu tố bắt đầu bằng 이 có thể thành ㅈ/ㅊ: 굳이 [구지], 같이 [가치], 해돋이 [해도지]. Không áp dụng máy móc mọi ㄷ+이 ở ranh giới từ."
+          "body": "ㄷ/ㅌ trước tiểu từ hoặc hậu tố bắt đầu bằng 이 có thể thành ㅈ/ㅊ: 굳이 [구지], 같이 [가치], 해돋이 [해도지]. Không áp dụng máy móc mọi ㄷ+이 ở ranh giới từ.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Đọc quy tắc ㄷ/ㅌ + 이 ở các ví dụ phù hợp."
+            },
+            {
+              "minutes": 5,
+              "task": "Nghe 같이, 굳이, 해돋이; đọc theo."
+            },
+            {
+              "minutes": 5,
+              "task": "Tự viết dạng phát âm và kiểm tra."
+            }
+          ]
         },
         {
           "title": "Mũi hóa 비음화",
           "minutes": 15,
-          "body": "ㄱ→ㅇ, ㄷ→ㄴ, ㅂ→ㅁ trước ㄴ/ㅁ trong các trường hợp điển hình: 국물 [궁물], 먹는 [멍는], 받는 [반는], 앞문 [암문], 합니다 [함니다]."
+          "body": "ㄱ→ㅇ, ㄷ→ㄴ, ㅂ→ㅁ trước ㄴ/ㅁ trong các trường hợp điển hình: 국물 [궁물], 먹는 [멍는], 받는 [반는], 앞문 [암문], 합니다 [함니다].",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Đọc 3 chuyển đổi âm cuối ㄱ/ㄷ/ㅂ."
+            },
+            {
+              "minutes": 5,
+              "task": "So sánh từ thật đứng riêng và trong cụm."
+            },
+            {
+              "minutes": 5,
+              "task": "Luyện 5 ví dụ mũi hóa và tự phân loại."
+            }
+          ]
         },
         {
           "title": "Đồng hóa ㄴ/ㄹ",
           "minutes": 15,
-          "body": "Trong các ví dụ thông dụng: 신라 [실라], 설날 [설랄]. Có ngoại lệ theo cấu tạo từ; không coi mọi ㄴㄹ là ㄹㄹ."
+          "body": "Trong các ví dụ thông dụng: 신라 [실라], 설날 [설랄]. Có ngoại lệ theo cấu tạo từ; không coi mọi ㄴㄹ là ㄹㄹ.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Nghe 신라, 설날 và các mẫu đối chiếu."
+            },
+            {
+              "minutes": 5,
+              "task": "Đọc lại từ, không thay đổi chính tả."
+            },
+            {
+              "minutes": 5,
+              "task": "Đọc câu mẫu và lật thẻ từ khó."
+            }
+          ]
         },
         {
           "title": "Nghe, luyện nói, kiểm tra",
           "minutes": 20,
-          "body": "Nghe nguyên chữ viết, thử dự đoán cách đọc trước khi xem. Đọc từng từ, sau đó đọc cụm. Phân loại hiện tượng và làm quiz."
+          "body": "Nghe nguyên chữ viết, thử dự đoán cách đọc trước khi xem. Đọc từng từ, sau đó đọc cụm. Phân loại hiện tượng và làm quiz.",
+          "steps": [
+            {
+              "minutes": 7,
+              "task": "Làm toàn bộ bài nghe, nghe tối đa 3 lượt/câu."
+            },
+            {
+              "minutes": 6,
+              "task": "Làm bài phát âm và ghi âm 5 từ/câu."
+            },
+            {
+              "minutes": 7,
+              "task": "Làm quiz, chữa lỗi và ghi chú."
+            }
+          ]
         }
       ],
       "vocab": [
@@ -994,6 +2043,30 @@
           "vi": "Làm (trang trọng)",
           "prompt": "Ghi cách đọc.",
           "answer": "[함니다]"
+        },
+        {
+          "ko": "식당",
+          "vi": "Nhà hàng",
+          "prompt": "Ghi cách đọc.",
+          "answer": "[식땅]"
+        },
+        {
+          "ko": "먹는",
+          "vi": "Ăn (định ngữ)",
+          "prompt": "Ghi cách đọc.",
+          "answer": "[멍는]"
+        },
+        {
+          "ko": "설날",
+          "vi": "Tết Hàn",
+          "prompt": "Ghi cách đọc.",
+          "answer": "[설랄]"
+        },
+        {
+          "ko": "같이 가요.",
+          "vi": "Đi cùng nhé.",
+          "prompt": "Dịch câu nghe được.",
+          "answer": "Đi cùng nhé."
         }
       ],
       "practice": [
@@ -1026,6 +2099,36 @@
           "prompt": "Viết chính tả từ có nghĩa 'trường học', đọc 학꾜.",
           "answer": "학교",
           "note": "Không viết theo dạng biến âm."
+        },
+        {
+          "prompt": "국밥 đọc?",
+          "answer": "[국빱]",
+          "note": "Căng hóa."
+        },
+        {
+          "prompt": "받는 đọc?",
+          "answer": "[반는]",
+          "note": "Mũi hóa ㄷ → ㄴ."
+        },
+        {
+          "prompt": "해돋이 đọc?",
+          "answer": "[해도지]",
+          "note": "Vòm hóa."
+        },
+        {
+          "prompt": "한라산 đọc?",
+          "answer": "[할라산]",
+          "note": "Đồng hóa."
+        },
+        {
+          "prompt": "감사합니다 đọc?",
+          "answer": "[감사함니다]",
+          "note": "Mũi hóa."
+        },
+        {
+          "prompt": "같이 가요: xác định biến âm.",
+          "answer": "같이 [가치]",
+          "note": "Vòm hóa."
         }
       ],
       "speaking": [
@@ -1100,7 +2203,195 @@
           "answer": 1,
           "explanation": "설날 [설랄].",
           "audio": "설날"
+        },
+        {
+          "prompt": "식당 đọc?",
+          "options": [
+            "식땅",
+            "식당 (không đổi)",
+            "신당",
+            "시당"
+          ],
+          "answer": 0,
+          "explanation": "Căng hóa."
+        },
+        {
+          "prompt": "굳이 đọc?",
+          "options": [
+            "구디",
+            "구지",
+            "구티",
+            "굳이 (không đổi)"
+          ],
+          "answer": 1,
+          "explanation": "Vòm hóa."
+        },
+        {
+          "prompt": "앞문 đọc?",
+          "options": [
+            "압문",
+            "안문",
+            "암문",
+            "아문"
+          ],
+          "answer": 2,
+          "explanation": "Mũi hóa."
+        },
+        {
+          "prompt": "Nghe và chọn nghĩa.",
+          "options": [
+            "Đi cùng",
+            "Trường",
+            "Canh",
+            "Nhà hàng"
+          ],
+          "answer": 3,
+          "explanation": "식당.",
+          "audio": "식당"
         }
+      ],
+      "comparisons": [
+        {
+          "title": "Căng hóa — 경음화",
+          "tip": "Nghe 국 riêng rồi 국밥, chú ý ㅂ thành ㅃ; 식 và 식당 tương tự.",
+          "items": [
+            {
+              "ko": "국",
+              "vi": "Canh",
+              "detail": "[국]"
+            },
+            {
+              "ko": "국밥",
+              "vi": "Cơm canh",
+              "detail": "[국빱]"
+            },
+            {
+              "ko": "식당",
+              "vi": "Nhà hàng",
+              "detail": "[식땅]"
+            },
+            {
+              "ko": "학교",
+              "vi": "Trường",
+              "detail": "[학꾜]"
+            }
+          ]
+        },
+        {
+          "title": "Vòm hóa — 구개음화",
+          "tip": "Nghe chữ gốc và đọc theo dạng chuẩn; không viết lại chính tả thành âm đọc.",
+          "items": [
+            {
+              "ko": "같다",
+              "vi": "Giống",
+              "detail": "[갇따]"
+            },
+            {
+              "ko": "같이",
+              "vi": "Cùng nhau",
+              "detail": "[가치]"
+            },
+            {
+              "ko": "굳이",
+              "vi": "Nhất thiết",
+              "detail": "[구지]"
+            },
+            {
+              "ko": "해돋이",
+              "vi": "Mặt trời mọc",
+              "detail": "[해도지]"
+            }
+          ]
+        },
+        {
+          "title": "Mũi hóa — 비음화",
+          "tip": "So sánh 국/국물, 앞/앞문; đặt tay gần mũi để cảm nhận âm mũi.",
+          "items": [
+            {
+              "ko": "국",
+              "vi": "Canh",
+              "detail": "[국]"
+            },
+            {
+              "ko": "국물",
+              "vi": "Nước canh",
+              "detail": "[궁물]"
+            },
+            {
+              "ko": "앞",
+              "vi": "Phía trước",
+              "detail": "[압]"
+            },
+            {
+              "ko": "앞문",
+              "vi": "Cửa trước",
+              "detail": "[암문]"
+            },
+            {
+              "ko": "먹는",
+              "vi": "Ăn (định ngữ)",
+              "detail": "[멍는]"
+            },
+            {
+              "ko": "합니다",
+              "vi": "Làm (trang trọng)",
+              "detail": "[함니다]"
+            }
+          ]
+        },
+        {
+          "title": "Đồng hóa ㄴ/ㄹ",
+          "tip": "Nghe hai từ; chú ý ㄹ kéo liền. Đây là các mẫu chuẩn thường gặp.",
+          "items": [
+            {
+              "ko": "신라",
+              "vi": "Silla",
+              "detail": "[실라]"
+            },
+            {
+              "ko": "설날",
+              "vi": "Tết âm lịch",
+              "detail": "[설랄]"
+            },
+            {
+              "ko": "한라산",
+              "vi": "Núi Hallasan",
+              "detail": "[할라산]"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "ko": "학교에 가요.",
+          "vi": "Tôi đi đến trường.",
+          "note": "학교 [학꾜]."
+        },
+        {
+          "ko": "같이 가요.",
+          "vi": "Đi cùng nhé.",
+          "note": "같이 [가치]."
+        },
+        {
+          "ko": "국물이 맛있어요.",
+          "vi": "Nước canh ngon.",
+          "note": "국물 [궁물]; 맛있어요 có biến thể phát âm."
+        },
+        {
+          "ko": "식당에 가요.",
+          "vi": "Tôi đi đến nhà hàng.",
+          "note": "식당 [식땅]."
+        },
+        {
+          "ko": "감사합니다.",
+          "vi": "Cảm ơn.",
+          "note": "[감사함니다]."
+        }
+      ],
+      "application": [
+        "Tình huống đi học, ăn tại nhà hàng, rủ bạn đi cùng. Đọc 3 câu mẫu tự nhiên.",
+        "Tự dự đoán cách phát âm trước khi bấm nghe; nói tên hiện tượng.",
+        "Tự kiểm: giải thích 4 nhóm biến âm, đọc đúng theo mẫu 5/6 từ đã chọn."
       ]
     },
     {
@@ -1120,32 +2411,112 @@
         {
           "title": "Chào hỏi",
           "minutes": 10,
-          "body": "안녕하세요 là lời chào lịch sự thông dụng. 안녕 dùng với bạn thân hoặc người nhỏ tuổi trong quan hệ phù hợp. 처음 뵙겠습니다 là lời chào trang trọng khi gặp lần đầu."
+          "body": "안녕하세요 là lời chào lịch sự thông dụng. 안녕 dùng với bạn thân hoặc người nhỏ tuổi trong quan hệ phù hợp. 처음 뵙겠습니다 là lời chào trang trọng khi gặp lần đầu.",
+          "steps": [
+            {
+              "minutes": 4,
+              "task": "Nghe 3 lời chào, chú ý vai và quan hệ."
+            },
+            {
+              "minutes": 6,
+              "task": "Đọc và đóng vai gặp người quen, người lạ và lần đầu trang trọng."
+            }
+          ]
         },
         {
           "title": "Cảm ơn và xin lỗi",
           "minutes": 15,
-          "body": "감사합니다 trang trọng, 고마워요 lịch sự thân thiện. 죄송합니다 trang trọng, 미안해요 nhẹ và thân thiện hơn; quan hệ và tình huống quyết định mức phù hợp."
+          "body": "감사합니다 trang trọng, 고마워요 lịch sự thân thiện. 죄송합니다 trang trọng, 미안해요 nhẹ và thân thiện hơn; quan hệ và tình huống quyết định mức phù hợp.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Nghe cặp 감사합니다/고마워요, 죄송합니다/미안해요."
+            },
+            {
+              "minutes": 5,
+              "task": "Luyện phản hồi 괜찮아요 và cảm ơn theo ngữ cảnh."
+            },
+            {
+              "minutes": 5,
+              "task": "Dịch các tình huống xin lỗi và cảm ơn."
+            }
+          ]
         },
         {
           "title": "Tạm biệt đúng vai",
           "minutes": 15,
-          "body": "안녕히 가세요 nói với người rời đi; 안녕히 계세요 nói với người ở lại. Nếu cả hai rời đi, thường dùng 안녕히 가세요 hoặc lời chào phù hợp. 또 봐요 là hẹn gặp lại."
+          "body": "안녕히 가세요 nói với người rời đi; 안녕히 계세요 nói với người ở lại. Nếu cả hai rời đi, thường dùng 안녕히 가세요 hoặc lời chào phù hợp. 또 봐요 là hẹn gặp lại.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Xem sơ đồ ai đi / ai ở lại."
+            },
+            {
+              "minutes": 5,
+              "task": "Nghe 가세요/계세요 và nói theo hai vai."
+            },
+            {
+              "minutes": 5,
+              "task": "Tự chọn câu tạm biệt cho 4 tình huống."
+            }
+          ]
         },
         {
           "title": "Mức độ lịch sự",
           "minutes": 15,
-          "body": "해요체: 안녕하세요, 고마워요, 괜찮아요; 하십시오체: 감사합니다, 죄송합니다, 처음 뵙겠습니다. Học như cụm trước, quy tắc chia động từ chi tiết học ngày sau. Không dùng 반말 mặc định với người lạ."
+          "body": "해요체: 안녕하세요, 고마워요, 괜찮아요; 하십시오체: 감사합니다, 죄송합니다, 처음 뵙겠습니다. Học như cụm trước, quy tắc chia động từ chi tiết học ngày sau. Không dùng 반말 mặc định với người lạ.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "So sánh 해요체, 하십시오체, 반말 nhận diện."
+            },
+            {
+              "minutes": 5,
+              "task": "Đọc từ vựng và 6 ví dụ ngắn."
+            },
+            {
+              "minutes": 5,
+              "task": "Tự thay đổi lời chào theo quan hệ; không dùng 반말 với người lạ."
+            }
+          ]
         },
         {
           "title": "Hội thoại theo vai",
           "minutes": 15,
-          "body": "Nghe hội thoại, che bản dịch, đọc cả hai vai. Đổi tình huống: ở quán cà phê, gặp hàng xóm, hỏi người lạ."
+          "body": "Nghe hội thoại, che bản dịch, đọc cả hai vai. Đổi tình huống: ở quán cà phê, gặp hàng xóm, hỏi người lạ.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Nghe từng đoạn hội thoại không nhìn bản dịch."
+            },
+            {
+              "minutes": 5,
+              "task": "Đọc toàn bộ từng vai và đổi vai."
+            },
+            {
+              "minutes": 5,
+              "task": "Thực hành tình huống mới ở tiệm hoặc ngoài đường."
+            }
+          ]
         },
         {
           "title": "Dịch, nói và kiểm tra",
           "minutes": 20,
-          "body": "Dịch 6 lời chào theo ngữ cảnh, thực hành hội thoại 4 lượt, ghi âm, làm quiz."
+          "body": "Dịch 6 lời chào theo ngữ cảnh, thực hành hội thoại 4 lượt, ghi âm, làm quiz.",
+          "steps": [
+            {
+              "minutes": 7,
+              "task": "Làm bài nghe và dịch còn lại."
+            },
+            {
+              "minutes": 6,
+              "task": "Ghi âm hội thoại 30–60 giây; nghe lại."
+            },
+            {
+              "minutes": 7,
+              "task": "Làm quiz và sửa lỗi."
+            }
+          ]
         }
       ],
       "vocab": [
@@ -1295,6 +2666,30 @@
           "vi": "Cảm ơn",
           "prompt": "Cách nói thân mật hay lịch sự thân thiện?",
           "answer": "Lịch sự thân thiện"
+        },
+        {
+          "ko": "처음 뵙겠습니다",
+          "vi": "Hân hạnh gặp lần đầu",
+          "prompt": "Dùng khi nào?",
+          "answer": "Gặp lần đầu trang trọng."
+        },
+        {
+          "ko": "안녕히 가세요",
+          "vi": "Tạm biệt người đi",
+          "prompt": "Người nghe đi hay ở?",
+          "answer": "Đi."
+        },
+        {
+          "ko": "괜찮아요",
+          "vi": "Không sao",
+          "prompt": "Dịch cụm.",
+          "answer": "Không sao."
+        },
+        {
+          "ko": "실례합니다",
+          "vi": "Xin phép",
+          "prompt": "Dịch cụm.",
+          "answer": "Xin phép / làm phiền."
         }
       ],
       "practice": [
@@ -1332,6 +2727,36 @@
           "prompt": "Hẹn gặp lại người quen.",
           "answer": "또 봐요.",
           "note": "Lịch sự thân thiện."
+        },
+        {
+          "prompt": "Gặp lần đầu trang trọng.",
+          "answer": "처음 뵙겠습니다.",
+          "note": "Cụm cố định."
+        },
+        {
+          "prompt": "Nhờ người lạ cho qua đường (mở lời).",
+          "answer": "실례합니다.",
+          "note": "Xin phép."
+        },
+        {
+          "prompt": "Cảm ơn người quen lịch sự thân thiện.",
+          "answer": "고마워요.",
+          "note": "Có thể dùng 감사합니다 tùy hoàn cảnh."
+        },
+        {
+          "prompt": "Xin lỗi người quen lịch sự thân thiện.",
+          "answer": "미안해요.",
+          "note": "Trang trọng hơn: 죄송합니다."
+        },
+        {
+          "prompt": "Bạn ở nhà, khách ra về.",
+          "answer": "안녕히 가세요.",
+          "note": "Nói với người đi."
+        },
+        {
+          "prompt": "Khách rời nhà bạn, họ nói gì với bạn?",
+          "answer": "안녕히 계세요.",
+          "note": "Nói với người ở."
         }
       ],
       "speaking": [
@@ -1406,7 +2831,159 @@
           ],
           "answer": 1,
           "explanation": "처음 뵙겠습니다."
+        },
+        {
+          "prompt": "Nói với bạn thân đã thống nhất dùng 반말?",
+          "options": [
+            "안녕",
+            "처음 뵙겠습니다",
+            "죄송합니다",
+            "안녕히 계세요"
+          ],
+          "answer": 0,
+          "explanation": "안녕 thân mật."
+        },
+        {
+          "prompt": "Mở lời xin phép người lạ?",
+          "options": [
+            "또 봐요",
+            "실례합니다",
+            "아니요",
+            "고마워"
+          ],
+          "answer": 1,
+          "explanation": "실례합니다."
+        },
+        {
+          "prompt": "Nghe: người nói có ý gì?",
+          "options": [
+            "Xin lỗi",
+            "Cảm ơn",
+            "Không sao",
+            "Hẹn gặp lại"
+          ],
+          "answer": 3,
+          "explanation": "또 봐요.",
+          "audio": "또 봐요"
+        },
+        {
+          "prompt": "Bạn ở lại, khách rời nhà?",
+          "options": [
+            "안녕히 계세요",
+            "안녕히 가세요",
+            "아니요",
+            "처음 뵙겠습니다"
+          ],
+          "answer": 1,
+          "explanation": "가세요 nói với người đi."
         }
+      ],
+      "comparisons": [
+        {
+          "title": "Cùng ý, khác quan hệ",
+          "tip": "Nghe từng lời chào và tự xác định quan hệ phù hợp.",
+          "items": [
+            {
+              "ko": "안녕",
+              "vi": "Chào bạn thân",
+              "detail": "반말"
+            },
+            {
+              "ko": "안녕하세요",
+              "vi": "Xin chào",
+              "detail": "해요체"
+            },
+            {
+              "ko": "처음 뵙겠습니다",
+              "vi": "Rất hân hạnh lần đầu",
+              "detail": "하십시오체"
+            }
+          ]
+        },
+        {
+          "title": "Cảm ơn và xin lỗi",
+          "tip": "Không chỉ nhớ nghĩa; chọn mức lịch sự theo người nghe.",
+          "items": [
+            {
+              "ko": "고마워요",
+              "vi": "Cảm ơn",
+              "detail": "Lịch sự thân thiện"
+            },
+            {
+              "ko": "감사합니다",
+              "vi": "Cảm ơn",
+              "detail": "Trang trọng"
+            },
+            {
+              "ko": "미안해요",
+              "vi": "Xin lỗi",
+              "detail": "Lịch sự thân thiện"
+            },
+            {
+              "ko": "죄송합니다",
+              "vi": "Xin lỗi",
+              "detail": "Trang trọng"
+            }
+          ]
+        },
+        {
+          "title": "Ai đi, ai ở?",
+          "tip": "Người nghe đi → 가세요; người nghe ở lại → 계세요. Đổi vai và nói lại.",
+          "items": [
+            {
+              "ko": "안녕히 가세요",
+              "vi": "Tạm biệt người đi",
+              "detail": "가다 = đi"
+            },
+            {
+              "ko": "안녕히 계세요",
+              "vi": "Tạm biệt người ở",
+              "detail": "계시다 = ở (kính ngữ)"
+            },
+            {
+              "ko": "또 봐요",
+              "vi": "Hẹn gặp lại",
+              "detail": "Lịch sự thân thiện"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "ko": "안녕하세요. 처음 뵙겠습니다.",
+          "vi": "Xin chào. Rất hân hạnh gặp lần đầu.",
+          "note": "Lời chào trang trọng."
+        },
+        {
+          "ko": "고마워요. 정말 고마워요.",
+          "vi": "Cảm ơn. Thật sự cảm ơn.",
+          "note": "정말 = thật sự; cụm mở rộng."
+        },
+        {
+          "ko": "죄송합니다. — 괜찮아요.",
+          "vi": "Xin lỗi. — Không sao.",
+          "note": "Nghe và đổi vai."
+        },
+        {
+          "ko": "실례합니다. 커피 주세요.",
+          "vi": "Xin phép. Cho tôi cà phê.",
+          "note": "Mở lời lịch sự khi cần."
+        },
+        {
+          "ko": "안녕히 계세요. 또 봐요.",
+          "vi": "Tạm biệt. Hẹn gặp lại.",
+          "note": "Bạn là người đi, đối phương ở lại."
+        },
+        {
+          "ko": "네, 여기 있습니다.",
+          "vi": "Vâng, của bạn đây.",
+          "note": "Câu nhân viên đưa đồ; cụm học trước."
+        }
+      ],
+      "application": [
+        "Bạn bước vào quán cà phê: chào, gọi món, cảm ơn, tạm biệt; đọc cả hai vai.",
+        "Bạn vô tình va vào người lạ: xin lỗi, nghe đáp lại; đổi vai.",
+        "Tự kiểm: chọn đúng 가세요/계세요 trong 4 tình huống, tự nói ít nhất 5 lời chào."
       ]
     },
     {
@@ -1426,32 +3003,112 @@
         {
           "title": "Truy hồi Hangul",
           "minutes": 15,
-          "body": "Tự viết bảng chữ, ghép 8 âm tiết bất kỳ. Đối chiếu bảng sau khi làm."
+          "body": "Tự viết bảng chữ, ghép 8 âm tiết bất kỳ. Đối chiếu bảng sau khi làm.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Viết 19 phụ âm và 21 nguyên âm từ trí nhớ."
+            },
+            {
+              "minutes": 5,
+              "task": "Ghép 8 âm tiết và đọc bảng."
+            },
+            {
+              "minutes": 5,
+              "task": "Đối chiếu, sửa ký tự chưa nhớ."
+            }
+          ]
         },
         {
           "title": "Flashcard từ đã học",
           "minutes": 15,
-          "body": "Lật thẻ sau khi tự nói nghĩa hoặc cách đọc. Đánh dấu Cần ôn cho từ sai."
+          "body": "Lật thẻ sau khi tự nói nghĩa hoặc cách đọc. Đánh dấu Cần ôn cho từ sai.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Lật 12 thẻ ôn tập, tự nói nghĩa trước."
+            },
+            {
+              "minutes": 5,
+              "task": "Xáo trộn và nghe từ trước khi nhìn."
+            },
+            {
+              "minutes": 5,
+              "task": "Ôn lại các thẻ sai, đánh dấu cần ôn."
+            }
+          ]
         },
         {
           "title": "Nghe và chép",
           "minutes": 15,
-          "body": "Nghe 6 mẫu trong Listening. Không bật transcript trước lần nghe đầu."
+          "body": "Nghe 6 mẫu trong Listening. Không bật transcript trước lần nghe đầu.",
+          "steps": [
+            {
+              "minutes": 8,
+              "task": "Nghe và chép 6 mẫu đầu, không nhìn đáp án."
+            },
+            {
+              "minutes": 7,
+              "task": "Nghe các mẫu còn lại, chữa lỗi rồi đọc theo."
+            }
+          ]
         },
         {
           "title": "Đọc và biến âm",
           "minutes": 15,
-          "body": "Đọc từ trong danh sách ôn, giải thích 5 biến âm. So sánh chính tả và phát âm."
+          "body": "Đọc từ trong danh sách ôn, giải thích 5 biến âm. So sánh chính tả và phát âm.",
+          "steps": [
+            {
+              "minutes": 5,
+              "task": "Ôn 7 nhóm âm cuối bằng từ thật."
+            },
+            {
+              "minutes": 5,
+              "task": "Đọc các cặp nối âm và biến âm."
+            },
+            {
+              "minutes": 5,
+              "task": "Giải thích 4 hiện tượng bằng lời của mình."
+            }
+          ]
         },
         {
           "title": "Dịch và hội thoại",
           "minutes": 15,
-          "body": "Dịch lời chào theo ngữ cảnh; thực hành 2 vai trong hội thoại. Ghi âm nếu thiết bị hỗ trợ."
+          "body": "Dịch lời chào theo ngữ cảnh; thực hành 2 vai trong hội thoại. Ghi âm nếu thiết bị hỗ trợ.",
+          "steps": [
+            {
+              "minutes": 7,
+              "task": "Làm các bài viết/dịch tình huống."
+            },
+            {
+              "minutes": 4,
+              "task": "Đóng hai vai trong hội thoại và đổi lời chào."
+            },
+            {
+              "minutes": 4,
+              "task": "Ghi âm tự nói 30–60 giây."
+            }
+          ]
         },
         {
           "title": "Mini assessment",
           "minutes": 15,
-          "body": "Làm 12 câu quiz, mục tiêu ≥ 75% (9/12). Ôn lại phần sai, ghi chú tự đánh giá. Đây không phải đề TOPIK chính thức."
+          "body": "Làm 16 câu quiz, mục tiêu ≥75% (12/16). Ôn lỗi và lập kế hoạch. Đây là đánh giá nội bộ, không phải đề TOPIK.",
+          "steps": [
+            {
+              "minutes": 9,
+              "task": "Làm quiz không nhìn bài."
+            },
+            {
+              "minutes": 4,
+              "task": "Sửa và phân loại lỗi chữ/âm/ngữ cảnh."
+            },
+            {
+              "minutes": 2,
+              "task": "Ghi mục tiêu ôn và hoàn thành nếu đạt ≥75%."
+            }
+          ]
         }
       ],
       "charts": [
@@ -1648,6 +3305,30 @@
           "vi": "Xin lỗi",
           "prompt": "Dịch lời nói.",
           "answer": "Xin lỗi"
+        },
+        {
+          "ko": "의자",
+          "vi": "Ghế",
+          "prompt": "Chép từ.",
+          "answer": "의자"
+        },
+        {
+          "ko": "밥을",
+          "vi": "Cơm (tân ngữ)",
+          "prompt": "Chép chính tả.",
+          "answer": "밥을"
+        },
+        {
+          "ko": "합니다",
+          "vi": "Làm",
+          "prompt": "Ghi cách đọc.",
+          "answer": "[함니다]"
+        },
+        {
+          "ko": "안녕히 계세요",
+          "vi": "Tạm biệt người ở lại",
+          "prompt": "Người nghe ở hay đi?",
+          "answer": "Ở lại."
         }
       ],
       "practice": [
@@ -1690,6 +3371,36 @@
           "prompt": "Dịch 또 봐요.",
           "answer": "Hẹn gặp lại.",
           "note": "Lịch sự thân thiện."
+        },
+        {
+          "prompt": "ㅗ + ㅏ tạo nguyên âm gì?",
+          "answer": "ㅘ",
+          "note": "wa."
+        },
+        {
+          "prompt": "Viết từ 'ghế'.",
+          "answer": "의자",
+          "note": "ㅢ đầu từ."
+        },
+        {
+          "prompt": "책을 đọc?",
+          "answer": "[채글]",
+          "note": "Nối âm."
+        },
+        {
+          "prompt": "합니다 đọc?",
+          "answer": "[함니다]",
+          "note": "Mũi hóa."
+        },
+        {
+          "prompt": "Gặp người lạ ở tiệm: mở lời.",
+          "answer": "실례합니다.",
+          "note": "Xin phép."
+        },
+        {
+          "prompt": "Cảm ơn rồi tạm biệt người ở lại.",
+          "answer": "감사합니다. 안녕히 계세요.",
+          "note": "Hai cụm lịch sự."
         }
       ],
       "speaking": [
@@ -1830,7 +3541,194 @@
           ],
           "answer": 1,
           "explanation": "안녕하세요."
+        },
+        {
+          "prompt": "ㅏ/ㅑ khác nhau chủ yếu?",
+          "options": [
+            "Có âm lướt y ở ㅑ",
+            "ㅑ là phụ âm",
+            "ㅏ là âm cuối",
+            "Không có khác biệt"
+          ],
+          "answer": 0,
+          "explanation": "ㅑ có âm lướt y."
+        },
+        {
+          "prompt": "책을 đọc?",
+          "options": [
+            "책을 không nối",
+            "채글",
+            "채을",
+            "챙을"
+          ],
+          "answer": 1,
+          "explanation": "Nối âm."
+        },
+        {
+          "prompt": "Nghe và chọn ý.",
+          "options": [
+            "Xin lỗi",
+            "Chào",
+            "Cảm ơn",
+            "Không"
+          ],
+          "answer": 0,
+          "explanation": "죄송합니다.",
+          "audio": "죄송합니다"
+        },
+        {
+          "prompt": "Bạn ra khỏi quán, nhân viên ở lại?",
+          "options": [
+            "안녕히 가세요",
+            "안녕히 계세요",
+            "안녕",
+            "아니요"
+          ],
+          "answer": 1,
+          "explanation": "계세요 dành cho người ở lại."
         }
+      ],
+      "comparisons": [
+        {
+          "title": "Ôn cặp âm nền tảng",
+          "tip": "Nghe lần lượt, che chữ khi luyện lượt hai. Tự đánh giá thay vì phân biệt bằng TTS tuyệt đối.",
+          "items": [
+            {
+              "ko": "어",
+              "vi": "eo",
+              "detail": "ㅓ"
+            },
+            {
+              "ko": "오",
+              "vi": "o",
+              "detail": "ㅗ"
+            },
+            {
+              "ko": "으",
+              "vi": "eu",
+              "detail": "ㅡ"
+            },
+            {
+              "ko": "우",
+              "vi": "u",
+              "detail": "ㅜ"
+            },
+            {
+              "ko": "가",
+              "vi": "ga",
+              "detail": "Thường"
+            },
+            {
+              "ko": "카",
+              "vi": "ka",
+              "detail": "Bật hơi"
+            },
+            {
+              "ko": "까",
+              "vi": "kka",
+              "detail": "Căng"
+            }
+          ]
+        },
+        {
+          "title": "Ôn nối âm và biến âm",
+          "tip": "Đọc theo chữ gốc, tự nêu cách phát âm rồi đối chiếu.",
+          "items": [
+            {
+              "ko": "밥을",
+              "vi": "Cơm",
+              "detail": "[바블]"
+            },
+            {
+              "ko": "한국어",
+              "vi": "Tiếng Hàn",
+              "detail": "[한구거]"
+            },
+            {
+              "ko": "학교",
+              "vi": "Trường",
+              "detail": "[학꾜]"
+            },
+            {
+              "ko": "같이",
+              "vi": "Cùng nhau",
+              "detail": "[가치]"
+            },
+            {
+              "ko": "국물",
+              "vi": "Nước canh",
+              "detail": "[궁물]"
+            },
+            {
+              "ko": "신라",
+              "vi": "Silla",
+              "detail": "[실라]"
+            }
+          ]
+        },
+        {
+          "title": "Ôn lời chào theo vai",
+          "tip": "Tự nói một câu phù hợp trước khi nghe mẫu.",
+          "items": [
+            {
+              "ko": "안녕하세요",
+              "vi": "Gặp người mới",
+              "detail": "Chào"
+            },
+            {
+              "ko": "죄송합니다",
+              "vi": "Vô tình làm phiền",
+              "detail": "Xin lỗi"
+            },
+            {
+              "ko": "괜찮아요",
+              "vi": "Đáp lời xin lỗi",
+              "detail": "Không sao"
+            },
+            {
+              "ko": "안녕히 계세요",
+              "vi": "Bạn đi, họ ở",
+              "detail": "Tạm biệt"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "ko": "커피 주세요.",
+          "vi": "Cho tôi cà phê.",
+          "note": "Tập gọi món như một cụm."
+        },
+        {
+          "ko": "밥을 먹어요.",
+          "vi": "Tôi ăn cơm.",
+          "note": "Ôn nối âm."
+        },
+        {
+          "ko": "학교에 가요.",
+          "vi": "Tôi đi đến trường.",
+          "note": "Ôn căng hóa."
+        },
+        {
+          "ko": "같이 가요.",
+          "vi": "Đi cùng nhé.",
+          "note": "Ôn vòm hóa."
+        },
+        {
+          "ko": "감사합니다. 안녕히 계세요.",
+          "vi": "Cảm ơn. Tạm biệt.",
+          "note": "Tình huống rời cửa hàng."
+        },
+        {
+          "ko": "죄송합니다. — 괜찮아요.",
+          "vi": "Xin lỗi. — Không sao.",
+          "note": "Ôn phản hồi lịch sự."
+        }
+      ],
+      "application": [
+        "Không xem bài cũ: tự viết bảng Hangul rồi kiểm tra.",
+        "Tình huống gặp người mới, xin lỗi và rời quán: nói 3 đoạn hội thoại nhỏ.",
+        "Tự kiểm: quiz ≥75%, xác định 3 lỗi cần ôn; lặp lại nhóm âm khó trước Day 007."
       ]
     }
   ]
