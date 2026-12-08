@@ -18,7 +18,7 @@ let saved=JSON.stringify({done:{1:true},notes:{1:"keep"},scores:{1:{correct:9,to
 const storage={getItem:()=>saved,setItem:(k,v)=>{saved=v}};
 let calls=[],fail=false;
 const fetch=async p=>{p=p.split("?")[0];calls.push(p);if(fail&&p==="data/lessons-007-012.json")return {ok:false,status:503};try{const j=JSON.parse(read(p));return {ok:true,json:async()=>j}}catch{return {ok:false,status:404}}};
-const app=new Function("document","window","location","localStorage","fetch",read("assets/app.js").replace(/\ninit\(\);\s*$/,"\nreturn {init,refresh,loadBatch,sectionCount,clean};"))(doc,win,loc,storage,fetch);
+const app=new Function("document","window","location","localStorage","fetch",read("assets/app.js").replace(/\ninit\(\);\s*$/,"\nreturn {init,refresh,loadBatch,sectionCount,clean,quizPass,setBatch:i=>skillBatch=i,setMonth:i=>month=i,skillGroups};"))(doc,win,loc,storage,fetch);
 await app.init();
 assert.ok(node("#main").innerHTML.includes("오늘의 학습"));
 assert.ok(!calls.some(p=>p.includes("lessons-")));
@@ -73,3 +73,13 @@ assert.equal((roadmap.match(/class="roadmap-stat-icon"/g)||[]).length,4);
 assert.ok(roadmap.includes('class="roadmap-month-themes"')&&roadmap.includes('30 bài đã phát hành'));
 loc.hash="#home";await app.refresh();assert.ok(!node("#main").innerHTML.includes('class="roadmap-hero"'));
 console.log("Roadmap header refresh: passed.");
+
+const idx=JSON.parse(read("data/published-index.json"));
+const allDays=idx.batches.flatMap(b=>JSON.parse(read(b.path)).lessons);
+function inspectRoute(label){const h=node("#main").innerHTML;assert.ok(h.length>500&&!h.includes("Chưa tải được nhóm bài")&&!h.includes("Bài học chưa phát hành"),label);const ids=[...h.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length,label+" duplicate HTML IDs");return h}
+for(const d of allDays){loc.hash="#day-"+String(d.day).padStart(3,"0");await app.refresh();const h=inspectRoute(loc.hash);assert.ok(h.includes('id="quizform"')&&h.includes('id="section-progress-label"'));assert.equal(app.quizPass(d,{correct:Math.ceil(d.quiz.length*.75),total:d.quiz.length,version:d.quizVersion||1}),true);assert.equal(app.quizPass(d,{correct:Math.ceil(d.quiz.length*.75)-1,total:d.quiz.length,version:d.quizVersion||1,pct:100}),false);assert.equal(app.quizPass(d,{correct:d.quiz.length,total:d.quiz.length+1,version:d.quizVersion||1}),false);assert.equal(app.quizPass(d,{correct:d.quiz.length,total:d.quiz.length,version:(d.quizVersion||1)+1}),false);}
+for(let i=0;i<idx.batches.length;i++){app.setBatch(i);for(const g of app.skillGroups.filter(g=>!["vocab","topics"].includes(g.id))){loc.hash="#skill-"+g.id;await app.refresh();inspectRoute(loc.hash+" batch "+i)}}
+for(let i=1;i<=6;i++){app.setMonth(i);loc.hash="#roadmap";await app.refresh();const h=inspectRoute(loc.hash+" month "+i);assert.equal((h.match(/class="day cycle-tone-/g)||[]).length,30);assert.ok(!h.includes("skill-hub"));}
+assert.throws(()=>B.restore({done:{},notes:{},scores:{1:{correct:1,total:10,pct:100}}},app.clean(),L));
+assert.equal(B.restore({done:{},notes:{},scores:{1:{correct:2,total:3,pct:67}}},app.clean(),L).scores[1].pct,67);
+console.log("Full coverage:",allDays.length,"lessons,",idx.batches.length*6,"batch-specific skill routes, 6 roadmap months; threshold and backup guards passed.");
