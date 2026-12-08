@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "phase-3b.2",
   "pronunciationNote": "Phiên âm Latin tách âm tiết dựa trên RR và cách đọc Hangul đại diện; biến âm ranh giới từ có thể thay đổi theo nhịp nói. Không thay chính tả gốc khi viết.",
   "lessons": [
@@ -35,7 +35,7 @@
           "id": "g37-1",
           "pattern": "V-는 N",
           "title": "Định ngữ động từ hiện tại",
-          "rule": "Gắn -는 vào gốc động từ chỉ hành động hiện tại/thói quen. Gốc ㄹ bỏ ㄹ: 만들다 → 만드는. 입다 → 입는 [임는].",
+          "rule": "Gắn -는 vào gốc động từ chỉ hành động hiện tại/thói quen. Gốc ㄹ bỏ ㄹ: 만들다 → 만드는. 입다 → 입는 [임는]. 있다/없다 dùng 있는/없는 khi bổ nghĩa danh từ; định ngữ quá khứ và tương lai sẽ học sau.",
           "examples": [
             {
               "ko": "제가 자주 입는 옷이에요.",
@@ -64,7 +64,7 @@
           "id": "g37-2",
           "pattern": "A-(으)ㄴ N",
           "title": "Định ngữ tính từ",
-          "rule": "Có 받침 + 은, không 받침 + ㄴ; gốc ㄹ bỏ ㄹ; ㅂ bất quy tắc → 운. So sánh 입는 옷 (đồ đang/thường mặc) với 편한 옷 (đồ thoải mái).",
+          "rule": "Có 받침 + 은, không 받침 + ㄴ; gốc ㄹ bỏ ㄹ; ㅂ bất quy tắc → 운. So sánh 입는 옷 (đồ đang/thường mặc) với 편한 옷 (đồ thoải mái). Ví dụ 받침 ㄹ không giữ lại trước ㄴ: 길다 → 긴. 짧다 có 받침 kép ㄼ, giữ chính tả 짧은.",
           "examples": [
             {
               "ko": "편한 바지를 사고 싶어요.",
@@ -307,7 +307,7 @@
           "pos": "Danh từ",
           "form": "재킷을 [재키슬]",
           "note": "재킷을 입다",
-          "change": "ㅅ cuối đọc t",
+          "change": "ㅅ cuối đọc t; 재킷을 [재키슬].",
           "review": false
         },
         {
@@ -1082,88 +1082,88 @@
           "prompt": "길다 + định ngữ tính từ?",
           "options": [
             "길은",
-            "긴",
             "길는",
+            "긴",
             "길어요"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "ㄹ lược."
         },
         {
           "prompt": "짧다 + N?",
           "options": [
-            "짧은 치마",
+            "짧다 치마",
             "짧는 치마",
             "짧아요 치마",
-            "짧다 치마"
+            "짧은 치마"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "Có 받침 + 은."
         },
         {
           "prompt": "사진처럼 nghĩa?",
           "options": [
-            "Trước ảnh",
             "Như ảnh",
+            "Trước ảnh",
             "Sau ảnh",
             "Ảnh nào"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "처럼 = như."
         },
         {
           "prompt": "신발 đi với?",
           "options": [
             "입다",
-            "먹다",
             "신다",
+            "먹다",
             "읽다"
           ],
-          "answer": 2,
+          "answer": 1,
           "explanation": "신발을 신다."
         },
         {
           "prompt": "어울리다 nghĩa?",
           "options": [
-            "Hợp với",
-            "Đổi hàng",
             "Nặng",
+            "Đổi hàng",
+            "Hợp với",
             "Nhuộm"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "잘 어울려요."
         },
         {
           "prompt": "만들다 + 는?",
           "options": [
             "만들는",
-            "만드는",
+            "만들어요",
             "만든다",
-            "만들어요"
+            "만드는"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "ㄹ lược."
         },
         {
           "prompt": "단정한 옷 nghĩa?",
           "options": [
-            "Đồ ngắn",
             "Đồ chỉnh tề",
+            "Đồ ngắn",
             "Đồ đắt",
             "Đồ tối"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "단정하다."
         },
         {
           "prompt": "Nghe đồ muốn mua.",
           "options": [
-            "Quần dài",
             "Váy ngắn",
+            "Quần dài",
             "Áo khoác",
             "Giày trắng"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "긴 바지.",
           "audio": "긴 바지를 사고 싶어요."
         },
@@ -1171,11 +1171,11 @@
           "prompt": "입는 cách đọc?",
           "options": [
             "입는",
-            "임는",
             "이브는",
+            "임는",
             "인는"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Mũi hóa."
         }
       ],
@@ -1639,7 +1639,7 @@
           "guide": "dak-tta",
           "pron": "dak-tta",
           "pos": "Động từ",
-          "form": "닦아요 [다까요] / 닦기",
+          "form": "닦아요 [다까요] / 닦기 [닥끼] / 닦은 [다끈]",
           "note": "얼굴을 닦다",
           "change": "ㄲ cuối đọc k; căng hóa",
           "review": false
@@ -2309,66 +2309,66 @@
           "prompt": "외출하다 + trước khi?",
           "options": [
             "외출한 전에",
-            "외출하기 전에",
             "외출하고 전에",
+            "외출하기 전에",
             "외출해 전에"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "V-기 전에."
         },
         {
           "prompt": "씻다 + sau khi?",
           "options": [
             "씻기 후에",
-            "씻은 후에",
+            "씻어요 후에",
             "씻는 후에",
-            "씻어요 후에"
+            "씻은 후에"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "V-(으)ㄴ 후에."
         },
         {
           "prompt": "바르다 hiện tại?",
           "options": [
-            "바르어요",
             "발라요",
+            "바르어요",
             "바라요",
             "발러요"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "르 bất quy tắc."
         },
         {
           "prompt": "선크림 nghĩa?",
           "options": [
-            "Kem chống nắng",
             "Sữa rửa mặt",
+            "Kem chống nắng",
             "Kem nền",
             "Dầu gội"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "선크림."
         },
         {
           "prompt": "건조하다 nghĩa?",
           "options": [
             "Ẩm",
-            "Khô",
             "Đỏ",
+            "Khô",
             "Dài"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "건조하다."
         },
         {
           "prompt": "순한 제품?",
           "options": [
             "Sản phẩm nặng",
-            "Sản phẩm dịu nhẹ",
+            "Sản phẩm mới",
             "Sản phẩm hết hàng",
-            "Sản phẩm mới"
+            "Sản phẩm dịu nhẹ"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "순하다."
         },
         {
@@ -2397,23 +2397,23 @@
           "prompt": "Nghe thứ tự.",
           "options": [
             "Thoa kem rồi rửa",
-            "Rửa mặt rồi thoa toner",
             "Ra ngoài rồi thoa",
+            "Rửa mặt rồi thoa toner",
             "Ngủ rồi rửa"
           ],
-          "answer": 1,
-          "explanation": "세안 후에 토너.",
+          "answer": 2,
+          "explanation": "Sau khi rửa mặt, thoa toner.",
           "audio": "세안 후에 토너를 발라요."
         },
         {
           "prompt": "촉촉해요 nghĩa?",
           "options": [
             "Khô",
-            "Ẩm mượt",
+            "Chật",
             "Nặng",
-            "Chật"
+            "Ẩm mượt"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "촉촉하다."
         }
       ],
@@ -3468,15 +3468,15 @@
           }
         },
         {
-          "prompt": "Sửa: 염색해요지 말아 주세요.",
-          "answer": "염색하지 말아 주세요.",
+          "prompt": "Sửa: 머리를 염색해요지 말아 주세요.",
+          "answer": "머리를 염색하지 말아 주세요.",
           "note": "Xin đừng nhuộm. · Gốc + 지 말아 주세요",
           "meta": {
-            "reading": "염새카지 마라 주세요",
-            "guide": "yeom-sae-ka-ji ma-ra ju-se-yo",
+            "reading": "머리를 염새카지 마라 주세요",
+            "guide": "meo-ri-reul yeom-sae-ka-ji ma-ra ju-se-yo",
             "pos": "Câu / cụm từ",
-            "form": "Gốc + 지 말아 주세요",
-            "change": "Bật hơi; nối ㄹ"
+            "form": "염색하다 + 지 말아 주세요",
+            "change": "Bật hơi ㄱ + ㅎ; nối ㄹ."
           }
         },
         {
@@ -3547,11 +3547,11 @@
           "prompt": "자르다 + yêu cầu?",
           "options": [
             "자르다 주세요",
-            "잘라 주세요",
+            "자르고 주세요",
             "자르세요 주세요",
-            "자르고 주세요"
+            "잘라 주세요"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "르 bất quy tắc."
         },
         {
@@ -3580,33 +3580,33 @@
           "prompt": "끝만 nghĩa?",
           "options": [
             "Cả tóc",
-            "Chỉ phần ngọn",
             "Chỉ màu",
+            "Chỉ phần ngọn",
             "Chỉ vai"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "만 = chỉ."
         },
         {
           "prompt": "갈색으로 nghĩa?",
           "options": [
-            "Màu nâu làm kết quả",
+            "Giá nâu",
             "Màu trắng",
             "Ở nhà",
-            "Giá nâu"
+            "Màu nâu làm kết quả"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "(으)로."
         },
         {
           "prompt": "어두운 색?",
           "options": [
-            "Màu sáng",
             "Màu tối",
+            "Màu sáng",
             "Màu đỏ",
             "Màu vàng"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "어둡다."
         },
         {
@@ -3623,12 +3623,12 @@
         {
           "prompt": "예약하다 nghĩa?",
           "options": [
-            "Đặt lịch",
-            "Thanh toán",
             "Tỉa tóc",
+            "Thanh toán",
+            "Đặt lịch",
             "Đi bộ"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "예약하다."
         },
         {
@@ -3636,22 +3636,22 @@
           "options": [
             "9 sáng",
             "2 chiều",
-            "4 chiều",
-            "6 chiều"
+            "6 chiều",
+            "4 chiều"
           ],
-          "answer": 2,
+          "answer": 3,
           "explanation": "오후 네 시.",
           "audio": "오후 네 시에 예약했어요."
         },
         {
           "prompt": "앞머리 cách đọc?",
           "options": [
-            "앞머리",
             "암머리",
+            "앞머리",
             "압머리",
             "안머리"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "Mũi hóa."
         }
       ],
@@ -3777,7 +3777,7 @@
           "id": "g40-2",
           "pattern": "V-(으)면 돼요",
           "title": "Chỉ cần",
-          "rule": "Gốc có 받침 trừ ㄹ + 으면; gốc nguyên âm hoặc ㄹ + 면. Diễn tả điều kiện đủ, không đồng nghĩa hoàn toàn với xin phép.",
+          "rule": "Gốc có 받침 trừ ㄹ + 으면; gốc nguyên âm hoặc ㄹ + 면. Diễn tả điều kiện đủ, không đồng nghĩa hoàn toàn với xin phép. Bất quy tắc vẫn áp dụng khi cần: 듣다 → 들으면 돼요; 만들다 → 만들면 돼요.",
           "examples": [
             {
               "ko": "주문 번호를 보내면 돼요.",
@@ -3829,7 +3829,7 @@
               "note": "Thay thông tin bằng trải nghiệm của bạn."
             }
           ],
-          "error": "환불 và 반품 không hoàn toàn đồng nghĩa."
+          "error": "교환 (đổi hàng) ≠ 반품 (trả hàng) ≠ 환불 (hoàn tiền)."
         }
       ],
       "studyPlan": [
@@ -4706,14 +4706,14 @@
         },
         {
           "prompt": "Hỏi còn cỡ nhỏ không.",
-          "answer": "작은 사이즈는 재고가 있어요?",
-          "note": "Cỡ nhỏ còn hàng không? · 작다 → 작은; 재고",
+          "answer": "작은 사이즈도 재고가 있어요?",
+          "note": "Cỡ nhỏ cũng còn hàng không?",
           "meta": {
-            "reading": "자근 사이즈는 재고가 이써요",
-            "guide": "ja-geun sa-i-jeu-neun jae-go-ga i-sseo-yo",
+            "reading": "자근 사이즈도 재고가 이써요",
+            "guide": "ja-geun sa-i-jeu-do jae-go-ga i-sseo-yo",
             "pos": "Câu / cụm từ",
-            "form": "작다 → 작은; 재고",
-            "change": "Nối ㄱ, ㅆ"
+            "form": "작다 → 작은; N도; 재고가 있다",
+            "change": "Nối ㄱ, ㅆ."
           }
         },
         {
@@ -4783,45 +4783,45 @@
         {
           "prompt": "교환하다 + xin phép?",
           "options": [
-            "교환하다도 돼요?",
             "교환해도 돼요?",
+            "교환하다도 돼요?",
             "교환하고 돼요?",
             "교환했어도?"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "V-아/어도 돼요."
         },
         {
           "prompt": "보내다 + chỉ cần?",
           "options": [
-            "보내면 돼요",
             "보내도 돼요",
+            "보내면 돼요",
             "보내고 돼요",
             "보낸 돼요"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "V-면 돼요."
         },
         {
           "prompt": "받다 + chỉ cần?",
           "options": [
             "받면 돼요",
-            "받으면 돼요",
             "받고 돼요",
+            "받으면 돼요",
             "받아 돼요"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "Có 받침 + 으면."
         },
         {
           "prompt": "품절 nghĩa?",
           "options": [
             "Còn hàng",
-            "Hết hàng",
+            "Hoàn tiền",
             "Giảm giá",
-            "Hoàn tiền"
+            "Hết hàng"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "품절."
         },
         {
@@ -4838,45 +4838,45 @@
         {
           "prompt": "배송비 무료?",
           "options": [
-            "Miễn phí giao",
             "Giao muộn",
+            "Miễn phí giao",
             "Hàng hỏng",
             "Thanh toán trước"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "무료."
         },
         {
           "prompt": "후기 nghĩa?",
           "options": [
             "Mã đơn",
-            "Bình luận đánh giá",
             "Phí",
+            "Bình luận đánh giá",
             "Cỡ"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "후기."
         },
         {
           "prompt": "문의하다 nghĩa?",
           "options": [
-            "Hỏi thông tin",
+            "Gọi món",
             "Trả tiền",
             "Nhuộm tóc",
-            "Gọi món"
+            "Hỏi thông tin"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "문의하다."
         },
         {
           "prompt": "Nghe tình trạng.",
           "options": [
-            "Đã tới",
             "Hết hàng",
+            "Đã tới",
             "Đang đổi",
             "Miễn phí"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "품절.",
           "audio": "이 사이즈는 품절됐어요."
         },
@@ -5015,7 +5015,7 @@
           "id": "g41-2",
           "pattern": "N 중에서",
           "title": "Trong số",
-          "rule": "Danh từ chỉ nhóm + 중에서, viết cách trước 중. Thường có lượng từ hoặc nhóm lựa chọn cụ thể.",
+          "rule": "Danh từ chỉ nhóm + 중에서, viết cách trước 중. Thường có lượng từ hoặc nhóm lựa chọn cụ thể. Ví dụ 신발 세 켤레 중에서 (trong ba đôi giày); 켤레 là lượng từ cho đôi.",
           "examples": [
             {
               "ko": "세 가지 중에서 이게 제일 편해요.",
@@ -6032,67 +6032,67 @@
         {
           "prompt": "N보다 nghĩa?",
           "options": [
-            "So với N",
-            "Chỉ N",
             "Mỗi N",
+            "Chỉ N",
+            "So với N",
             "Sau N"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Mốc so sánh."
         },
         {
           "prompt": "세 가지 중에서?",
           "options": [
-            "Trong ba loại",
+            "Mỗi loại",
             "Ba lần",
             "Ba giờ",
-            "Mỗi loại"
+            "Trong ba loại"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "중에서."
         },
         {
           "prompt": "가장 가벼워요 nghĩa?",
           "options": [
-            "Nặng nhất",
             "Nhẹ nhất",
+            "Nặng nhất",
             "Rẻ nhất",
             "Mềm nhất"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "가장 = nhất."
         },
         {
           "prompt": "부드러운 소재?",
           "options": [
-            "Chất liệu mềm",
             "Chất liệu cứng",
+            "Chất liệu mềm",
             "Chất liệu nặng",
             "Chất liệu đắt"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "부드럽다."
         },
         {
           "prompt": "마음에 들어요 nghĩa?",
           "options": [
             "Không thích",
-            "Ưng ý",
             "Đổi hàng",
+            "Ưng ý",
             "Hết hàng"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "마음에 들다."
         },
         {
           "prompt": "고르다 hiện tại?",
           "options": [
             "고르어요",
-            "골라요",
+            "골러요",
             "고라요",
-            "골러요"
+            "골라요"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "르 bất quy tắc."
         },
         {
@@ -6122,11 +6122,11 @@
           "prompt": "Chọn câu đúng.",
           "options": [
             "가장 더 편해요.",
-            "제일 편해요.",
             "제일보다 편해요.",
+            "제일 편해요.",
             "편해요 가장."
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "제일 đứng trước vị từ."
         }
       ],
@@ -7510,15 +7510,15 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch: Chiếc váy bạn đang xem rất đẹp.",
-          "answer": "친구가 보는 치마가 예뻐요.",
-          "note": "Váy bạn xem đẹp. · V-는 N",
+          "prompt": "Dịch: Chiếc chân váy bạn tôi đang xem rất đẹp.",
+          "answer": "제 친구가 보는 치마가 아주 예뻐요.",
+          "note": "Chân váy bạn tôi đang xem rất đẹp.",
           "meta": {
-            "reading": "친구가 보는 치마가 예뻐요",
-            "guide": "chin-gu-ga bo-neun chi-ma-ga ye-ppeo-yo",
+            "reading": "제 친구가 보는 치마가 아주 예뻐요",
+            "guide": "je chin-gu-ga bo-neun chi-ma-ga a-ju ye-ppeo-yo",
             "pos": "Câu / cụm từ",
-            "form": "V-는 N",
-            "change": "Không biến âm nổi bật trong cách đọc ghi bên trên."
+            "form": "보다 + 는; 아주",
+            "change": "Không biến âm nổi bật."
           }
         },
         {
@@ -7642,29 +7642,30 @@
       "application": [
         "Ghi 5 từ yếu, 2 lỗi chia và 1 lỗi âm đọc.",
         "Viết đoạn 6 câu về một ngày cuối tuần.",
-        "20 câu mới; mục tiêu 15/20. Các chính sách đổi hàng là giả định."
+        "20 câu mới; mục tiêu 15/20. Các chính sách đổi hàng là giả định.",
+        "Cụm mở rộng: 벌 = lượng từ cho bộ/chiếc quần áo; 켤레 = đôi (giày, tất); -러 가다 = đi để làm gì; -았다가 = làm A rồi chuyển sang B."
       ],
       "quiz": [
         {
           "prompt": "V-는 N của 입다?",
           "options": [
-            "입는 옷",
-            "입은 옷",
             "입다 옷",
+            "입은 옷",
+            "입는 옷",
             "입어요 옷"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Hiện tại/thói quen."
         },
         {
           "prompt": "길다 + định ngữ?",
           "options": [
             "길은",
-            "긴",
+            "길다",
             "길는",
-            "길다"
+            "긴"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "ㄹ lược."
         },
         {
@@ -7681,79 +7682,79 @@
         {
           "prompt": "편하다 + N?",
           "options": [
-            "편한 옷",
             "편하는 옷",
+            "편한 옷",
             "편해 옷",
             "편하다 옷"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "하다 → 한."
         },
         {
           "prompt": "씻다 + trước khi?",
           "options": [
-            "씻기 전에",
-            "씻은 전에",
             "씻고 전에",
+            "씻은 전에",
+            "씻기 전에",
             "씻어요 전에"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "기 전에."
         },
         {
           "prompt": "바르다 + sau khi?",
           "options": [
             "바르기 후에",
-            "바른 후에",
+            "바르는 후에",
             "발라 후에",
-            "바르는 후에"
+            "바른 후에"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Gốc + ㄴ 후에."
         },
         {
           "prompt": "Nghe sản phẩm.",
           "options": [
-            "Toner",
             "Kem chống nắng",
+            "Toner",
             "Sữa",
             "Dầu"
           ],
-          "answer": 1,
+          "answer": 0,
           "explanation": "선크림.",
           "audio": "선크림을 발라요."
         },
         {
           "prompt": "민감한 피부?",
           "options": [
-            "Da nhạy cảm",
             "Da ẩm",
+            "Da nhạy cảm",
             "Da khô",
             "Da tối"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "민감하다."
         },
         {
           "prompt": "Đừng cắt?",
           "options": [
-            "자르지 말아 주세요.",
-            "잘라지 말아 주세요.",
             "자르고 말아 주세요.",
+            "잘라지 말아 주세요.",
+            "자르지 말아 주세요.",
             "자르지 주세요."
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "Gốc + 지 말아 주세요."
         },
         {
           "prompt": "앞머리 cách đọc?",
           "options": [
             "앞머리",
-            "암머리",
+            "안머리",
             "압머리",
-            "안머리"
+            "암머리"
           ],
-          "answer": 1,
+          "answer": 3,
           "explanation": "Mũi hóa."
         },
         {
@@ -7770,34 +7771,34 @@
         {
           "prompt": "그대로 nghĩa?",
           "options": [
-            "Nguyên như vậy",
             "Mỏng",
+            "Nguyên như vậy",
             "Đổi",
             "Tối"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "그대로."
         },
         {
           "prompt": "Xin phép đổi hàng?",
           "options": [
-            "교환해도 돼요?",
-            "교환하면 돼요?",
             "교환하고 있어요?",
+            "교환하면 돼요?",
+            "교환해도 돼요?",
             "교환할 거예요?"
           ],
-          "answer": 0,
+          "answer": 2,
           "explanation": "-아/어도 돼요?"
         },
         {
           "prompt": "Chỉ cần gửi?",
           "options": [
-            "보내면 돼요",
+            "보내다 돼요",
             "보내고 돼요",
             "보내어 돼요",
-            "보내다 돼요"
+            "보내면 돼요"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "-면 돼요."
         },
         {
@@ -7814,12 +7815,12 @@
         {
           "prompt": "품절 nghĩa?",
           "options": [
-            "Hết hàng",
             "Còn hàng",
+            "Hết hàng",
             "Giao miễn phí",
             "Nhận hàng"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "품절."
         },
         {
@@ -7837,12 +7838,12 @@
         {
           "prompt": "N 중에서 nghĩa?",
           "options": [
-            "Trong số N",
+            "Chỉ N",
             "Sau N",
             "Giống N",
-            "Chỉ N"
+            "Trong số N"
           ],
-          "answer": 0,
+          "answer": 3,
           "explanation": "중에서."
         },
         {
@@ -7859,12 +7860,12 @@
         {
           "prompt": "마음에 들어요?",
           "options": [
-            "Ưng ý",
             "Hết hàng",
+            "Ưng ý",
             "Khó chịu",
             "Mua online"
           ],
-          "answer": 0,
+          "answer": 1,
           "explanation": "마음에 들다."
         }
       ],
