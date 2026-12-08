@@ -99,3 +99,7 @@ Home is a compact two-path dashboard (Roadmap / Review), without the full day gr
 
 ### Phase 3B.6.4r2 — Six-month overview
 Home restores the spacious hero and keeps two distinct Roadmap/Review paths. Six color-coded month cards summarize the actual curriculum themes, learning goals, publication status, personal progress and links to the selected Roadmap month. Course summary: 150 topic lessons, 24 review days, 6 monthly assessments and 270 planned study hours. Roadmap restores the pre-r1 header, statistics, month selector, cycle/day grids and release banner; only the duplicate skill review hub is removed. No content, progress, or audio changes. 40 mock UI checks passed; physical-device rendering not verified.
+
+## Phase 3B.6.5 — Final QA
+- Content and published index checks passed; 684 learning/audio/mock UI assertions passed (45 + 28 + 611), including all 60 lesson routes, 60 batch-specific skill routes and six roadmap months. Exact quiz threshold and backup consistency hardened. Lesson standard v1.2 matches actual assessment format and Month 03 targets.
+- [Final QA report](docs/FINAL_QA_001_060.md). Rebuild index after content edits; run `node scripts/qa-all.mjs`. Physical-device, native-language and fixed neural audio QA remain outstanding. Ready to start Month 03 content authoring, not full release certification.
