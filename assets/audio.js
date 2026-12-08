@@ -22,7 +22,7 @@ function choose(voices,settings={}){
  return {a,b,main,preferred,distinct:!!a&&!!b&&id(a)!==id(b),voices:ranked};
 }
 function rolePitch(pair,role,contrast=false){return role!=="M"&&contrast&&!pair.distinct&&pair.a?(role==="B"?.82:1.12):1;}
-function dialogue(lines,skip=""){const roles=[...new Set(lines.map(x=>x[0]))];return lines.map(x=>({text:x[1],role:roles.indexOf(x[0])%2?"B":"A",silent:skip!==""&&x[0]===skip}));}
+function dialogue(lines,skip="",mode="roles"){const roles=[...new Set(lines.map(x=>x[0]))];return lines.map(x=>({text:x[1],role:mode==="main"?"M":roles.indexOf(x[0])%2?"B":"A",silent:skip!==""&&x[0]===skip}));}
 function queue(input,options={}){
  const seq=(Array.isArray(input)?input:[input]).map(x=>typeof x==="string"?{text:normalize(x),role:"M",silent:false}:{text:normalize(x?.text),role:x?.role==="B"?"B":x?.role==="A"?"A":"M",silent:!!x?.silent}).filter(x=>x.text);
  const repeat=[1,2,3].includes(Number(options.repeat))?Number(options.repeat):1;
@@ -35,7 +35,7 @@ function clip(manifest,item){
 function create(env){
  let generation=0,timer=null,watchdog=null,media=null,active=false,utterance=null;
  const clear=()=>{env.clearTimeout(timer);env.clearTimeout(watchdog);timer=watchdog=null};
- function cancel(){generation++;active=false;clear();if(media){media.onended=media.onerror=null;media.pause();media=null;}utterance=null;env.synth?.cancel();}
+ function cancel(){const busy=active||utterance||env.synth?.speaking||env.synth?.pending;generation++;active=false;clear();if(media){media.onended=media.onerror=null;media.pause();media=null;}if(utterance){utterance.onstart=utterance.onend=utterance.onerror=null;utterance=null;}if(busy)env.synth?.cancel();}
  function play(input,options={}){
   cancel();const token=generation,items=queue(input,options),rate=Math.min(1.25,Math.max(.65,Number(options.rate)||1)),gap=Math.min(5000,Math.max(150,Number(options.gap)||650));
   if(!items.length){env.status("Không có nội dung audio.",true);return}
@@ -47,11 +47,31 @@ function create(env){
    function done(){if(!live())return;clear();i++;timer=env.setTimeout(next,options.shadow?Math.max(gap,Math.min(8000,1500+item.text.length*100)):gap);}
    if(item.silent){env.status("Đến lượt bạn nói · "+label);timer=env.setTimeout(done,Math.min(12000,Math.max(2500,item.text.length*140)));return;}
    function browser(){if(!live())return;const synth=env.synth,voices=choose(synth?.getVoices?.()||[],options);const v=item.role==="M"?voices.main:item.role==="B"?voices.b:voices.a;
-    if(!synth||!env.Utterance||!v){fail("Không có giọng tiếng Hàn trên thiết bị và chưa có MP3 cho mục này. Hãy cài giọng Hàn trong cài đặt hệ thống.");return;}
-    try{const u=new env.Utterance(item.text);utterance=u;u.voice=v;u.lang=v.lang;u.rate=rate;u.pitch=rolePitch(voices,item.role,options.contrast===true);u.onstart=()=>{if(live())env.status("Browser TTS · "+v.name+" · "+label+(item.role==="M"?"":voices.distinct?"":options.contrast!==true?" · một giọng":" · một giọng, đổi cao độ "+u.pitch+"×"));};u.onend=()=>{if(live()){utterance=null;done();}};u.onerror=e=>{if(live())fail("Browser TTS lỗi: "+(e.error||"không phát được"));};used.add("TTS "+v.name+(item.role==="M"||voices.distinct||options.contrast!==true?"":" · đổi cao độ"));watchdog=env.setTimeout(()=>fail("Audio bị gián đoạn. Hãy bấm nghe lại."),Math.max(30000,item.text.length*450));synth.speak(u);}catch(e){fail("Không phát được giọng trình duyệt: "+e.message);}
+    if(!synth||!env.Utterance){fail("Trình duyệt không hỗ trợ đọc tiếng Hàn. Hãy mở Safari hoặc Chrome.");return;}
+    const system=options.systemVoice===true||(!v&&env.appleMobile===true);
+    if(!v&&!system){fail("Chưa tìm thấy giọng Hàn. Hãy bật giọng tiếng Hàn trong cài đặt thiết bị rồi tải lại.");return;}
+    function attempt(useSystem){
+     if(!live())return;
+     try{const u=new env.Utterance(item.text);utterance=u;let started=false,finished=false;const name=useSystem?"Giọng hệ thống ko-KR":v.name;
+      if(!useSystem)u.voice=v;
+      u.lang=useSystem?"ko-KR":v.lang;u.rate=rate;u.pitch=useSystem?1:rolePitch(voices,item.role,options.contrast===true);
+      const guard=()=>live()&&!finished&&utterance===u;
+      const failed=code=>{if(!guard())return;finished=true;clear();utterance=null;
+       if(!started&&!useSystem&&env.appleMobile===true&&code!=="not-allowed"&&code!=="canceled"&&code!=="interrupted"&&code!=="chưa bắt đầu"){attempt(true);return;}
+       fail("Audio chưa phát được ("+code+"). Bấm nghe lại hoặc Thử giọng hệ thống trong Audio & hiển thị. Trên iPhone, kiểm tra giọng tiếng Hàn và âm lượng.");};
+      u.onstart=()=>{if(!guard())return;started=true;clear();env.status("Browser TTS · "+name+" · "+label);watchdog=env.setTimeout(()=>failed("quá thời gian"),Math.max(30000,item.text.length*450));};
+      u.onend=()=>{if(!guard())return;finished=true;utterance=null;used.add("TTS "+name);done();};
+      u.onerror=e=>failed(e.error||"lỗi phát");
+      env.status("Đang chuẩn bị · "+name+" · "+label);
+      watchdog=env.setTimeout(()=>failed("chưa bắt đầu"),8000);
+      if(synth.paused&&typeof synth.resume==="function")synth.resume();
+      synth.speak(u);
+     }catch(e){if(!useSystem&&env.appleMobile===true){clear();utterance=null;attempt(true);}else fail("Không phát được giọng trình duyệt: "+e.message);}
+    }
+    attempt(system);
    }
    const selected=choose(env.synth?.getVoices?.()||[],options);const selectedVoice=item.role==="M"?selected.main:item.role==="B"?selected.b:selected.a;
-   const src=options.mode==="browser"||google(selectedVoice)?null:clip(manifest,item);
+   const src=options.mode==="browser"||options.systemVoice===true||google(selectedVoice)||(env.appleMobile===true&&!!selectedVoice)?null:clip(manifest,item);
    if(!src||!env.Audio){browser();return}
    try{const a=new env.Audio(src);media=a;let settled=false;
     const fallback=()=>{if(!live()||settled)return;settled=true;clear();a.onended=a.onerror=null;a.pause();if(media===a)media=null;browser();};

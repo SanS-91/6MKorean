@@ -49,3 +49,12 @@ player.play('안녕',{manifest:{clips:{[A.key('안녕','A')]:path}}});assert.equ
 player.play([{text:'안녕',role:'A'},{text:'네',role:'B'}]);assert.equal(spoken.at(-1).voice.voiceURI,'heami');spoken.at(-1).onend();tick();assert.equal(spoken.at(-1).voice.voiceURI,google.voiceURI);player.cancel();
 env.synth.getVoices=()=>[heami];player.play('안녕');assert.equal(spoken.at(-1).voice.voiceURI,'heami');assert.equal(spoken.at(-1).pitch,1);player.cancel();
 console.log('Google Korean main voice, dialogue and fallback: passed.');
+
+assert.deepEqual(A.dialogue([['A','안녕'],['B','네']],'A','main').map(x=>[x.role,x.silent]),[['M',true],['M',false]]);
+assert.deepEqual(A.dialogue([['A','안녕'],['B','네']],'','main').map(x=>x.role),['M','M']);
+const mobile=A.create({...env,appleMobile:true});env.synth.getVoices=()=>[];
+mobile.play('안녕하세요.');assert.equal(spoken.at(-1).lang,'ko-KR');assert.equal(spoken.at(-1).voice,undefined);assert.equal(spoken.at(-1).pitch,1);mobile.cancel();
+env.synth.getVoices=()=>[heami];mobile.play('안녕');assert.equal(spoken.at(-1).voice.voiceURI,'heami');mobile.cancel();
+mobile.play('안녕',{systemVoice:true});assert.equal(spoken.at(-1).lang,'ko-KR');assert.equal(spoken.at(-1).voice,undefined);mobile.cancel();
+const noStart=[];const retry=A.create({...env,appleMobile:true,synth:{getVoices:()=>[heami],speak:u=>noStart.push(u),cancel(){}}});retry.play('안녕');noStart[0].onerror({error:'voice-unavailable'});assert.equal(noStart.length,2);assert.equal(noStart[1].voice,undefined);assert.equal(noStart[1].lang,'ko-KR');retry.cancel();
+console.log('Default dialogue main voice and Apple mobile fallback: passed.');
