@@ -32,7 +32,7 @@
           "pattern": "V-는 만큼; A-(으)ㄴ 만큼",
           "title": "Tương ứng với / vì mức độ đó",
           "rule": "V hiện tại -는 만큼; A -(으)ㄴ 만큼; V quá khứ -(으)ㄴ 만큼. Nêu mức tương ứng hoặc căn cứ; N만큼 viết liền.",
-          "error": "편리한 만큼 주의가 필요하다",
+          "error": "✗ 편리하는 만큼 → ✓ 편리한 만큼. A hiện tại -(으)ㄴ, V hiện tại -는.",
           "examples": [
             {
               "ko": "기능이 많은 만큼 사용법도 복잡해요.",
@@ -91,7 +91,7 @@
           "pattern": "V/A-(으)ㄹ 수도 있다",
           "title": "Cũng có thể…",
           "rule": "Thân có 받침 + 을 수도 있다; không có hoặc ㄹ + ㄹ 수도 있다. Khả năng chưa chắc chắn; 도 nhấn mạnh một khả năng khác.",
-          "error": "오류가 생길 수도 있어요.",
+          "error": "✗ 생길수도 있어요 → ✓ 생길 수도 있어요. 수 là danh từ phụ thuộc, viết cách.",
           "examples": [
             {
               "ko": "인터넷 연결이 끊길 수도 있어요.",
@@ -566,7 +566,7 @@
       "comparisons": [
         {
           "title": "V-는 만큼; A-(으)ㄴ 만큼",
-          "tip": "V hiện tại -는 만큼; A -(으)ㄴ 만큼; V quá khứ -(으)ㄴ 만큼. Nêu mức tương ứng hoặc căn cứ; N만큼 viết liền.",
+          "tip": "V hiện tại -는 만큼; A -(으)ㄴ 만큼; V quá khứ -(으)ㄴ 만큼. Nêu mức tương ứng hoặc căn cứ; N만큼 viết liền. A hiện tại -(으)ㄴ, V hiện tại -는.",
           "items": [
             {
               "ko": "기능이 많은 만큼 사용법도 복잡해요.",
@@ -577,7 +577,7 @@
               "form": "V-는 만큼; A-(으)ㄴ 만큼",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 만큼 주의가 필요하다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             },
             {
               "ko": "기술이 편리한 만큼 개인정보 보호도 중요해요.",
@@ -588,7 +588,7 @@
               "form": "V-는 만큼; A-(으)ㄴ 만큼",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 만큼 주의가 필요하다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             },
             {
               "ko": "자동화하는 만큼 반복 작업이 줄어들어요.",
@@ -599,7 +599,7 @@
               "form": "V-는 만큼; A-(으)ㄴ 만큼",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 만큼 주의가 필요하다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             },
             {
               "ko": "기기를 자주 사용하는 만큼 관리에도 신경 써야 해요.",
@@ -610,7 +610,7 @@
               "form": "V-는 만큼; A-(으)ㄴ 만큼",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 만큼 주의가 필요하다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             },
             {
               "ko": "시간을 절약한 만큼 다른 일에 집중할 수 있어요.",
@@ -621,13 +621,13 @@
               "form": "V-는 만큼; A-(으)ㄴ 만큼",
               "change": "시간을 절약한 만큼 다른 일에 집중할 수 있어요. → [시간을 절약한 만큼 다른 일에 집중할 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 만큼 주의가 필요하다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             }
           ]
         },
         {
           "title": "V/A-(으)ㄹ 수도 있다",
-          "tip": "Thân có 받침 + 을 수도 있다; không có hoặc ㄹ + ㄹ 수도 있다. Khả năng chưa chắc chắn; 도 nhấn mạnh một khả năng khác.",
+          "tip": "Thân có 받침 + 을 수도 있다; không có hoặc ㄹ + ㄹ 수도 있다. Khả năng chưa chắc chắn; 도 nhấn mạnh một khả năng khác. 수 là danh từ phụ thuộc, viết cách.",
           "items": [
             {
               "ko": "인터넷 연결이 끊길 수도 있어요.",
@@ -638,7 +638,7 @@
               "form": "V/A-(으)ㄹ 수도 있다",
               "change": "인터넷 연결이 끊길 수도 있어요. → [인터넷 연결이 끊길 수도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "오류가 생길 수도 있어요."
+              "detail": "수 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "업데이트 후에 오류가 생길 수도 있어요.",
@@ -649,7 +649,7 @@
               "form": "V/A-(으)ㄹ 수도 있다",
               "change": "업데이트 후에 오류가 생길 수도 있어요. → [업데이트 후에 오류가 생길 수도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "오류가 생길 수도 있어요."
+              "detail": "수 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "자동 알림이 오히려 방해가 될 수도 있어요.",
@@ -660,7 +660,7 @@
               "form": "V/A-(으)ㄹ 수도 있다",
               "change": "자동 알림이 오히려 방해가 될 수도 있어요. → [자동 알림이 오히려 방해가 될 수도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "오류가 생길 수도 있어요."
+              "detail": "수 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "기기마다 사용 방법이 다를 수도 있어요.",
@@ -671,7 +671,7 @@
               "form": "V/A-(으)ㄹ 수도 있다",
               "change": "기기마다 사용 방법이 다를 수도 있어요. → [기기마다 사용 방법이 다를 수도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "오류가 생길 수도 있어요."
+              "detail": "수 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "새로운 앱이 모든 사람에게 편리하지는 않을 수도 있어요.",
@@ -682,7 +682,7 @@
               "form": "V/A-(으)ㄹ 수도 있다",
               "change": "새로운 앱이 모든 사람에게 편리하지는 않을 수도 있어요. → [새로운 앱이 모든 사람에게 편리하지는 않을 수도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "오류가 생길 수도 있어요."
+              "detail": "수 là danh từ phụ thuộc, viết cách."
             }
           ]
         }
@@ -1220,7 +1220,7 @@
           "pattern": "V-는 탓에; A-(으)ㄴ 탓에",
           "title": "Do… nên (hậu quả xấu)",
           "rule": "V hiện tại -는 탓에, V quá khứ -(으)ㄴ 탓에; A -(으)ㄴ 탓에; N 탓에. Thường nêu nguyên nhân bất lợi, có sắc thái quy trách nhiệm.",
-          "error": "늦게 잔 탓에 피곤하다",
+          "error": "✗ 늦게 잤는 탓에 → ✓ 늦게 잔 탓에. V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi.",
           "examples": [
             {
               "ko": "밤늦게까지 영상을 본 탓에 아침에 피곤했어요.",
@@ -1279,7 +1279,7 @@
           "pattern": "V-지 않도록",
           "title": "Để không…",
           "rule": "Gắn -지 않도록 vào thân V; nêu mục đích phòng tránh. Ôn -지 않도록 하다 cho cam kết, hướng dẫn.",
-          "error": "노출되지 않도록",
+          "error": "✗ 사지 않는도록 → ✓ 사지 않도록. Không thêm -는 vào 않다.",
           "examples": [
             {
               "ko": "개인정보가 노출되지 않도록 사진을 확인해요.",
@@ -1756,7 +1756,7 @@
       "comparisons": [
         {
           "title": "V-는 탓에; A-(으)ㄴ 탓에",
-          "tip": "V hiện tại -는 탓에, V quá khứ -(으)ㄴ 탓에; A -(으)ㄴ 탓에; N 탓에. Thường nêu nguyên nhân bất lợi, có sắc thái quy trách nhiệm.",
+          "tip": "V hiện tại -는 탓에, V quá khứ -(으)ㄴ 탓에; A -(으)ㄴ 탓에; N 탓에. Thường nêu nguyên nhân bất lợi, có sắc thái quy trách nhiệm. V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi.",
           "items": [
             {
               "ko": "밤늦게까지 영상을 본 탓에 아침에 피곤했어요.",
@@ -1767,7 +1767,7 @@
               "form": "V-는 탓에; A-(으)ㄴ 탓에",
               "change": "밤늦게까지 영상을 본 탓에 아침에 피곤했어요. → [밤늦게까지 영상을 본 탓에 아침에 피곤해써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늦게 잔 탓에 피곤하다"
+              "detail": "V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi."
             },
             {
               "ko": "알림이 너무 자주 오는 탓에 집중하기 어려워요.",
@@ -1778,7 +1778,7 @@
               "form": "V-는 탓에; A-(으)ㄴ 탓에",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늦게 잔 탓에 피곤하다"
+              "detail": "V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi."
             },
             {
               "ko": "설정이 복잡한 탓에 공개 범위를 잘못 선택했어요.",
@@ -1789,7 +1789,7 @@
               "form": "V-는 탓에; A-(으)ㄴ 탓에",
               "change": "설정이 복잡한 탓에 공개 범위를 잘못 선택했어요. → [설정이 복잡한 탓에 공개 범위를 잘못 선택해써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늦게 잔 탓에 피곤하다"
+              "detail": "V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi."
             },
             {
               "ko": "비밀번호를 여러 곳에서 쓴 탓에 계정 관리가 어려워졌어요.",
@@ -1800,7 +1800,7 @@
               "form": "V-는 탓에; A-(으)ㄴ 탓에",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늦게 잔 탓에 피곤하다"
+              "detail": "V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi."
             },
             {
               "ko": "사진을 확인하지 않고 올린 탓에 주소가 드러났어요.",
@@ -1811,13 +1811,13 @@
               "form": "V-는 탓에; A-(으)ㄴ 탓에",
               "change": "사진을 확인하지 않고 올린 탓에 주소가 드러났어요. → [사진을 화긴하지 않고 올린 탓에 주소가 드러났어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늦게 잔 탓에 피곤하다"
+              "detail": "V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi."
             }
           ]
         },
         {
           "title": "V-지 않도록",
-          "tip": "Gắn -지 않도록 vào thân V; nêu mục đích phòng tránh. Ôn -지 않도록 하다 cho cam kết, hướng dẫn.",
+          "tip": "Gắn -지 않도록 vào thân V; nêu mục đích phòng tránh. Ôn -지 않도록 하다 cho cam kết, hướng dẫn. Không thêm -는 vào 않다.",
           "items": [
             {
               "ko": "개인정보가 노출되지 않도록 사진을 확인해요.",
@@ -1828,7 +1828,7 @@
               "form": "V-지 않도록",
               "change": "개인정보가 노출되지 않도록 사진을 확인해요. → [개인정보가 노출되지 않도록 사진을 화긴해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "노출되지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             },
             {
               "ko": "늦게까지 화면을 보지 않도록 시간을 정해요.",
@@ -1839,7 +1839,7 @@
               "form": "V-지 않도록",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "노출되지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             },
             {
               "ko": "친구의 사생활을 침해하지 않도록 먼저 동의를 구해요.",
@@ -1850,7 +1850,7 @@
               "form": "V-지 않도록",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "노출되지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             },
             {
               "ko": "모르는 사람이 내 위치를 알지 못하도록 설정해요.",
@@ -1861,7 +1861,7 @@
               "form": "V-지 않도록",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "노출되지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             },
             {
               "ko": "중요한 메시지를 놓치지 않도록 필요한 알림만 남겨요.",
@@ -1872,7 +1872,7 @@
               "form": "V-지 않도록",
               "change": "중요한 메시지를 놓치지 않도록 필요한 알림만 남겨요. → [중요한 메시지를 놓치지 않도록 피료한 알림만 남겨요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "노출되지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             }
           ]
         }
@@ -2410,7 +2410,7 @@
           "pattern": "V-는 데 도움이 되다",
           "title": "Có ích cho việc…",
           "rule": "V-는 데 (데 viết cách) + 도움이 되다. N에 도움이 되다 dùng với danh từ; nêu tác dụng hỗ trợ, không bảo đảm kết quả.",
-          "error": "발음을 익히는 데 도움이 되다",
+          "error": "✗ 발음을 익히는데 도움이 돼요 → ✓ 발음을 익히는 데 도움이 돼요. 데 chỉ việc làm, viết cách.",
           "examples": [
             {
               "ko": "소리 내어 읽는 것은 발음을 익히는 데 도움이 돼요.",
@@ -2423,13 +2423,13 @@
               "note": "Nghe theo cụm rồi diễn đạt lại."
             },
             {
-              "ko": "짧은 대화를 반복하는 것은 말하기에 도움이 돼요.",
-              "vi": "Lặp lại hội thoại ngắn giúp luyện nói.",
-              "reading": "짧은 대화를 반복하는 것은 말하기에 도움이 돼요.",
-              "guide": "jjal-eun dae-hwa-reul ban-bok-ha-neun geot-eun mal-ha-gi-e do-um-i dwae-yo",
+              "ko": "짧은 대화를 반복하는 것은 말하기 실력을 높이는 데 도움이 돼요.",
+              "vi": "Lặp lại hội thoại ngắn giúp nâng cao khả năng nói.",
+              "reading": "짧은 대화를 반복하는 것은 말하기 실력을 높이는 데 도움이 돼요.",
+              "guide": "jjal-eun dae-hwa-reul ban-bok-ha-neun geot-eun mal-ha-gi sil-ryeok-eul nop-i-neun de do-um-i dwae-yo",
               "pos": "Câu / cụm từ",
               "form": "V-는 데 도움이 되다",
-              "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+              "change": "Guide Latin theo chữ viết; đối chiếu audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại."
             },
             {
@@ -2469,7 +2469,7 @@
           "pattern": "V-다 보면",
           "title": "Cứ làm thì dần…",
           "rule": "Gắn -다 보면 vào thân động từ, diễn tả kết quả thường xuất hiện qua quá trình lặp lại; ôn cách dùng ở Day 121.",
-          "error": "듣다 보면 익숙해져요.",
+          "error": "✗ 읽으면 보면 → ✓ 읽다 보면. Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện.",
           "examples": [
             {
               "ko": "매일 듣다 보면 자주 쓰는 표현이 들리기 시작해요.",
@@ -2504,11 +2504,11 @@
             {
               "ko": "다양한 글을 읽다 보면 새로운 단어를 만나게 돼요.",
               "vi": "Cứ đọc nhiều loại bài thì gặp từ mới.",
-              "reading": "다양한 글을 읽다 보면 새로운 단어를 만나게 돼요.",
-              "guide": "da-yang-han geul-eul ik-da bo-myeon sae-ro-un dan-eo-reul man-na-ge dwae-yo",
+              "reading": "다양한 글을 익따 보면 새로운 단어를 만나게 돼요.",
+              "guide": "da-yang-han geul-eul ik-tta bo-myeon sae-ro-un dan-eo-reul man-na-ge dwae-yo",
               "pos": "Câu / cụm từ",
               "form": "V-다 보면",
-              "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+              "change": "다양한 글을 읽다 보면 새로운 단어를 만나게 돼요. → [다양한 글을 익따 보면 새로운 단어를 만나게 돼요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm rồi diễn đạt lại."
             },
             {
@@ -2854,13 +2854,13 @@
           "note": "Nghe theo cụm rồi diễn đạt lại."
         },
         {
-          "ko": "짧은 대화를 반복하는 것은 말하기에 도움이 돼요.",
-          "vi": "Lặp lại hội thoại ngắn giúp luyện nói.",
-          "reading": "짧은 대화를 반복하는 것은 말하기에 도움이 돼요.",
-          "guide": "jjal-eun dae-hwa-reul ban-bok-ha-neun geot-eun mal-ha-gi-e do-um-i dwae-yo",
+          "ko": "짧은 대화를 반복하는 것은 말하기 실력을 높이는 데 도움이 돼요.",
+          "vi": "Lặp lại hội thoại ngắn giúp nâng cao khả năng nói.",
+          "reading": "짧은 대화를 반복하는 것은 말하기 실력을 높이는 데 도움이 돼요.",
+          "guide": "jjal-eun dae-hwa-reul ban-bok-ha-neun geot-eun mal-ha-gi sil-ryeok-eul nop-i-neun de do-um-i dwae-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는 데 도움이 되다",
-          "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+          "change": "Guide Latin theo chữ viết; đối chiếu audio.",
           "note": "Nghe theo cụm rồi diễn đạt lại."
         },
         {
@@ -2926,11 +2926,11 @@
         {
           "ko": "다양한 글을 읽다 보면 새로운 단어를 만나게 돼요.",
           "vi": "Cứ đọc nhiều loại bài thì gặp từ mới.",
-          "reading": "다양한 글을 읽다 보면 새로운 단어를 만나게 돼요.",
-          "guide": "da-yang-han geul-eul ik-da bo-myeon sae-ro-un dan-eo-reul man-na-ge dwae-yo",
+          "reading": "다양한 글을 익따 보면 새로운 단어를 만나게 돼요.",
+          "guide": "da-yang-han geul-eul ik-tta bo-myeon sae-ro-un dan-eo-reul man-na-ge dwae-yo",
           "pos": "Câu / cụm từ",
           "form": "V-다 보면",
-          "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+          "change": "다양한 글을 읽다 보면 새로운 단어를 만나게 돼요. → [다양한 글을 익따 보면 새로운 단어를 만나게 돼요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm rồi diễn đạt lại."
         },
         {
@@ -2947,7 +2947,7 @@
       "comparisons": [
         {
           "title": "V-는 데 도움이 되다",
-          "tip": "V-는 데 (데 viết cách) + 도움이 되다. N에 도움이 되다 dùng với danh từ; nêu tác dụng hỗ trợ, không bảo đảm kết quả.",
+          "tip": "V-는 데 (데 viết cách) + 도움이 되다. N에 도움이 되다 dùng với danh từ; nêu tác dụng hỗ trợ, không bảo đảm kết quả. 데 chỉ việc làm, viết cách.",
           "items": [
             {
               "ko": "소리 내어 읽는 것은 발음을 익히는 데 도움이 돼요.",
@@ -2958,18 +2958,18 @@
               "form": "V-는 데 도움이 되다",
               "change": "소리 내어 읽는 것은 발음을 익히는 데 도움이 돼요. → [소리 내어 잉는 것은 바름을 이키는 데 도움이 돼요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "발음을 익히는 데 도움이 되다"
+              "detail": "데 chỉ việc làm, viết cách."
             },
             {
-              "ko": "짧은 대화를 반복하는 것은 말하기에 도움이 돼요.",
-              "vi": "Lặp lại hội thoại ngắn giúp luyện nói.",
-              "reading": "짧은 대화를 반복하는 것은 말하기에 도움이 돼요.",
-              "guide": "jjal-eun dae-hwa-reul ban-bok-ha-neun geot-eun mal-ha-gi-e do-um-i dwae-yo",
+              "ko": "짧은 대화를 반복하는 것은 말하기 실력을 높이는 데 도움이 돼요.",
+              "vi": "Lặp lại hội thoại ngắn giúp nâng cao khả năng nói.",
+              "reading": "짧은 대화를 반복하는 것은 말하기 실력을 높이는 데 도움이 돼요.",
+              "guide": "jjal-eun dae-hwa-reul ban-bok-ha-neun geot-eun mal-ha-gi sil-ryeok-eul nop-i-neun de do-um-i dwae-yo",
               "pos": "Câu / cụm từ",
               "form": "V-는 데 도움이 되다",
-              "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+              "change": "Guide Latin theo chữ viết; đối chiếu audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "발음을 익히는 데 도움이 되다"
+              "detail": "데 chỉ việc làm, viết cách."
             },
             {
               "ko": "문맥 속에서 단어를 배우면 뜻을 기억하는 데 도움이 돼요.",
@@ -2980,7 +2980,7 @@
               "form": "V-는 데 도움이 되다",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "발음을 익히는 데 도움이 되다"
+              "detail": "데 chỉ việc làm, viết cách."
             },
             {
               "ko": "녹음을 비교하면 자신의 발음을 확인하는 데 도움이 돼요.",
@@ -2991,7 +2991,7 @@
               "form": "V-는 데 도움이 되다",
               "change": "녹음을 비교하면 자신의 발음을 확인하는 데 도움이 돼요. → [노금을 비교하면 자신의 바름을 화긴하는 데 도움이 돼요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "발음을 익히는 데 도움이 되다"
+              "detail": "데 chỉ việc làm, viết cách."
             },
             {
               "ko": "질문을 직접 만드는 것은 내용을 이해하는 데 도움이 돼요.",
@@ -3002,13 +3002,13 @@
               "form": "V-는 데 도움이 되다",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "발음을 익히는 데 도움이 되다"
+              "detail": "데 chỉ việc làm, viết cách."
             }
           ]
         },
         {
           "title": "V-다 보면",
-          "tip": "Gắn -다 보면 vào thân động từ, diễn tả kết quả thường xuất hiện qua quá trình lặp lại; ôn cách dùng ở Day 121.",
+          "tip": "Gắn -다 보면 vào thân động từ, diễn tả kết quả thường xuất hiện qua quá trình lặp lại; ôn cách dùng ở Day 121. Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện.",
           "items": [
             {
               "ko": "매일 듣다 보면 자주 쓰는 표현이 들리기 시작해요.",
@@ -3019,7 +3019,7 @@
               "form": "V-다 보면",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "듣다 보면 익숙해져요."
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             },
             {
               "ko": "소리 내어 말하다 보면 긴장이 줄어들어요.",
@@ -3030,7 +3030,7 @@
               "form": "V-다 보면",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "듣다 보면 익숙해져요."
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             },
             {
               "ko": "틀린 문장을 고치다 보면 문법이 익숙해져요.",
@@ -3041,18 +3041,18 @@
               "form": "V-다 보면",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "듣다 보면 익숙해져요."
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             },
             {
               "ko": "다양한 글을 읽다 보면 새로운 단어를 만나게 돼요.",
               "vi": "Cứ đọc nhiều loại bài thì gặp từ mới.",
-              "reading": "다양한 글을 읽다 보면 새로운 단어를 만나게 돼요.",
-              "guide": "da-yang-han geul-eul ik-da bo-myeon sae-ro-un dan-eo-reul man-na-ge dwae-yo",
+              "reading": "다양한 글을 익따 보면 새로운 단어를 만나게 돼요.",
+              "guide": "da-yang-han geul-eul ik-tta bo-myeon sae-ro-un dan-eo-reul man-na-ge dwae-yo",
               "pos": "Câu / cụm từ",
               "form": "V-다 보면",
-              "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+              "change": "다양한 글을 읽다 보면 새로운 단어를 만나게 돼요. → [다양한 글을 익따 보면 새로운 단어를 만나게 돼요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "듣다 보면 익숙해져요."
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             },
             {
               "ko": "친구와 대화하다 보면 표현을 자연스럽게 쓰게 돼요.",
@@ -3063,7 +3063,7 @@
               "form": "V-다 보면",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "듣다 보면 익숙해져요."
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             }
           ]
         }
@@ -3534,13 +3534,13 @@
           "note": "Nghe theo cụm rồi diễn đạt lại."
         },
         {
-          "ko": "짧은 대화를 반복하는 것은 말하기에 도움이 돼요.",
-          "vi": "Lặp lại hội thoại ngắn giúp luyện nói.",
-          "reading": "짧은 대화를 반복하는 것은 말하기에 도움이 돼요.",
-          "guide": "jjal-eun dae-hwa-reul ban-bok-ha-neun geot-eun mal-ha-gi-e do-um-i dwae-yo",
+          "ko": "짧은 대화를 반복하는 것은 말하기 실력을 높이는 데 도움이 돼요.",
+          "vi": "Lặp lại hội thoại ngắn giúp nâng cao khả năng nói.",
+          "reading": "짧은 대화를 반복하는 것은 말하기 실력을 높이는 데 도움이 돼요.",
+          "guide": "jjal-eun dae-hwa-reul ban-bok-ha-neun geot-eun mal-ha-gi sil-ryeok-eul nop-i-neun de do-um-i dwae-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는 데 도움이 되다",
-          "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+          "change": "Guide Latin theo chữ viết; đối chiếu audio.",
           "note": "Nghe theo cụm rồi diễn đạt lại."
         },
         {
@@ -3601,7 +3601,7 @@
           "pattern": "V/A-(으)ㄹ 뿐만 아니라",
           "title": "Không chỉ… mà còn…",
           "rule": "Thân có 받침 + 을 뿐만 아니라; không có hoặc ㄹ + ㄹ 뿐만 아니라. N뿐만 아니라 viết liền; thêm lợi ích hoặc đặc điểm.",
-          "error": "지식을 얻을 뿐만 아니라",
+          "error": "✗ 익힐뿐만 아니라 → ✓ 익힐 뿐만 아니라. 뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền.",
           "examples": [
             {
               "ko": "공부는 지식을 쌓을 뿐만 아니라 생각의 폭도 넓혀 줘요.",
@@ -3646,11 +3646,11 @@
             {
               "ko": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학습 시간을 선택하기도 편해요.",
               "vi": "Lớp online không chỉ giảm thời gian di chuyển mà còn dễ chọn giờ học.",
-              "reading": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학습 시간을 선택하기도 편해요.",
-              "guide": "on-ra-in su-eop-eun i-dong si-gan-eul jul-il ppun-man a-ni-ra hak-seup si-gan-eul seon-taek-ha-gi-do pyeon-hae-yo",
+              "reading": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학씁 시간을 선택하기도 편해요.",
+              "guide": "on-ra-in su-eop-eun i-dong si-gan-eul jul-il ppun-man a-ni-ra hak-sseup si-gan-eul seon-taek-ha-gi-do pyeon-hae-yo",
               "pos": "Câu / cụm từ",
               "form": "V/A-(으)ㄹ 뿐만 아니라",
-              "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+              "change": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학습 시간을 선택하기도 편해요. → [온라인 수업은 이동 시간을 줄일 뿐만 아니라 학씁 시간을 선택하기도 편해요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm rồi diễn đạt lại."
             }
           ]
@@ -3660,7 +3660,7 @@
           "pattern": "N에 관계없이",
           "title": "Bất kể…",
           "rule": "Danh từ + 에 관계없이, nghĩa là không phụ thuộc một điều kiện; viết 관계없이 liền.",
-          "error": "나이에 관계없이",
+          "error": "✗ 나이를 관계없이 → ✓ 나이에 관계없이. Dùng N에 관계없이; 관계없이 viết liền.",
           "examples": [
             {
               "ko": "나이에 관계없이 새로운 것을 배울 수 있어요.",
@@ -4076,11 +4076,11 @@
         {
           "ko": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학습 시간을 선택하기도 편해요.",
           "vi": "Lớp online không chỉ giảm thời gian di chuyển mà còn dễ chọn giờ học.",
-          "reading": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학습 시간을 선택하기도 편해요.",
-          "guide": "on-ra-in su-eop-eun i-dong si-gan-eul jul-il ppun-man a-ni-ra hak-seup si-gan-eul seon-taek-ha-gi-do pyeon-hae-yo",
+          "reading": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학씁 시간을 선택하기도 편해요.",
+          "guide": "on-ra-in su-eop-eun i-dong si-gan-eul jul-il ppun-man a-ni-ra hak-sseup si-gan-eul seon-taek-ha-gi-do pyeon-hae-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-(으)ㄹ 뿐만 아니라",
-          "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+          "change": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학습 시간을 선택하기도 편해요. → [온라인 수업은 이동 시간을 줄일 뿐만 아니라 학씁 시간을 선택하기도 편해요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm rồi diễn đạt lại."
         },
         {
@@ -4137,7 +4137,7 @@
       "comparisons": [
         {
           "title": "V/A-(으)ㄹ 뿐만 아니라",
-          "tip": "Thân có 받침 + 을 뿐만 아니라; không có hoặc ㄹ + ㄹ 뿐만 아니라. N뿐만 아니라 viết liền; thêm lợi ích hoặc đặc điểm.",
+          "tip": "Thân có 받침 + 을 뿐만 아니라; không có hoặc ㄹ + ㄹ 뿐만 아니라. N뿐만 아니라 viết liền; thêm lợi ích hoặc đặc điểm. 뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền.",
           "items": [
             {
               "ko": "공부는 지식을 쌓을 뿐만 아니라 생각의 폭도 넓혀 줘요.",
@@ -4148,7 +4148,7 @@
               "form": "V/A-(으)ㄹ 뿐만 아니라",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "지식을 얻을 뿐만 아니라"
+              "detail": "뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền."
             },
             {
               "ko": "새로운 기술을 익힐 뿐만 아니라 자신감도 얻을 수 있어요.",
@@ -4159,7 +4159,7 @@
               "form": "V/A-(으)ㄹ 뿐만 아니라",
               "change": "새로운 기술을 익힐 뿐만 아니라 자신감도 얻을 수 있어요. → [새로운 기술을 익힐 뿐만 아니라 자신감도 얻을 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "지식을 얻을 뿐만 아니라"
+              "detail": "뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền."
             },
             {
               "ko": "이 강좌는 내용이 알찰 뿐만 아니라 실습 기회도 많아요.",
@@ -4170,7 +4170,7 @@
               "form": "V/A-(으)ㄹ 뿐만 아니라",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "지식을 얻을 뿐만 아니라"
+              "detail": "뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền."
             },
             {
               "ko": "함께 배우면 정보를 나눌 뿐만 아니라 서로 격려할 수도 있어요.",
@@ -4181,24 +4181,24 @@
               "form": "V/A-(으)ㄹ 뿐만 아니라",
               "change": "함께 배우면 정보를 나눌 뿐만 아니라 서로 격려할 수도 있어요. → [함께 배우면 정보를 나눌 뿐만 아니라 서로 격려할 수도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "지식을 얻을 뿐만 아니라"
+              "detail": "뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền."
             },
             {
               "ko": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학습 시간을 선택하기도 편해요.",
               "vi": "Lớp online không chỉ giảm thời gian di chuyển mà còn dễ chọn giờ học.",
-              "reading": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학습 시간을 선택하기도 편해요.",
-              "guide": "on-ra-in su-eop-eun i-dong si-gan-eul jul-il ppun-man a-ni-ra hak-seup si-gan-eul seon-taek-ha-gi-do pyeon-hae-yo",
+              "reading": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학씁 시간을 선택하기도 편해요.",
+              "guide": "on-ra-in su-eop-eun i-dong si-gan-eul jul-il ppun-man a-ni-ra hak-sseup si-gan-eul seon-taek-ha-gi-do pyeon-hae-yo",
               "pos": "Câu / cụm từ",
               "form": "V/A-(으)ㄹ 뿐만 아니라",
-              "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+              "change": "온라인 수업은 이동 시간을 줄일 뿐만 아니라 학습 시간을 선택하기도 편해요. → [온라인 수업은 이동 시간을 줄일 뿐만 아니라 학씁 시간을 선택하기도 편해요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "지식을 얻을 뿐만 아니라"
+              "detail": "뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền."
             }
           ]
         },
         {
           "title": "N에 관계없이",
-          "tip": "Danh từ + 에 관계없이, nghĩa là không phụ thuộc một điều kiện; viết 관계없이 liền.",
+          "tip": "Danh từ + 에 관계없이, nghĩa là không phụ thuộc một điều kiện; viết 관계없이 liền. Dùng N에 관계없이; 관계없이 viết liền.",
           "items": [
             {
               "ko": "나이에 관계없이 새로운 것을 배울 수 있어요.",
@@ -4209,7 +4209,7 @@
               "form": "N에 관계없이",
               "change": "나이에 관계없이 새로운 것을 배울 수 있어요. → [나이에 관계없이 새로운 거슬 배울 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "나이에 관계없이"
+              "detail": "Dùng N에 관계없이; 관계없이 viết liền."
             },
             {
               "ko": "직업에 관계없이 디지털 기술을 익힐 기회가 있어요.",
@@ -4220,7 +4220,7 @@
               "form": "N에 관계없이",
               "change": "직업에 관계없이 디지털 기술을 익힐 기회가 있어요. → [직업에 관계없이 디지털 기술을 익힐 기회가 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "나이에 관계없이"
+              "detail": "Dùng N에 관계없이; 관계없이 viết liền."
             },
             {
               "ko": "경험에 관계없이 이 초급 강좌에 신청할 수 있어요.",
@@ -4231,7 +4231,7 @@
               "form": "N에 관계없이",
               "change": "경험에 관계없이 이 초급 강좌에 신청할 수 있어요. → [경험에 관계없이 이 초급 강좌에 신청할 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "나이에 관계없이"
+              "detail": "Dùng N에 관계없이; 관계없이 viết liền."
             },
             {
               "ko": "지역에 관계없이 온라인 강의에 참여할 수 있어요.",
@@ -4242,7 +4242,7 @@
               "form": "N에 관계없이",
               "change": "지역에 관계없이 온라인 강의에 참여할 수 있어요. → [지역에 관계없이 온라인 강의에 참여할 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "나이에 관계없이"
+              "detail": "Dùng N에 관계없이; 관계없이 viết liền."
             },
             {
               "ko": "학력에 관계없이 서로의 경험에서 배울 수 있어요.",
@@ -4253,7 +4253,7 @@
               "form": "N에 관계없이",
               "change": "학력에 관계없이 서로의 경험에서 배울 수 있어요. → [학력에 관계없이 서로의 경험에서 배울 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "나이에 관계없이"
+              "detail": "Dùng N에 관계없이; 관계없이 viết liền."
             }
           ]
         }
@@ -4495,11 +4495,11 @@
           "prompt": "Mục đích?",
           "answer": "Chuẩn bị công việc mới.",
           "meta": {
-            "reading": "그분은 새로운 직무를 준비하려고 자격증 공부를 시작해써요.",
-            "guide": "geu-bun-eun sae-ro-un jik-mu-reul jun-bi-ha-ryeo-go ja-gyeok-jeung gong-bu-reul si-jak-hae-sseo-yo",
+            "reading": "그분은 새로운 직무를 준비하려고 자격쯩 공부를 시작해써요.",
+            "guide": "geu-bun-eun sae-ro-un jik-mu-reul jun-bi-ha-ryeo-go ja-gyeok-jjeung gong-bu-reul si-jak-hae-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-(으)ㄹ 뿐만 아니라; N에 관계없이",
-            "change": "그분은 새로운 직무를 준비하려고 자격증 공부를 시작했어요. → [그분은 새로운 직무를 준비하려고 자격증 공부를 시작해써요.] (gợi ý; đối chiếu audio)."
+            "change": "그분은 새로운 직무를 준비하려고 자격증 공부를 시작했어요. → [그분은 새로운 직무를 준비하려고 자격쯩 공부를 시작해써요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ."
           }
         },
         {
@@ -4791,7 +4791,7 @@
           "pattern": "V-는지; A-(으)ㄴ지 확인하다",
           "title": "Kiểm tra xem…",
           "rule": "V hiện tại -는지, A -(으)ㄴ지, N인지; quá khứ -았/었는지; tương lai -(으)ㄹ지. 있다/없다 dùng -는지. ㄹ thân V rụng trước 는지.",
-          "error": "사실인지 확인하다",
+          "error": "✗ 분명하는지 확인하다 → ✓ 분명한지 확인하다. A dùng -(으)ㄴ지; V -는지; N인지.",
           "examples": [
             {
               "ko": "이 정보가 사실인지 확인해요.",
@@ -4850,7 +4850,7 @@
           "pattern": "V-ㄴ/는다고 해서; A-다고 해서",
           "title": "Không phải cứ… là…",
           "rule": "Dạng trích dẫn + 해서 thường đi với phủ định để bác bỏ suy luận vội. N-(이)라고 해서; cũng có cách dùng chỉ lý do ở ngữ cảnh khác.",
-          "error": "유명하다고 해서 믿을 만한 것은 아니다",
+          "error": "✗ 유명한다고 해서 → ✓ 유명하다고 해서. A dùng -다고; thường kèm phủ định suy luận.",
           "examples": [
             {
               "ko": "많은 사람이 공유한다고 해서 모두 사실인 것은 아니에요.",
@@ -5325,7 +5325,7 @@
       "comparisons": [
         {
           "title": "V-는지; A-(으)ㄴ지 확인하다",
-          "tip": "V hiện tại -는지, A -(으)ㄴ지, N인지; quá khứ -았/었는지; tương lai -(으)ㄹ지. 있다/없다 dùng -는지. ㄹ thân V rụng trước 는지.",
+          "tip": "V hiện tại -는지, A -(으)ㄴ지, N인지; quá khứ -았/었는지; tương lai -(으)ㄹ지. 있다/없다 dùng -는지. ㄹ thân V rụng trước 는지. A dùng -(으)ㄴ지; V -는지; N인지.",
           "items": [
             {
               "ko": "이 정보가 사실인지 확인해요.",
@@ -5336,7 +5336,7 @@
               "form": "V-는지; A-(으)ㄴ지 확인하다",
               "change": "이 정보가 사실인지 확인해요. → [이 정보가 사실인지 화긴해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사실인지 확인하다"
+              "detail": "A dùng -(으)ㄴ지; V -는지; N인지."
             },
             {
               "ko": "기사가 언제 작성됐는지 확인해요.",
@@ -5347,7 +5347,7 @@
               "form": "V-는지; A-(으)ㄴ지 확인하다",
               "change": "기사가 언제 작성됐는지 확인해요. → [기사가 언제 작성됐는지 화긴해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사실인지 확인하다"
+              "detail": "A dùng -(으)ㄴ지; V -는지; N인지."
             },
             {
               "ko": "사진이 어디에서 찍혔는지 확인해 보세요.",
@@ -5358,7 +5358,7 @@
               "form": "V-는지; A-(으)ㄴ지 확인하다",
               "change": "사진이 어디에서 찍혔는지 확인해 보세요. → [사진이 어디에서 찍혔는지 화긴해 보세요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사실인지 확인하다"
+              "detail": "A dùng -(으)ㄴ지; V -는지; N인지."
             },
             {
               "ko": "자료의 출처가 분명한지 확인해야 해요.",
@@ -5369,7 +5369,7 @@
               "form": "V-는지; A-(으)ㄴ지 확인하다",
               "change": "자료의 출처가 분명한지 확인해야 해요. → [자료의 출처가 분명한지 화긴해야 해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사실인지 확인하다"
+              "detail": "A dùng -(으)ㄴ지; V -는지; N인지."
             },
             {
               "ko": "주장을 뒷받침하는 근거가 있는지 확인해요.",
@@ -5380,13 +5380,13 @@
               "form": "V-는지; A-(으)ㄴ지 확인하다",
               "change": "주장을 뒷받침하는 근거가 있는지 확인해요. → [주장을 뒷받침하는 근거가 있는지 화긴해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사실인지 확인하다"
+              "detail": "A dùng -(으)ㄴ지; V -는지; N인지."
             }
           ]
         },
         {
           "title": "V-ㄴ/는다고 해서; A-다고 해서",
-          "tip": "Dạng trích dẫn + 해서 thường đi với phủ định để bác bỏ suy luận vội. N-(이)라고 해서; cũng có cách dùng chỉ lý do ở ngữ cảnh khác.",
+          "tip": "Dạng trích dẫn + 해서 thường đi với phủ định để bác bỏ suy luận vội. N-(이)라고 해서; cũng có cách dùng chỉ lý do ở ngữ cảnh khác. A dùng -다고; thường kèm phủ định suy luận.",
           "items": [
             {
               "ko": "많은 사람이 공유한다고 해서 모두 사실인 것은 아니에요.",
@@ -5397,7 +5397,7 @@
               "form": "V-ㄴ/는다고 해서; A-다고 해서",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "유명하다고 해서 믿을 만한 것은 아니다"
+              "detail": "A dùng -다고; thường kèm phủ định suy luận."
             },
             {
               "ko": "제목이 자극적이라고 해서 내용까지 중요한 것은 아니에요.",
@@ -5408,7 +5408,7 @@
               "form": "V-ㄴ/는다고 해서; A-다고 해서",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "유명하다고 해서 믿을 만한 것은 아니다"
+              "detail": "A dùng -다고; thường kèm phủ định suy luận."
             },
             {
               "ko": "숫자가 나온다고 해서 주장이 항상 정확한 것은 아니에요.",
@@ -5419,7 +5419,7 @@
               "form": "V-ㄴ/는다고 해서; A-다고 해서",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "유명하다고 해서 믿을 만한 것은 아니다"
+              "detail": "A dùng -다고; thường kèm phủ định suy luận."
             },
             {
               "ko": "오래된 기사라고 해서 반드시 틀린 것은 아니에요.",
@@ -5430,7 +5430,7 @@
               "form": "V-ㄴ/는다고 해서; A-다고 해서",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "유명하다고 해서 믿을 만한 것은 아니다"
+              "detail": "A dùng -다고; thường kèm phủ định suy luận."
             },
             {
               "ko": "내 생각과 같다고 해서 근거를 확인할 필요가 없는 것은 아니에요.",
@@ -5441,7 +5441,7 @@
               "form": "V-ㄴ/는다고 해서; A-다고 해서",
               "change": "내 생각과 같다고 해서 근거를 확인할 필요가 없는 것은 아니에요. → [내 생각과 같다고 해서 근거를 화긴할 피료가 없는 것은 아니에요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "유명하다고 해서 믿을 만한 것은 아니다"
+              "detail": "A dùng -다고; thường kèm phủ định suy luận."
             }
           ]
         }
@@ -5810,14 +5810,14 @@
           "explanation": "N인지 xác nhận có phải hay không."
         },
         {
-          "prompt": "사람들이 많이 본___ 해서 사실인 것은 아니에요.",
+          "prompt": "많은 사람이 그 글을 읽는___ 해서 내용이 사실인 것은 아니에요.",
           "options": [
             "다고",
             "도록",
             "다면"
           ],
           "answer": 0,
-          "explanation": "Bác bỏ suy luận vội từ mức độ phổ biến."
+          "explanation": "읽다 → 읽는다고 해서; không suy ra sự thật từ số người đọc."
         },
         {
           "prompt": "Trong cụm “정보를 확인하다”, 정보 có nghĩa gì?",
@@ -5948,7 +5948,8 @@
           ],
           "audio": true
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "day": 144,
@@ -6011,7 +6012,7 @@
           "pattern": "V-는 만큼; A-(으)ㄴ 만큼",
           "title": "Tương ứng với / vì mức độ đó",
           "rule": "V hiện tại -는 만큼; A -(으)ㄴ 만큼; V quá khứ -(으)ㄴ 만큼. Nêu mức tương ứng hoặc căn cứ; N만큼 viết liền.",
-          "error": "편리한 만큼 주의가 필요하다",
+          "error": "✗ 편리하는 만큼 → ✓ 편리한 만큼. A hiện tại -(으)ㄴ, V hiện tại -는.",
           "examples": [
             {
               "ko": "기술을 자주 쓰는 만큼 기본 사용법을 익혀야 해요.",
@@ -6030,7 +6031,7 @@
           "pattern": "V/A-(으)ㄹ 수도 있다",
           "title": "Cũng có thể…",
           "rule": "Thân có 받침 + 을 수도 있다; không có hoặc ㄹ + ㄹ 수도 있다. Khả năng chưa chắc chắn; 도 nhấn mạnh một khả năng khác.",
-          "error": "오류가 생길 수도 있어요.",
+          "error": "✗ 생길수도 있어요 → ✓ 생길 수도 있어요. 수 là danh từ phụ thuộc, viết cách.",
           "examples": [
             {
               "ko": "자동 번역에도 잘못된 표현이 나올 수도 있어요.",
@@ -6049,7 +6050,7 @@
           "pattern": "V-는 탓에; A-(으)ㄴ 탓에",
           "title": "Do… nên (hậu quả xấu)",
           "rule": "V hiện tại -는 탓에, V quá khứ -(으)ㄴ 탓에; A -(으)ㄴ 탓에; N 탓에. Thường nêu nguyên nhân bất lợi, có sắc thái quy trách nhiệm.",
-          "error": "늦게 잔 탓에 피곤하다",
+          "error": "✗ 늦게 잤는 탓에 → ✓ 늦게 잔 탓에. V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi.",
           "examples": [
             {
               "ko": "화면을 너무 오래 본 탓에 눈이 피곤했어요.",
@@ -6068,7 +6069,7 @@
           "pattern": "V-지 않도록",
           "title": "Để không…",
           "rule": "Gắn -지 않도록 vào thân V; nêu mục đích phòng tránh. Ôn -지 않도록 하다 cho cam kết, hướng dẫn.",
-          "error": "노출되지 않도록",
+          "error": "✗ 사지 않는도록 → ✓ 사지 않도록. Không thêm -는 vào 않다.",
           "examples": [
             {
               "ko": "계정 정보가 드러나지 않도록 화면을 확인해요.",
@@ -6087,7 +6088,7 @@
           "pattern": "V-는 데 도움이 되다",
           "title": "Có ích cho việc…",
           "rule": "V-는 데 (데 viết cách) + 도움이 되다. N에 도움이 되다 dùng với danh từ; nêu tác dụng hỗ trợ, không bảo đảm kết quả.",
-          "error": "발음을 익히는 데 도움이 되다",
+          "error": "✗ 발음을 익히는데 도움이 돼요 → ✓ 발음을 익히는 데 도움이 돼요. 데 chỉ việc làm, viết cách.",
           "examples": [
             {
               "ko": "예문을 직접 만드는 것은 표현을 기억하는 데 도움이 돼요.",
@@ -6106,7 +6107,7 @@
           "pattern": "V-다 보면",
           "title": "Cứ làm thì dần…",
           "rule": "Gắn -다 보면 vào thân động từ, diễn tả kết quả thường xuất hiện qua quá trình lặp lại; ôn cách dùng ở Day 121.",
-          "error": "듣다 보면 익숙해져요.",
+          "error": "✗ 읽으면 보면 → ✓ 읽다 보면. Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện.",
           "examples": [
             {
               "ko": "매주 발표하다 보면 사람들 앞에서 말하기가 편해져요.",
@@ -6125,7 +6126,7 @@
           "pattern": "V/A-(으)ㄹ 뿐만 아니라",
           "title": "Không chỉ… mà còn…",
           "rule": "Thân có 받침 + 을 뿐만 아니라; không có hoặc ㄹ + ㄹ 뿐만 아니라. N뿐만 아니라 viết liền; thêm lợi ích hoặc đặc điểm.",
-          "error": "지식을 얻을 뿐만 아니라",
+          "error": "✗ 익힐뿐만 아니라 → ✓ 익힐 뿐만 아니라. 뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền.",
           "examples": [
             {
               "ko": "공부는 실력을 높일 뿐만 아니라 새로운 관심사도 발견하게 해요.",
@@ -6144,7 +6145,7 @@
           "pattern": "N에 관계없이",
           "title": "Bất kể…",
           "rule": "Danh từ + 에 관계없이, nghĩa là không phụ thuộc một điều kiện; viết 관계없이 liền.",
-          "error": "나이에 관계없이",
+          "error": "✗ 나이를 관계없이 → ✓ 나이에 관계없이. Dùng N에 관계없이; 관계없이 viết liền.",
           "examples": [
             {
               "ko": "사는 곳에 관계없이 같은 강의를 들을 수 있어요.",
@@ -6163,7 +6164,7 @@
           "pattern": "V-는지; A-(으)ㄴ지 확인하다",
           "title": "Kiểm tra xem…",
           "rule": "V hiện tại -는지, A -(으)ㄴ지, N인지; quá khứ -았/었는지; tương lai -(으)ㄹ지. 있다/없다 dùng -는지. ㄹ thân V rụng trước 는지.",
-          "error": "사실인지 확인하다",
+          "error": "✗ 분명하는지 확인하다 → ✓ 분명한지 확인하다. A dùng -(으)ㄴ지; V -는지; N인지.",
           "examples": [
             {
               "ko": "이 설명에 근거가 있는지 확인하고 싶어요.",
@@ -6182,7 +6183,7 @@
           "pattern": "V-ㄴ/는다고 해서; A-다고 해서",
           "title": "Không phải cứ… là…",
           "rule": "Dạng trích dẫn + 해서 thường đi với phủ định để bác bỏ suy luận vội. N-(이)라고 해서; cũng có cách dùng chỉ lý do ở ngữ cảnh khác.",
-          "error": "유명하다고 해서 믿을 만한 것은 아니다",
+          "error": "✗ 유명한다고 해서 → ✓ 유명하다고 해서. A dùng -다고; thường kèm phủ định suy luận.",
           "examples": [
             {
               "ko": "화면이 보기 좋다고 해서 내용까지 정확한 것은 아니에요.",
@@ -6658,7 +6659,7 @@
       "comparisons": [
         {
           "title": "V-는 만큼; A-(으)ㄴ 만큼",
-          "tip": "V hiện tại -는 만큼; A -(으)ㄴ 만큼; V quá khứ -(으)ㄴ 만큼. Nêu mức tương ứng hoặc căn cứ; N만큼 viết liền.",
+          "tip": "V hiện tại -는 만큼; A -(으)ㄴ 만큼; V quá khứ -(으)ㄴ 만큼. Nêu mức tương ứng hoặc căn cứ; N만큼 viết liền. A hiện tại -(으)ㄴ, V hiện tại -는.",
           "items": [
             {
               "ko": "기술을 자주 쓰는 만큼 기본 사용법을 익혀야 해요.",
@@ -6669,13 +6670,13 @@
               "form": "V-는 만큼; A-(으)ㄴ 만큼",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 만큼 주의가 필요하다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             }
           ]
         },
         {
           "title": "V/A-(으)ㄹ 수도 있다",
-          "tip": "Thân có 받침 + 을 수도 있다; không có hoặc ㄹ + ㄹ 수도 있다. Khả năng chưa chắc chắn; 도 nhấn mạnh một khả năng khác.",
+          "tip": "Thân có 받침 + 을 수도 있다; không có hoặc ㄹ + ㄹ 수도 있다. Khả năng chưa chắc chắn; 도 nhấn mạnh một khả năng khác. 수 là danh từ phụ thuộc, viết cách.",
           "items": [
             {
               "ko": "자동 번역에도 잘못된 표현이 나올 수도 있어요.",
@@ -6686,13 +6687,13 @@
               "form": "V/A-(으)ㄹ 수도 있다",
               "change": "자동 번역에도 잘못된 표현이 나올 수도 있어요. → [자동 번역에도 잘못된 표현이 나올 수도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "오류가 생길 수도 있어요."
+              "detail": "수 là danh từ phụ thuộc, viết cách."
             }
           ]
         },
         {
           "title": "V-는 탓에; A-(으)ㄴ 탓에",
-          "tip": "V hiện tại -는 탓에, V quá khứ -(으)ㄴ 탓에; A -(으)ㄴ 탓에; N 탓에. Thường nêu nguyên nhân bất lợi, có sắc thái quy trách nhiệm.",
+          "tip": "V hiện tại -는 탓에, V quá khứ -(으)ㄴ 탓에; A -(으)ㄴ 탓에; N 탓에. Thường nêu nguyên nhân bất lợi, có sắc thái quy trách nhiệm. V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi.",
           "items": [
             {
               "ko": "화면을 너무 오래 본 탓에 눈이 피곤했어요.",
@@ -6703,13 +6704,13 @@
               "form": "V-는 탓에; A-(으)ㄴ 탓에",
               "change": "화면을 너무 오래 본 탓에 눈이 피곤했어요. → [화면을 너무 오래 본 탓에 눈이 피곤해써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늦게 잔 탓에 피곤하다"
+              "detail": "V quá khứ -(으)ㄴ; 탓에 thường chỉ hậu quả bất lợi."
             }
           ]
         },
         {
           "title": "V-지 않도록",
-          "tip": "Gắn -지 않도록 vào thân V; nêu mục đích phòng tránh. Ôn -지 않도록 하다 cho cam kết, hướng dẫn.",
+          "tip": "Gắn -지 않도록 vào thân V; nêu mục đích phòng tránh. Ôn -지 않도록 하다 cho cam kết, hướng dẫn. Không thêm -는 vào 않다.",
           "items": [
             {
               "ko": "계정 정보가 드러나지 않도록 화면을 확인해요.",
@@ -6720,13 +6721,13 @@
               "form": "V-지 않도록",
               "change": "계정 정보가 드러나지 않도록 화면을 확인해요. → [계정 정보가 드러나지 않도록 화면을 화긴해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "노출되지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             }
           ]
         },
         {
           "title": "V-는 데 도움이 되다",
-          "tip": "V-는 데 (데 viết cách) + 도움이 되다. N에 도움이 되다 dùng với danh từ; nêu tác dụng hỗ trợ, không bảo đảm kết quả.",
+          "tip": "V-는 데 (데 viết cách) + 도움이 되다. N에 도움이 되다 dùng với danh từ; nêu tác dụng hỗ trợ, không bảo đảm kết quả. 데 chỉ việc làm, viết cách.",
           "items": [
             {
               "ko": "예문을 직접 만드는 것은 표현을 기억하는 데 도움이 돼요.",
@@ -6737,13 +6738,13 @@
               "form": "V-는 데 도움이 되다",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "발음을 익히는 데 도움이 되다"
+              "detail": "데 chỉ việc làm, viết cách."
             }
           ]
         },
         {
           "title": "V-다 보면",
-          "tip": "Gắn -다 보면 vào thân động từ, diễn tả kết quả thường xuất hiện qua quá trình lặp lại; ôn cách dùng ở Day 121.",
+          "tip": "Gắn -다 보면 vào thân động từ, diễn tả kết quả thường xuất hiện qua quá trình lặp lại; ôn cách dùng ở Day 121. Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện.",
           "items": [
             {
               "ko": "매주 발표하다 보면 사람들 앞에서 말하기가 편해져요.",
@@ -6754,13 +6755,13 @@
               "form": "V-다 보면",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "듣다 보면 익숙해져요."
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             }
           ]
         },
         {
           "title": "V/A-(으)ㄹ 뿐만 아니라",
-          "tip": "Thân có 받침 + 을 뿐만 아니라; không có hoặc ㄹ + ㄹ 뿐만 아니라. N뿐만 아니라 viết liền; thêm lợi ích hoặc đặc điểm.",
+          "tip": "Thân có 받침 + 을 뿐만 아니라; không có hoặc ㄹ + ㄹ 뿐만 아니라. N뿐만 아니라 viết liền; thêm lợi ích hoặc đặc điểm. 뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền.",
           "items": [
             {
               "ko": "공부는 실력을 높일 뿐만 아니라 새로운 관심사도 발견하게 해요.",
@@ -6771,13 +6772,13 @@
               "form": "V/A-(으)ㄹ 뿐만 아니라",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "지식을 얻을 뿐만 아니라"
+              "detail": "뿐 sau định ngữ viết cách; N뿐만 아니라 viết liền."
             }
           ]
         },
         {
           "title": "N에 관계없이",
-          "tip": "Danh từ + 에 관계없이, nghĩa là không phụ thuộc một điều kiện; viết 관계없이 liền.",
+          "tip": "Danh từ + 에 관계없이, nghĩa là không phụ thuộc một điều kiện; viết 관계없이 liền. Dùng N에 관계없이; 관계없이 viết liền.",
           "items": [
             {
               "ko": "사는 곳에 관계없이 같은 강의를 들을 수 있어요.",
@@ -6788,13 +6789,13 @@
               "form": "N에 관계없이",
               "change": "사는 곳에 관계없이 같은 강의를 들을 수 있어요. → [사는 곳에 관계없이 가튼 강의를 들을 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "나이에 관계없이"
+              "detail": "Dùng N에 관계없이; 관계없이 viết liền."
             }
           ]
         },
         {
           "title": "V-는지; A-(으)ㄴ지 확인하다",
-          "tip": "V hiện tại -는지, A -(으)ㄴ지, N인지; quá khứ -았/었는지; tương lai -(으)ㄹ지. 있다/없다 dùng -는지. ㄹ thân V rụng trước 는지.",
+          "tip": "V hiện tại -는지, A -(으)ㄴ지, N인지; quá khứ -았/었는지; tương lai -(으)ㄹ지. 있다/없다 dùng -는지. ㄹ thân V rụng trước 는지. A dùng -(으)ㄴ지; V -는지; N인지.",
           "items": [
             {
               "ko": "이 설명에 근거가 있는지 확인하고 싶어요.",
@@ -6805,13 +6806,13 @@
               "form": "V-는지; A-(으)ㄴ지 확인하다",
               "change": "이 설명에 근거가 있는지 확인하고 싶어요. → [이 설명에 근거가 있는지 화긴하고 싶어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사실인지 확인하다"
+              "detail": "A dùng -(으)ㄴ지; V -는지; N인지."
             }
           ]
         },
         {
           "title": "V-ㄴ/는다고 해서; A-다고 해서",
-          "tip": "Dạng trích dẫn + 해서 thường đi với phủ định để bác bỏ suy luận vội. N-(이)라고 해서; cũng có cách dùng chỉ lý do ở ngữ cảnh khác.",
+          "tip": "Dạng trích dẫn + 해서 thường đi với phủ định để bác bỏ suy luận vội. N-(이)라고 해서; cũng có cách dùng chỉ lý do ở ngữ cảnh khác. A dùng -다고; thường kèm phủ định suy luận.",
           "items": [
             {
               "ko": "화면이 보기 좋다고 해서 내용까지 정확한 것은 아니에요.",
@@ -6822,7 +6823,7 @@
               "form": "V-ㄴ/는다고 해서; A-다고 해서",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "유명하다고 해서 믿을 만한 것은 아니다"
+              "detail": "A dùng -다고; thường kèm phủ định suy luận."
             }
           ]
         }
@@ -6872,11 +6873,11 @@
       "dialogueMeta": [
         {
           "ko": "새로 쓰는 학습 앱은 어때요?",
-          "reading": "새로 쓰는 학습 앱은 어때요?",
-          "guide": "sae-ro sseu-neun hak-seup aep-eun eo-ttae-yo",
+          "reading": "새로 쓰는 학씁 앱은 어때요?",
+          "guide": "sae-ro sseu-neun hak-sseup aep-eun eo-ttae-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는 만큼; A-(으)ㄴ 만큼; V/A-(으)ㄹ 수도 있다; V-는 탓에; A-(으)ㄴ 탓에; V-지 않도록; V-는 데 도움이 되다; V-다 보면; V/A-(으)ㄹ 뿐만 아니라; N에 관계없이; V-는지; A-(으)ㄴ지 확인하다; V-ㄴ/는다고 해서; A-다고 해서",
-          "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio."
+          "change": "새로 쓰는 학습 앱은 어때요? → [새로 쓰는 학씁 앱은 어때요?]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ."
         },
         {
           "ko": "듣기 자료가 많아서 마음에 들어요.",
@@ -6942,11 +6943,11 @@
           {
             "ko": "미나는 한국어 학습 앱을 새로 선택하려고 했어요.",
             "vi": "Mina định chọn ứng dụng học tiếng Hàn mới.",
-            "reading": "미나는 한구거 학습 앱을 새로 선택하려고 해써요.",
-            "guide": "mi-na-neun han-gu-geo hak-seup aep-eul sae-ro seon-taek-ha-ryeo-go hae-sseo-yo",
+            "reading": "미나는 한구거 학씁 앱을 새로 선택하려고 해써요.",
+            "guide": "mi-na-neun han-gu-geo hak-sseup aep-eul sae-ro seon-taek-ha-ryeo-go hae-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-는 만큼; A-(으)ㄴ 만큼; V/A-(으)ㄹ 수도 있다; V-는 탓에; A-(으)ㄴ 탓에; V-지 않도록; V-는 데 도움이 되다; V-다 보면; V/A-(으)ㄹ 뿐만 아니라; N에 관계없이; V-는지; A-(으)ㄴ지 확인하다; V-ㄴ/는다고 해서; A-다고 해서",
-            "change": "미나는 한국어 학습 앱을 새로 선택하려고 했어요. → [미나는 한구거 학습 앱을 새로 선택하려고 해써요.] (gợi ý; đối chiếu audio).",
+            "change": "미나는 한국어 학습 앱을 새로 선택하려고 했어요. → [미나는 한구거 학씁 앱을 새로 선택하려고 해써요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
             "note": "Nghe theo cụm rồi diễn đạt lại."
           },
           {
@@ -6972,21 +6973,21 @@
           {
             "ko": "또한 학습 기록이 어떻게 저장되는지 살펴보고 필요 없는 접근 권한은 허용하지 않았어요.",
             "vi": "Cô cũng xem cách lưu lịch sử học và không cho quyền không cần.",
-            "reading": "또한 학습 기록이 어떻게 저장되는지 살펴보고 피료 없는 접근 권한은 허용하지 않았어요.",
-            "guide": "tto-han hak-seup gi-rok-i eo-tteot-ge jeo-jang-doe-neun-ji sal-pyeo-bo-go pi-ryo eop-neun jeop-geun gwon-han-eun heo-yong-ha-ji an-at-eo-yo",
+            "reading": "또한 학씁 기록이 어떻게 저장되는지 살펴보고 피료 없는 접근 권한은 허용하지 않았어요.",
+            "guide": "tto-han hak-sseup gi-rok-i eo-tteot-ge jeo-jang-doe-neun-ji sal-pyeo-bo-go pi-ryo eop-neun jeop-geun gwon-han-eun heo-yong-ha-ji an-at-eo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-는 만큼; A-(으)ㄴ 만큼; V/A-(으)ㄹ 수도 있다; V-는 탓에; A-(으)ㄴ 탓에; V-지 않도록; V-는 데 도움이 되다; V-다 보면; V/A-(으)ㄹ 뿐만 아니라; N에 관계없이; V-는지; A-(으)ㄴ지 확인하다; V-ㄴ/는다고 해서; A-다고 해서",
-            "change": "또한 학습 기록이 어떻게 저장되는지 살펴보고 필요 없는 접근 권한은 허용하지 않았어요. → [또한 학습 기록이 어떻게 저장되는지 살펴보고 피료 없는 접근 권한은 허용하지 않았어요.] (gợi ý; đối chiếu audio).",
+            "change": "또한 학습 기록이 어떻게 저장되는지 살펴보고 필요 없는 접근 권한은 허용하지 않았어요. → [또한 학씁 기록이 어떻게 저장되는지 살펴보고 피료 없는 접근 권한은 허용하지 않았어요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
             "note": "Nghe theo cụm rồi diễn đạt lại."
           },
           {
             "ko": "미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각했어요.",
             "vi": "Cô coi trọng ứng dụng thật sự hỗ trợ mục tiêu hơn điểm đánh giá.",
-            "reading": "미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각해써요.",
-            "guide": "mi-na-neun aep-ui pyeong-ga jeom-su-bo-da ja-sin-ui hak-seup mok-pyo-e sil-je-ro do-um-i doe-neun-ji-reul jung-yo-ha-ge saeng-gak-hae-sseo-yo",
+            "reading": "미나는 앱의 평가 점수보다 자신의 학씁 목표에 실제로 도움이 되는지를 중요하게 생각해써요.",
+            "guide": "mi-na-neun aep-ui pyeong-ga jeom-su-bo-da ja-sin-ui hak-sseup mok-pyo-e sil-je-ro do-um-i doe-neun-ji-reul jung-yo-ha-ge saeng-gak-hae-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-는 만큼; A-(으)ㄴ 만큼; V/A-(으)ㄹ 수도 있다; V-는 탓에; A-(으)ㄴ 탓에; V-지 않도록; V-는 데 도움이 되다; V-다 보면; V/A-(으)ㄹ 뿐만 아니라; N에 관계없이; V-는지; A-(으)ㄴ지 확인하다; V-ㄴ/는다고 해서; A-다고 해서",
-            "change": "미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각했어요. → [미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각해써요.] (gợi ý; đối chiếu audio).",
+            "change": "미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각했어요. → [미나는 앱의 평가 점수보다 자신의 학씁 목표에 실제로 도움이 되는지를 중요하게 생각해써요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
             "note": "Nghe theo cụm rồi diễn đạt lại."
           }
         ],
@@ -7190,11 +7191,11 @@
           "answerLanguage": "ko",
           "multiline": true,
           "meta": {
-            "reading": "기술을 화룡해서 한구거를 효과적으로 공부하고 싶어요. 목표에 맞는 앱을 고르고 정보를 화긴할 거예요. 집중하기 위해서 피료 없는 알림을 꺼요. 매주 발전한 점을 평가하고 학습 방법을 조정할 거예요.",
-            "guide": "gi-sul-eul hwa-ryong-hae-seo han-gu-geo-reul hyo-gwa-jeok-eu-ro gong-bu-ha-go sip-eo-yo mok-pyo-e mat-neun aep-eul go-reu-go jeong-bo-reul hwa-gin-hal geo-ye-yo jip-jung-ha-gi wi-hae-seo pi-ryo eop-neun al-rim-eul kkeo-yo mae-ju bal-jeon-han jeom-eul pyeong-ga-ha-go hak-seup bang-beop-eul jo-jeong-hal geo-ye-yo",
+            "reading": "기술을 화룡해서 한구거를 효과적으로 공부하고 싶어요. 목표에 맞는 앱을 고르고 정보를 화긴할 거예요. 집중하기 위해서 피료 없는 알림을 꺼요. 매주 발전한 점을 평가하고 학씁 방법을 조정할 거예요.",
+            "guide": "gi-sul-eul hwa-ryong-hae-seo han-gu-geo-reul hyo-gwa-jeok-eu-ro gong-bu-ha-go sip-eo-yo mok-pyo-e mat-neun aep-eul go-reu-go jeong-bo-reul hwa-gin-hal geo-ye-yo jip-jung-ha-gi wi-hae-seo pi-ryo eop-neun al-rim-eul kkeo-yo mae-ju bal-jeon-han jeom-eul pyeong-ga-ha-go hak-sseup bang-beop-eul jo-jeong-hal geo-ye-yo",
             "pos": "Câu / cụm từ",
             "form": "V-는 만큼; A-(으)ㄴ 만큼; V/A-(으)ㄹ 수도 있다; V-는 탓에; A-(으)ㄴ 탓에; V-지 않도록; V-는 데 도움이 되다; V-다 보면; V/A-(으)ㄹ 뿐만 아니라; N에 관계없이; V-는지; A-(으)ㄴ지 확인하다; V-ㄴ/는다고 해서; A-다고 해서",
-            "change": "기술을 활용해서 한국어를 효과적으로 공부하고 싶어요. 목표에 맞는 앱을 고르고 정보를 확인할 거예요. 집중하기 위해서 필요 없는 알림을 꺼요. 매주 발전한 점을 평가하고 학습 방법을 조정할 거예요. → [기술을 화룡해서 한구거를 효과적으로 공부하고 싶어요. 목표에 맞는 앱을 고르고 정보를 화긴할 거예요. 집중하기 위해서 피료 없는 알림을 꺼요. 매주 발전한 점을 평가하고 학습 방법을 조정할 거예요.] (gợi ý; đối chiếu audio)."
+            "change": "기술을 활용해서 한국어를 효과적으로 공부하고 싶어요. 목표에 맞는 앱을 고르고 정보를 확인할 거예요. 집중하기 위해서 필요 없는 알림을 꺼요. 매주 발전한 점을 평가하고 학습 방법을 조정할 거예요. → [기술을 화룡해서 한구거를 효과적으로 공부하고 싶어요. 목표에 맞는 앱을 고르고 정보를 화긴할 거예요. 집중하기 위해서 피료 없는 알림을 꺼요. 매주 발전한 점을 평가하고 학씁 방법을 조정할 거예요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ."
           },
           "note": "Mẫu tham khảo; có thể diễn đạt khác."
         }
@@ -7883,11 +7884,11 @@
         {
           "ko": "미나는 한국어 학습 앱을 새로 선택하려고 했어요.",
           "vi": "Mina định chọn ứng dụng học tiếng Hàn mới.",
-          "reading": "미나는 한구거 학습 앱을 새로 선택하려고 해써요.",
-          "guide": "mi-na-neun han-gu-geo hak-seup aep-eul sae-ro seon-taek-ha-ryeo-go hae-sseo-yo",
+          "reading": "미나는 한구거 학씁 앱을 새로 선택하려고 해써요.",
+          "guide": "mi-na-neun han-gu-geo hak-sseup aep-eul sae-ro seon-taek-ha-ryeo-go hae-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는 만큼; A-(으)ㄴ 만큼; V/A-(으)ㄹ 수도 있다; V-는 탓에; A-(으)ㄴ 탓에; V-지 않도록; V-는 데 도움이 되다; V-다 보면; V/A-(으)ㄹ 뿐만 아니라; N에 관계없이; V-는지; A-(으)ㄴ지 확인하다; V-ㄴ/는다고 해서; A-다고 해서",
-          "change": "미나는 한국어 학습 앱을 새로 선택하려고 했어요. → [미나는 한구거 학습 앱을 새로 선택하려고 해써요.] (gợi ý; đối chiếu audio).",
+          "change": "미나는 한국어 학습 앱을 새로 선택하려고 했어요. → [미나는 한구거 학씁 앱을 새로 선택하려고 해써요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm rồi diễn đạt lại."
         },
         {
@@ -7913,21 +7914,21 @@
         {
           "ko": "또한 학습 기록이 어떻게 저장되는지 살펴보고 필요 없는 접근 권한은 허용하지 않았어요.",
           "vi": "Cô cũng xem cách lưu lịch sử học và không cho quyền không cần.",
-          "reading": "또한 학습 기록이 어떻게 저장되는지 살펴보고 피료 없는 접근 권한은 허용하지 않았어요.",
-          "guide": "tto-han hak-seup gi-rok-i eo-tteot-ge jeo-jang-doe-neun-ji sal-pyeo-bo-go pi-ryo eop-neun jeop-geun gwon-han-eun heo-yong-ha-ji an-at-eo-yo",
+          "reading": "또한 학씁 기록이 어떻게 저장되는지 살펴보고 피료 없는 접근 권한은 허용하지 않았어요.",
+          "guide": "tto-han hak-sseup gi-rok-i eo-tteot-ge jeo-jang-doe-neun-ji sal-pyeo-bo-go pi-ryo eop-neun jeop-geun gwon-han-eun heo-yong-ha-ji an-at-eo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는 만큼; A-(으)ㄴ 만큼; V/A-(으)ㄹ 수도 있다; V-는 탓에; A-(으)ㄴ 탓에; V-지 않도록; V-는 데 도움이 되다; V-다 보면; V/A-(으)ㄹ 뿐만 아니라; N에 관계없이; V-는지; A-(으)ㄴ지 확인하다; V-ㄴ/는다고 해서; A-다고 해서",
-          "change": "또한 학습 기록이 어떻게 저장되는지 살펴보고 필요 없는 접근 권한은 허용하지 않았어요. → [또한 학습 기록이 어떻게 저장되는지 살펴보고 피료 없는 접근 권한은 허용하지 않았어요.] (gợi ý; đối chiếu audio).",
+          "change": "또한 학습 기록이 어떻게 저장되는지 살펴보고 필요 없는 접근 권한은 허용하지 않았어요. → [또한 학씁 기록이 어떻게 저장되는지 살펴보고 피료 없는 접근 권한은 허용하지 않았어요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm rồi diễn đạt lại."
         },
         {
           "ko": "미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각했어요.",
           "vi": "Cô coi trọng ứng dụng thật sự hỗ trợ mục tiêu hơn điểm đánh giá.",
-          "reading": "미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각해써요.",
-          "guide": "mi-na-neun aep-ui pyeong-ga jeom-su-bo-da ja-sin-ui hak-seup mok-pyo-e sil-je-ro do-um-i doe-neun-ji-reul jung-yo-ha-ge saeng-gak-hae-sseo-yo",
+          "reading": "미나는 앱의 평가 점수보다 자신의 학씁 목표에 실제로 도움이 되는지를 중요하게 생각해써요.",
+          "guide": "mi-na-neun aep-ui pyeong-ga jeom-su-bo-da ja-sin-ui hak-sseup mok-pyo-e sil-je-ro do-um-i doe-neun-ji-reul jung-yo-ha-ge saeng-gak-hae-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는 만큼; A-(으)ㄴ 만큼; V/A-(으)ㄹ 수도 있다; V-는 탓에; A-(으)ㄴ 탓에; V-지 않도록; V-는 데 도움이 되다; V-다 보면; V/A-(으)ㄹ 뿐만 아니라; N에 관계없이; V-는지; A-(으)ㄴ지 확인하다; V-ㄴ/는다고 해서; A-다고 해서",
-          "change": "미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각했어요. → [미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각해써요.] (gợi ý; đối chiếu audio).",
+          "change": "미나는 앱의 평가 점수보다 자신의 학습 목표에 실제로 도움이 되는지를 중요하게 생각했어요. → [미나는 앱의 평가 점수보다 자신의 학씁 목표에 실제로 도움이 되는지를 중요하게 생각해써요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm rồi diễn đạt lại."
         }
       ],

@@ -32,7 +32,7 @@
           "pattern": "V/A-지 않을 수 없다",
           "title": "Không thể không…",
           "rule": "Gắn -지 않을 수 없다 vào thân động/tính từ để nhấn mạnh điều không thể tránh khỏi hoặc phản ứng tất yếu. Trang trọng hơn -아/어야 하다.",
-          "error": "고민하지 않을 수 없어요.",
+          "error": "✗ 걱정하지 않을수 없어요 → ✓ 걱정하지 않을 수 없어요. 수 viết cách; phủ định kép.",
           "examples": [
             {
               "ko": "쓰레기가 쌓이는 모습을 보면 걱정하지 않을 수 없어요.",
@@ -91,7 +91,7 @@
           "pattern": "V-는 것이 중요하다",
           "title": "Việc… là quan trọng",
           "rule": "Danh từ hóa hành động với -는 것; dùng để nhấn mạnh nguyên tắc hoặc giải pháp.",
-          "error": "분리하는 것이 중요해요.",
+          "error": "✗ 분리하는것이 중요해요 → ✓ 분리하는 것이 중요해요. 것 là danh từ phụ thuộc, viết cách.",
           "examples": [
             {
               "ko": "쓰레기를 종류별로 분리하는 것이 중요해요.",
@@ -571,7 +571,7 @@
       "comparisons": [
         {
           "title": "V/A-지 않을 수 없다",
-          "tip": "Gắn -지 않을 수 없다 vào thân động/tính từ để nhấn mạnh điều không thể tránh khỏi hoặc phản ứng tất yếu. Trang trọng hơn -아/어야 하다.",
+          "tip": "Gắn -지 않을 수 없다 vào thân động/tính từ để nhấn mạnh điều không thể tránh khỏi hoặc phản ứng tất yếu. Trang trọng hơn -아/어야 하다. 수 viết cách; phủ định kép.",
           "items": [
             {
               "ko": "쓰레기가 쌓이는 모습을 보면 걱정하지 않을 수 없어요.",
@@ -582,7 +582,7 @@
               "form": "V/A-지 않을 수 없다",
               "change": "쓰레기가 쌓이는 모습을 보면 걱정하지 않을 수 없어요. → [쓰레기가 쌓이는 모습을 보면 걱정하지 않을 수 업써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "고민하지 않을 수 없어요."
+              "detail": "수 viết cách; phủ định kép."
             },
             {
               "ko": "이렇게 많은 자원이 낭비되는 현실을 고민하지 않을 수 없어요.",
@@ -593,7 +593,7 @@
               "form": "V/A-지 않을 수 없다",
               "change": "이렇게 많은 자원이 낭비되는 현실을 고민하지 않을 수 없어요. → [이렇게 많은 자원이 낭비되는 현실을 고민하지 않을 수 업써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "고민하지 않을 수 없어요."
+              "detail": "수 viết cách; phủ định kép."
             },
             {
               "ko": "오염이 심해지면 대책을 마련하지 않을 수 없어요.",
@@ -604,7 +604,7 @@
               "form": "V/A-지 않을 수 없다",
               "change": "오염이 심해지면 대책을 마련하지 않을 수 없어요. → [오염이 심해지면 대책을 마련하지 않을 수 업써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "고민하지 않을 수 없어요."
+              "detail": "수 viết cách; phủ định kép."
             },
             {
               "ko": "매일 버려지는 음식의 양을 보면 놀라지 않을 수 없어요.",
@@ -615,7 +615,7 @@
               "form": "V/A-지 않을 수 없다",
               "change": "매일 버려지는 음식의 양을 보면 놀라지 않을 수 없어요. → [매일 버려지는 음식의 양을 보면 놀라지 않을 수 업써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "고민하지 않을 수 없어요."
+              "detail": "수 viết cách; phủ định kép."
             },
             {
               "ko": "이 문제를 해결하려면 우리의 생활 방식을 돌아보지 않을 수 없어요.",
@@ -626,13 +626,13 @@
               "form": "V/A-지 않을 수 없다",
               "change": "이 문제를 해결하려면 우리의 생활 방식을 돌아보지 않을 수 없어요. → [이 문제를 해결하려면 우리의 생활 방식을 돌아보지 않을 수 업써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "고민하지 않을 수 없어요."
+              "detail": "수 viết cách; phủ định kép."
             }
           ]
         },
         {
           "title": "V-는 것이 중요하다",
-          "tip": "Danh từ hóa hành động với -는 것; dùng để nhấn mạnh nguyên tắc hoặc giải pháp.",
+          "tip": "Danh từ hóa hành động với -는 것; dùng để nhấn mạnh nguyên tắc hoặc giải pháp. 것 là danh từ phụ thuộc, viết cách.",
           "items": [
             {
               "ko": "쓰레기를 종류별로 분리하는 것이 중요해요.",
@@ -643,7 +643,7 @@
               "form": "V-는 것이 중요하다",
               "change": "쓰레기를 종류별로 분리하는 것이 중요해요. → [쓰레기를 종류별로 불리하는 거시 중요해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "분리하는 것이 중요해요."
+              "detail": "것 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "필요한 만큼만 사는 것이 중요해요.",
@@ -654,7 +654,7 @@
               "form": "V-는 것이 중요하다",
               "change": "필요한 만큼만 사는 것이 중요해요. → [피료한 만큼만 사는 거시 중요해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "분리하는 것이 중요해요."
+              "detail": "것 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "지역의 배출 기준을 확인하는 것이 중요해요.",
@@ -665,7 +665,7 @@
               "form": "V-는 것이 중요하다",
               "change": "지역의 배출 기준을 확인하는 것이 중요해요. → [지역의 배출 기준을 화긴하는 거시 중요해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "분리하는 것이 중요해요."
+              "detail": "것 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "재사용할 수 있는 물건을 오래 쓰는 것이 중요해요.",
@@ -676,7 +676,7 @@
               "form": "V-는 것이 중요하다",
               "change": "재사용할 수 있는 물건을 오래 쓰는 것이 중요해요. → [재사용할 수 있는 물거늘 오래 쓰는 거시 중요해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "분리하는 것이 중요해요."
+              "detail": "것 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "작은 행동이라도 꾸준히 실천하는 것이 중요해요.",
@@ -687,7 +687,7 @@
               "form": "V-는 것이 중요하다",
               "change": "작은 행동이라도 꾸준히 실천하는 것이 중요해요. → [작은 행동이라도 꾸준히 실천하는 거시 중요해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "분리하는 것이 중요해요."
+              "detail": "것 là danh từ phụ thuộc, viết cách."
             }
           ]
         }
@@ -1225,7 +1225,7 @@
           "pattern": "N에 비해",
           "title": "So với N",
           "rule": "Danh từ + 에 비해(서), nêu đối tượng làm mốc so sánh; có thể dùng -에 비하면.",
-          "error": "도심에 비해 조용하다",
+          "error": "✗ 도심을 비해 → ✓ 도심에 비해. Danh từ làm mốc dùng 에.",
           "examples": [
             {
               "ko": "도심에 비해 외곽은 비교적 조용해요.",
@@ -1284,7 +1284,7 @@
           "pattern": "V-는 반면에; A-(으)ㄴ 반면에",
           "title": "Trong khi, mặt khác",
           "rule": "V hiện tại -는 반면에; A -(으)ㄴ 반면에; V quá khứ -(으)ㄴ 반면에. Đối chiếu hai mặt, không nhất thiết trái ngược hoàn toàn.",
-          "error": "편리한 반면에 비용이 높다",
+          "error": "✗ 편리하는 반면에 → ✓ 편리한 반면에. A hiện tại -(으)ㄴ, V hiện tại -는.",
           "examples": [
             {
               "ko": "도심은 교통이 편리한 반면에 소음이 심할 수 있어요.",
@@ -1761,7 +1761,7 @@
       "comparisons": [
         {
           "title": "N에 비해",
-          "tip": "Danh từ + 에 비해(서), nêu đối tượng làm mốc so sánh; có thể dùng -에 비하면.",
+          "tip": "Danh từ + 에 비해(서), nêu đối tượng làm mốc so sánh; có thể dùng -에 비하면. Danh từ làm mốc dùng 에.",
           "items": [
             {
               "ko": "도심에 비해 외곽은 비교적 조용해요.",
@@ -1772,7 +1772,7 @@
               "form": "N에 비해",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "도심에 비해 조용하다"
+              "detail": "Danh từ làm mốc dùng 에."
             },
             {
               "ko": "작년에 비해 버스 노선이 많아졌어요.",
@@ -1783,7 +1783,7 @@
               "form": "N에 비해",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "도심에 비해 조용하다"
+              "detail": "Danh từ làm mốc dùng 에."
             },
             {
               "ko": "다른 동네에 비해 이곳은 공원이 많아요.",
@@ -1794,7 +1794,7 @@
               "form": "N에 비해",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "도심에 비해 조용하다"
+              "detail": "Danh từ làm mốc dùng 에."
             },
             {
               "ko": "시내에 비해 주거비가 낮은 편이에요.",
@@ -1805,7 +1805,7 @@
               "form": "N에 비해",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "도심에 비해 조용하다"
+              "detail": "Danh từ làm mốc dùng 에."
             },
             {
               "ko": "자동차에 비해 자전거는 주차 공간이 적게 필요해요.",
@@ -1816,13 +1816,13 @@
               "form": "N에 비해",
               "change": "자동차에 비해 자전거는 주차 공간이 적게 필요해요. → [자동차에 비해 자전거는 주차 공간이 적게 피료해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "도심에 비해 조용하다"
+              "detail": "Danh từ làm mốc dùng 에."
             }
           ]
         },
         {
           "title": "V-는 반면에; A-(으)ㄴ 반면에",
-          "tip": "V hiện tại -는 반면에; A -(으)ㄴ 반면에; V quá khứ -(으)ㄴ 반면에. Đối chiếu hai mặt, không nhất thiết trái ngược hoàn toàn.",
+          "tip": "V hiện tại -는 반면에; A -(으)ㄴ 반면에; V quá khứ -(으)ㄴ 반면에. Đối chiếu hai mặt, không nhất thiết trái ngược hoàn toàn. A hiện tại -(으)ㄴ, V hiện tại -는.",
           "items": [
             {
               "ko": "도심은 교통이 편리한 반면에 소음이 심할 수 있어요.",
@@ -1833,7 +1833,7 @@
               "form": "V-는 반면에; A-(으)ㄴ 반면에",
               "change": "도심은 교통이 편리한 반면에 소음이 심할 수 있어요. → [도심은 교통이 편리한 반면에 소음이 심할 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 반면에 비용이 높다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             },
             {
               "ko": "외곽은 공간이 넓은 반면에 통근 시간이 길 수 있어요.",
@@ -1844,7 +1844,7 @@
               "form": "V-는 반면에; A-(으)ㄴ 반면에",
               "change": "외곽은 공간이 넓은 반면에 통근 시간이 길 수 있어요. → [외곽은 공간이 넓은 반면에 통근 시간이 길 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 반면에 비용이 높다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             },
             {
               "ko": "이 지역은 상점이 많은 반면에 녹지가 부족해요.",
@@ -1855,7 +1855,7 @@
               "form": "V-는 반면에; A-(으)ㄴ 반면에",
               "change": "이 지역은 상점이 많은 반면에 녹지가 부족해요. → [이 지역은 상점이 많은 반면에 녹찌가 부족해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 반면에 비용이 높다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             },
             {
               "ko": "버스는 저렴한 반면에 혼잡할 때도 있어요.",
@@ -1866,7 +1866,7 @@
               "form": "V-는 반면에; A-(으)ㄴ 반면에",
               "change": "버스는 저렴한 반면에 혼잡할 때도 있어요. → [버스는 저렴한 반면에 혼잡할 때도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 반면에 비용이 높다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             },
             {
               "ko": "새 도로는 이동 시간을 줄이는 반면에 주변 교통량을 늘릴 수도 있어요.",
@@ -1877,7 +1877,7 @@
               "form": "V-는 반면에; A-(으)ㄴ 반면에",
               "change": "새 도로는 이동 시간을 줄이는 반면에 주변 교통량을 늘릴 수도 있어요. → [새 도로는 이동 시간을 주리는 반면에 주변 교통량을 늘릴 수도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편리한 반면에 비용이 높다"
+              "detail": "A hiện tại -(으)ㄴ, V hiện tại -는."
             }
           ]
         }
@@ -2415,7 +2415,7 @@
           "pattern": "V-(으)ㄹ 책임이 있다",
           "title": "Có trách nhiệm phải…",
           "rule": "Thân có 받침 + 을 책임이 있다; không có hoặc ㄹ + ㄹ 책임이 있다. Diễn tả nghĩa vụ; có thể dùng N에 대한 책임.",
-          "error": "돌볼 책임이 있어요.",
+          "error": "✗ 돌보을 책임이 있어요 → ✓ 돌볼 책임이 있어요. Thân không 받침 dùng ㄹ.",
           "examples": [
             {
               "ko": "반려동물을 키우는 사람은 끝까지 돌볼 책임이 있어요.",
@@ -2474,7 +2474,7 @@
           "pattern": "V/A-더라도",
           "title": "Dù… đi nữa",
           "rule": "Gắn -더라도 vào thân V/A, nêu điều kiện nhượng bộ không làm thay đổi kết quả hay cam kết. Ôn Day 125.",
-          "error": "바쁘더라도 돌봐야 해요.",
+          "error": "✗ 바쁜더라도 → ✓ 바쁘더라도. Gắn vào thân V/A, không dùng dạng định ngữ.",
           "examples": [
             {
               "ko": "바쁘더라도 반려동물에게 필요한 시간을 마련해야 해요.",
@@ -2950,7 +2950,7 @@
       "comparisons": [
         {
           "title": "V-(으)ㄹ 책임이 있다",
-          "tip": "Thân có 받침 + 을 책임이 있다; không có hoặc ㄹ + ㄹ 책임이 있다. Diễn tả nghĩa vụ; có thể dùng N에 대한 책임.",
+          "tip": "Thân có 받침 + 을 책임이 있다; không có hoặc ㄹ + ㄹ 책임이 있다. Diễn tả nghĩa vụ; có thể dùng N에 대한 책임. Thân không 받침 dùng ㄹ.",
           "items": [
             {
               "ko": "반려동물을 키우는 사람은 끝까지 돌볼 책임이 있어요.",
@@ -2961,7 +2961,7 @@
               "form": "V-(으)ㄹ 책임이 있다",
               "change": "반려동물을 키우는 사람은 끝까지 돌볼 책임이 있어요. → [발려동물을 키우는 사람은 끝까지 돌볼 채김이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "돌볼 책임이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             },
             {
               "ko": "우리는 야생동물의 서식지를 보호할 책임이 있어요.",
@@ -2972,7 +2972,7 @@
               "form": "V-(으)ㄹ 책임이 있다",
               "change": "우리는 야생동물의 서식지를 보호할 책임이 있어요. → [우리는 야생동물의 서식지를 보호할 채김이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "돌볼 책임이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             },
             {
               "ko": "보호자는 필요한 돌봄을 제공할 책임이 있어요.",
@@ -2983,7 +2983,7 @@
               "form": "V-(으)ㄹ 책임이 있다",
               "change": "보호자는 필요한 돌봄을 제공할 책임이 있어요. → [보호자는 피료한 돌봄을 제공할 채김이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "돌볼 책임이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             },
             {
               "ko": "자연을 방문하는 사람은 주변을 훼손하지 않을 책임이 있어요.",
@@ -2994,7 +2994,7 @@
               "form": "V-(으)ㄹ 책임이 있다",
               "change": "자연을 방문하는 사람은 주변을 훼손하지 않을 책임이 있어요. → [자연을 방문하는 사람은 주변을 훼손하지 않을 채김이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "돌볼 책임이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             },
             {
               "ko": "입양을 결정한 사람은 장기적인 계획을 세울 책임이 있어요.",
@@ -3005,13 +3005,13 @@
               "form": "V-(으)ㄹ 책임이 있다",
               "change": "입양을 결정한 사람은 장기적인 계획을 세울 책임이 있어요. → [이뱡을 결정한 사람은 장기적인 계획을 세울 채김이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "돌볼 책임이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             }
           ]
         },
         {
           "title": "V/A-더라도",
-          "tip": "Gắn -더라도 vào thân V/A, nêu điều kiện nhượng bộ không làm thay đổi kết quả hay cam kết. Ôn Day 125.",
+          "tip": "Gắn -더라도 vào thân V/A, nêu điều kiện nhượng bộ không làm thay đổi kết quả hay cam kết. Ôn Day 125. Gắn vào thân V/A, không dùng dạng định ngữ.",
           "items": [
             {
               "ko": "바쁘더라도 반려동물에게 필요한 시간을 마련해야 해요.",
@@ -3022,7 +3022,7 @@
               "form": "V/A-더라도",
               "change": "바쁘더라도 반려동물에게 필요한 시간을 마련해야 해요. → [바쁘더라도 발려동물에게 피료한 시간을 마련해야 해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "바쁘더라도 돌봐야 해요."
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             },
             {
               "ko": "귀엽더라도 야생동물을 함부로 만지면 안 돼요.",
@@ -3033,7 +3033,7 @@
               "form": "V/A-더라도",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "바쁘더라도 돌봐야 해요."
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             },
             {
               "ko": "비용이 들더라도 필요한 돌봄을 미루지 말아야 해요.",
@@ -3044,7 +3044,7 @@
               "form": "V/A-더라도",
               "change": "비용이 들더라도 필요한 돌봄을 미루지 말아야 해요. → [비용이 들더라도 피료한 돌봄을 미루지 말아야 해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "바쁘더라도 돌봐야 해요."
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             },
             {
               "ko": "멀더라도 허용된 길로 걸어가요.",
@@ -3055,7 +3055,7 @@
               "form": "V/A-더라도",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "바쁘더라도 돌봐야 해요."
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             },
             {
               "ko": "시간이 걸리더라도 신중하게 입양을 결정해야 해요.",
@@ -3066,7 +3066,7 @@
               "form": "V/A-더라도",
               "change": "시간이 걸리더라도 신중하게 입양을 결정해야 해요. → [시간이 걸리더라도 신중하게 이뱡을 결정해야 해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "바쁘더라도 돌봐야 해요."
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             }
           ]
         }
@@ -3604,7 +3604,7 @@
           "pattern": "V-는 경향이 있다; A-(으)ㄴ 경향이 있다",
           "title": "Có xu hướng…",
           "rule": "V hiện tại -는 경향이 있다; A -(으)ㄴ 경향이 있다; nêu khuynh hướng, không khẳng định tất cả trường hợp.",
-          "error": "가격을 비교하는 경향이 있어요.",
+          "error": "✗ 어렵는 경향 → ✓ 어려운 경향. A dùng -(으)ㄴ; 어렵다 bất quy tắc ㅂ.",
           "examples": [
             {
               "ko": "일부 소비자는 온라인에서 가격을 비교하는 경향이 있어요.",
@@ -3663,7 +3663,7 @@
           "pattern": "V/A-(으)ㄹ 가능성이 있다",
           "title": "Có khả năng…",
           "rule": "Thân có 받침 + 을 가능성이 있다, không có hoặc ㄹ + ㄹ 가능성이 있다. Diễn tả khả năng, cần phân biệt dự đoán với sự thật.",
-          "error": "늘어날 가능성이 있어요.",
+          "error": "✗ 오르을 가능성이 있어요 → ✓ 오를 가능성이 있어요. Thân không 받침 dùng ㄹ.",
           "examples": [
             {
               "ko": "광고가 반복되면 제품에 관심이 생길 가능성이 있어요.",
@@ -4141,7 +4141,7 @@
       "comparisons": [
         {
           "title": "V-는 경향이 있다; A-(으)ㄴ 경향이 있다",
-          "tip": "V hiện tại -는 경향이 있다; A -(으)ㄴ 경향이 있다; nêu khuynh hướng, không khẳng định tất cả trường hợp.",
+          "tip": "V hiện tại -는 경향이 있다; A -(으)ㄴ 경향이 있다; nêu khuynh hướng, không khẳng định tất cả trường hợp. A dùng -(으)ㄴ; 어렵다 bất quy tắc ㅂ.",
           "items": [
             {
               "ko": "일부 소비자는 온라인에서 가격을 비교하는 경향이 있어요.",
@@ -4152,7 +4152,7 @@
               "form": "V-는 경향이 있다; A-(으)ㄴ 경향이 있다",
               "change": "일부 소비자는 온라인에서 가격을 비교하는 경향이 있어요. → [일부 소비자는 온라인에서 가격을 비교하는 경향이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "가격을 비교하는 경향이 있어요."
+              "detail": "A dùng -(으)ㄴ; 어렵다 bất quy tắc ㅂ."
             },
             {
               "ko": "유행하는 제품은 관심을 빨리 받는 경향이 있어요.",
@@ -4163,7 +4163,7 @@
               "form": "V-는 경향이 있다; A-(으)ㄴ 경향이 있다",
               "change": "유행하는 제품은 관심을 빨리 받는 경향이 있어요. → [유행하는 제품은 관심을 빨리 받는 경향이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "가격을 비교하는 경향이 있어요."
+              "detail": "A dùng -(으)ㄴ; 어렵다 bất quy tắc ㅂ."
             },
             {
               "ko": "선택지가 너무 많으면 결정이 어려운 경향이 있어요.",
@@ -4174,7 +4174,7 @@
               "form": "V-는 경향이 있다; A-(으)ㄴ 경향이 있다",
               "change": "선택지가 너무 많으면 결정이 어려운 경향이 있어요. → [선택지가 너무 많으면 결정이 어려운 경향이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "가격을 비교하는 경향이 있어요."
+              "detail": "A dùng -(으)ㄴ; 어렵다 bất quy tắc ㅂ."
             },
             {
               "ko": "이 조사에서는 젊은 응답자가 후기를 자주 읽는 경향을 보였어요.",
@@ -4185,7 +4185,7 @@
               "form": "V-는 경향이 있다; A-(으)ㄴ 경향이 있다",
               "change": "이 조사에서는 젊은 응답자가 후기를 자주 읽는 경향을 보였어요. → [이 조사에서는 젊은 응답자가 후기를 자주 잉는 경향을 보였어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "가격을 비교하는 경향이 있어요."
+              "detail": "A dùng -(으)ㄴ; 어렵다 bất quy tắc ㅂ."
             },
             {
               "ko": "익숙한 브랜드를 다시 선택하는 경향이 있는 사람도 있어요.",
@@ -4196,13 +4196,13 @@
               "form": "V-는 경향이 있다; A-(으)ㄴ 경향이 있다",
               "change": "익숙한 브랜드를 다시 선택하는 경향이 있는 사람도 있어요. → [익숙한 브랜드를 다시 선택하는 경향이 있는 사람도 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "가격을 비교하는 경향이 있어요."
+              "detail": "A dùng -(으)ㄴ; 어렵다 bất quy tắc ㅂ."
             }
           ]
         },
         {
           "title": "V/A-(으)ㄹ 가능성이 있다",
-          "tip": "Thân có 받침 + 을 가능성이 있다, không có hoặc ㄹ + ㄹ 가능성이 있다. Diễn tả khả năng, cần phân biệt dự đoán với sự thật.",
+          "tip": "Thân có 받침 + 을 가능성이 있다, không có hoặc ㄹ + ㄹ 가능성이 있다. Diễn tả khả năng, cần phân biệt dự đoán với sự thật. Thân không 받침 dùng ㄹ.",
           "items": [
             {
               "ko": "광고가 반복되면 제품에 관심이 생길 가능성이 있어요.",
@@ -4213,7 +4213,7 @@
               "form": "V/A-(으)ㄹ 가능성이 있다",
               "change": "광고가 반복되면 제품에 관심이 생길 가능성이 있어요. → [광고가 반복되면 제품에 관심이 생길 가능성이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늘어날 가능성이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             },
             {
               "ko": "가격이 오르면 구매를 미룰 가능성이 있어요.",
@@ -4224,7 +4224,7 @@
               "form": "V/A-(으)ㄹ 가능성이 있다",
               "change": "가격이 오르면 구매를 미룰 가능성이 있어요. → [가격이 오르면 구매를 미룰 가능성이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늘어날 가능성이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             },
             {
               "ko": "후기가 부족하면 소비자가 결정을 망설일 가능성이 있어요.",
@@ -4235,7 +4235,7 @@
               "form": "V/A-(으)ㄹ 가능성이 있다",
               "change": "후기가 부족하면 소비자가 결정을 망설일 가능성이 있어요. → [후기가 부족하면 소비자가 결정을 망설일 가능성이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늘어날 가능성이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             },
             {
               "ko": "유행이 빠르게 바뀌면 제품의 인기가 줄어들 가능성이 있어요.",
@@ -4246,7 +4246,7 @@
               "form": "V/A-(으)ㄹ 가능성이 있다",
               "change": "유행이 빠르게 바뀌면 제품의 인기가 줄어들 가능성이 있어요. → [유행이 빠르게 바뀌면 제품의 인기가 줄어들 가능성이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늘어날 가능성이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             },
             {
               "ko": "사용 목적이 분명하면 불필요한 구매를 줄일 가능성이 있어요.",
@@ -4257,7 +4257,7 @@
               "form": "V/A-(으)ㄹ 가능성이 있다",
               "change": "사용 목적이 분명하면 불필요한 구매를 줄일 가능성이 있어요. → [사용 목적이 분명하면 불피료한 구매를 줄일 가능성이 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "늘어날 가능성이 있어요."
+              "detail": "Thân không 받침 dùng ㄹ."
             }
           ]
         }
@@ -4626,11 +4626,11 @@
           "explanation": "Diễn tả khuynh hướng."
         },
         {
-          "prompt": "가격이 오를 ___이 있어요.",
+          "prompt": "원자재 가격이 오르면 제품 가격도 오를 ___이 있어요.",
           "options": [
             "책임",
             "가능성",
-            "경향"
+            "서식지"
           ],
           "answer": 1,
           "explanation": "Khả năng tương lai."
@@ -4764,7 +4764,8 @@
           ],
           "audio": true
         }
-      ]
+      ],
+      "quizVersion": 2
     },
     {
       "day": 149,
@@ -4795,7 +4796,7 @@
           "pattern": "V-는 데 의미가 있다",
           "title": "Có ý nghĩa ở việc…",
           "rule": "V-는 데 + 의미가 있다; 데 viết cách. Nhấn mạnh giá trị của quá trình hoặc hành động. V quá khứ -(으)ㄴ 데 cũng dùng được tùy ngữ cảnh.",
-          "error": "함께하는 데 의미가 있어요.",
+          "error": "✗ 배우는데 의미가 있어요 → ✓ 배우는 데 의미가 있어요. 데 chỉ việc làm, viết cách.",
           "examples": [
             {
               "ko": "목표를 이루는 것뿐 아니라 노력하는 데 의미가 있어요.",
@@ -4854,7 +4855,7 @@
           "pattern": "V-ㄴ/는다고 볼 수 있다; A-다고 볼 수 있다",
           "title": "Có thể xem rằng…",
           "rule": "Dạng trích dẫn + 볼 수 있다 để đưa nhận định có cân nhắc. N-(이)라고 볼 수 있다; không khẳng định tuyệt đối.",
-          "error": "중요하다고 볼 수 있어요.",
+          "error": "✗ 중요한다고 볼 수 있다 → ✓ 중요하다고 볼 수 있다. A -다고; V hiện tại -ㄴ/는다고.",
           "examples": [
             {
               "ko": "이런 변화는 작은 성장이라고 볼 수 있어요.",
@@ -5334,7 +5335,7 @@
       "comparisons": [
         {
           "title": "V-는 데 의미가 있다",
-          "tip": "V-는 데 + 의미가 있다; 데 viết cách. Nhấn mạnh giá trị của quá trình hoặc hành động. V quá khứ -(으)ㄴ 데 cũng dùng được tùy ngữ cảnh.",
+          "tip": "V-는 데 + 의미가 있다; 데 viết cách. Nhấn mạnh giá trị của quá trình hoặc hành động. V quá khứ -(으)ㄴ 데 cũng dùng được tùy ngữ cảnh. 데 chỉ việc làm, viết cách.",
           "items": [
             {
               "ko": "목표를 이루는 것뿐 아니라 노력하는 데 의미가 있어요.",
@@ -5345,7 +5346,7 @@
               "form": "V-는 데 의미가 있다",
               "change": "목표를 이루는 것뿐 아니라 노력하는 데 의미가 있어요. → [목표를 이루는 것뿐 아니라 노력하는 데 의미가 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "함께하는 데 의미가 있어요."
+              "detail": "데 chỉ việc làm, viết cách."
             },
             {
               "ko": "좋아하는 일을 꾸준히 하는 데 의미가 있어요.",
@@ -5356,7 +5357,7 @@
               "form": "V-는 데 의미가 있다",
               "change": "좋아하는 일을 꾸준히 하는 데 의미가 있어요. → [조아하는 일을 꾸준히 하는 데 의미가 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "함께하는 데 의미가 있어요."
+              "detail": "데 chỉ việc làm, viết cách."
             },
             {
               "ko": "가족과 시간을 보내는 데 의미가 있어요.",
@@ -5367,7 +5368,7 @@
               "form": "V-는 데 의미가 있다",
               "change": "가족과 시간을 보내는 데 의미가 있어요. → [가족과 시간을 보내는 데 의미가 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "함께하는 데 의미가 있어요."
+              "detail": "데 chỉ việc làm, viết cách."
             },
             {
               "ko": "실수를 통해 배우는 데 의미가 있어요.",
@@ -5378,7 +5379,7 @@
               "form": "V-는 데 의미가 있다",
               "change": "실수를 통해 배우는 데 의미가 있어요. → [실수를 통해 배우는 데 의미가 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "함께하는 데 의미가 있어요."
+              "detail": "데 chỉ việc làm, viết cách."
             },
             {
               "ko": "서로 다른 사람의 생각을 이해하는 데 의미가 있어요.",
@@ -5389,13 +5390,13 @@
               "form": "V-는 데 의미가 있다",
               "change": "서로 다른 사람의 생각을 이해하는 데 의미가 있어요. → [서로 다른 사람의 생각을 이해하는 데 의미가 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "함께하는 데 의미가 있어요."
+              "detail": "데 chỉ việc làm, viết cách."
             }
           ]
         },
         {
           "title": "V-ㄴ/는다고 볼 수 있다; A-다고 볼 수 있다",
-          "tip": "Dạng trích dẫn + 볼 수 있다 để đưa nhận định có cân nhắc. N-(이)라고 볼 수 있다; không khẳng định tuyệt đối.",
+          "tip": "Dạng trích dẫn + 볼 수 있다 để đưa nhận định có cân nhắc. N-(이)라고 볼 수 있다; không khẳng định tuyệt đối. A -다고; V hiện tại -ㄴ/는다고.",
           "items": [
             {
               "ko": "이런 변화는 작은 성장이라고 볼 수 있어요.",
@@ -5406,7 +5407,7 @@
               "form": "V-ㄴ/는다고 볼 수 있다; A-다고 볼 수 있다",
               "change": "이런 변화는 작은 성장이라고 볼 수 있어요. → [이런 변화는 작은 성장이라고 볼 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "중요하다고 볼 수 있어요."
+              "detail": "A -다고; V hiện tại -ㄴ/는다고."
             },
             {
               "ko": "충분히 쉬는 것도 자기 관리라고 볼 수 있어요.",
@@ -5417,7 +5418,7 @@
               "form": "V-ㄴ/는다고 볼 수 있다; A-다고 볼 수 있다",
               "change": "충분히 쉬는 것도 자기 관리라고 볼 수 있어요. → [충분히 쉬는 것도 자기 관리라고 볼 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "중요하다고 볼 수 있어요."
+              "detail": "A -다고; V hiện tại -ㄴ/는다고."
             },
             {
               "ko": "자유와 책임은 서로 관련이 있다고 볼 수 있어요.",
@@ -5428,7 +5429,7 @@
               "form": "V-ㄴ/는다고 볼 수 있다; A-다고 볼 수 있다",
               "change": "자유와 책임은 서로 관련이 있다고 볼 수 있어요. → [자유와 채김은 서로 관련이 읻따고 볼 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "중요하다고 볼 수 있어요."
+              "detail": "A -다고; V hiện tại -ㄴ/는다고."
             },
             {
               "ko": "자신에게 맞는 기준을 찾는 일이 중요하다고 볼 수 있어요.",
@@ -5439,7 +5440,7 @@
               "form": "V-ㄴ/는다고 볼 수 있다; A-다고 볼 수 있다",
               "change": "자신에게 맞는 기준을 찾는 일이 중요하다고 볼 수 있어요. → [자신에게 맞는 기준을 찾는 일이 중요하다고 볼 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "중요하다고 볼 수 있어요."
+              "detail": "A -다고; V hiện tại -ㄴ/는다고."
             },
             {
               "ko": "같은 목표라도 사람마다 의미가 다르다고 볼 수 있어요.",
@@ -5450,7 +5451,7 @@
               "form": "V-ㄴ/는다고 볼 수 있다; A-다고 볼 수 있다",
               "change": "같은 목표라도 사람마다 의미가 다르다고 볼 수 있어요. → [가튼 목표라도 사람마다 의미가 다르다고 볼 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "중요하다고 볼 수 있어요."
+              "detail": "A -다고; V hiện tại -ㄴ/는다고."
             }
           ]
         }
@@ -6326,11 +6327,11 @@
           {
             "ko": "앞으로는 다양한 글을 읽고 근거를 들어 의견을 설명하려고 해요.",
             "vi": "Sau này tôi định đọc nhiều loại bài và giải thích ý kiến có căn cứ.",
-            "reading": "앞으로는 다양한 글을 읽고 근거를 들어 의견을 설명하려고 해요.",
-            "guide": "ap-eu-ro-neun da-yang-han geul-eul ik-go geun-geo-reul deul-eo ui-gyeon-eul seol-myeong-ha-ryeo-go hae-yo",
+            "reading": "앞으로는 다양한 글을 일꼬 근거를 들어 의견을 설명하려고 해요.",
+            "guide": "ap-eu-ro-neun da-yang-han geul-eul il-kko geun-geo-reul deul-eo ui-gyeon-eul seol-myeong-ha-ryeo-go hae-yo",
             "pos": "Câu / cụm từ",
             "form": "Ôn tập",
-            "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+            "change": "앞으로는 다양한 글을 읽고 근거를 들어 의견을 설명하려고 해요. → [앞으로는 다양한 글을 일꼬 근거를 들어 의견을 설명하려고 해요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
             "note": "Nghe theo cụm rồi diễn đạt lại."
           },
           {
@@ -6360,7 +6361,7 @@
       "listening": [
         {
           "ko": "작은 목표를 세우고 매일 실천하다 보니 자신감이 생겼어요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "Đặt mục tiêu nhỏ và thực hiện mỗi ngày, tôi dần có thêm sự tự tin.",
           "prompt": "Kết quả của việc thực hiện mục tiêu nhỏ?",
           "answer": "Tự tin hơn",
           "meta": {
@@ -6373,7 +6374,7 @@
         },
         {
           "ko": "친구가 답장을 하지 않아서 서운했지만 바쁠지도 모른다고 생각했어요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "Bạn không trả lời nên tôi chạnh lòng, nhưng tôi nghĩ có thể bạn đang bận.",
           "prompt": "Người nói suy đoán gì?",
           "answer": "Bạn có thể đang bận",
           "meta": {
@@ -6386,7 +6387,7 @@
         },
         {
           "ko": "이 코트는 가벼운 데다가 따뜻해서 여행할 때 자주 입어요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "Áo khoác này vừa nhẹ vừa ấm nên tôi thường mặc khi đi du lịch.",
           "prompt": "Vì sao hay mặc áo khi du lịch?",
           "answer": "Nhẹ và ấm",
           "meta": {
@@ -6399,7 +6400,7 @@
         },
         {
           "ko": "배송비까지 계산하니 두 번째 제품이 더 저렴했어요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "Tính cả phí giao hàng thì sản phẩm thứ hai rẻ hơn.",
           "prompt": "Kết quả so sánh?",
           "answer": "Sản phẩm thứ hai rẻ hơn",
           "meta": {
@@ -6412,7 +6413,7 @@
         },
         {
           "ko": "늦게까지 영상을 본 탓에 아침 수업에 집중하기 어려웠어요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "Do xem video đến khuya nên tôi khó tập trung trong lớp sáng.",
           "prompt": "Vì sao khó tập trung?",
           "answer": "Xem video đến khuya",
           "meta": {
@@ -6425,7 +6426,7 @@
         },
         {
           "ko": "발음을 확인하는 데 도움이 되도록 매주 녹음하고 있어요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "Tôi đang ghi âm mỗi tuần để hỗ trợ kiểm tra phát âm.",
           "prompt": "Người nói ghi âm bao lâu một lần?",
           "answer": "Mỗi tuần",
           "meta": {
@@ -6438,7 +6439,7 @@
         },
         {
           "ko": "많이 공유된 글이라고 해서 사실인 것은 아니므로 출처를 확인했어요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "Không phải bài được chia sẻ nhiều thì là sự thật, nên tôi kiểm tra nguồn.",
           "prompt": "Người nói làm gì?",
           "answer": "Kiểm tra nguồn",
           "meta": {
@@ -6451,7 +6452,7 @@
         },
         {
           "ko": "도심에 비해 이 동네는 조용하지만 역까지 걸어서 십오 분이 걸려요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "So với trung tâm, khu này yên tĩnh nhưng đi bộ đến ga mất 15 phút.",
           "prompt": "Đi bộ đến ga mất bao lâu?",
           "answer": "15 phút",
           "meta": {
@@ -6464,7 +6465,7 @@
         },
         {
           "ko": "시간이 걸리더라도 가족과 상의한 뒤에 입양을 결정하려고 해요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "Dù mất thời gian, tôi định quyết định nhận nuôi sau khi bàn với gia đình.",
           "prompt": "Khi nào quyết định nhận nuôi?",
           "answer": "Sau khi bàn với gia đình",
           "meta": {
@@ -6477,7 +6478,7 @@
         },
         {
           "ko": "비가 오면 실내 전시를 보고 날씨가 좋으면 강변을 걸을 거예요.",
-          "vi": "Đối chiếu nội dung nghe với câu hỏi và lời giải.",
+          "vi": "Nếu trời mưa tôi sẽ xem triển lãm trong nhà, nếu trời đẹp tôi sẽ đi bộ ven sông.",
           "prompt": "Nếu trời mưa sẽ làm gì?",
           "answer": "Xem triển lãm trong nhà",
           "meta": {
@@ -6552,11 +6553,11 @@
           "answerLanguage": "ko",
           "multiline": true,
           "meta": {
-            "reading": "저는 학습 앱으로 듣기를 연습해요. 녹음 기능은 바름을 화긴하는 데 도움이 돼요. 하지만 잘못된 설명이 나올 수도 이써요. 모르는 표현은 사전에서 화긴하고 싶어요.",
-            "guide": "jeo-neun hak-seup aep-eu-ro deut-gi-reul yeon-seup-hae-yo nok-eum gi-neung-eun ba-reum-eul hwa-gin-ha-neun de do-um-i dwae-yo ha-ji-man jal-mot-doen seol-myeong-i na-ol su-do i-sseo-yo mo-reu-neun pyo-hyeon-eun sa-jeon-e-seo hwa-gin-ha-go sip-eo-yo",
+            "reading": "저는 학씁 앱으로 듣기를 연습해요. 노금 기능은 바름을 화긴하는 데 도움이 돼요. 하지만 잘못된 설명이 나올 수도 이써요. 모르는 표현은 사전에서 화긴하고 싶어요.",
+            "guide": "jeo-neun hak-sseup aep-eu-ro deut-gi-reul yeon-seup-hae-yo no-geum gi-neung-eun ba-reum-eul hwa-gin-ha-neun de do-um-i dwae-yo ha-ji-man jal-mot-doen seol-myeong-i na-ol su-do i-sseo-yo mo-reu-neun pyo-hyeon-eun sa-jeon-e-seo hwa-gin-ha-go sip-eo-yo",
             "pos": "Câu / cụm từ",
             "form": "Ôn Day 001–149",
-            "change": "저는 학습 앱으로 듣기를 연습해요. 녹음 기능은 발음을 확인하는 데 도움이 돼요. 하지만 잘못된 설명이 나올 수도 있어요. 모르는 표현은 사전에서 확인하고 싶어요. → [저는 학습 앱으로 듣기를 연습해요. 녹음 기능은 바름을 화긴하는 데 도움이 돼요. 하지만 잘못된 설명이 나올 수도 이써요. 모르는 표현은 사전에서 화긴하고 싶어요.] (gợi ý; đối chiếu audio)."
+            "change": "저는 학습 앱으로 듣기를 연습해요. 녹음 기능은 발음을 확인하는 데 도움이 돼요. 하지만 잘못된 설명이 나올 수도 있어요. 모르는 표현은 사전에서 확인하고 싶어요. → [저는 학씁 앱으로 듣기를 연습해요. 노금 기능은 바름을 화긴하는 데 도움이 돼요. 하지만 잘못된 설명이 나올 수도 이써요. 모르는 표현은 사전에서 화긴하고 싶어요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ."
           },
           "note": "Mẫu tham khảo; có thể diễn đạt khác."
         },
@@ -6870,15 +6871,15 @@
           "group": "language"
         },
         {
-          "prompt": "서로 존중하___ 한 대화할 수 있어요.",
+          "prompt": "서로 존중하는 ___ 대화를 계속할 수 있어요.",
           "options": [
-            "는",
-            "ㄴ",
-            "ㄹ",
-            "던"
+            "한",
+            "척",
+            "리",
+            "셈"
           ],
           "answer": 0,
-          "explanation": "V-는 한: miễn là.",
+          "explanation": "V-는 한: miễn là điều kiện được duy trì.",
           "group": "language"
         },
         {
@@ -6906,7 +6907,7 @@
           "group": "language"
         },
         {
-          "prompt": "늦게 잔 ___에 피곤했어요.",
+          "prompt": "밤새 휴대폰을 본 ___에 잠이 부족했어요.",
           "options": [
             "리",
             "탓",
@@ -7018,7 +7019,7 @@
         "context": "Đánh giá tích lũy Month 05",
         "recallPolicy": "Câu hỏi mới, bao phủ trọng tâm Month 05 và vận dụng nền tảng."
       },
-      "quizVersion": 1
+      "quizVersion": 2
     }
   ],
   "skillReading": [
@@ -7448,11 +7449,11 @@
         {
           "ko": "앞으로는 다양한 글을 읽고 근거를 들어 의견을 설명하려고 해요.",
           "vi": "Sau này tôi định đọc nhiều loại bài và giải thích ý kiến có căn cứ.",
-          "reading": "앞으로는 다양한 글을 읽고 근거를 들어 의견을 설명하려고 해요.",
-          "guide": "ap-eu-ro-neun da-yang-han geul-eul ik-go geun-geo-reul deul-eo ui-gyeon-eul seol-myeong-ha-ryeo-go hae-yo",
+          "reading": "앞으로는 다양한 글을 일꼬 근거를 들어 의견을 설명하려고 해요.",
+          "guide": "ap-eu-ro-neun da-yang-han geul-eul il-kko geun-geo-reul deul-eo ui-gyeon-eul seol-myeong-ha-ryeo-go hae-yo",
           "pos": "Câu / cụm từ",
           "form": "Ôn tập",
-          "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
+          "change": "앞으로는 다양한 글을 읽고 근거를 들어 의견을 설명하려고 해요. → [앞으로는 다양한 글을 일꼬 근거를 들어 의견을 설명하려고 해요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm rồi diễn đạt lại."
         },
         {

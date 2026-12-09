@@ -32,26 +32,26 @@
           "pattern": "V-다 보면",
           "title": "Nếu cứ làm thì dần dần",
           "rule": "Gắn vào thân động từ, diễn tả kết quả thường nảy sinh sau quá trình lặp lại. Không dùng như một lời bảo đảm.",
-          "error": "읽다 보면, 걷다 보면",
+          "error": "✗ 읽으면 보면 → ✓ 읽다 보면. Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện.",
           "examples": [
             {
               "ko": "매일 조금씩 읽다 보면 속도가 빨라져요.",
               "vi": "Cứ đọc một chút mỗi ngày thì tốc độ sẽ dần nhanh lên.",
-              "reading": "매일 조금씩 읽다 보면 속도가 빨라져요.",
-              "guide": "mae-il jo-geum-ssik ik-da bo-myeon sok-do-ga ppal-ra-jyeo-yo",
+              "reading": "매일 조금씩 익따 보면 속도가 빨라져요.",
+              "guide": "mae-il jo-geum-ssik ik-tta bo-myeon sok-do-ga ppal-ra-jyeo-yo",
               "pos": "Câu / cụm từ",
               "form": "V-다 보면",
-              "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
+              "change": "매일 조금씩 읽다 보면 속도가 빨라져요. → [매일 조금씩 익따 보면 속도가 빨라져요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
             },
             {
               "ko": "아침마다 걷다 보면 기분이 좋아져요.",
               "vi": "Cứ đi bộ mỗi sáng thì tâm trạng sẽ tốt lên.",
-              "reading": "아침마다 걷다 보면 기분이 조아져요.",
-              "guide": "a-chim-ma-da geot-da bo-myeon gi-bun-i jo-a-jyeo-yo",
+              "reading": "아침마다 걷따 보면 기분이 조아져요.",
+              "guide": "a-chim-ma-da geot-tta bo-myeon gi-bun-i jo-a-jyeo-yo",
               "pos": "Câu / cụm từ",
               "form": "V-다 보면",
-              "change": "아침마다 걷다 보면 기분이 좋아져요. → [아침마다 걷다 보면 기분이 조아져요.] (gợi ý; đối chiếu audio).",
+              "change": "아침마다 걷다 보면 기분이 좋아져요. → [아침마다 걷따 보면 기분이 조아져요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
             },
             {
@@ -91,7 +91,7 @@
           "pattern": "V-기 쉽다",
           "title": "Dễ làm / dễ xảy ra",
           "rule": "Thân động từ + 기 쉽다. Thường diễn tả khuynh hướng; đối chiếu -기 어렵다.",
-          "error": "잊기 쉽다, 포기하기 쉽다",
+          "error": "✗ 잊는기 쉽다 → ✓ 잊기 쉽다. Gắn -기 trực tiếp vào thân V.",
           "examples": [
             {
               "ko": "목표가 너무 크면 포기하기 쉬워요.",
@@ -471,21 +471,21 @@
         {
           "ko": "매일 조금씩 읽다 보면 속도가 빨라져요.",
           "vi": "Cứ đọc một chút mỗi ngày thì tốc độ sẽ dần nhanh lên.",
-          "reading": "매일 조금씩 읽다 보면 속도가 빨라져요.",
-          "guide": "mae-il jo-geum-ssik ik-da bo-myeon sok-do-ga ppal-ra-jyeo-yo",
+          "reading": "매일 조금씩 익따 보면 속도가 빨라져요.",
+          "guide": "mae-il jo-geum-ssik ik-tta bo-myeon sok-do-ga ppal-ra-jyeo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-다 보면",
-          "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
+          "change": "매일 조금씩 읽다 보면 속도가 빨라져요. → [매일 조금씩 익따 보면 속도가 빨라져요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
         },
         {
           "ko": "아침마다 걷다 보면 기분이 좋아져요.",
           "vi": "Cứ đi bộ mỗi sáng thì tâm trạng sẽ tốt lên.",
-          "reading": "아침마다 걷다 보면 기분이 조아져요.",
-          "guide": "a-chim-ma-da geot-da bo-myeon gi-bun-i jo-a-jyeo-yo",
+          "reading": "아침마다 걷따 보면 기분이 조아져요.",
+          "guide": "a-chim-ma-da geot-tta bo-myeon gi-bun-i jo-a-jyeo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-다 보면",
-          "change": "아침마다 걷다 보면 기분이 좋아져요. → [아침마다 걷다 보면 기분이 조아져요.] (gợi ý; đối chiếu audio).",
+          "change": "아침마다 걷다 보면 기분이 좋아져요. → [아침마다 걷따 보면 기분이 조아져요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
         },
         {
@@ -572,29 +572,29 @@
       "comparisons": [
         {
           "title": "V-다 보면",
-          "tip": "Gắn vào thân động từ, diễn tả kết quả thường nảy sinh sau quá trình lặp lại. Không dùng như một lời bảo đảm.",
+          "tip": "Gắn vào thân động từ, diễn tả kết quả thường nảy sinh sau quá trình lặp lại. Không dùng như một lời bảo đảm. Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện.",
           "items": [
             {
               "ko": "매일 조금씩 읽다 보면 속도가 빨라져요.",
               "vi": "Cứ đọc một chút mỗi ngày thì tốc độ sẽ dần nhanh lên.",
-              "reading": "매일 조금씩 읽다 보면 속도가 빨라져요.",
-              "guide": "mae-il jo-geum-ssik ik-da bo-myeon sok-do-ga ppal-ra-jyeo-yo",
+              "reading": "매일 조금씩 익따 보면 속도가 빨라져요.",
+              "guide": "mae-il jo-geum-ssik ik-tta bo-myeon sok-do-ga ppal-ra-jyeo-yo",
               "pos": "Câu / cụm từ",
               "form": "V-다 보면",
-              "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
+              "change": "매일 조금씩 읽다 보면 속도가 빨라져요. → [매일 조금씩 익따 보면 속도가 빨라져요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "읽다 보면, 걷다 보면"
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             },
             {
               "ko": "아침마다 걷다 보면 기분이 좋아져요.",
               "vi": "Cứ đi bộ mỗi sáng thì tâm trạng sẽ tốt lên.",
-              "reading": "아침마다 걷다 보면 기분이 조아져요.",
-              "guide": "a-chim-ma-da geot-da bo-myeon gi-bun-i jo-a-jyeo-yo",
+              "reading": "아침마다 걷따 보면 기분이 조아져요.",
+              "guide": "a-chim-ma-da geot-tta bo-myeon gi-bun-i jo-a-jyeo-yo",
               "pos": "Câu / cụm từ",
               "form": "V-다 보면",
-              "change": "아침마다 걷다 보면 기분이 좋아져요. → [아침마다 걷다 보면 기분이 조아져요.] (gợi ý; đối chiếu audio).",
+              "change": "아침마다 걷다 보면 기분이 좋아져요. → [아침마다 걷따 보면 기분이 조아져요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "읽다 보면, 걷다 보면"
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             },
             {
               "ko": "일기를 쓰다 보면 생각이 정리돼요.",
@@ -605,7 +605,7 @@
               "form": "V-다 보면",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "읽다 보면, 걷다 보면"
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             },
             {
               "ko": "작은 약속을 지키다 보면 자신감이 생겨요.",
@@ -616,7 +616,7 @@
               "form": "V-다 보면",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "읽다 보면, 걷다 보면"
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             },
             {
               "ko": "매일 연습하다 보면 발음이 자연스러워져요.",
@@ -627,13 +627,13 @@
               "form": "V-다 보면",
               "change": "매일 연습하다 보면 발음이 자연스러워져요. → [매일 연습하다 보면 바름이 자연스러워져요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "읽다 보면, 걷다 보면"
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             }
           ]
         },
         {
           "title": "V-기 쉽다",
-          "tip": "Thân động từ + 기 쉽다. Thường diễn tả khuynh hướng; đối chiếu -기 어렵다.",
+          "tip": "Thân động từ + 기 쉽다. Thường diễn tả khuynh hướng; đối chiếu -기 어렵다. Gắn -기 trực tiếp vào thân V.",
           "items": [
             {
               "ko": "목표가 너무 크면 포기하기 쉬워요.",
@@ -644,7 +644,7 @@
               "form": "V-기 쉽다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "잊기 쉽다, 포기하기 쉽다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             },
             {
               "ko": "피곤할 때는 약속을 잊기 쉬워요.",
@@ -655,7 +655,7 @@
               "form": "V-기 쉽다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "잊기 쉽다, 포기하기 쉽다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             },
             {
               "ko": "계획 없이 시작하면 시간을 낭비하기 쉬워요.",
@@ -666,7 +666,7 @@
               "form": "V-기 쉽다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "잊기 쉽다, 포기하기 쉽다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             },
             {
               "ko": "혼자 운동하면 중간에 그만두기 쉬워요.",
@@ -677,7 +677,7 @@
               "form": "V-기 쉽다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "잊기 쉽다, 포기하기 쉽다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             },
             {
               "ko": "기록을 안 하면 변화를 놓치기 쉬워요.",
@@ -688,7 +688,7 @@
               "form": "V-기 쉽다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "잊기 쉽다, 포기하기 쉽다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             }
           ]
         }
@@ -746,11 +746,11 @@
         },
         {
           "ko": "자기 전에 책을 두 쪽씩 읽고 있어요.",
-          "reading": "자기 전에 책을 두 쪽씩 읽고 이써요.",
-          "guide": "ja-gi jeon-e chaek-eul du jjok-ssik ik-go i-sseo-yo",
+          "reading": "자기 전에 책을 두 쪽씩 일꼬 이써요.",
+          "guide": "ja-gi jeon-e chaek-eul du jjok-ssik il-kko i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-다 보면; V-기 쉽다",
-          "change": "자기 전에 책을 두 쪽씩 읽고 있어요. → [자기 전에 책을 두 쪽씩 읽고 이써요.] (gợi ý; đối chiếu audio)."
+          "change": "자기 전에 책을 두 쪽씩 읽고 있어요. → [자기 전에 책을 두 쪽씩 일꼬 이써요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ."
         },
         {
           "ko": "두 쪽이면 너무 적지 않아요?",
@@ -1151,21 +1151,21 @@
         {
           "ko": "매일 조금씩 읽다 보면 속도가 빨라져요.",
           "vi": "Cứ đọc một chút mỗi ngày thì tốc độ sẽ dần nhanh lên.",
-          "reading": "매일 조금씩 읽다 보면 속도가 빨라져요.",
-          "guide": "mae-il jo-geum-ssik ik-da bo-myeon sok-do-ga ppal-ra-jyeo-yo",
+          "reading": "매일 조금씩 익따 보면 속도가 빨라져요.",
+          "guide": "mae-il jo-geum-ssik ik-tta bo-myeon sok-do-ga ppal-ra-jyeo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-다 보면",
-          "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
+          "change": "매일 조금씩 읽다 보면 속도가 빨라져요. → [매일 조금씩 익따 보면 속도가 빨라져요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
         },
         {
           "ko": "아침마다 걷다 보면 기분이 좋아져요.",
           "vi": "Cứ đi bộ mỗi sáng thì tâm trạng sẽ tốt lên.",
-          "reading": "아침마다 걷다 보면 기분이 조아져요.",
-          "guide": "a-chim-ma-da geot-da bo-myeon gi-bun-i jo-a-jyeo-yo",
+          "reading": "아침마다 걷따 보면 기분이 조아져요.",
+          "guide": "a-chim-ma-da geot-tta bo-myeon gi-bun-i jo-a-jyeo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-다 보면",
-          "change": "아침마다 걷다 보면 기분이 좋아져요. → [아침마다 걷다 보면 기분이 조아져요.] (gợi ý; đối chiếu audio).",
+          "change": "아침마다 걷다 보면 기분이 좋아져요. → [아침마다 걷따 보면 기분이 조아져요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
         },
         {
@@ -1226,7 +1226,7 @@
           "pattern": "V-는 데 걸리다",
           "title": "Mất bao lâu để làm",
           "rule": "V-는 데 (việc/quá trình làm) + thời lượng + 걸리다. 데 viết cách.",
-          "error": "준비하는 데 삼십 분이 걸려요.",
+          "error": "✗ 준비하는데 삼십 분이 걸려요 → ✓ 준비하는 데 삼십 분이 걸려요. 데 là danh từ phụ thuộc, viết cách.",
           "examples": [
             {
               "ko": "아침을 준비하는 데 이십 분이 걸려요.",
@@ -1285,7 +1285,7 @@
           "pattern": "V-도록",
           "title": "Để, sao cho",
           "rule": "Thân động từ + 도록 chỉ mục đích hoặc mức độ; -도록 하다 là nhắc/đặt mục tiêu thực hiện.",
-          "error": "늦지 않도록 알람을 맞춰요.",
+          "error": "✗ 늦지 않는도록 → ✓ 늦지 않도록. Không thêm -는 trước 도록.",
           "examples": [
             {
               "ko": "잊지 않도록 달력에 적어 두세요.",
@@ -1765,7 +1765,7 @@
       "comparisons": [
         {
           "title": "V-는 데 걸리다",
-          "tip": "V-는 데 (việc/quá trình làm) + thời lượng + 걸리다. 데 viết cách.",
+          "tip": "V-는 데 (việc/quá trình làm) + thời lượng + 걸리다. 데 viết cách. 데 là danh từ phụ thuộc, viết cách.",
           "items": [
             {
               "ko": "아침을 준비하는 데 이십 분이 걸려요.",
@@ -1776,7 +1776,7 @@
               "form": "V-는 데 걸리다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "준비하는 데 삼십 분이 걸려요."
+              "detail": "데 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "이 보고서를 읽는 데 한 시간이 걸렸어요.",
@@ -1787,7 +1787,7 @@
               "form": "V-는 데 걸리다",
               "change": "이 보고서를 읽는 데 한 시간이 걸렸어요. → [이 보고서를 잉는 데 한 시간이 걸려써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "준비하는 데 삼십 분이 걸려요."
+              "detail": "데 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "집에서 역까지 걸어가는 데 십 분쯤 걸려요.",
@@ -1798,7 +1798,7 @@
               "form": "V-는 데 걸리다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "준비하는 데 삼십 분이 걸려요."
+              "detail": "데 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "방을 정리하는 데 얼마나 걸릴까요?",
@@ -1809,7 +1809,7 @@
               "form": "V-는 데 걸리다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "준비하는 데 삼십 분이 걸려요."
+              "detail": "데 là danh từ phụ thuộc, viết cách."
             },
             {
               "ko": "새로운 앱에 익숙해지는 데 시간이 좀 걸려요.",
@@ -1820,13 +1820,13 @@
               "form": "V-는 데 걸리다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "준비하는 데 삼십 분이 걸려요."
+              "detail": "데 là danh từ phụ thuộc, viết cách."
             }
           ]
         },
         {
           "title": "V-도록",
-          "tip": "Thân động từ + 도록 chỉ mục đích hoặc mức độ; -도록 하다 là nhắc/đặt mục tiêu thực hiện.",
+          "tip": "Thân động từ + 도록 chỉ mục đích hoặc mức độ; -도록 하다 là nhắc/đặt mục tiêu thực hiện. Không thêm -는 trước 도록.",
           "items": [
             {
               "ko": "잊지 않도록 달력에 적어 두세요.",
@@ -1837,7 +1837,7 @@
               "form": "V-도록",
               "change": "잊지 않도록 달력에 적어 두세요. → [잊지 안토록 달력에 적어 두세요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "늦지 않도록 알람을 맞춰요."
+              "detail": "Không thêm -는 trước 도록."
             },
             {
               "ko": "일찍 일어나도록 오늘은 일찍 자려고 해요.",
@@ -1848,7 +1848,7 @@
               "form": "V-도록",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "늦지 않도록 알람을 맞춰요."
+              "detail": "Không thêm -는 trước 도록."
             },
             {
               "ko": "수업에 늦지 않도록 미리 출발했어요.",
@@ -1859,7 +1859,7 @@
               "form": "V-도록",
               "change": "수업에 늦지 않도록 미리 출발했어요. → [수업에 늦지 안토록 미리 출발해써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "늦지 않도록 알람을 맞춰요."
+              "detail": "Không thêm -는 trước 도록."
             },
             {
               "ko": "집중할 수 있도록 휴대폰을 꺼 놓았어요.",
@@ -1870,7 +1870,7 @@
               "form": "V-도록",
               "change": "집중할 수 있도록 휴대폰을 꺼 놓았어요. → [집쭝할 수 있도록 휴대폰을 꺼 노앗어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "늦지 않도록 알람을 맞춰요."
+              "detail": "Không thêm -는 trước 도록."
             },
             {
               "ko": "일을 제시간에 끝내도록 노력해요.",
@@ -1881,7 +1881,7 @@
               "form": "V-도록",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "늦지 않도록 알람을 맞춰요."
+              "detail": "Không thêm -는 trước 도록."
             }
           ]
         }
@@ -2419,7 +2419,7 @@
           "pattern": "V-는 데 비해; A-(으)ㄴ 데 비해",
           "title": "So với / trái với",
           "rule": "V hiện tại + 는 데 비해; A + (으)ㄴ 데 비해; đối chiếu hai đặc điểm, dùng cùng tiêu chí.",
-          "error": "바쁜 데 비해, 쉬는 데 비해",
+          "error": "✗ 바쁘는 데 비해 → ✓ 바쁜 데 비해. A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는.",
           "examples": [
             {
               "ko": "평일에 바쁜 데 비해 주말에는 여유가 있어요.",
@@ -2478,7 +2478,7 @@
           "pattern": "V-는 편이 낫다",
           "title": "Làm theo cách này thì tốt hơn",
           "rule": "V-는 편이 낫다 đề xuất một phương án tương đối; -는 편이다 chỉ xu hướng, không phải đề xuất.",
-          "error": "미리 쉬는 편이 낫다",
+          "error": "✗ 쉬기 편이 낫다 → ✓ 쉬는 편이 낫다. Khuyên chọn phương án; -는 편이다 chỉ xu hướng.",
           "examples": [
             {
               "ko": "몸이 피곤하면 잠시 쉬는 편이 나아요.",
@@ -2956,7 +2956,7 @@
       "comparisons": [
         {
           "title": "V-는 데 비해; A-(으)ㄴ 데 비해",
-          "tip": "V hiện tại + 는 데 비해; A + (으)ㄴ 데 비해; đối chiếu hai đặc điểm, dùng cùng tiêu chí.",
+          "tip": "V hiện tại + 는 데 비해; A + (으)ㄴ 데 비해; đối chiếu hai đặc điểm, dùng cùng tiêu chí. A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는.",
           "items": [
             {
               "ko": "평일에 바쁜 데 비해 주말에는 여유가 있어요.",
@@ -2967,7 +2967,7 @@
               "form": "V-는 데 비해; A-(으)ㄴ 데 비해",
               "change": "평일에 바쁜 데 비해 주말에는 여유가 있어요. → [평일에 바쁜 데 비해 주말에는 여유가 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "바쁜 데 비해, 쉬는 데 비해"
+              "detail": "A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는."
             },
             {
               "ko": "일을 많이 하는 데 비해 쉬는 시간은 짧아요.",
@@ -2978,7 +2978,7 @@
               "form": "V-는 데 비해; A-(으)ㄴ 데 비해",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "바쁜 데 비해, 쉬는 데 비해"
+              "detail": "A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는."
             },
             {
               "ko": "집이 작은 데 비해 주변 공원은 넓어요.",
@@ -2989,7 +2989,7 @@
               "form": "V-는 데 비해; A-(으)ㄴ 데 비해",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "바쁜 데 비해, 쉬는 데 비해"
+              "detail": "A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는."
             },
             {
               "ko": "수면 시간이 늘어난 데 비해 운동 시간은 줄었어요.",
@@ -3000,7 +3000,7 @@
               "form": "V-는 데 비해; A-(으)ㄴ 데 비해",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "바쁜 데 비해, 쉬는 데 비해"
+              "detail": "A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는."
             },
             {
               "ko": "친구는 아침에 활동적인 데 비해 저는 저녁에 집중이 잘돼요.",
@@ -3011,13 +3011,13 @@
               "form": "V-는 데 비해; A-(으)ㄴ 데 비해",
               "change": "친구는 아침에 활동적인 데 비해 저는 저녁에 집중이 잘돼요. → [친구는 아침에 활동적인 데 비해 저는 저녁에 집쭝이 잘돼요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "바쁜 데 비해, 쉬는 데 비해"
+              "detail": "A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는."
             }
           ]
         },
         {
           "title": "V-는 편이 낫다",
-          "tip": "V-는 편이 낫다 đề xuất một phương án tương đối; -는 편이다 chỉ xu hướng, không phải đề xuất.",
+          "tip": "V-는 편이 낫다 đề xuất một phương án tương đối; -는 편이다 chỉ xu hướng, không phải đề xuất. Khuyên chọn phương án; -는 편이다 chỉ xu hướng.",
           "items": [
             {
               "ko": "몸이 피곤하면 잠시 쉬는 편이 나아요.",
@@ -3028,7 +3028,7 @@
               "form": "V-는 편이 낫다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "미리 쉬는 편이 낫다"
+              "detail": "Khuyên chọn phương án; -는 편이다 chỉ xu hướng."
             },
             {
               "ko": "스트레스가 심할 때는 산책하는 편이 나아요.",
@@ -3039,7 +3039,7 @@
               "form": "V-는 편이 낫다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "미리 쉬는 편이 낫다"
+              "detail": "Khuyên chọn phương án; -는 편이다 chỉ xu hướng."
             },
             {
               "ko": "일요일에는 일정을 비워 두는 편이 나아요.",
@@ -3050,7 +3050,7 @@
               "form": "V-는 편이 낫다",
               "change": "일요일에는 일정을 비워 두는 편이 나아요. → [일요일에는 일쩡을 비워 두는 편이 나아요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "미리 쉬는 편이 낫다"
+              "detail": "Khuyên chọn phương án; -는 편이다 chỉ xu hướng."
             },
             {
               "ko": "늦게까지 일하기보다 다음 날 일찍 시작하는 편이 나아요.",
@@ -3061,7 +3061,7 @@
               "form": "V-는 편이 낫다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "미리 쉬는 편이 낫다"
+              "detail": "Khuyên chọn phương án; -는 편이다 chỉ xu hướng."
             },
             {
               "ko": "무리한 계획은 조금 줄이는 편이 나아요.",
@@ -3072,7 +3072,7 @@
               "form": "V-는 편이 낫다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "미리 쉬는 편이 낫다"
+              "detail": "Khuyên chọn phương án; -는 편이다 chỉ xu hướng."
             }
           ]
         }
@@ -3610,7 +3610,7 @@
           "pattern": "V/A-(으)ㄹ수록",
           "title": "Càng… càng…",
           "rule": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록; ㄹ không lặp. Diễn tả biến đổi tương ứng.",
-          "error": "배울수록, 알수록",
+          "error": "✗ 알을수록 → ✓ 알수록. Thân cuối ㄹ không thêm 을.",
           "examples": [
             {
               "ko": "한국어를 배울수록 재미있어요.",
@@ -3669,7 +3669,7 @@
           "pattern": "V-기 나름이다",
           "title": "Tùy vào cách làm",
           "rule": "V-기 나름이다: kết quả phụ thuộc cách hành động; có thể dùng N 나름이다 tùy ngữ cảnh.",
-          "error": "생각하기 나름이다",
+          "error": "✗ 생각하는기 나름이다 → ✓ 생각하기 나름이다. Gắn -기 trực tiếp vào thân V.",
           "examples": [
             {
               "ko": "같은 경험도 생각하기 나름이에요.",
@@ -4149,7 +4149,7 @@
       "comparisons": [
         {
           "title": "V/A-(으)ㄹ수록",
-          "tip": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록; ㄹ không lặp. Diễn tả biến đổi tương ứng.",
+          "tip": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록; ㄹ không lặp. Diễn tả biến đổi tương ứng. Thân cuối ㄹ không thêm 을.",
           "items": [
             {
               "ko": "한국어를 배울수록 재미있어요.",
@@ -4160,7 +4160,7 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "한국어를 배울수록 재미있어요. → [한구거를 배울수록 재미이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "배울수록, 알수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             },
             {
               "ko": "연습을 많이 할수록 말하기가 편해져요.",
@@ -4171,7 +4171,7 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "배울수록, 알수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             },
             {
               "ko": "책을 읽을수록 모르는 것이 많다는 걸 느껴요.",
@@ -4182,7 +4182,7 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "책을 읽을수록 모르는 것이 많다는 걸 느껴요. → [책을 일글수록 모르는 것이 많다는 걸 느껴요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "배울수록, 알수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             },
             {
               "ko": "목표가 구체적일수록 실천하기 쉬워요.",
@@ -4193,7 +4193,7 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "배울수록, 알수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             },
             {
               "ko": "경험이 많을수록 대처하기가 쉬워져요.",
@@ -4204,13 +4204,13 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "배울수록, 알수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             }
           ]
         },
         {
           "title": "V-기 나름이다",
-          "tip": "V-기 나름이다: kết quả phụ thuộc cách hành động; có thể dùng N 나름이다 tùy ngữ cảnh.",
+          "tip": "V-기 나름이다: kết quả phụ thuộc cách hành động; có thể dùng N 나름이다 tùy ngữ cảnh. Gắn -기 trực tiếp vào thân V.",
           "items": [
             {
               "ko": "같은 경험도 생각하기 나름이에요.",
@@ -4221,7 +4221,7 @@
               "form": "V-기 나름이다",
               "change": "같은 경험도 생각하기 나름이에요. → [가튼 경험도 생각하기 나름이에요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "생각하기 나름이다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             },
             {
               "ko": "시간을 효율적으로 쓰는지는 계획하기 나름이에요.",
@@ -4232,7 +4232,7 @@
               "form": "V-기 나름이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "생각하기 나름이다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             },
             {
               "ko": "실력 향상은 연습하기 나름이라고 생각해요.",
@@ -4243,7 +4243,7 @@
               "form": "V-기 나름이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "생각하기 나름이다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             },
             {
               "ko": "작은 기회도 활용하기 나름이에요.",
@@ -4254,7 +4254,7 @@
               "form": "V-기 나름이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "생각하기 나름이다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             },
             {
               "ko": "하루가 의미 있는지는 보내기 나름이에요.",
@@ -4265,7 +4265,7 @@
               "form": "V-기 나름이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "생각하기 나름이다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             }
           ]
         }
@@ -4803,7 +4803,7 @@
           "pattern": "V/A-더라도",
           "title": "Cho dù… vẫn…",
           "rule": "Gắn -더라도 vào thân V/A; nhượng bộ giả định, nhấn mạnh kết quả hoặc quyết tâm không đổi.",
-          "error": "실패하더라도 다시 시도하다",
+          "error": "✗ 바쁜더라도 → ✓ 바쁘더라도. Gắn vào thân V/A, không dùng dạng định ngữ.",
           "examples": [
             {
               "ko": "실패하더라도 다시 도전할 거예요.",
@@ -4862,7 +4862,7 @@
           "pattern": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
           "title": "Có thể coi như…",
           "rule": "V hiện tại -는 셈이다, quá khứ -(으)ㄴ 셈이다, A -(으)ㄴ 셈이다. Diễn tả đánh giá hoặc quy đổi tương đương.",
-          "error": "반쯤 성공한 셈이다",
+          "error": "✗ 연습했는 셈이다 → ✓ 연습한 셈이다. V đã hoàn thành dùng -(으)ㄴ 셈이다.",
           "examples": [
             {
               "ko": "열 번 중 다섯 번 성공했으니 절반은 성공한 셈이에요.",
@@ -5344,7 +5344,7 @@
       "comparisons": [
         {
           "title": "V/A-더라도",
-          "tip": "Gắn -더라도 vào thân V/A; nhượng bộ giả định, nhấn mạnh kết quả hoặc quyết tâm không đổi.",
+          "tip": "Gắn -더라도 vào thân V/A; nhượng bộ giả định, nhấn mạnh kết quả hoặc quyết tâm không đổi. Gắn vào thân V/A, không dùng dạng định ngữ.",
           "items": [
             {
               "ko": "실패하더라도 다시 도전할 거예요.",
@@ -5355,7 +5355,7 @@
               "form": "V/A-더라도",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "실패하더라도 다시 시도하다"
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             },
             {
               "ko": "시간이 오래 걸리더라도 끝까지 해 볼게요.",
@@ -5366,7 +5366,7 @@
               "form": "V/A-더라도",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "실패하더라도 다시 시도하다"
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             },
             {
               "ko": "결과가 좋지 않더라도 배운 것은 남아요.",
@@ -5377,7 +5377,7 @@
               "form": "V/A-더라도",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "실패하더라도 다시 시도하다"
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             },
             {
               "ko": "어렵더라도 한 걸음씩 나아가려고 해요.",
@@ -5388,7 +5388,7 @@
               "form": "V/A-더라도",
               "change": "어렵더라도 한 걸음씩 나아가려고 해요. → [어렵떠라도 한 걸음씩 나아가려고 해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "실패하더라도 다시 시도하다"
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             },
             {
               "ko": "실수를 하더라도 너무 자책하지 마세요.",
@@ -5399,13 +5399,13 @@
               "form": "V/A-더라도",
               "change": "실수를 하더라도 너무 자책하지 마세요. → [실쑤를 하더라도 너무 자책하지 마세요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "실패하더라도 다시 시도하다"
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             }
           ]
         },
         {
           "title": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
-          "tip": "V hiện tại -는 셈이다, quá khứ -(으)ㄴ 셈이다, A -(으)ㄴ 셈이다. Diễn tả đánh giá hoặc quy đổi tương đương.",
+          "tip": "V hiện tại -는 셈이다, quá khứ -(으)ㄴ 셈이다, A -(으)ㄴ 셈이다. Diễn tả đánh giá hoặc quy đổi tương đương. V đã hoàn thành dùng -(으)ㄴ 셈이다.",
           "items": [
             {
               "ko": "열 번 중 다섯 번 성공했으니 절반은 성공한 셈이에요.",
@@ -5416,7 +5416,7 @@
               "form": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "반쯤 성공한 셈이다"
+              "detail": "V đã hoàn thành dùng -(으)ㄴ 셈이다."
             },
             {
               "ko": "매일 한 시간씩 공부하면 일주일에 일곱 시간을 공부하는 셈이에요.",
@@ -5427,7 +5427,7 @@
               "form": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "반쯤 성공한 셈이다"
+              "detail": "V đã hoàn thành dùng -(으)ㄴ 셈이다."
             },
             {
               "ko": "원인을 알아냈으니 문제의 반은 해결한 셈이에요.",
@@ -5438,7 +5438,7 @@
               "form": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "반쯤 성공한 셈이다"
+              "detail": "V đã hoàn thành dùng -(으)ㄴ 셈이다."
             },
             {
               "ko": "이 정도면 목표에 거의 도달한 셈이에요.",
@@ -5449,7 +5449,7 @@
               "form": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "반쯤 성공한 셈이다"
+              "detail": "V đã hoàn thành dùng -(으)ㄴ 셈이다."
             },
             {
               "ko": "버스가 무료라서 교통비를 아낀 셈이에요.",
@@ -5460,7 +5460,7 @@
               "form": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "반쯤 성공한 셈이다"
+              "detail": "V đã hoàn thành dùng -(으)ㄴ 셈이다."
             }
           ]
         }
@@ -5600,11 +5600,11 @@
           {
             "ko": "레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 됐어요.",
             "vi": "Đọc lại công thức anh biết đã cho sai lượng nước.",
-            "reading": "레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 돼써요.",
-            "guide": "re-si-pi-reul da-si ik-eo bo-ni mul-ui yang-eul jal-mot neot-eot-da-neun sa-sil-eul al-ge dwae-sseo-yo",
+            "reading": "레시피를 다시 일거 보니 물의 양을 잘못 넣었다는 사실을 알게 돼써요.",
+            "guide": "re-si-pi-reul da-si il-geo bo-ni mul-ui yang-eul jal-mot neot-eot-da-neun sa-sil-eul al-ge dwae-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-더라도; V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
-            "change": "레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 됐어요. → [레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 돼써요.] (gợi ý; đối chiếu audio).",
+            "change": "레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 됐어요. → [레시피를 다시 일거 보니 물의 양을 잘못 넣었다는 사실을 알게 돼써요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
             "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
           },
           {
@@ -6030,16 +6030,16 @@
           "pattern": "V-다 보면",
           "title": "Nếu cứ làm thì dần dần",
           "rule": "Gắn vào thân động từ, diễn tả kết quả thường nảy sinh sau quá trình lặp lại. Không dùng như một lời bảo đảm.",
-          "error": "읽다 보면, 걷다 보면",
+          "error": "✗ 읽으면 보면 → ✓ 읽다 보면. Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện.",
           "examples": [
             {
               "ko": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요.",
               "vi": "Cứ đọc thành tiếng mỗi ngày thì phát âm sẽ tốt lên.",
-              "reading": "매일 소리 내어 읽다 보면 바름이 조아질 거예요.",
-              "guide": "mae-il so-ri nae-eo ik-da bo-myeon ba-reum-i jo-a-jil geo-ye-yo",
+              "reading": "매일 소리 내어 익따 보면 바름이 조아질 거예요.",
+              "guide": "mae-il so-ri nae-eo ik-tta bo-myeon ba-reum-i jo-a-jil geo-ye-yo",
               "pos": "Câu / cụm từ",
               "form": "V-다 보면",
-              "change": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요. → [매일 소리 내어 읽다 보면 바름이 조아질 거예요.] (gợi ý; đối chiếu audio).",
+              "change": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요. → [매일 소리 내어 익따 보면 바름이 조아질 거예요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
             }
           ]
@@ -6049,7 +6049,7 @@
           "pattern": "V-기 쉽다",
           "title": "Dễ làm / dễ xảy ra",
           "rule": "Thân động từ + 기 쉽다. Thường diễn tả khuynh hướng; đối chiếu -기 어렵다.",
-          "error": "잊기 쉽다, 포기하기 쉽다",
+          "error": "✗ 잊는기 쉽다 → ✓ 잊기 쉽다. Gắn -기 trực tiếp vào thân V.",
           "examples": [
             {
               "ko": "계획이 복잡하면 시작하기 쉬운 것은 아니에요.",
@@ -6068,7 +6068,7 @@
           "pattern": "V-는 데 걸리다",
           "title": "Mất bao lâu để làm",
           "rule": "V-는 데 (việc/quá trình làm) + thời lượng + 걸리다. 데 viết cách.",
-          "error": "준비하는 데 삼십 분이 걸려요.",
+          "error": "✗ 준비하는데 삼십 분이 걸려요 → ✓ 준비하는 데 삼십 분이 걸려요. 데 là danh từ phụ thuộc, viết cách.",
           "examples": [
             {
               "ko": "한국어 단어를 복습하는 데 십오 분이 걸려요.",
@@ -6087,7 +6087,7 @@
           "pattern": "V-도록",
           "title": "Để, sao cho",
           "rule": "Thân động từ + 도록 chỉ mục đích hoặc mức độ; -도록 하다 là nhắc/đặt mục tiêu thực hiện.",
-          "error": "늦지 않도록 알람을 맞춰요.",
+          "error": "✗ 늦지 않는도록 → ✓ 늦지 않도록. Không thêm -는 trước 도록.",
           "examples": [
             {
               "ko": "목표를 기억하도록 책상 앞에 메모를 붙였어요.",
@@ -6106,7 +6106,7 @@
           "pattern": "V-는 데 비해; A-(으)ㄴ 데 비해",
           "title": "So với / trái với",
           "rule": "V hiện tại + 는 데 비해; A + (으)ㄴ 데 비해; đối chiếu hai đặc điểm, dùng cùng tiêu chí.",
-          "error": "바쁜 데 비해, 쉬는 데 비해",
+          "error": "✗ 바쁘는 데 비해 → ✓ 바쁜 데 비해. A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는.",
           "examples": [
             {
               "ko": "예전에 운동을 자주 한 데 비해 요즘은 거의 못 해요.",
@@ -6125,7 +6125,7 @@
           "pattern": "V-는 편이 낫다",
           "title": "Làm theo cách này thì tốt hơn",
           "rule": "V-는 편이 낫다 đề xuất một phương án tương đối; -는 편이다 chỉ xu hướng, không phải đề xuất.",
-          "error": "미리 쉬는 편이 낫다",
+          "error": "✗ 쉬기 편이 낫다 → ✓ 쉬는 편이 낫다. Khuyên chọn phương án; -는 편이다 chỉ xu hướng.",
           "examples": [
             {
               "ko": "피곤한 날에는 가볍게 운동하는 편이 나아요.",
@@ -6144,7 +6144,7 @@
           "pattern": "V/A-(으)ㄹ수록",
           "title": "Càng… càng…",
           "rule": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록; ㄹ không lặp. Diễn tả biến đổi tương ứng.",
-          "error": "배울수록, 알수록",
+          "error": "✗ 알을수록 → ✓ 알수록. Thân cuối ㄹ không thêm 을.",
           "examples": [
             {
               "ko": "공부할수록 더 많은 질문이 생겨요.",
@@ -6163,7 +6163,7 @@
           "pattern": "V-기 나름이다",
           "title": "Tùy vào cách làm",
           "rule": "V-기 나름이다: kết quả phụ thuộc cách hành động; có thể dùng N 나름이다 tùy ngữ cảnh.",
-          "error": "생각하기 나름이다",
+          "error": "✗ 생각하는기 나름이다 → ✓ 생각하기 나름이다. Gắn -기 trực tiếp vào thân V.",
           "examples": [
             {
               "ko": "같은 하루도 보내기 나름이에요.",
@@ -6182,7 +6182,7 @@
           "pattern": "V/A-더라도",
           "title": "Cho dù… vẫn…",
           "rule": "Gắn -더라도 vào thân V/A; nhượng bộ giả định, nhấn mạnh kết quả hoặc quyết tâm không đổi.",
-          "error": "실패하더라도 다시 시도하다",
+          "error": "✗ 바쁜더라도 → ✓ 바쁘더라도. Gắn vào thân V/A, không dùng dạng định ngữ.",
           "examples": [
             {
               "ko": "기대만큼 잘되지 않더라도 꾸준히 할 거예요.",
@@ -6201,7 +6201,7 @@
           "pattern": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
           "title": "Có thể coi như…",
           "rule": "V hiện tại -는 셈이다, quá khứ -(으)ㄴ 셈이다, A -(으)ㄴ 셈이다. Diễn tả đánh giá hoặc quy đổi tương đương.",
-          "error": "반쯤 성공한 셈이다",
+          "error": "✗ 연습했는 셈이다 → ✓ 연습한 셈이다. V đã hoàn thành dùng -(으)ㄴ 셈이다.",
           "examples": [
             {
               "ko": "하루에 이십 분씩 사흘이면 한 시간 연습한 셈이에요.",
@@ -6576,11 +6576,11 @@
         {
           "ko": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요.",
           "vi": "Cứ đọc thành tiếng mỗi ngày thì phát âm sẽ tốt lên.",
-          "reading": "매일 소리 내어 읽다 보면 바름이 조아질 거예요.",
-          "guide": "mae-il so-ri nae-eo ik-da bo-myeon ba-reum-i jo-a-jil geo-ye-yo",
+          "reading": "매일 소리 내어 익따 보면 바름이 조아질 거예요.",
+          "guide": "mae-il so-ri nae-eo ik-tta bo-myeon ba-reum-i jo-a-jil geo-ye-yo",
           "pos": "Câu / cụm từ",
           "form": "V-다 보면",
-          "change": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요. → [매일 소리 내어 읽다 보면 바름이 조아질 거예요.] (gợi ý; đối chiếu audio).",
+          "change": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요. → [매일 소리 내어 익따 보면 바름이 조아질 거예요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
         },
         {
@@ -6677,24 +6677,24 @@
       "comparisons": [
         {
           "title": "V-다 보면",
-          "tip": "Gắn vào thân động từ, diễn tả kết quả thường nảy sinh sau quá trình lặp lại. Không dùng như một lời bảo đảm.",
+          "tip": "Gắn vào thân động từ, diễn tả kết quả thường nảy sinh sau quá trình lặp lại. Không dùng như một lời bảo đảm. Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện.",
           "items": [
             {
               "ko": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요.",
               "vi": "Cứ đọc thành tiếng mỗi ngày thì phát âm sẽ tốt lên.",
-              "reading": "매일 소리 내어 읽다 보면 바름이 조아질 거예요.",
-              "guide": "mae-il so-ri nae-eo ik-da bo-myeon ba-reum-i jo-a-jil geo-ye-yo",
+              "reading": "매일 소리 내어 익따 보면 바름이 조아질 거예요.",
+              "guide": "mae-il so-ri nae-eo ik-tta bo-myeon ba-reum-i jo-a-jil geo-ye-yo",
               "pos": "Câu / cụm từ",
               "form": "V-다 보면",
-              "change": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요. → [매일 소리 내어 읽다 보면 바름이 조아질 거예요.] (gợi ý; đối chiếu audio).",
+              "change": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요. → [매일 소리 내어 익따 보면 바름이 조아질 거예요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "읽다 보면, 걷다 보면"
+              "detail": "Dùng -다 보면 cho quá trình lặp lại; -면 chỉ điều kiện."
             }
           ]
         },
         {
           "title": "V-기 쉽다",
-          "tip": "Thân động từ + 기 쉽다. Thường diễn tả khuynh hướng; đối chiếu -기 어렵다.",
+          "tip": "Thân động từ + 기 쉽다. Thường diễn tả khuynh hướng; đối chiếu -기 어렵다. Gắn -기 trực tiếp vào thân V.",
           "items": [
             {
               "ko": "계획이 복잡하면 시작하기 쉬운 것은 아니에요.",
@@ -6705,13 +6705,13 @@
               "form": "V-기 쉽다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "잊기 쉽다, 포기하기 쉽다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             }
           ]
         },
         {
           "title": "V-는 데 걸리다",
-          "tip": "V-는 데 (việc/quá trình làm) + thời lượng + 걸리다. 데 viết cách.",
+          "tip": "V-는 데 (việc/quá trình làm) + thời lượng + 걸리다. 데 viết cách. 데 là danh từ phụ thuộc, viết cách.",
           "items": [
             {
               "ko": "한국어 단어를 복습하는 데 십오 분이 걸려요.",
@@ -6722,13 +6722,13 @@
               "form": "V-는 데 걸리다",
               "change": "한국어 단어를 복습하는 데 십오 분이 걸려요. → [한구거 단어를 복습하는 데 십오 분이 걸려요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "준비하는 데 삼십 분이 걸려요."
+              "detail": "데 là danh từ phụ thuộc, viết cách."
             }
           ]
         },
         {
           "title": "V-도록",
-          "tip": "Thân động từ + 도록 chỉ mục đích hoặc mức độ; -도록 하다 là nhắc/đặt mục tiêu thực hiện.",
+          "tip": "Thân động từ + 도록 chỉ mục đích hoặc mức độ; -도록 하다 là nhắc/đặt mục tiêu thực hiện. Không thêm -는 trước 도록.",
           "items": [
             {
               "ko": "목표를 기억하도록 책상 앞에 메모를 붙였어요.",
@@ -6739,13 +6739,13 @@
               "form": "V-도록",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "늦지 않도록 알람을 맞춰요."
+              "detail": "Không thêm -는 trước 도록."
             }
           ]
         },
         {
           "title": "V-는 데 비해; A-(으)ㄴ 데 비해",
-          "tip": "V hiện tại + 는 데 비해; A + (으)ㄴ 데 비해; đối chiếu hai đặc điểm, dùng cùng tiêu chí.",
+          "tip": "V hiện tại + 는 데 비해; A + (으)ㄴ 데 비해; đối chiếu hai đặc điểm, dùng cùng tiêu chí. A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는.",
           "items": [
             {
               "ko": "예전에 운동을 자주 한 데 비해 요즘은 거의 못 해요.",
@@ -6756,13 +6756,13 @@
               "form": "V-는 데 비해; A-(으)ㄴ 데 비해",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "바쁜 데 비해, 쉬는 데 비해"
+              "detail": "A hiện tại dùng -(으)ㄴ, V hiện tại dùng -는."
             }
           ]
         },
         {
           "title": "V-는 편이 낫다",
-          "tip": "V-는 편이 낫다 đề xuất một phương án tương đối; -는 편이다 chỉ xu hướng, không phải đề xuất.",
+          "tip": "V-는 편이 낫다 đề xuất một phương án tương đối; -는 편이다 chỉ xu hướng, không phải đề xuất. Khuyên chọn phương án; -는 편이다 chỉ xu hướng.",
           "items": [
             {
               "ko": "피곤한 날에는 가볍게 운동하는 편이 나아요.",
@@ -6773,13 +6773,13 @@
               "form": "V-는 편이 낫다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "미리 쉬는 편이 낫다"
+              "detail": "Khuyên chọn phương án; -는 편이다 chỉ xu hướng."
             }
           ]
         },
         {
           "title": "V/A-(으)ㄹ수록",
-          "tip": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록; ㄹ không lặp. Diễn tả biến đổi tương ứng.",
+          "tip": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록; ㄹ không lặp. Diễn tả biến đổi tương ứng. Thân cuối ㄹ không thêm 을.",
           "items": [
             {
               "ko": "공부할수록 더 많은 질문이 생겨요.",
@@ -6790,13 +6790,13 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "배울수록, 알수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             }
           ]
         },
         {
           "title": "V-기 나름이다",
-          "tip": "V-기 나름이다: kết quả phụ thuộc cách hành động; có thể dùng N 나름이다 tùy ngữ cảnh.",
+          "tip": "V-기 나름이다: kết quả phụ thuộc cách hành động; có thể dùng N 나름이다 tùy ngữ cảnh. Gắn -기 trực tiếp vào thân V.",
           "items": [
             {
               "ko": "같은 하루도 보내기 나름이에요.",
@@ -6807,13 +6807,13 @@
               "form": "V-기 나름이다",
               "change": "같은 하루도 보내기 나름이에요. → [가튼 하루도 보내기 나름이에요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "생각하기 나름이다"
+              "detail": "Gắn -기 trực tiếp vào thân V."
             }
           ]
         },
         {
           "title": "V/A-더라도",
-          "tip": "Gắn -더라도 vào thân V/A; nhượng bộ giả định, nhấn mạnh kết quả hoặc quyết tâm không đổi.",
+          "tip": "Gắn -더라도 vào thân V/A; nhượng bộ giả định, nhấn mạnh kết quả hoặc quyết tâm không đổi. Gắn vào thân V/A, không dùng dạng định ngữ.",
           "items": [
             {
               "ko": "기대만큼 잘되지 않더라도 꾸준히 할 거예요.",
@@ -6824,13 +6824,13 @@
               "form": "V/A-더라도",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "실패하더라도 다시 시도하다"
+              "detail": "Gắn vào thân V/A, không dùng dạng định ngữ."
             }
           ]
         },
         {
           "title": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
-          "tip": "V hiện tại -는 셈이다, quá khứ -(으)ㄴ 셈이다, A -(으)ㄴ 셈이다. Diễn tả đánh giá hoặc quy đổi tương đương.",
+          "tip": "V hiện tại -는 셈이다, quá khứ -(으)ㄴ 셈이다, A -(으)ㄴ 셈이다. Diễn tả đánh giá hoặc quy đổi tương đương. V đã hoàn thành dùng -(으)ㄴ 셈이다.",
           "items": [
             {
               "ko": "하루에 이십 분씩 사흘이면 한 시간 연습한 셈이에요.",
@@ -6841,7 +6841,7 @@
               "form": "V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
               "change": "Phiên âm gợi ý theo chữ viết; nối âm và biến âm chưa được kiểm định toàn bộ. Ưu tiên audio.",
               "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình.",
-              "detail": "반쯤 성공한 셈이다"
+              "detail": "V đã hoàn thành dùng -(으)ㄴ 셈이다."
             }
           ]
         }
@@ -7228,101 +7228,101 @@
       ],
       "quiz": [
         {
-          "prompt": "매일 연습하___ 점점 편해져요.",
+          "prompt": "매일 일기를 쓰___ 생각이 정리돼요.",
           "options": [
             "다 보면",
-            "기 쉽다",
-            "는 데"
+            "다가는",
+            "기 나름"
           ],
           "answer": 0,
-          "explanation": "Quá trình lặp lại → kết quả."
+          "explanation": "Lặp lại hành động dẫn đến kết quả."
         },
         {
-          "prompt": "너무 무리하면 지치___ 쉽다.",
+          "prompt": "알림이 없으면 약속을 잊___ 쉬워요.",
           "options": [
-            "다 보면",
+            "는 데",
             "도록",
             "기"
           ],
           "answer": 2,
-          "explanation": "V-기 쉽다."
+          "explanation": "Thân 잊- + 기 쉽다."
         },
         {
-          "prompt": "요리하___ 삼십 분이 걸려요.",
+          "prompt": "자료를 정리하___ 한 시간이 걸렸어요.",
           "options": [
-            "기 나름이다",
+            "더라도",
             "는 데",
-            "도록"
+            "기 쉽다"
           ],
           "answer": 1,
-          "explanation": "Thời lượng cần cho hành động."
+          "explanation": "Thời gian cần cho hành động."
         },
         {
-          "prompt": "늦지 않___ 미리 나가요.",
+          "prompt": "잊지 않___ 메모해 두세요.",
           "options": [
             "도록",
             "는 데",
             "더라도"
           ],
           "answer": 0,
-          "explanation": "Mục đích phòng tránh đến trễ."
+          "explanation": "Mục đích phòng tránh."
         },
         {
-          "prompt": "평일에 바쁜 ___ 주말에는 여유가 있어요.",
+          "prompt": "언니가 바쁜 ___ 저는 시간이 많아요.",
           "options": [
-            "기 쉽다",
-            "도록",
+            "데다가",
+            "기 나름",
             "데 비해"
           ],
           "answer": 2,
-          "explanation": "Đối chiếu hai đặc điểm."
+          "explanation": "Đối chiếu hai trạng thái."
         },
         {
-          "prompt": "피곤하면 쉬는 ___ 나아요.",
+          "prompt": "피곤할 때는 일찍 자는 ___ 나아요.",
           "options": [
-            "셈이",
+            "탓에",
             "편이",
-            "데 비해"
+            "셈이"
           ],
           "answer": 1,
-          "explanation": "Đề xuất lựa chọn tốt hơn."
+          "explanation": "Khuyên chọn phương án tốt hơn."
         },
         {
-          "prompt": "연습할___ 말하기가 편해져요.",
+          "prompt": "많이 읽을___ 이해하는 속도가 빨라져요.",
           "options": [
             "수록",
-            "도록",
-            "데 비해"
+            "지도",
+            "뿐"
           ],
           "answer": 0,
-          "explanation": "Mức độ thay đổi tương ứng."
+          "explanation": "Hai mức độ tương ứng."
         },
         {
-          "prompt": "결과는 노력하___이에요.",
+          "prompt": "같은 경험도 받아들이___이에요.",
           "options": [
             "는 데",
-            "더라도",
+            "ㄹ 수도",
             "기 나름"
           ],
           "answer": 2,
-          "explanation": "Kết quả phụ thuộc cách thực hiện."
+          "explanation": "Kết quả tùy cách tiếp nhận."
         },
         {
-          "prompt": "힘들___ 끝까지 해 볼 거예요.",
+          "prompt": "실수하___ 다시 도전할 거예요.",
           "options": [
             "기 쉽다",
             "더라도",
-            "는 데"
+            "다가는"
           ],
           "answer": 1,
-          "explanation": "Nhượng bộ nhưng quyết tâm không đổi."
+          "explanation": "Nhượng bộ, quyết tâm không đổi."
         },
         {
-          "prompt": "십 분씩 여섯 번이면 한 시간 연습한 ___이에요.",
+          "prompt": "오천 원씩 두 번 모았으니 만 원을 모은 ___이에요.",
           "options": [
             "셈",
-            "편",
-            "도록"
+            "척",
+            "리"
           ],
           "answer": 0,
           "explanation": "Quy đổi tương đương."
@@ -7432,11 +7432,11 @@
         {
           "ko": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요.",
           "vi": "Cứ đọc thành tiếng mỗi ngày thì phát âm sẽ tốt lên.",
-          "reading": "매일 소리 내어 읽다 보면 바름이 조아질 거예요.",
-          "guide": "mae-il so-ri nae-eo ik-da bo-myeon ba-reum-i jo-a-jil geo-ye-yo",
+          "reading": "매일 소리 내어 익따 보면 바름이 조아질 거예요.",
+          "guide": "mae-il so-ri nae-eo ik-tta bo-myeon ba-reum-i jo-a-jil geo-ye-yo",
           "pos": "Câu / cụm từ",
           "form": "V-다 보면",
-          "change": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요. → [매일 소리 내어 읽다 보면 바름이 조아질 거예요.] (gợi ý; đối chiếu audio).",
+          "change": "매일 소리 내어 읽다 보면 발음이 좋아질 거예요. → [매일 소리 내어 익따 보면 바름이 조아질 거예요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
         },
         {
@@ -7482,7 +7482,8 @@
           ],
           "audio": true
         }
-      ]
+      ],
+      "quizVersion": 2
     }
   ],
   "skillReading": [
@@ -7840,11 +7841,11 @@
         {
           "ko": "레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 됐어요.",
           "vi": "Đọc lại công thức anh biết đã cho sai lượng nước.",
-          "reading": "레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 돼써요.",
-          "guide": "re-si-pi-reul da-si ik-eo bo-ni mul-ui yang-eul jal-mot neot-eot-da-neun sa-sil-eul al-ge dwae-sseo-yo",
+          "reading": "레시피를 다시 일거 보니 물의 양을 잘못 넣었다는 사실을 알게 돼써요.",
+          "guide": "re-si-pi-reul da-si il-geo bo-ni mul-ui yang-eul jal-mot neot-eot-da-neun sa-sil-eul al-ge dwae-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V/A-더라도; V-는/(으)ㄴ 셈이다; A-(으)ㄴ 셈이다",
-          "change": "레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 됐어요. → [레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 돼써요.] (gợi ý; đối chiếu audio).",
+          "change": "레시피를 다시 읽어 보니 물의 양을 잘못 넣었다는 사실을 알게 됐어요. → [레시피를 다시 일거 보니 물의 양을 잘못 넣었다는 사실을 알게 돼써요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "note": "Nghe theo cụm, sau đó nói lại bằng thông tin của mình."
         },
         {

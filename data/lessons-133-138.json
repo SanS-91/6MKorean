@@ -32,7 +32,7 @@
           "pattern": "V-는 대신에",
           "title": "Thay vì làm / đổi lại",
           "rule": "V hiện tại -는 대신에, nêu hành động thay thế; A-(으)ㄴ 대신에 cũng có thể nêu sự đánh đổi.",
-          "error": "새로 사는 대신에 고쳐 쓰다",
+          "error": "✗ 사기 대신에 → ✓ 사는 대신에. V hiện tại dùng -는 대신에.",
           "examples": [
             {
               "ko": "새 옷을 사는 대신에 있는 옷을 활용해요.",
@@ -91,7 +91,7 @@
           "pattern": "V/A-(으)ㄹ수록",
           "title": "Càng… càng…",
           "rule": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록. Ôn mối quan hệ tăng giảm tương ứng.",
-          "error": "줄일수록, 많을수록",
+          "error": "✗ 알을수록 → ✓ 알수록. Thân cuối ㄹ không thêm 을.",
           "examples": [
             {
               "ko": "물건을 줄일수록 청소하기가 편해져요.",
@@ -281,13 +281,13 @@
         {
           "ko": "정리",
           "vi": "Sắp xếp",
-          "reading": "정리",
-          "guide": "jeong-ri",
-          "pron": "jeong-ri",
+          "reading": "정니",
+          "guide": "jeong-ni",
+          "pron": "jeong-ni",
           "pos": "Danh từ",
           "form": "물건을 정리하다",
           "note": "물건을 정리하다",
-          "change": "Nghe mẫu và chú ý nối âm khi ghép trợ từ.",
+          "change": "정리 → [정니]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "review": false
         },
         {
@@ -568,7 +568,7 @@
       "comparisons": [
         {
           "title": "V-는 대신에",
-          "tip": "V hiện tại -는 대신에, nêu hành động thay thế; A-(으)ㄴ 대신에 cũng có thể nêu sự đánh đổi.",
+          "tip": "V hiện tại -는 대신에, nêu hành động thay thế; A-(으)ㄴ 대신에 cũng có thể nêu sự đánh đổi. V hiện tại dùng -는 대신에.",
           "items": [
             {
               "ko": "새 옷을 사는 대신에 있는 옷을 활용해요.",
@@ -579,7 +579,7 @@
               "form": "V-는 대신에",
               "change": "새 옷을 사는 대신에 있는 옷을 활용해요. → [새 오슬 사는 대신에 있는 오슬 활용해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "새로 사는 대신에 고쳐 쓰다"
+              "detail": "V hiện tại dùng -는 대신에."
             },
             {
               "ko": "책을 버리는 대신에 도서관에 기부할 수 있어요.",
@@ -590,7 +590,7 @@
               "form": "V-는 대신에",
               "change": "책을 버리는 대신에 도서관에 기부할 수 있어요. → [책을 버리는 대신에 도서관에 기부할 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "새로 사는 대신에 고쳐 쓰다"
+              "detail": "V hiện tại dùng -는 대신에."
             },
             {
               "ko": "큰 가구를 들이는 대신에 접이식 의자를 골랐어요.",
@@ -601,7 +601,7 @@
               "form": "V-는 대신에",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "새로 사는 대신에 고쳐 쓰다"
+              "detail": "V hiện tại dùng -는 대신에."
             },
             {
               "ko": "물건을 많이 사는 대신에 경험에 돈을 써요.",
@@ -612,7 +612,7 @@
               "form": "V-는 대신에",
               "change": "물건을 많이 사는 대신에 경험에 돈을 써요. → [물거늘 많이 사는 대신에 경험에 돈을 써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "새로 사는 대신에 고쳐 쓰다"
+              "detail": "V hiện tại dùng -는 대신에."
             },
             {
               "ko": "새 가방을 구입하는 대신에 낡은 가방을 수선했어요.",
@@ -623,13 +623,13 @@
               "form": "V-는 대신에",
               "change": "새 가방을 구입하는 대신에 낡은 가방을 수선했어요. → [새 가방을 구입하는 대신에 낡은 가방을 수선해써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "새로 사는 대신에 고쳐 쓰다"
+              "detail": "V hiện tại dùng -는 대신에."
             }
           ]
         },
         {
           "title": "V/A-(으)ㄹ수록",
-          "tip": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록. Ôn mối quan hệ tăng giảm tương ứng.",
+          "tip": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록. Ôn mối quan hệ tăng giảm tương ứng. Thân cuối ㄹ không thêm 을.",
           "items": [
             {
               "ko": "물건을 줄일수록 청소하기가 편해져요.",
@@ -640,7 +640,7 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "물건을 줄일수록 청소하기가 편해져요. → [물거늘 줄일수록 청소하기가 편해져요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "줄일수록, 많을수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             },
             {
               "ko": "공간이 넓을수록 마음이 편해지는 것 같아요.",
@@ -651,7 +651,7 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "공간이 넓을수록 마음이 편해지는 것 같아요. → [공간이 넓을수록 마음이 편해지는 것 가타요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "줄일수록, 많을수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             },
             {
               "ko": "짐이 많을수록 이사하기 힘들어요.",
@@ -662,7 +662,7 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "줄일수록, 많을수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             },
             {
               "ko": "소비 습관을 돌아볼수록 필요한 것이 분명해져요.",
@@ -673,7 +673,7 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "소비 습관을 돌아볼수록 필요한 것이 분명해져요. → [소비 습관을 돌아볼수록 피료한 거시 분명해져요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "줄일수록, 많을수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             },
             {
               "ko": "기준이 명확할수록 선택하기 쉬워요.",
@@ -684,7 +684,7 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "줄일수록, 많을수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             }
           ]
         }
@@ -1222,7 +1222,7 @@
           "pattern": "V-는 데다가; A-(으)ㄴ 데다가",
           "title": "Không những… mà còn…",
           "rule": "V hiện tại -는 데다가; A -(으)ㄴ 데다가; N인 데다가. Thêm đặc điểm cùng hướng đánh giá; V quá khứ -(으)ㄴ 데다가.",
-          "error": "편한 데다가 가벼워요.",
+          "error": "✗ 가볍는 데다가 → ✓ 가벼운 데다가. A -(으)ㄴ; 가볍다 bất quy tắc ㅂ.",
           "examples": [
             {
               "ko": "이 셔츠는 단정한 데다가 소재도 부드러워요.",
@@ -1281,7 +1281,7 @@
           "pattern": "N에 따라",
           "title": "Tùy theo",
           "rule": "N + 에 따라 diễn tả thay đổi theo tiêu chí hoặc hoàn cảnh; phân biệt N에 따르면 (theo nguồn thông tin).",
-          "error": "상황에 따라",
+          "error": "✗ 상황을 따라 → ✓ 상황에 따라. Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn.",
           "examples": [
             {
               "ko": "상황에 따라 옷차림을 바꿔요.",
@@ -1759,7 +1759,7 @@
       "comparisons": [
         {
           "title": "V-는 데다가; A-(으)ㄴ 데다가",
-          "tip": "V hiện tại -는 데다가; A -(으)ㄴ 데다가; N인 데다가. Thêm đặc điểm cùng hướng đánh giá; V quá khứ -(으)ㄴ 데다가.",
+          "tip": "V hiện tại -는 데다가; A -(으)ㄴ 데다가; N인 데다가. Thêm đặc điểm cùng hướng đánh giá; V quá khứ -(으)ㄴ 데다가. A -(으)ㄴ; 가볍다 bất quy tắc ㅂ.",
           "items": [
             {
               "ko": "이 셔츠는 단정한 데다가 소재도 부드러워요.",
@@ -1770,7 +1770,7 @@
               "form": "V-는 데다가; A-(으)ㄴ 데다가",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편한 데다가 가벼워요."
+              "detail": "A -(으)ㄴ; 가볍다 bất quy tắc ㅂ."
             },
             {
               "ko": "이 가방은 가벼운 데다가 수납공간도 넉넉해요.",
@@ -1781,7 +1781,7 @@
               "form": "V-는 데다가; A-(으)ㄴ 데다가",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편한 데다가 가벼워요."
+              "detail": "A -(으)ㄴ; 가볍다 bất quy tắc ㅂ."
             },
             {
               "ko": "그 치마는 색이 예쁜 데다가 가격도 합리적이에요.",
@@ -1792,7 +1792,7 @@
               "form": "V-는 데다가; A-(으)ㄴ 데다가",
               "change": "그 치마는 색이 예쁜 데다가 가격도 합리적이에요. → [그 치마는 색이 예쁜 데다가 가격도 함니적이에요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편한 데다가 가벼워요."
+              "detail": "A -(으)ㄴ; 가볍다 bất quy tắc ㅂ."
             },
             {
               "ko": "이 재킷은 바람을 막아 주는 데다가 관리하기도 쉬워요.",
@@ -1803,7 +1803,7 @@
               "form": "V-는 데다가; A-(으)ㄴ 데다가",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편한 데다가 가벼워요."
+              "detail": "A -(으)ㄴ; 가볍다 bất quy tắc ㅂ."
             },
             {
               "ko": "그 신발은 오래 신을 수 있는 데다가 디자인도 심플해요.",
@@ -1814,13 +1814,13 @@
               "form": "V-는 데다가; A-(으)ㄴ 데다가",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편한 데다가 가벼워요."
+              "detail": "A -(으)ㄴ; 가볍다 bất quy tắc ㅂ."
             }
           ]
         },
         {
           "title": "N에 따라",
-          "tip": "N + 에 따라 diễn tả thay đổi theo tiêu chí hoặc hoàn cảnh; phân biệt N에 따르면 (theo nguồn thông tin).",
+          "tip": "N + 에 따라 diễn tả thay đổi theo tiêu chí hoặc hoàn cảnh; phân biệt N에 따르면 (theo nguồn thông tin). Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn.",
           "items": [
             {
               "ko": "상황에 따라 옷차림을 바꿔요.",
@@ -1831,7 +1831,7 @@
               "form": "N에 따라",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "상황에 따라"
+              "detail": "Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn."
             },
             {
               "ko": "계절에 따라 소재를 다르게 골라요.",
@@ -1842,7 +1842,7 @@
               "form": "N에 따라",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "상황에 따라"
+              "detail": "Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn."
             },
             {
               "ko": "취향에 따라 같은 옷도 다르게 연출할 수 있어요.",
@@ -1853,7 +1853,7 @@
               "form": "N에 따라",
               "change": "취향에 따라 같은 옷도 다르게 연출할 수 있어요. → [취향에 따라 가튼 옷도 다르게 연출할 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "상황에 따라"
+              "detail": "Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn."
             },
             {
               "ko": "조명에 따라 옷의 색이 달라 보일 수 있어요.",
@@ -1864,7 +1864,7 @@
               "form": "N에 따라",
               "change": "조명에 따라 옷의 색이 달라 보일 수 있어요. → [조명에 따라 옷의 색이 달라 보일 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "상황에 따라"
+              "detail": "Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn."
             },
             {
               "ko": "행사의 성격에 따라 격식을 차려요.",
@@ -1875,7 +1875,7 @@
               "form": "N에 따라",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "상황에 따라"
+              "detail": "Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn."
             }
           ]
         }
@@ -2413,7 +2413,7 @@
           "pattern": "V/A-(으)ㄹ까 봐",
           "title": "Vì lo rằng…",
           "rule": "Thân có 받침 + 을까 봐; không có hoặc ㄹ + ㄹ까 봐. Nêu nỗi lo có thể dẫn đến hành động phòng tránh.",
-          "error": "사이즈가 작을까 봐",
+          "error": "✗ 작ㄹ까 봐 → ✓ 작을까 봐. Có 받침 dùng 을까 봐; 봐 viết cách.",
           "examples": [
             {
               "ko": "사이즈가 작을까 봐 실측표를 확인했어요.",
@@ -2472,7 +2472,7 @@
           "pattern": "V-지 않도록",
           "title": "Để không…",
           "rule": "V-지 않도록 diễn tả mục tiêu tránh hành động hoặc kết quả không mong muốn. Có thể dùng -지 않도록 하다.",
-          "error": "낭비하지 않도록",
+          "error": "✗ 사지 않는도록 → ✓ 사지 않도록. Không thêm -는 vào 않다.",
           "examples": [
             {
               "ko": "충동구매를 하지 않도록 하루 더 생각해요.",
@@ -2952,7 +2952,7 @@
       "comparisons": [
         {
           "title": "V/A-(으)ㄹ까 봐",
-          "tip": "Thân có 받침 + 을까 봐; không có hoặc ㄹ + ㄹ까 봐. Nêu nỗi lo có thể dẫn đến hành động phòng tránh.",
+          "tip": "Thân có 받침 + 을까 봐; không có hoặc ㄹ + ㄹ까 봐. Nêu nỗi lo có thể dẫn đến hành động phòng tránh. Có 받침 dùng 을까 봐; 봐 viết cách.",
           "items": [
             {
               "ko": "사이즈가 작을까 봐 실측표를 확인했어요.",
@@ -2963,7 +2963,7 @@
               "form": "V/A-(으)ㄹ까 봐",
               "change": "사이즈가 작을까 봐 실측표를 확인했어요. → [사이즈가 작을까 봐 실측표를 화긴해써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사이즈가 작을까 봐"
+              "detail": "Có 받침 dùng 을까 봐; 봐 viết cách."
             },
             {
               "ko": "색이 다를까 봐 실제 사진을 찾아봤어요.",
@@ -2974,7 +2974,7 @@
               "form": "V/A-(으)ㄹ까 봐",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사이즈가 작을까 봐"
+              "detail": "Có 받침 dùng 을까 봐; 봐 viết cách."
             },
             {
               "ko": "금방 고장 날까 봐 후기를 자세히 읽었어요.",
@@ -2985,7 +2985,7 @@
               "form": "V/A-(으)ㄹ까 봐",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사이즈가 작을까 봐"
+              "detail": "Có 받침 dùng 을까 봐; 봐 viết cách."
             },
             {
               "ko": "예산을 넘길까 봐 배송비까지 계산했어요.",
@@ -2996,7 +2996,7 @@
               "form": "V/A-(으)ㄹ까 봐",
               "change": "예산을 넘길까 봐 배송비까지 계산했어요. → [예산을 넘길까 봐 배송비까지 계산해써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사이즈가 작을까 봐"
+              "detail": "Có 받침 dùng 을까 봐; 봐 viết cách."
             },
             {
               "ko": "반품이 어려울까 봐 판매자에게 먼저 물었어요.",
@@ -3007,13 +3007,13 @@
               "form": "V/A-(으)ㄹ까 봐",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사이즈가 작을까 봐"
+              "detail": "Có 받침 dùng 을까 봐; 봐 viết cách."
             }
           ]
         },
         {
           "title": "V-지 않도록",
-          "tip": "V-지 않도록 diễn tả mục tiêu tránh hành động hoặc kết quả không mong muốn. Có thể dùng -지 않도록 하다.",
+          "tip": "V-지 않도록 diễn tả mục tiêu tránh hành động hoặc kết quả không mong muốn. Có thể dùng -지 않도록 하다. Không thêm -는 vào 않다.",
           "items": [
             {
               "ko": "충동구매를 하지 않도록 하루 더 생각해요.",
@@ -3024,7 +3024,7 @@
               "form": "V-지 않도록",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "낭비하지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             },
             {
               "ko": "같은 물건을 또 사지 않도록 목록을 만들어요.",
@@ -3035,7 +3035,7 @@
               "form": "V-지 않도록",
               "change": "같은 물건을 또 사지 않도록 목록을 만들어요. → [가튼 물거늘 또 사지 않도록 목록을 만들어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "낭비하지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             },
             {
               "ko": "배송비를 빠뜨리지 않도록 총액을 확인해요.",
@@ -3046,7 +3046,7 @@
               "form": "V-지 않도록",
               "change": "배송비를 빠뜨리지 않도록 총액을 확인해요. → [배송비를 빠뜨리지 않도록 총액을 화긴해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "낭비하지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             },
             {
               "ko": "주문을 잘못하지 않도록 색과 사이즈를 다시 확인해요.",
@@ -3057,7 +3057,7 @@
               "form": "V-지 않도록",
               "change": "주문을 잘못하지 않도록 색과 사이즈를 다시 확인해요. → [주문을 잘못하지 않도록 색과 사이즈를 다시 화긴해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "낭비하지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             },
             {
               "ko": "필요 없는 물건을 사지 않도록 기준을 정해요.",
@@ -3068,7 +3068,7 @@
               "form": "V-지 않도록",
               "change": "필요 없는 물건을 사지 않도록 기준을 정해요. → [피료 없는 물거늘 사지 않도록 기준을 정해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "낭비하지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             }
           ]
         }
@@ -3323,26 +3323,26 @@
           "prompt": "Đọc gì trước khi đặt?",
           "answer": "Điều kiện trả hàng.",
           "meta": {
-            "reading": "저는 주문하기 전에 반품 조건을 읽어 봐요.",
-            "guide": "jeo-neun ju-mun-ha-gi jeon-e ban-pum jo-geon-eul ik-eo bwa-yo",
+            "reading": "저는 주문하기 전에 반품 조건을 일거 봐요.",
+            "guide": "jeo-neun ju-mun-ha-gi jeon-e ban-pum jo-geon-eul il-geo bwa-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-(으)ㄹ까 봐; V-지 않도록",
-            "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio."
+            "change": "저는 주문하기 전에 반품 조건을 읽어 봐요. → [저는 주문하기 전에 반품 조건을 일거 봐요.]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ."
           }
         }
       ],
       "practice": [
         {
           "prompt": "Dịch Việt → Hàn: Vì lo vượt ngân sách nên tôi so sánh tổng giá.",
-          "answer": "예산을 넘길까 봐 총가격을 비교해요.",
+          "answer": "예산을 넘길까 봐 총액을 비교해요.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "reading": "예산을 넘길까 봐 총가격을 비교해요.",
-            "guide": "ye-san-eul neom-gil-kka bwa chong-ga-gyeok-eul bi-gyo-hae-yo",
+            "reading": "예산을 넘길까 봐 총액을 비교해요.",
+            "guide": "ye-san-eul neom-gil-kka bwa chong-aek-eul bi-gyo-hae-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-(으)ㄹ까 봐; V-지 않도록",
-            "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio."
+            "change": "Guide Latin theo chữ viết; đối chiếu audio."
           },
           "note": "Mẫu tham khảo; có thể diễn đạt khác."
         },
@@ -3606,7 +3606,7 @@
           "pattern": "V-다가는",
           "title": "Cứ làm thế thì có thể…",
           "rule": "V-다가는 cảnh báo hậu quả bất lợi nếu hành động tiếp tục; thường đi với -겠다, -(으)ㄹ 수 있다.",
-          "error": "계속 쓰다가는",
+          "error": "✗ 쓰는 다가는 → ✓ 쓰다가는. Gắn vào thân V để cảnh báo hậu quả bất lợi.",
           "examples": [
             {
               "ko": "계속 충동적으로 사다가는 돈이 부족해질 거예요.",
@@ -3665,7 +3665,7 @@
           "pattern": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
           "title": "Tương ứng với / bằng mức",
           "rule": "V hiện tại -는 만큼, V quá khứ -(으)ㄴ 만큼, A -(으)ㄴ 만큼; N만큼 viết liền. Diễn tả mức độ tương ứng, đôi khi căn cứ lý do.",
-          "error": "버는 만큼, 노력한 만큼",
+          "error": "✗ 버는만큼 → ✓ 버는 만큼. 만큼 sau định ngữ viết cách; N만큼 viết liền.",
           "examples": [
             {
               "ko": "버는 만큼만 쓰려고 해요.",
@@ -4026,13 +4026,13 @@
         {
           "ko": "분류하다",
           "vi": "Phân loại",
-          "reading": "분류하다",
-          "guide": "bun-ryu-ha-da",
-          "pron": "bun-ryu-ha-da",
+          "reading": "불류하다",
+          "guide": "bul-ryu-ha-da",
+          "pron": "bul-ryu-ha-da",
           "pos": "Động từ",
           "form": "지출을 분류하다",
           "note": "지출을 분류하다",
-          "change": "Nghe mẫu và chú ý nối âm khi ghép trợ từ.",
+          "change": "분류하다 → [불류하다]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "review": false
         }
       ],
@@ -4141,7 +4141,7 @@
       "comparisons": [
         {
           "title": "V-다가는",
-          "tip": "V-다가는 cảnh báo hậu quả bất lợi nếu hành động tiếp tục; thường đi với -겠다, -(으)ㄹ 수 있다.",
+          "tip": "V-다가는 cảnh báo hậu quả bất lợi nếu hành động tiếp tục; thường đi với -겠다, -(으)ㄹ 수 있다. Gắn vào thân V để cảnh báo hậu quả bất lợi.",
           "items": [
             {
               "ko": "계속 충동적으로 사다가는 돈이 부족해질 거예요.",
@@ -4152,7 +4152,7 @@
               "form": "V-다가는",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "계속 쓰다가는"
+              "detail": "Gắn vào thân V để cảnh báo hậu quả bất lợi."
             },
             {
               "ko": "매일 배달 음식을 시키다가는 식비가 크게 늘겠어요.",
@@ -4163,7 +4163,7 @@
               "form": "V-다가는",
               "change": "매일 배달 음식을 시키다가는 식비가 크게 늘겠어요. → [매일 배달 음식을 시키다가는 식삐가 크게 늘겠어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "계속 쓰다가는"
+              "detail": "Gắn vào thân V để cảnh báo hậu quả bất lợi."
             },
             {
               "ko": "할인할 때마다 사다가는 물건만 쌓일 수 있어요.",
@@ -4174,7 +4174,7 @@
               "form": "V-다가는",
               "change": "할인할 때마다 사다가는 물건만 쌓일 수 있어요. → [하린할 때마다 사다가는 물건만 쌓일 수 이써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "계속 쓰다가는"
+              "detail": "Gắn vào thân V để cảnh báo hậu quả bất lợi."
             },
             {
               "ko": "잔액을 확인하지 않고 쓰다가는 예산을 넘길 거예요.",
@@ -4185,7 +4185,7 @@
               "form": "V-다가는",
               "change": "잔액을 확인하지 않고 쓰다가는 예산을 넘길 거예요. → [자낵을 화긴하지 않고 쓰다가는 예산을 넘길 거예요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "계속 쓰다가는"
+              "detail": "Gắn vào thân V để cảnh báo hậu quả bất lợi."
             },
             {
               "ko": "필요 없는 구독을 계속 유지하다가는 고정비가 늘겠어요.",
@@ -4196,13 +4196,13 @@
               "form": "V-다가는",
               "change": "필요 없는 구독을 계속 유지하다가는 고정비가 늘겠어요. → [피료 없는 구독을 계속 유지하다가는 고정비가 늘겠어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "계속 쓰다가는"
+              "detail": "Gắn vào thân V để cảnh báo hậu quả bất lợi."
             }
           ]
         },
         {
           "title": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
-          "tip": "V hiện tại -는 만큼, V quá khứ -(으)ㄴ 만큼, A -(으)ㄴ 만큼; N만큼 viết liền. Diễn tả mức độ tương ứng, đôi khi căn cứ lý do.",
+          "tip": "V hiện tại -는 만큼, V quá khứ -(으)ㄴ 만큼, A -(으)ㄴ 만큼; N만큼 viết liền. Diễn tả mức độ tương ứng, đôi khi căn cứ lý do. 만큼 sau định ngữ viết cách; N만큼 viết liền.",
           "items": [
             {
               "ko": "버는 만큼만 쓰려고 해요.",
@@ -4213,7 +4213,7 @@
               "form": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "버는 만큼, 노력한 만큼"
+              "detail": "만큼 sau định ngữ viết cách; N만큼 viết liền."
             },
             {
               "ko": "절약한 만큼 비상금이 늘었어요.",
@@ -4224,7 +4224,7 @@
               "form": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
               "change": "절약한 만큼 비상금이 늘었어요. → [저략한 만큼 비상금이 늘었어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "버는 만큼, 노력한 만큼"
+              "detail": "만큼 sau định ngữ viết cách; N만큼 viết liền."
             },
             {
               "ko": "필요한 만큼만 장을 봐요.",
@@ -4235,7 +4235,7 @@
               "form": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
               "change": "필요한 만큼만 장을 봐요. → [피료한 만큼만 장을 봐요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "버는 만큼, 노력한 만큼"
+              "detail": "만큼 sau định ngữ viết cách; N만큼 viết liền."
             },
             {
               "ko": "사용하는 만큼 비용을 내는 서비스예요.",
@@ -4246,7 +4246,7 @@
               "form": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "버는 만큼, 노력한 만큼"
+              "detail": "만큼 sau định ngữ viết cách; N만큼 viết liền."
             },
             {
               "ko": "계획에 들인 노력만큼 좋은 결과를 얻고 싶어요.",
@@ -4257,7 +4257,7 @@
               "form": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "버는 만큼, 노력한 만큼"
+              "detail": "만큼 sau định ngữ viết cách; N만큼 viết liền."
             }
           ]
         }
@@ -4795,7 +4795,7 @@
           "pattern": "V-기 위해서",
           "title": "Để, nhằm mục đích",
           "rule": "Thân V + 기 위해서 diễn tả mục tiêu có chủ ý; N을/를 위해서 nghĩa là vì/cho N. 위해 có thể dùng rút gọn.",
-          "error": "건강을 유지하기 위해서",
+          "error": "✗ 운동하는기 위해서 → ✓ 운동하기 위해서. Gắn -기 vào thân V; N을/를 위해서.",
           "examples": [
             {
               "ko": "체력을 기르기 위해서 꾸준히 운동해요.",
@@ -4854,7 +4854,7 @@
           "pattern": "V-도록 하다",
           "title": "Cố gắng / sắp xếp để làm",
           "rule": "V + 도록 하다 dùng cho cam kết hoặc hướng dẫn. V-지 않도록 하다 là cố tránh; phân biệt với -도록 chỉ mục đích.",
-          "error": "충분히 쉬도록 하다",
+          "error": "✗ 쉬는도록 해요 → ✓ 쉬도록 해요. Gắn -도록 trực tiếp vào thân V.",
           "examples": [
             {
               "ko": "바쁜 날에도 충분히 쉬도록 해요.",
@@ -5337,7 +5337,7 @@
       "comparisons": [
         {
           "title": "V-기 위해서",
-          "tip": "Thân V + 기 위해서 diễn tả mục tiêu có chủ ý; N을/를 위해서 nghĩa là vì/cho N. 위해 có thể dùng rút gọn.",
+          "tip": "Thân V + 기 위해서 diễn tả mục tiêu có chủ ý; N을/를 위해서 nghĩa là vì/cho N. 위해 có thể dùng rút gọn. Gắn -기 vào thân V; N을/를 위해서.",
           "items": [
             {
               "ko": "체력을 기르기 위해서 꾸준히 운동해요.",
@@ -5348,7 +5348,7 @@
               "form": "V-기 위해서",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "건강을 유지하기 위해서"
+              "detail": "Gắn -기 vào thân V; N을/를 위해서."
             },
             {
               "ko": "생활 리듬을 되찾기 위해서 기상 시간을 정했어요.",
@@ -5359,7 +5359,7 @@
               "form": "V-기 위해서",
               "change": "생활 리듬을 되찾기 위해서 기상 시간을 정했어요. → [생활 리듬을 되찾기 위해서 기상 시간을 정해써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "건강을 유지하기 위해서"
+              "detail": "Gắn -기 vào thân V; N을/를 위해서."
             },
             {
               "ko": "마음을 편하게 하기 위해서 저녁에 산책해요.",
@@ -5370,7 +5370,7 @@
               "form": "V-기 위해서",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "건강을 유지하기 위해서"
+              "detail": "Gắn -기 vào thân V; N을/를 위해서."
             },
             {
               "ko": "균형 잡힌 식사를 하기 위해서 미리 식단을 생각해요.",
@@ -5381,7 +5381,7 @@
               "form": "V-기 위해서",
               "change": "균형 잡힌 식사를 하기 위해서 미리 식단을 생각해요. → [균형 잡힌 식사를 하기 위해서 미리 식딴을 생각해요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "건강을 유지하기 위해서"
+              "detail": "Gắn -기 vào thân V; N을/를 위해서."
             },
             {
               "ko": "운동을 오래 지속하기 위해서 무리하지 않아요.",
@@ -5392,13 +5392,13 @@
               "form": "V-기 위해서",
               "change": "운동을 오래 지속하기 위해서 무리하지 않아요. → [운동을 오래 지속하기 위해서 무리하지 아나요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "건강을 유지하기 위해서"
+              "detail": "Gắn -기 vào thân V; N을/를 위해서."
             }
           ]
         },
         {
           "title": "V-도록 하다",
-          "tip": "V + 도록 하다 dùng cho cam kết hoặc hướng dẫn. V-지 않도록 하다 là cố tránh; phân biệt với -도록 chỉ mục đích.",
+          "tip": "V + 도록 하다 dùng cho cam kết hoặc hướng dẫn. V-지 않도록 하다 là cố tránh; phân biệt với -도록 chỉ mục đích. Gắn -도록 trực tiếp vào thân V.",
           "items": [
             {
               "ko": "바쁜 날에도 충분히 쉬도록 해요.",
@@ -5409,7 +5409,7 @@
               "form": "V-도록 하다",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "충분히 쉬도록 하다"
+              "detail": "Gắn -도록 trực tiếp vào thân V."
             },
             {
               "ko": "목이 마르기 전에 물을 마시도록 해요.",
@@ -5420,7 +5420,7 @@
               "form": "V-도록 하다",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "충분히 쉬도록 하다"
+              "detail": "Gắn -도록 trực tiếp vào thân V."
             },
             {
               "ko": "몸이 피곤할 때는 운동 강도를 낮추도록 해요.",
@@ -5431,7 +5431,7 @@
               "form": "V-도록 하다",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "충분히 쉬도록 하다"
+              "detail": "Gắn -도록 trực tiếp vào thân V."
             },
             {
               "ko": "식사를 급하게 하지 않도록 해요.",
@@ -5442,7 +5442,7 @@
               "form": "V-도록 하다",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "충분히 쉬도록 하다"
+              "detail": "Gắn -도록 trực tiếp vào thân V."
             },
             {
               "ko": "일정한 시간에 잠자리에 들도록 노력해요.",
@@ -5453,7 +5453,7 @@
               "form": "V-도록 하다",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "충분히 쉬도록 하다"
+              "detail": "Gắn -도록 trực tiếp vào thân V."
             }
           ]
         }
@@ -6023,7 +6023,7 @@
           "pattern": "V-는 대신에",
           "title": "Thay vì làm / đổi lại",
           "rule": "V hiện tại -는 대신에, nêu hành động thay thế; A-(으)ㄴ 대신에 cũng có thể nêu sự đánh đổi.",
-          "error": "새로 사는 대신에 고쳐 쓰다",
+          "error": "✗ 사기 대신에 → ✓ 사는 대신에. V hiện tại dùng -는 대신에.",
           "examples": [
             {
               "ko": "새 운동복을 사는 대신에 가지고 있는 옷을 입어요.",
@@ -6042,7 +6042,7 @@
           "pattern": "V/A-(으)ㄹ수록",
           "title": "Càng… càng…",
           "rule": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록. Ôn mối quan hệ tăng giảm tương ứng.",
-          "error": "줄일수록, 많을수록",
+          "error": "✗ 알을수록 → ✓ 알수록. Thân cuối ㄹ không thêm 을.",
           "examples": [
             {
               "ko": "기준이 분명할수록 선택하기가 편해져요.",
@@ -6061,7 +6061,7 @@
           "pattern": "V-는 데다가; A-(으)ㄴ 데다가",
           "title": "Không những… mà còn…",
           "rule": "V hiện tại -는 데다가; A -(으)ㄴ 데다가; N인 데다가. Thêm đặc điểm cùng hướng đánh giá; V quá khứ -(으)ㄴ 데다가.",
-          "error": "편한 데다가 가벼워요.",
+          "error": "✗ 가볍는 데다가 → ✓ 가벼운 데다가. A -(으)ㄴ; 가볍다 bất quy tắc ㅂ.",
           "examples": [
             {
               "ko": "이 가방은 튼튼한 데다가 손질하기도 쉬워요.",
@@ -6080,7 +6080,7 @@
           "pattern": "N에 따라",
           "title": "Tùy theo",
           "rule": "N + 에 따라 diễn tả thay đổi theo tiêu chí hoặc hoàn cảnh; phân biệt N에 따르면 (theo nguồn thông tin).",
-          "error": "상황에 따라",
+          "error": "✗ 상황을 따라 → ✓ 상황에 따라. Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn.",
           "examples": [
             {
               "ko": "사용 목적에 따라 필요한 크기가 달라요.",
@@ -6099,7 +6099,7 @@
           "pattern": "V/A-(으)ㄹ까 봐",
           "title": "Vì lo rằng…",
           "rule": "Thân có 받침 + 을까 봐; không có hoặc ㄹ + ㄹ까 봐. Nêu nỗi lo có thể dẫn đến hành động phòng tránh.",
-          "error": "사이즈가 작을까 봐",
+          "error": "✗ 작ㄹ까 봐 → ✓ 작을까 봐. Có 받침 dùng 을까 봐; 봐 viết cách.",
           "examples": [
             {
               "ko": "필요 없는 물건을 살까 봐 구매 목록을 적어요.",
@@ -6118,7 +6118,7 @@
           "pattern": "V-지 않도록",
           "title": "Để không…",
           "rule": "V-지 않도록 diễn tả mục tiêu tránh hành động hoặc kết quả không mong muốn. Có thể dùng -지 않도록 하다.",
-          "error": "낭비하지 않도록",
+          "error": "✗ 사지 않는도록 → ✓ 사지 않도록. Không thêm -는 vào 않다.",
           "examples": [
             {
               "ko": "과소비하지 않도록 월별 한도를 정했어요.",
@@ -6137,7 +6137,7 @@
           "pattern": "V-다가는",
           "title": "Cứ làm thế thì có thể…",
           "rule": "V-다가는 cảnh báo hậu quả bất lợi nếu hành động tiếp tục; thường đi với -겠다, -(으)ㄹ 수 있다.",
-          "error": "계속 쓰다가는",
+          "error": "✗ 쓰는 다가는 → ✓ 쓰다가는. Gắn vào thân V để cảnh báo hậu quả bất lợi.",
           "examples": [
             {
               "ko": "할인 상품만 계속 보다가는 시간을 낭비할 거예요.",
@@ -6156,7 +6156,7 @@
           "pattern": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
           "title": "Tương ứng với / bằng mức",
           "rule": "V hiện tại -는 만큼, V quá khứ -(으)ㄴ 만큼, A -(으)ㄴ 만큼; N만큼 viết liền. Diễn tả mức độ tương ứng, đôi khi căn cứ lý do.",
-          "error": "버는 만큼, 노력한 만큼",
+          "error": "✗ 버는만큼 → ✓ 버는 만큼. 만큼 sau định ngữ viết cách; N만큼 viết liền.",
           "examples": [
             {
               "ko": "사용한 만큼 비용을 지불해요.",
@@ -6175,7 +6175,7 @@
           "pattern": "V-기 위해서",
           "title": "Để, nhằm mục đích",
           "rule": "Thân V + 기 위해서 diễn tả mục tiêu có chủ ý; N을/를 위해서 nghĩa là vì/cho N. 위해 có thể dùng rút gọn.",
-          "error": "건강을 유지하기 위해서",
+          "error": "✗ 운동하는기 위해서 → ✓ 운동하기 위해서. Gắn -기 vào thân V; N을/를 위해서.",
           "examples": [
             {
               "ko": "몸과 마음을 돌보기 위해서 쉬는 시간을 마련해요.",
@@ -6194,7 +6194,7 @@
           "pattern": "V-도록 하다",
           "title": "Cố gắng / sắp xếp để làm",
           "rule": "V + 도록 하다 dùng cho cam kết hoặc hướng dẫn. V-지 않도록 하다 là cố tránh; phân biệt với -도록 chỉ mục đích.",
-          "error": "충분히 쉬도록 하다",
+          "error": "✗ 쉬는도록 해요 → ✓ 쉬도록 해요. Gắn -도록 trực tiếp vào thân V.",
           "examples": [
             {
               "ko": "바쁜 날에는 간단하게라도 식사하도록 해요.",
@@ -6346,13 +6346,13 @@
         {
           "ko": "정리",
           "vi": "Sắp xếp",
-          "reading": "정리",
-          "guide": "jeong-ri",
-          "pron": "jeong-ri",
+          "reading": "정니",
+          "guide": "jeong-ni",
+          "pron": "jeong-ni",
           "pos": "Danh từ",
           "form": "물건을 정리하다",
           "note": "물건을 정리하다",
-          "change": "Nghe mẫu và chú ý nối âm khi ghép trợ từ.",
+          "change": "정리 → [정니]. Hiệu chỉnh chọn lọc; đối chiếu audio, chưa bao phủ mọi biến âm qua ranh giới từ.",
           "review": true,
           "senseId": "danh từ|sắp xếp"
         },
@@ -6670,7 +6670,7 @@
       "comparisons": [
         {
           "title": "V-는 대신에",
-          "tip": "V hiện tại -는 대신에, nêu hành động thay thế; A-(으)ㄴ 대신에 cũng có thể nêu sự đánh đổi.",
+          "tip": "V hiện tại -는 대신에, nêu hành động thay thế; A-(으)ㄴ 대신에 cũng có thể nêu sự đánh đổi. V hiện tại dùng -는 대신에.",
           "items": [
             {
               "ko": "새 운동복을 사는 대신에 가지고 있는 옷을 입어요.",
@@ -6681,13 +6681,13 @@
               "form": "V-는 대신에",
               "change": "새 운동복을 사는 대신에 가지고 있는 옷을 입어요. → [새 운동복을 사는 대신에 가지고 있는 오슬 입어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "새로 사는 대신에 고쳐 쓰다"
+              "detail": "V hiện tại dùng -는 대신에."
             }
           ]
         },
         {
           "title": "V/A-(으)ㄹ수록",
-          "tip": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록. Ôn mối quan hệ tăng giảm tương ứng.",
+          "tip": "Thân có 받침 + 을수록, không có 받침 hoặc ㄹ + ㄹ수록. Ôn mối quan hệ tăng giảm tương ứng. Thân cuối ㄹ không thêm 을.",
           "items": [
             {
               "ko": "기준이 분명할수록 선택하기가 편해져요.",
@@ -6698,13 +6698,13 @@
               "form": "V/A-(으)ㄹ수록",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "줄일수록, 많을수록"
+              "detail": "Thân cuối ㄹ không thêm 을."
             }
           ]
         },
         {
           "title": "V-는 데다가; A-(으)ㄴ 데다가",
-          "tip": "V hiện tại -는 데다가; A -(으)ㄴ 데다가; N인 데다가. Thêm đặc điểm cùng hướng đánh giá; V quá khứ -(으)ㄴ 데다가.",
+          "tip": "V hiện tại -는 데다가; A -(으)ㄴ 데다가; N인 데다가. Thêm đặc điểm cùng hướng đánh giá; V quá khứ -(으)ㄴ 데다가. A -(으)ㄴ; 가볍다 bất quy tắc ㅂ.",
           "items": [
             {
               "ko": "이 가방은 튼튼한 데다가 손질하기도 쉬워요.",
@@ -6715,13 +6715,13 @@
               "form": "V-는 데다가; A-(으)ㄴ 데다가",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "편한 데다가 가벼워요."
+              "detail": "A -(으)ㄴ; 가볍다 bất quy tắc ㅂ."
             }
           ]
         },
         {
           "title": "N에 따라",
-          "tip": "N + 에 따라 diễn tả thay đổi theo tiêu chí hoặc hoàn cảnh; phân biệt N에 따르면 (theo nguồn thông tin).",
+          "tip": "N + 에 따라 diễn tả thay đổi theo tiêu chí hoặc hoàn cảnh; phân biệt N에 따르면 (theo nguồn thông tin). Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn.",
           "items": [
             {
               "ko": "사용 목적에 따라 필요한 크기가 달라요.",
@@ -6732,13 +6732,13 @@
               "form": "N에 따라",
               "change": "사용 목적에 따라 필요한 크기가 달라요. → [사용 목적에 따라 피료한 크기가 달라요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "상황에 따라"
+              "detail": "Dùng 에 따라 với tiêu chí; 에 따르면 là theo nguồn."
             }
           ]
         },
         {
           "title": "V/A-(으)ㄹ까 봐",
-          "tip": "Thân có 받침 + 을까 봐; không có hoặc ㄹ + ㄹ까 봐. Nêu nỗi lo có thể dẫn đến hành động phòng tránh.",
+          "tip": "Thân có 받침 + 을까 봐; không có hoặc ㄹ + ㄹ까 봐. Nêu nỗi lo có thể dẫn đến hành động phòng tránh. Có 받침 dùng 을까 봐; 봐 viết cách.",
           "items": [
             {
               "ko": "필요 없는 물건을 살까 봐 구매 목록을 적어요.",
@@ -6749,13 +6749,13 @@
               "form": "V/A-(으)ㄹ까 봐",
               "change": "필요 없는 물건을 살까 봐 구매 목록을 적어요. → [피료 없는 물거늘 살까 봐 구매 목록을 적어요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "사이즈가 작을까 봐"
+              "detail": "Có 받침 dùng 을까 봐; 봐 viết cách."
             }
           ]
         },
         {
           "title": "V-지 않도록",
-          "tip": "V-지 않도록 diễn tả mục tiêu tránh hành động hoặc kết quả không mong muốn. Có thể dùng -지 않도록 하다.",
+          "tip": "V-지 않도록 diễn tả mục tiêu tránh hành động hoặc kết quả không mong muốn. Có thể dùng -지 않도록 하다. Không thêm -는 vào 않다.",
           "items": [
             {
               "ko": "과소비하지 않도록 월별 한도를 정했어요.",
@@ -6766,13 +6766,13 @@
               "form": "V-지 않도록",
               "change": "과소비하지 않도록 월별 한도를 정했어요. → [과소비하지 않도록 월별 한도를 정해써요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "낭비하지 않도록"
+              "detail": "Không thêm -는 vào 않다."
             }
           ]
         },
         {
           "title": "V-다가는",
-          "tip": "V-다가는 cảnh báo hậu quả bất lợi nếu hành động tiếp tục; thường đi với -겠다, -(으)ㄹ 수 있다.",
+          "tip": "V-다가는 cảnh báo hậu quả bất lợi nếu hành động tiếp tục; thường đi với -겠다, -(으)ㄹ 수 있다. Gắn vào thân V để cảnh báo hậu quả bất lợi.",
           "items": [
             {
               "ko": "할인 상품만 계속 보다가는 시간을 낭비할 거예요.",
@@ -6783,13 +6783,13 @@
               "form": "V-다가는",
               "change": "할인 상품만 계속 보다가는 시간을 낭비할 거예요. → [하린 상품만 계속 보다가는 시간을 낭비할 거예요.] (gợi ý; đối chiếu audio).",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "계속 쓰다가는"
+              "detail": "Gắn vào thân V để cảnh báo hậu quả bất lợi."
             }
           ]
         },
         {
           "title": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
-          "tip": "V hiện tại -는 만큼, V quá khứ -(으)ㄴ 만큼, A -(으)ㄴ 만큼; N만큼 viết liền. Diễn tả mức độ tương ứng, đôi khi căn cứ lý do.",
+          "tip": "V hiện tại -는 만큼, V quá khứ -(으)ㄴ 만큼, A -(으)ㄴ 만큼; N만큼 viết liền. Diễn tả mức độ tương ứng, đôi khi căn cứ lý do. 만큼 sau định ngữ viết cách; N만큼 viết liền.",
           "items": [
             {
               "ko": "사용한 만큼 비용을 지불해요.",
@@ -6800,13 +6800,13 @@
               "form": "V-는 만큼; V-(으)ㄴ 만큼; A-(으)ㄴ 만큼",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "버는 만큼, 노력한 만큼"
+              "detail": "만큼 sau định ngữ viết cách; N만큼 viết liền."
             }
           ]
         },
         {
           "title": "V-기 위해서",
-          "tip": "Thân V + 기 위해서 diễn tả mục tiêu có chủ ý; N을/를 위해서 nghĩa là vì/cho N. 위해 có thể dùng rút gọn.",
+          "tip": "Thân V + 기 위해서 diễn tả mục tiêu có chủ ý; N을/를 위해서 nghĩa là vì/cho N. 위해 có thể dùng rút gọn. Gắn -기 vào thân V; N을/를 위해서.",
           "items": [
             {
               "ko": "몸과 마음을 돌보기 위해서 쉬는 시간을 마련해요.",
@@ -6817,13 +6817,13 @@
               "form": "V-기 위해서",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "건강을 유지하기 위해서"
+              "detail": "Gắn -기 vào thân V; N을/를 위해서."
             }
           ]
         },
         {
           "title": "V-도록 하다",
-          "tip": "V + 도록 하다 dùng cho cam kết hoặc hướng dẫn. V-지 않도록 하다 là cố tránh; phân biệt với -도록 chỉ mục đích.",
+          "tip": "V + 도록 하다 dùng cho cam kết hoặc hướng dẫn. V-지 않도록 하다 là cố tránh; phân biệt với -도록 chỉ mục đích. Gắn -도록 trực tiếp vào thân V.",
           "items": [
             {
               "ko": "바쁜 날에는 간단하게라도 식사하도록 해요.",
@@ -6834,7 +6834,7 @@
               "form": "V-도록 하다",
               "change": "Guide Latin theo chữ viết, chưa bao phủ mọi nối âm và biến âm. Ưu tiên audio.",
               "note": "Nghe theo cụm rồi diễn đạt lại.",
-              "detail": "충분히 쉬도록 하다"
+              "detail": "Gắn -도록 trực tiếp vào thân V."
             }
           ]
         }
