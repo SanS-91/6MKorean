@@ -1,0 +1,2 @@
+# Phase 6.2 – 실전 상황 대처
+Day 157–162; 90 min/day. Five practical themes and a 20-item review, 12 grammar groups, role-play with formal/polite distinctions, travel and service problem resolution, evidence-based cultural comparisons. Counts: {"vocab":110,"examples":72,"dialogue":61,"listening":36,"practice":44,"quiz":70}. Static targeted validation: 0 errors; 0 warnings (). All existing learning IDs retained. Pronunciation selectively annotated, not native-certified. Full automated QA through existing CI; real-device playback remains separate.
