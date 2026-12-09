@@ -1,0 +1,2 @@
+# Phase 5.5 – 사회와 환경
+Day 145–150: 5 daily lessons and 1 monthly assessment, 90 minutes each. Counts: {"vocab":110,"examples":50,"dialogue":40,"listening":35,"practice":36,"quiz":80}. Day 150: 10 listening, 10 reading, 10 language items, 6 writing/translation tasks, 3 speaking tasks, separate rubrics. Internal assessment, not official TOPIK. Targeted validation: 0 errors; 0 warnings (). Existing audio, learning storage, and layout retained. Full Node QA and actual device playback not run; RR-based guide selectively corrected, not native-reviewed.
