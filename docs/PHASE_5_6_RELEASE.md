@@ -6,3 +6,5 @@
 - 5.6.5 Final QA: 150 continuous published days, 25 batches, 1937 existing sense keys, 180 roadmap days, 5 changed quiz versions maintained. Content QA report remains in PHASE_5_6_1_CONTENT_QA.md. Added Month 05 regression coverage to the existing Node scripts. Static checks passed in connector; full Node execution must be confirmed from actual runner. Do not describe this as real iPhone/iPad testing or language certification.
 
 The previous five batches and progress storage schema are unchanged. Keep backup/export available. Next: Month 06 (151–180).
+
+CI: `.github/workflows/qa.yml` runs `node scripts/qa-all.mjs` on pushes and manual dispatch; checks do not alter progress data or deployment. See Actions run conclusion for verification.
