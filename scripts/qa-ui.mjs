@@ -135,5 +135,9 @@ assert.ok(idx.days.length>=150);assert.ok(idx.batches.length>=25);assert.ok(idx.
 for(const n of [126,132,143,148,150]){const d=allDays.find(x=>x.day===n);assert.equal(d.quizVersion,2);assert.equal(app.quizPass(d,{correct:d.quiz.length,total:d.quiz.length,version:1}),false);assert.equal(app.quizPass(d,{correct:Math.ceil(d.quiz.length*.75),total:d.quiz.length,version:2}),true);}
 loc.hash='#day-150';await app.refresh();const d150=allDays.find(x=>x.day===150),h150=inspectRoute(loc.hash);assert.equal((h150.match(/class="assess-passage ko"/g)||[]).length,10);assert.equal((h150.match(/data-answer="150-assessment-writing-/g)||[]).length,6);assert.ok(h150.includes('data-audio-skill="listening" data-audio-day="150"'));assert.ok(d150.listening.every(x=>x.vi&&x.vi!=='Đối chiếu nội dung nghe với câu hỏi và lời giải.'));assert.equal(app.quizPass(d150,{correct:23,total:30,version:2}),true);assert.equal(app.quizPass(d150,{correct:22,total:30,version:2}),false);
 loc.hash='#home';await app.refresh();assert.ok(node('#main').innerHTML.includes('Đã có '+idx.days.length+'/180 ngày học'));
-loc.hash='#roadmap';app.setMonth(5);await app.refresh();assert.ok(node('#main').innerHTML.includes('30 bài đã phát hành'));app.setMonth(6);await app.refresh();assert.ok(node('#main').innerHTML.includes(Math.max(0,idx.days.length-150)+' bài đã phát hành'));
+loc.hash='#roadmap';app.setMonth(5);await app.refresh();assert.ok(node('#main').innerHTML.includes('30 bài đã phát hành'));app.setMonth(6);await app.refresh();assert.ok(node('#main').innerHTML.includes('MONTH 06 · '+Math.max(0,Math.min(30,idx.days.length-150))+'/30 bài đã phát hành'));
 console.log('Month 05 release regression: assessment, quiz version, dynamic publication status.');
+
+/* Month 06 — verify every newly published day and reasoning content. */
+for(const d of allDays.filter(d=>d.day>=151&&d.day<=156)){assert.equal(d.reading.lines.length,6);assert.ok(d.reading.questions.length>=5);assert.ok(d.listening.length>=6);assert.ok(d.practice.some(t=>t.multiline));loc.hash='#day-'+d.day;await app.refresh();inspectRoute(loc.hash);}
+console.log('Month 06 first batch, inference and practice regression: passed.');

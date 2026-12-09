@@ -1,2 +1,4 @@
 # Phase 6.1 – 이야기와 뉘앙스
 Day 151–156; 90 min/day. Month 06 adds 3-minute structured output, evidence-based reading inference, independent 6-item listening, 10-turn dialogues, editing/paraphrase tasks, contrasts and common-error corrections, 20-question review. Counts: {"vocab":110,"examples":73,"dialogue":60,"listening":36,"practice":44,"quiz":70}. Static targeted validation: 0 errors; 1 warnings (154 practice exact reuse). All existing learning IDs preserved. Romanization and pronunciation are selectively annotated, not native-certified. Full automated QA via existing CI; real-device playback remains separate.
+
+CI correction: the Month 06 partial-release assertion now checks the actual X/30 header rather than the old bare count. No runtime change. Day 154 intentionally reuses one corrected grammar model in a 7-task practice set (14.3%).
