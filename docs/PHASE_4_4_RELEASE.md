@@ -1,0 +1,2 @@
+# Phase 4.4 — 한국에서의 일상 (Day 109–114)
+Five lessons and one review; 90 minutes each. {"vocab":110,"examples":61,"dialogue":48,"listening":30,"practice":48,"quiz":70}. 11 grammar/usage groups, some revisited. 907 targeted structural checks, zero errors. 1501 previous vocabulary sense keys retained; 1576 total. Housing and public-service scenarios are illustrative, not official requirements. Sentence guides are orthographic approximations; full phonology review, index rebuild, browser and device QA remain outstanding. Audio engine and existing lesson files unchanged.
