@@ -1,0 +1,2 @@
+# Phase 5.1 – 습관과 성장
+Day 121–126: 5 daily lessons + 1 review. 90 minutes/day. 110 vocabulary exposures; 70 objective questions. Independent listening, reading, dialogue and translation. Shared audio, storage and UI retained. Index updated using existing sense IDs when available. Static targeted validation: 0 errors, 0 exact example-reuse warnings. Full repository Node QA and real-device testing not executed in this release. Romanization is an approximate hyphenated RR-based guide with selected corrections; not native-reviewed.
