@@ -144,3 +144,6 @@ console.log('Month 06 first batch, inference and practice regression: passed.');
 
 /* Month 06 — Phase 6.3 data chart and fictional training material */
 if(idx.days.length>=168){const d164=allDays.find(x=>x.day===164);const g=d164.charts.find(x=>x.kind==='percentBars');assert.deepEqual(g.series,['2025','2026']);assert.ok(g.series.every((_,j)=>g.rows.reduce((n,r)=>n+r.values[j],0)===100));loc.hash='#day-164';await app.refresh();const chart164=inspectRoute(loc.hash);assert.ok(chart164.includes('lesson-data-chart'));assert.ok(chart164.includes('10%포인트'));assert.ok(chart164.includes('Dữ liệu giả định'));for(const d of allDays.filter(x=>x.day>=163&&x.day<=168)){assert.equal(d.reading.lines.length,6);assert.equal(d.listening.length,6);assert.ok(d.practice.some(x=>x.multiline));}console.log('Phase 6.3 chart totals, rendering and writing practice passed.');}
+
+/* Phase 6.4 — argumentation and TOPIK II PBT 54 practice */
+if(idx.days.length>=174){for(const d of allDays.filter(x=>x.day>=169&&x.day<=174)){assert.equal(d.reading.lines.length,6);assert.equal(d.listening.length,6);assert.ok(d.practice.some(t=>t.multiline));}const d174=allDays.find(x=>x.day===174);assert.ok(d174.practice.some(t=>t.prompt.includes('54번')&&t.note.includes('26đ')));console.log('Phase 6.4 argumentation and essay task passed.');}
