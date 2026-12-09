@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "published",
-  "pronunciationNote": "Từ vựng có cách đọc được biên soạn; phiên âm câu là gợi ý bán tự động, không thay thế chuẩn phát âm từ điển hoặc người bản xứ. Nghe audio và đối chiếu biến âm.",
+  "pronunciationNote": "Phiên âm Latin tách âm tiết; có hiệu chỉnh các trường hợp nối âm và từ trọng tâm. Chưa kiểm định toàn bộ phát âm bởi người bản ngữ; ưu tiên audio.",
   "lessons": [
     {
       "day": 91,
@@ -254,7 +254,7 @@
           "pos": "Danh từ",
           "form": "존댓말을 쓰다",
           "note": "존댓말을 쓰다",
-          "change": "존댓말 → [존댄말]; đối chiếu âm cuối, nối âm hoặc căng âm.",
+          "change": "존댓말 → [존댄말] · cách đọc gợi ý; đối chiếu audio.",
           "review": false
         },
         {
@@ -437,7 +437,7 @@
           "pos": "Tính từ",
           "form": "어색해요",
           "note": "어색해요",
-          "change": "어색하다 → [어새카다]; đối chiếu âm cuối, nối âm hoặc căng âm.",
+          "change": "어색하다 → [어새카다] · cách đọc gợi ý; đối chiếu audio.",
           "review": false
         },
         {
@@ -6896,7 +6896,7 @@
           "pos": "Danh từ",
           "form": "존댓말을 쓰다",
           "note": "존댓말을 쓰다",
-          "change": "존댓말 → [존댄말]; đối chiếu âm cuối, nối âm hoặc căng âm.",
+          "change": "존댓말 → [존댄말] · cách đọc gợi ý; đối chiếu audio.",
           "review": true
         },
         {

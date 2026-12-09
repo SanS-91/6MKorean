@@ -116,3 +116,16 @@ assert.equal(restored90.assessmentRubrics[90].writing[0],2);
 assert.ok(L.valid(restored90.srs[idx.words[0].key]));
 for(const b of idx.batches){assert.equal(calls.filter(p=>p===b.path).length,b.path==="data/lessons-007-012.json"?2:1,b.path+" fetch count")}
 console.log("Month 03 final QA: reverse translation, listening labels, Day 090 backup, cache reuse passed.");
+
+/* Phase 4.6 — Month 04 regression */
+loc.hash="#day-120";await app.refresh();const a120=allDays.find(d=>d.day===120),h120=inspectRoute(loc.hash);
+assert.ok(a120?.assessment&&a120.quiz.length===30);
+assert.equal((h120.match(/class="assess-passage ko"/g)||[]).length,10);
+assert.equal((h120.match(/data-answer="120-assessment-writing-/g)||[]).length,6);
+assert.ok(h120.includes('data-audio-skill="listening" data-audio-day="120"'));
+const rev120=a120.practice.find(t=>t.sourceKo&&t.answerLanguage==="vi");assert.ok(rev120&&h120.includes('lang="ko">'+rev120.sourceKo+'</p>')&&!h120.includes('data-speak="'+rev120.answer+'"'));
+assert.equal(app.quizPass(a120,{correct:23,total:30,version:a120.quizVersion||1}),true);
+assert.equal(app.quizPass(a120,{correct:22,total:30,version:a120.quizVersion||1}),false);
+assert.equal(app.quizPass(a120,{correct:30,total:30,version:1}),false);
+loc.hash="#day-119";await app.refresh();assert.ok(node("#main").innerHTML.includes('placeholder="Viết cả đoạn bằng tiếng Việt…"'));
+console.log("Month 04 assessment, translation and quiz-version regression: passed.");
