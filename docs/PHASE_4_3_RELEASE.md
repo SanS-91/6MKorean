@@ -1,0 +1,2 @@
+# Phase 4.3 — 드라마와 K팝, 소통 (Day 103–108)
+Five lessons and one review; 90 minutes each. {"vocab":110,"examples":61,"dialogue":48,"listening":30,"practice":48,"quiz":70}. 11 grammar patterns including review of earlier patterns. 907 targeted structural checks, zero errors. 1440 existing vocabulary sense keys preserved; 1501 total. All example dialogues and exercises are original instructional scenarios. Sentence guides are orthographic approximations; full phonology review, index rebuild, browser and device QA remain outstanding. Audio engine and old lessons unchanged.
