@@ -1,0 +1,2 @@
+# Phase 5.3 – 스타일과 소비
+Day 133–138: 5 daily lessons and 1 review, 90 minutes each. Counts: {"vocab":110,"examples":60,"dialogue":48,"listening":30,"practice":38,"quiz":70}. Review uses 10 fresh grammar prompts and 10 reverse vocabulary questions (Vietnamese to Korean). Targeted validation: 0 errors; 0 warnings (). Existing audio, learning storage, and layout retained. Full Node QA and actual device playback not run; RR-based guide selectively corrected, not native-reviewed.
