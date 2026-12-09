@@ -61,10 +61,10 @@ console.log('Default dialogue main voice and Apple mobile fallback: passed.');
 
 const alt={name:'Yuna',lang:'ko-KR',voiceURI:'yuna',localService:true};
 let tried=[];const fallbackSynth={getVoices:()=>[google,alt,englishGoogle],speak:u=>tried.push(u),cancel(){}};
-const automatic=A.create({...env,appleMobile:true,synth:fallbackSynth});automatic.play('안녕');assert.equal(tried[0].voice.voiceURI,google.voiceURI);tried[0].onerror({error:'voice-unavailable'});assert.equal(tried[1].voice.voiceURI,'yuna');tried[1].onstart();tried[1].onend();tick();automatic.play('안녕하세요');assert.equal(tried.at(-1).voice.voiceURI,'yuna');automatic.cancel();
+const automatic=A.create({...env,appleMobile:true,synth:fallbackSynth});automatic.play('안녕');assert.equal(tried[0].voice.voiceURI,'yuna');tried[0].onerror({error:'voice-unavailable'});assert.equal(tried[1].voice.voiceURI,google.voiceURI);tried[1].onstart();tried[1].onend();tick();automatic.play('안녕하세요');assert.equal(tried.at(-1).voice.voiceURI,google.voiceURI);automatic.cancel();
 tried=[];const empty=A.create({...env,synth:{getVoices:()=>[],speak:u=>tried.push(u),cancel(){}}});empty.play('안녕');assert.equal(tried[0].lang,'ko-KR');assert.equal(tried[0].voice,undefined);empty.cancel();
 tried=[];const broken=A.create({...env,synth:{getVoices(){throw Error('voices unavailable')},speak:u=>tried.push(u),cancel(){}}});broken.play('안녕');assert.equal(tried[0].lang,'ko-KR');broken.cancel();
-tried=[];const silent=A.create({...env,appleMobile:true,synth:fallbackSynth});silent.play('안녕');tick();assert.equal(tried.length,2);assert.equal(tried[1].voice.voiceURI,'yuna');silent.cancel();
+tried=[];const silent=A.create({...env,appleMobile:true,synth:fallbackSynth});silent.play('안녕');tick();assert.equal(tried.length,2);assert.equal(tried[1].voice.voiceURI,google.voiceURI);silent.cancel();
 tried=[];const denied=A.create({...env,appleMobile:true,synth:fallbackSynth});denied.play('안녕');tried[0].onerror({error:'not-allowed'});assert.equal(tried.length,1);assert.equal(denied.isActive(),false);
 console.log('Auto fallback on errors, silent start and missing voice list: passed.');
 
@@ -85,3 +85,12 @@ assert.equal(A.effectiveRate(google,{day:62,skill:'vocab'}),.8);assert.equal(A.e
 env.synth.getVoices=()=>[google];player.play('안녕',{day:62,rate:'auto'});assert.equal(spoken.at(-1).rate,.85);player.cancel();
 iosSynth.getVoices=()=>[google,iosDefault];const freshIos=A.createLegacy({...env,synth:iosSynth});freshIos.play('안녕',{day:62,rate:'auto'});assert.equal(iosCalls.at(-1).voice.voiceURI,'ios-default');assert.equal(iosCalls.at(-1).rate,1);freshIos.cancel();
 console.log('Six-month adaptive rate and device voice policy: passed.');
+
+/* Month 05 profile & legacy iOS: no watchdog/pitch on direct path. */
+assert.equal(A.effectiveRate(google,{day:121}),.95);
+assert.equal(A.effectiveRate(alt,{day:150}),1.05);
+assert.equal(A.effectiveRate(google,{day:139,skill:'vocab'}),.9);
+assert.equal(A.effectiveRate(alt,{day:149,shadow:true}),.9);
+assert.equal(A.effectiveRate(alt,{day:150,rate:.75}),.75);
+const m5ios=A.createLegacy({...env,synth:iosSynth});iosSynth.getVoices=()=>[google,alt];m5ios.play('한국어를 공부해요.',{day:150,rate:'auto'});assert.equal(iosCalls.at(-1).voice.voiceURI,'yuna');assert.equal(iosCalls.at(-1).rate,1.05);assert.equal(iosCalls.at(-1).pitch,undefined);assert.equal(tasks.size,0);m5ios.cancel();
+console.log('Month 05 audio rate and iOS direct path passed.');

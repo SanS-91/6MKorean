@@ -129,3 +129,11 @@ assert.equal(app.quizPass(a120,{correct:22,total:30,version:a120.quizVersion||1}
 assert.equal(app.quizPass(a120,{correct:30,total:30,version:1}),false);
 loc.hash="#day-119";await app.refresh();assert.ok(node("#main").innerHTML.includes('placeholder="Viết cả đoạn bằng tiếng Việt…"'));
 console.log("Month 04 assessment, translation and quiz-version regression: passed.");
+
+/* Phase 5.6 — Month 05 release regression */
+assert.equal(idx.days.length,150);assert.equal(idx.batches.length,25);assert.equal(idx.words.length,1937);assert.ok(idx.days.every((d,i)=>d.day===i+1));
+for(const n of [126,132,143,148,150]){const d=allDays.find(x=>x.day===n);assert.equal(d.quizVersion,2);assert.equal(app.quizPass(d,{correct:d.quiz.length,total:d.quiz.length,version:1}),false);assert.equal(app.quizPass(d,{correct:Math.ceil(d.quiz.length*.75),total:d.quiz.length,version:2}),true);}
+loc.hash='#day-150';await app.refresh();const d150=allDays.find(x=>x.day===150),h150=inspectRoute(loc.hash);assert.equal((h150.match(/class="assess-passage ko"/g)||[]).length,10);assert.equal((h150.match(/data-answer="150-assessment-writing-/g)||[]).length,6);assert.ok(h150.includes('data-audio-skill="listening" data-audio-day="150"'));assert.ok(d150.listening.every(x=>x.vi&&x.vi!=='Đối chiếu nội dung nghe với câu hỏi và lời giải.'));assert.equal(app.quizPass(d150,{correct:23,total:30,version:2}),true);assert.equal(app.quizPass(d150,{correct:22,total:30,version:2}),false);
+loc.hash='#home';await app.refresh();assert.ok(node('#main').innerHTML.includes('Đã có 150/180 ngày học'));
+loc.hash='#roadmap';app.setMonth(5);await app.refresh();assert.ok(node('#main').innerHTML.includes('30 bài đã phát hành'));app.setMonth(6);await app.refresh();assert.ok(node('#main').innerHTML.includes('0 bài đã phát hành'));
+console.log('Month 05 release regression: assessment, quiz version, dynamic publication status.');

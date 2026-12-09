@@ -39,3 +39,10 @@ assert.equal(migrated.answers.a,'answer');
 assert.equal(Object.keys(migrated.weak).length,3);
 assert.ok(all.filter(w=>L.valid(migrated.srs[w.key])).every(w=>w.days.some(d=>migrated.done[d])||w.ko==='배'));
 console.log('Full dataset:',allLessons.length,'days,',all.length,'sense entries,',new Set(all.map(w=>w.ko)).size,'spellings.');
+
+/* Phase 5.6: repair missing schedules without changing valid schedules or historic scores. */
+const m5=all.filter(w=>w.days.some(d=>d>=121&&d<=150));assert.ok(m5.length>0);
+const chosen=m5[0],second=m5.find(w=>w.key!==chosen.key),saved=L.grade(null,'easy',now);
+const restored={learningVersion:2,done:{[chosen.days.at(-1)]:true},scores:{126:{correct:18,total:20,pct:90,version:1}},notes:{126:'keep'},answers:{a:'keep'},weak:{[second.key]:true},srs:{[chosen.key]:saved}};
+assert.equal(L.migrate(restored,all,now),true);assert.deepEqual(restored.srs[chosen.key],saved);assert.ok(L.valid(restored.srs[second.key]));assert.equal(restored.scores[126].version,1);assert.equal(restored.notes[126],'keep');assert.equal(restored.answers.a,'keep');assert.equal(L.migrate(restored,all,now+day),false);
+console.log('Month 05 SRS repair and existing progress preserved.');

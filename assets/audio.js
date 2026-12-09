@@ -57,10 +57,10 @@ function create(env){
    const label=(i+1)+"/"+items.length+" · "+(item.role==="M"?"Giọng học chính":"Vai "+item.role);
    function done(){if(!live())return;clear();i++;timer=env.setTimeout(next,options.shadow?Math.max(gap,Math.min(8000,1500+item.text.length*100)):gap);}
    if(item.silent){env.status("Đến lượt bạn nói · "+label);timer=env.setTimeout(done,Math.min(12000,Math.max(2500,item.text.length*140)));return;}
-   function browser(){if(!live())return;const synth=env.synth,voices=choose(available(synth),options);const v=item.role==="M"?voices.main:item.role==="B"?voices.b:voices.a;
+   function browser(){if(!live())return;const synth=env.synth,voices=choose(available(synth),{...options,appleMobile:env.appleMobile===true});const v=item.role==="M"?voices.main:item.role==="B"?voices.b:voices.a;
     if(!synth||!env.Utterance){fail("Trình duyệt không hỗ trợ đọc tiếng Hàn.");return;}
     const system={system:true,name:"Giọng hệ thống ko-KR",lang:"ko-KR"},candidateId=x=>x.system?"system-ko-KR":id(x);
-    const ranked=env.appleMobile?[...voices.voices].sort((a,b)=>Number(google(b))-Number(google(a))||Number(b.localService===true)-Number(a.localService===true)):voices.voices;
+    const ranked=voices.voices;
     const candidates=options.systemVoice===true?[system]:[v,...ranked,system].filter(Boolean);
     const unique=[...new Map(candidates.map(x=>[candidateId(x),x])).values()];
     const fresh=unique.filter(x=>!bad.has(candidateId(x)));const order=fresh.length?fresh:unique;
@@ -93,7 +93,7 @@ function create(env){
     }
     attempt();
    }
-   const selected=choose(available(env.synth),options);const selectedVoice=item.role==="M"?selected.main:item.role==="B"?selected.b:selected.a;
+   const selected=choose(available(env.synth),{...options,appleMobile:env.appleMobile===true});const selectedVoice=item.role==="M"?selected.main:item.role==="B"?selected.b:selected.a;
    const src=options.mode==="browser"||options.systemVoice===true||google(selectedVoice)||(env.appleMobile===true&&!!selectedVoice)?null:clip(manifest,item);
    if(!src||!env.Audio){browser();return}
    try{const a=new env.Audio(src);media=a;let settled=false;

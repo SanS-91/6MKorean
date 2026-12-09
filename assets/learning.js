@@ -62,9 +62,16 @@ function pool(words,state,kind,now){
 function enroll(state,words,now,delay=DAY){for(const w of words)if(!valid(state.srs[w.key]))state.srs[w.key]={...blank(now),step:0,due:now+delay};}
 function mark(state,w,on,now){if(on){state.weak[w.key]=true;if(!valid(state.srs[w.key]))state.srs[w.key]=blank(now);else state.srs[w.key]={...state.srs[w.key],due:Math.min(state.srs[w.key].due,now)};}else delete state.weak[w.key];}
 function migrate(state,words,now){
- if(!state.srs||typeof state.srs!=="object"||Array.isArray(state.srs))state.srs={};
- if(!state.weak||typeof state.weak!=="object"||Array.isArray(state.weak))state.weak={};
- if(state.learningVersion===2)return false;
+ let changed=false;
+ if(!state.srs||typeof state.srs!=="object"||Array.isArray(state.srs)){state.srs={};changed=true;}
+ if(!state.weak||typeof state.weak!=="object"||Array.isArray(state.weak)){state.weak={};changed=true;}
+ if(state.learningVersion===2){
+  // Repair missing/invalid schedules after restore; never overwrite valid reviews.
+  for(const w of words)if(!valid(state.srs[w.key])&&(state.weak[w.key]===true||w.days.some(d=>state.done?.[d]===true))){
+   state.srs[w.key]=blank(now);changed=true;
+  }
+  return changed;
+ }
  const old={...state.weak};
  for(const w of words){
   if(old[w.ko])mark(state,w,true,now);
