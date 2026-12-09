@@ -903,8 +903,8 @@
           "prompt": "Thích ai hơn?",
           "answer": "Vai phụ.",
           "meta": {
-            "reading": "저는 주인공보다 조여니 더 조아서요",
-            "guide": "jeo-neun ju-in-gong-bo-da jo-yeo-ni deo jo-a-seo-yo",
+            "reading": "저는 주인공보다 조여니 더 조아써요",
+            "guide": "jeo-neun ju-in-gong-bo-da jo-yeo-ni deo jo-a-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V/A-더라고요; V/A-(으)ㄹ 줄 알았다",
             "change": "Cách đọc gợi ý: đã hiệu chỉnh một số nối âm trong từ và cụm thường gặp. Chưa bao phủ mọi biến âm, căng âm hoặc nối âm qua khoảng trắng; đối chiếu audio."
@@ -5637,7 +5637,7 @@
         },
         {
           "ko": "특히 좋았던 부분이 있어요?",
-          "reading": "특히 조앗던 부부니 이써요",
+          "reading": "특히 조았던 부부니 이써요",
           "guide": "teuk-hi jo-at-deon bu-bu-ni i-sseo-yo",
           "pos": "Câu / cụm từ",
           "form": "V-는 / A-(으)ㄴ 편이다; V-ㄴ/는다고 / A-다고 느끼다",
@@ -5881,7 +5881,7 @@
           "answer": "Nhạc hay nhưng mạch chuyện hơi đáng tiếc.",
           "answerLanguage": "vi",
           "meta": {
-            "reading": "으마근 조앗지만 이야기의 흐르믄 아쉬워써요",
+            "reading": "으마근 조았지만 이야기의 흐르믄 아쉬워써요",
             "guide": "eu-ma-geun jo-at-ji-man i-ya-gi-ui heu-reu-meun a-swi-wo-sseo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-는 / A-(으)ㄴ 편이다; V-ㄴ/는다고 / A-다고 느끼다",

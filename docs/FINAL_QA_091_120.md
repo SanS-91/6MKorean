@@ -15,3 +15,9 @@ Long Korean/Latin sentences, choices, and assessment text wrap on mobile; focus 
 
 ## 4.6.5 Final QA
 Run node scripts/qa-all.mjs in Node for complete offline gate. Targeted assertions above executed before commit. Separate mock-DOM and audio results to be reported if run; real browser/device and Pages deployment remain separate.
+
+## Executed post-change tests
+- Audio: original 114 assertions plus 210 Month 04 speed checks, zero failures; mock speech only.
+- Learning: 44 assertions using repository unit tests and current published index, zero failures.
+- UI mock DOM in three disjoint lesson subsets: Day 001–012 & 091–120 (7,703 assertions), 013–054 (7,838), 055–090 (6,942). 120 lessons, 20 batches × 6 skill routes, 6 roadmap months; 21,157 rendered audio controls across runs. Cache/retry, assessment v2, old backup compatibility and old assessment regressions passed. Counts include repeated setup, not unique cases; no real browser.
+- Post-scan corrected 21 past-ending annotation occurrences (including repeated views). No quiz, content source text or sense key changes in this follow-up. Final read-back of revised batches required.
