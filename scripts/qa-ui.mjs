@@ -147,3 +147,5 @@ if(idx.days.length>=168){const d164=allDays.find(x=>x.day===164);const g=d164.ch
 
 /* Phase 6.4 — argumentation and TOPIK II PBT 54 practice */
 if(idx.days.length>=174){for(const d of allDays.filter(x=>x.day>=169&&x.day<=174)){assert.equal(d.reading.lines.length,6);assert.equal(d.listening.length,6);assert.ok(d.practice.some(t=>t.multiline));}const d174=allDays.find(x=>x.day===174);assert.ok(d174.practice.some(t=>t.prompt.includes('54번')&&t.note.includes('26đ')));console.log('Phase 6.4 argumentation and essay task passed.');}
+
+if(idx.days.length>=174){const t=allDays.find(x=>x.day===174).practice.find(x=>x.prompt.includes('54번'));const count=[...t.answer.replace(/\n/g,'')].length;assert.ok(count>=600&&count<=700);console.log('TOPIK II Q54 model length:',count);}
