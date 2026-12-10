@@ -18,7 +18,7 @@ let saved=JSON.stringify({done:{1:true},notes:{1:"keep"},scores:{1:{correct:9,to
 const storage={getItem:()=>saved,setItem:(k,v)=>{saved=v}};
 let calls=[],fail=false;
 const fetch=async p=>{p=p.split("?")[0];calls.push(p);if(fail&&p==="data/lessons-007-012.json")return {ok:false,status:503};try{const j=JSON.parse(read(p));return {ok:true,json:async()=>j}}catch{return {ok:false,status:404}}};
-const app=new Function("document","window","location","localStorage","fetch",read("assets/app.js").replace(/\ninit\(\);\s*$/,"\nreturn {init,refresh,loadBatch,sectionCount,clean,quizPass,setBatch:i=>skillBatch=i,setMonth:i=>month=i,skillGroups};"))(doc,win,loc,storage,fetch);
+const app=new Function("document","window","location","localStorage","fetch",read("assets/app.js").replace(/\ninit\(\);\s*$/,"\nreturn {init,refresh,loadBatch,sectionCount,clean,quizPass,setBatch:i=>skillBatch=i,setMonth:i=>month=i,skillGroups,reviewWords,startReviewSession,reviewSessionStatus,setReview:(m,c,l,p)=>{reviewMonth=m;reviewCycle=c;reviewLimit=l;reviewPool=p},setReviewCalendar:m=>reviewCalendarMonth=m};"))(doc,win,loc,storage,fetch);
 await app.init();
 assert.ok(node("#main").innerHTML.includes("오늘의 학습"));
 assert.ok(!calls.some(p=>p.includes("lessons-")));
@@ -159,3 +159,7 @@ loc.hash='#day-179';await app.refresh();finalH=inspectRoute(loc.hash);assert.ok(
 loc.hash='#progress';await app.refresh();finalH=inspectRoute(loc.hash);assert.ok(finalH.includes('평가 기록')&&finalH.includes('assessment-history')&&finalH.includes('Day 180'));
 assert.equal(idx.days.length,180);assert.equal(idx.words.length,2157);assert.equal(new Set(idx.words.map(w=>w.key)).size,idx.words.length);
 console.log('Final release: TOPIK writing counter, assessment history and full index passed.');
+
+/* Review Center regression: scope filters, bounded sessions and monthly cards */
+loc.hash='#review';await app.refresh();let rv=inspectRoute(loc.hash);assert.ok(rv.includes('review-hero')&&rv.includes('review-month')&&rv.includes('review-cycle')&&rv.includes('review-limit')&&rv.includes('skill-hub'));assert.equal((rv.match(/class="review-day /g)||[]).length,5);assert.equal((rv.match(/class="skill-card /g)||[]).length,8);
+app.setReview(6,5,10,'all');const scoped=app.reviewWords('all');assert.ok(scoped.length>=10);assert.ok(scoped.every(w=>w.days.some(d=>d>=175&&d<=180)));app.startReviewSession();assert.ok(app.reviewSessionStatus().includes('0/10'));app.setReviewCalendar(6);await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('DAY 180')&&rv.includes('최종 종합 평가'));assert.ok(!rv.includes('DAY 030'));loc.hash='#skill-vocab';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('review-month')&&rv.includes('review-session'));app.setBatch(29);loc.hash='#skill-writing';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('skill-month')&&rv.includes('Day 175–180')&&rv.includes('54번'));assert.ok(!rv.includes('Day 001–006'));loc.hash='#skill-grammar';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(!rv.includes('문법 기초 · Mẫu câu nền tảng'));console.log('Review Center: scope, sessions, monthly review links, skill navigation passed.');
