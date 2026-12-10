@@ -193,3 +193,6 @@ found=app.libraryQuery(idx.words,{...blank,month:"6",topic:"6-5"});assert.ok(fou
 assert.equal(app.libraryQuery(idx.words,{...blank,month:"1",topic:"6-5"}).length,0);
 app.libraryModeSet("cards");app.libraryParamsSet({q:"나무",size:12});await app.refresh();lib=inspectRoute(loc.hash);assert.ok(lib.includes('lib-results lib-cards'));assert.ok(node('#library-results').innerHTML.includes('나무'));assert.ok(JSON.parse(saved).notes[1]==='keep');
 console.log('Phase 6.9: 8 recap-first skills, collapsed layers, list/cards, search, scoped filters and Library details passed.');
+
+/* Home positioning: realistic outcome, at end of Home, no contradictory target in header. */
+loc.hash='#home';await app.refresh();const position=inspectRoute(loc.hash);assert.ok(position.includes('home-positioning')&&position.includes('From Zero to Intermediate')&&position.includes('A2–B1')&&position.includes('TOPIK 3'));assert.ok(position.indexOf('home-positioning')>position.indexOf('home-footnote'));assert.ok(position.endsWith('</section>'));assert.ok(!position.includes('hướng tới TOPIK cấp 4'));loc.hash='#roadmap';await app.refresh();const rp=inspectRoute(loc.hash);assert.ok(rp.includes('Hướng tới TOPIK 3')&&!rp.includes('Hướng tới TOPIK 4')&&!rp.includes('home-positioning'));console.log('Home positioning and consistent TOPIK target passed.');
