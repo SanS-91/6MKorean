@@ -231,7 +231,7 @@
       "to": 174,
       "readingOffset": 163,
       "readingCount": 6,
-      "revision": "phase6-4-v2"
+      "revision": "phase6-4-v3"
     },
     {
       "path": "data/lessons-175-180.json",
@@ -239,7 +239,7 @@
       "to": 180,
       "readingOffset": 169,
       "readingCount": 6,
-      "revision": "phase6-5-v1"
+      "revision": "phase6-5-v2"
     }
   ],
   "days": [

@@ -1,2 +1,4 @@
 # Phase 6.5 – TOPIK II 종합 및 최종 평가
 Day 175–180, full roadmap. Original practice and internal 90-minute cumulative assessment; not an official TOPIK exam or CEFR score. Day 179 has four writing tasks, fictional chart, Q53 and Q54 model lengths checked. Day 180 has 30 objective questions, 6 writing/translation tasks, 3 speaking tasks, self-rubrics and follow-up plan. Counts: {"vocab":110,"examples":70,"dialogue":50,"listening":40,"practice":40,"quiz":80,"library":2157,"q53":232,"q54":652,"days":180,"batches":30}. Generator structural QA passed; CI and device audio not verified. RR-style guides approximate and not native-certified. Audio engine, saved progress keys and old lessons retained.
+
+QA correction: added missing Day 169–174 paragraph annotations, Latin-only guide for Q51–52, replaced repeated translation examples with original applications. CI rerun required.

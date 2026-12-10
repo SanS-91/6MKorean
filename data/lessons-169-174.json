@@ -1004,53 +1004,44 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch Việt → Hàn: Càng nhiều lựa chọn thì càng phải suy nghĩ sâu.",
-          "answer": "선택의 폭이 넓은 만큼 고민도 깊어진다.",
+          "prompt": "Dịch Việt → Hàn: Mục tiêu rõ ràng nên kế hoạch cũng phải cụ thể.",
+          "answer": "목표가 분명한 만큼 계획도 구체적으로 세워야 한다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "선택의 폭이 넓은 만큼 고민도 깊어진다.",
-            "vi": "Càng nhiều lựa chọn thì càng phải suy nghĩ sâu.",
-            "reading": "선택의 폭이 넓은 만큼 고민도 깊어진다.",
-            "guide": "seon-taek-ui pok-i neol-eun man-keum go-min-do gip-eo-jin-da",
+            "reading": "목표가 분명한 만큼 계획도 구체적으로 세워야 한다.",
+            "guide": "mok-pyo-ga bun-myeong-han man-keum gye-hoek-do gu-che-jeok-eu-ro se-wo-ya han-da",
             "pos": "Câu / cụm từ",
             "form": "V-는 만큼; A-(으)ㄴ 만큼",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Trách nhiệm lớn nên cần thận trọng khi quyết định.",
-          "answer": "책임이 큰 만큼 결정에 신중해야 한다.",
+          "prompt": "Dịch Việt → Hàn: Nhiều ứng viên nên cần công khai tiêu chí xét duyệt.",
+          "answer": "지원자가 많은 만큼 심사 기준을 공개해야 한다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "책임이 큰 만큼 결정에 신중해야 한다.",
-            "vi": "Trách nhiệm lớn nên cần thận trọng khi quyết định.",
-            "reading": "책임이 큰 만큼 결정에 신중해야 한다.",
-            "guide": "chaek-im-i keun man-keum gyeol-jeong-e sin-jung-hae-ya han-da",
+            "reading": "지원자가 많은 만큼 심사 기준을 공개해야 한다.",
+            "guide": "ji-won-ja-ga man-eun man-keum sim-sa gi-jun-eul gong-gae-hae-ya han-da",
             "pos": "Câu / cụm từ",
             "form": "V-는 만큼; A-(으)ㄴ 만큼",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Năng lực cải thiện tương xứng với nỗ lực.",
-          "answer": "노력하는 만큼 실력이 향상된다.",
+          "prompt": "Dịch Việt → Hàn: Chuẩn bị bao nhiêu thì càng tự tin khi thuyết trình.",
+          "answer": "준비한 만큼 발표할 때 자신감이 생긴다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "노력하는 만큼 실력이 향상된다.",
-            "vi": "Năng lực cải thiện tương xứng với nỗ lực.",
-            "reading": "노력하는 만큼 실력이 향상된다.",
-            "guide": "no-ryeok-ha-neun man-keum sil-ryeok-i hyang-sang-doen-da",
+            "reading": "준비한 만큼 발표할 때 자신감이 생긴다.",
+            "guide": "jun-bi-han man-keum bal-pyo-hal ttae ja-sin-gam-i saeng-gin-da",
             "pos": "Câu / cụm từ",
             "form": "V-는 만큼; A-(으)ㄴ 만큼",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
@@ -1094,7 +1085,14 @@
           "answer": "Khi chọn nghề, mỗi người coi trọng tiêu chí khác nhau. Có người ưu tiên thu nhập cao, người khác coi trọng khả năng phát triển. Thu nhập cao cũng có thể đi kèm áp lực lớn nên cần xem xét các điều kiện.",
           "answerLanguage": "vi",
           "multiline": true,
-          "note": "Giữ liên kết ý, không thêm thông tin."
+          "note": "Giữ liên kết ý, không thêm thông tin.",
+          "meta": {
+            "reading": "직업을 선택할 때 사람마다 중요하게 여기는 기준은 다르다. 어떤 사람은 높은 소득을 우선하는 반면 다른 사람은 성장의 가능성을 더 중시한다. 소득이 높은 만큼 업무 부담도 클 수 있으므로 조건을 함께 살펴야 한다.",
+            "guide": "jik-eop-eul seon-taek-hal ttae sa-ram-ma-da jung-yo-ha-ge yeo-gi-neun gi-jun-eun da-reu-da eo-tteon sa-ram-eun nop-eun so-deuk-eul u-seon-ha-neun ban-myeon da-reun sa-ram-eun seong-jang-ui ga-neung-seong-eul deo jung-si-han-da so-deuk-i nop-eun man-keum eop-mu bu-dam-do keul su it-eu-meu-ro jo-geon-eul ham-kke sal-pyeo-ya han-da",
+            "pos": "Câu / cụm từ",
+            "form": "Dịch đoạn",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
+          }
         },
         {
           "prompt": "Viết 180–250 ký tự: lương hay cơ hội phát triển quan trọng hơn?",
@@ -2255,53 +2253,44 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch Việt → Hàn: Thứ nhất, đọc sách mở rộng tư duy.",
-          "answer": "첫째, 독서는 사고의 폭을 넓혀 준다.",
+          "prompt": "Dịch Việt → Hàn: Thứ nhất, cần lắng nghe đầy đủ ý kiến cư dân.",
+          "answer": "첫째, 주민의 의견을 충분히 들어야 한다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "첫째, 독서는 사고의 폭을 넓혀 준다.",
-            "vi": "Thứ nhất, đọc sách mở rộng tư duy.",
-            "reading": "첫째, 독서는 사고의 폭을 넓혀 준다.",
-            "guide": "cheot-jjae dok-seo-neun sa-go-ui pok-eul neol-hyeo jun-da",
+            "reading": "첫째, 주민의 의견을 충분히 들어야 한다.",
+            "guide": "cheot-jjae ju-min-ui ui-gyeon-eul chung-bun-hi deul-eo-ya han-da",
             "pos": "Câu / cụm từ",
             "form": "첫째/둘째; 반면에; 따라서",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Thứ hai, có thể tiếp xúc nhiều góc nhìn.",
-          "answer": "둘째, 다양한 관점을 접할 수 있다.",
+          "prompt": "Dịch Việt → Hàn: Thứ hai, cần xem xét cụ thể chi phí quản lý.",
+          "answer": "둘째, 관리 비용을 구체적으로 검토해야 한다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "둘째, 다양한 관점을 접할 수 있다.",
-            "vi": "Thứ hai, có thể tiếp xúc nhiều góc nhìn.",
-            "reading": "둘째, 다양한 관점을 접할 수 있다.",
-            "guide": "dul-jjae da-yang-han gwan-jeom-eul jeop-hal su it-da",
+            "reading": "둘째, 관리 비용을 구체적으로 검토해야 한다.",
+            "guide": "dul-jjae gwan-ri bi-yong-eul gu-che-jeok-eu-ro geom-to-hae-ya han-da",
             "pos": "Câu / cụm từ",
             "form": "첫째/둘째; 반면에; 따라서",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Sách điện tử dễ mang, trong khi sách giấy không cần nhìn màn hình.",
-          "answer": "전자책은 휴대하기 편하다. 반면에 종이책은 화면을 볼 필요가 없다.",
+          "prompt": "Dịch Việt → Hàn: Tư vấn điện thoại giải thích nhanh, ngược lại email có thể lưu nội dung thành hồ sơ.",
+          "answer": "전화 상담은 설명이 빠르다. 반면에 이메일은 내용을 기록으로 남길 수 있다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "전자책은 휴대하기 편하다. 반면에 종이책은 화면을 볼 필요가 없다.",
-            "vi": "Sách điện tử dễ mang, trong khi sách giấy không cần nhìn màn hình.",
-            "reading": "전자책은 휴대하기 편하다. 반면에 종이책은 화면을 볼 필요가 없다.",
-            "guide": "jeon-ja-chaek-eun hyu-dae-ha-gi pyeon-ha-da ban-myeon-e jong-i-chaek-eun hwa-myeon-eul bol pil-yo-ga eop-da",
+            "reading": "전화 상담은 설명이 빠르다. 반면에 이메일은 내용을 기록으로 남길 수 있다.",
+            "guide": "jeon-hwa sang-dam-eun seol-myeong-i ppa-reu-da ban-myeon-e i-me-il-eun nae-yong-eul gi-rok-eu-ro nam-gil su it-da",
             "pos": "Câu / cụm từ",
             "form": "첫째/둘째; 반면에; 따라서",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
@@ -2345,7 +2334,14 @@
           "answer": "Khi thiết bị số phổ biến, cách đọc cũng thay đổi. Sách điện tử có ưu điểm đọc không phụ thuộc địa điểm. Ngược lại sách giấy thuận lợi để đọc không bị thông báo làm phiền.",
           "answerLanguage": "vi",
           "multiline": true,
-          "note": "Giữ liên kết ý, không thêm thông tin."
+          "note": "Giữ liên kết ý, không thêm thông tin.",
+          "meta": {
+            "reading": "디지털 기기가 보급되면서 독서 방식도 달라지고 있다. 전자책은 장소에 구애받지 않고 읽을 수 있다는 장점이 있다. 반면에 종이책은 알림에 방해받지 않고 읽는 데 유리하다.",
+            "guide": "di-ji-teol gi-gi-ga bo-geup-doe-myeon-seo dok-seo bang-sik-do dal-ra-ji-go it-da jeon-ja-chaek-eun jang-so-e gu-ae-bat-ji an-go ik-eul su it-da-neun jang-jeom-i it-da ban-myeon-e jong-i-chaek-eun al-rim-e bang-hae-bat-ji an-go ik-neun de yu-ri-ha-da",
+            "pos": "Câu / cụm từ",
+            "form": "Dịch đoạn",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
+          }
         },
         {
           "prompt": "Viết đoạn nghị luận 250–350 ký tự về giáo dục đọc sách; dùng 첫째, 반면에, 따라서 hoặc từ nối phù hợp.",
@@ -3508,53 +3504,44 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch Việt → Hàn: Xin cảm ơn nếu anh/chị xem xét tài liệu.",
-          "answer": "자료를 검토해 주시면 감사하겠습니다.",
+          "prompt": "Dịch Việt → Hàn: Xin chia sẻ lịch đã chỉnh giúp tôi.",
+          "answer": "수정된 일정을 공유해 주시면 감사하겠습니다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "자료를 검토해 주시면 감사하겠습니다.",
-            "vi": "Xin cảm ơn nếu anh/chị xem xét tài liệu.",
-            "reading": "자료를 검토해 주시면 감사하겠습니다.",
-            "guide": "ja-ryo-reul geom-to-hae ju-si-myeon gam-sa-ha-get-seup-ni-da",
+            "reading": "수정된 일정을 공유해 주시면 감사하겠습니다.",
+            "guide": "su-jeong-doen il-jeong-eul gong-yu-hae ju-si-myeon gam-sa-ha-get-seup-ni-da",
             "pos": "Câu / cụm từ",
             "form": "V-아/어 주시면 감사하겠습니다",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Xin thông báo giờ đã đổi giúp tôi.",
-          "answer": "변경된 시간을 알려 주시면 감사하겠습니다.",
+          "prompt": "Dịch Việt → Hàn: Xin gửi kết quả đăng ký qua email.",
+          "answer": "신청 결과를 이메일로 보내 주시면 감사하겠습니다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "변경된 시간을 알려 주시면 감사하겠습니다.",
-            "vi": "Xin thông báo giờ đã đổi giúp tôi.",
-            "reading": "변경된 시간을 알려 주시면 감사하겠습니다.",
-            "guide": "byeon-gyeong-doen si-gan-eul al-ryeo ju-si-myeon gam-sa-ha-get-seup-ni-da",
+            "reading": "신청 결과를 이메일로 보내 주시면 감사하겠습니다.",
+            "guide": "sin-cheong gyeol-gwa-reul i-me-il-ro bo-nae ju-si-myeon gam-sa-ha-get-seup-ni-da",
             "pos": "Câu / cụm từ",
             "form": "V-아/어 주시면 감사하겠습니다",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Xin xác nhận khả năng đăng ký.",
-          "answer": "신청 가능 여부를 확인해 주시면 감사하겠습니다.",
+          "prompt": "Dịch Việt → Hàn: Xin cho biết có tham dự cuộc họp hay không.",
+          "answer": "회의 참석 여부를 알려 주시면 감사하겠습니다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "신청 가능 여부를 확인해 주시면 감사하겠습니다.",
-            "vi": "Xin xác nhận khả năng đăng ký.",
-            "reading": "신청 가능 여부를 확인해 주시면 감사하겠습니다.",
-            "guide": "sin-cheong ga-neung yeo-bu-reul hwak-in-hae ju-si-myeon gam-sa-ha-get-seup-ni-da",
+            "reading": "회의 참석 여부를 알려 주시면 감사하겠습니다.",
+            "guide": "hoe-ui cham-seok yeo-bu-reul al-ryeo ju-si-myeon gam-sa-ha-get-seup-ni-da",
             "pos": "Câu / cụm từ",
             "form": "V-아/어 주시면 감사하겠습니다",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
@@ -3598,7 +3585,14 @@
           "answer": "Xin chào. Tôi xin hỏi về việc nộp tài liệu thuyết trình tuần sau. Do lịch người cùng thuyết trình thay đổi, chúng tôi đang sửa tài liệu. Tài liệu gần hoàn thiện nhưng cần thêm thời gian kiểm tra cuối.",
           "answerLanguage": "vi",
           "multiline": true,
-          "note": "Giữ liên kết ý, không thêm thông tin."
+          "note": "Giữ liên kết ý, không thêm thông tin.",
+          "meta": {
+            "reading": "안녕하세요. 다음 주 발표 자료 제출과 관련하여 문의드립니다. 공동 발표자의 일정 변경으로 자료를 수정하고 있습니다. 현재 자료는 거의 완성되었으나 최종 검토에 시간이 더 필요합니다.",
+            "guide": "an-nyeong-ha-se-yo da-eum ju bal-pyo ja-ryo je-chul-gwa gwan-ryeon-ha-yeo mun-ui-deu-rip-ni-da gong-dong bal-pyo-ja-ui il-jeong byeon-gyeong-eu-ro ja-ryo-reul su-jeong-ha-go it-seup-ni-da hyeon-jae ja-ryo-neun geo-ui wan-seong-doe-eot-eu-na choe-jong geom-to-e si-gan-i deo pil-yo-hap-ni-da",
+            "pos": "Câu / cụm từ",
+            "form": "Dịch đoạn",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
+          }
         },
         {
           "prompt": "Soạn email xin thêm hai ngày để hoàn tất báo cáo; nêu bối cảnh, lý do, hạn mới và cam kết.",
@@ -4759,53 +4753,44 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch Việt → Hàn: Đặc điểm phương pháp này là ghi chép hằng ngày.",
-          "answer": "매일 기록하는 점이 이 방법의 특징이다.",
+          "prompt": "Dịch Việt → Hàn: Đặc điểm là người mới cũng dễ tham gia.",
+          "answer": "초보자도 쉽게 참여할 수 있는 점이 특징이다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "매일 기록하는 점이 이 방법의 특징이다.",
-            "vi": "Đặc điểm phương pháp này là ghi chép hằng ngày.",
-            "reading": "매일 기록하는 점이 이 방법의 특징이다.",
-            "guide": "mae-il gi-rok-ha-neun jeom-i i bang-beop-ui teuk-jing-i-da",
+            "reading": "초보자도 쉽게 참여할 수 있는 점이 특징이다.",
+            "guide": "cho-bo-ja-do swip-ge cham-yeo-hal su it-neun jeom-i teuk-jing-i-da",
             "pos": "Câu / cụm từ",
             "form": "V-는 점; A-(으)ㄴ 점",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Ưu điểm là chi phí chuẩn bị thấp.",
-          "answer": "준비 비용이 낮은 점이 장점이다.",
+          "prompt": "Dịch Việt → Hàn: Cần cải thiện điểm thời gian giải thích ngắn.",
+          "answer": "설명 시간이 짧은 점은 개선해야 한다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "준비 비용이 낮은 점이 장점이다.",
-            "vi": "Ưu điểm là chi phí chuẩn bị thấp.",
-            "reading": "준비 비용이 낮은 점이 장점이다.",
-            "guide": "jun-bi bi-yong-i nat-eun jeom-i jang-jeom-i-da",
+            "reading": "설명 시간이 짧은 점은 개선해야 한다.",
+            "guide": "seol-myeong si-gan-i jjal-eun jeom-eun gae-seon-hae-ya han-da",
             "pos": "Câu / cụm từ",
             "form": "V-는 점; A-(으)ㄴ 점",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Điểm hữu ích là có thể điều chỉnh theo từng người.",
-          "answer": "개인별로 조절할 수 있는 점이 유용하다.",
+          "prompt": "Dịch Việt → Hàn: Ưu điểm là không cần thiết bị riêng.",
+          "answer": "별도의 장비가 필요하지 않은 점이 장점이다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "개인별로 조절할 수 있는 점이 유용하다.",
-            "vi": "Điểm hữu ích là có thể điều chỉnh theo từng người.",
-            "reading": "개인별로 조절할 수 있는 점이 유용하다.",
-            "guide": "gae-in-byeol-ro jo-jeol-hal su it-neun jeom-i yu-yong-ha-da",
+            "reading": "별도의 장비가 필요하지 않은 점이 장점이다.",
+            "guide": "byeol-do-ui jang-bi-ga pil-yo-ha-ji an-eun jeom-i jang-jeom-i-da",
             "pos": "Câu / cụm từ",
             "form": "V-는 점; A-(으)ㄴ 점",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
@@ -4849,7 +4834,14 @@
           "answer": "Hôm nay tôi sẽ trình bày cách xây dựng thói quen học đều đặn. Cách đầu tiên là đặt mục tiêu nhỏ có thể làm mỗi ngày. Cách hai là ghi chép để kiểm tra thay đổi của bản thân.",
           "answerLanguage": "vi",
           "multiline": true,
-          "note": "Giữ liên kết ý, không thêm thông tin."
+          "note": "Giữ liên kết ý, không thêm thông tin.",
+          "meta": {
+            "reading": "오늘은 꾸준한 학습 습관을 만드는 방법을 중심으로 말씀드리겠습니다. 첫 번째 방법은 하루에 실천할 수 있는 작은 목표를 정하는 것입니다. 두 번째는 학습 기록을 남겨 자신의 변화를 확인하는 것입니다.",
+            "guide": "o-neul-eun kku-jun-han hak-seup seup-gwan-eul man-deu-neun bang-beop-eul jung-sim-eu-ro mal-sseum-deu-ri-get-seup-ni-da cheot beon-jjae bang-beop-eun ha-ru-e sil-cheon-hal su it-neun jak-eun mok-pyo-reul jeong-ha-neun geot-ip-ni-da du beon-jjae-neun hak-seup gi-rok-eul nam-gyeo ja-sin-ui byeon-hwa-reul hwak-in-ha-neun geot-ip-ni-da",
+            "pos": "Câu / cụm từ",
+            "form": "Dịch đoạn",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
+          }
         },
         {
           "prompt": "Viết kịch bản thuyết trình 200–300 ký tự, dùng -습니다 và từ nối rõ ràng.",
@@ -6013,53 +6005,44 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch Việt → Hàn: Thừa nhận học trực tuyến tiện, nhưng không phù hợp mọi học sinh.",
-          "answer": "온라인 수업이 편리하다는 점은 인정하지만 모든 학생에게 적합하지는 않다.",
+          "prompt": "Dịch Việt → Hàn: Thừa nhận chế độ mới hiệu quả nhưng cũng phải bảo đảm quyền lựa chọn của người dùng.",
+          "answer": "새 제도가 효율적이라는 점은 인정하지만 이용자의 선택권도 보장해야 한다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "온라인 수업이 편리하다는 점은 인정하지만 모든 학생에게 적합하지는 않다.",
-            "vi": "Thừa nhận học trực tuyến tiện, nhưng không phù hợp mọi học sinh.",
-            "reading": "온라인 수업이 편리하다는 점은 인정하지만 모든 학생에게 적합하지는 않다.",
-            "guide": "on-ra-in su-eop-i pyeon-ri-ha-da-neun jeom-eun in-jeong-ha-ji-man mo-deun hak-saeng-e-ge jeok-hap-ha-ji-neun an-da",
+            "reading": "새 제도가 효율적이라는 점은 인정하지만 이용자의 선택권도 보장해야 한다.",
+            "guide": "sae je-do-ga hyo-yul-jeok-i-ra-neun jeom-eun in-jeong-ha-ji-man i-yong-ja-ui seon-taek-gwon-do bo-jang-hae-ya han-da",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다는 점은 인정하지만; A-다는 점은 인정하지만",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Thừa nhận giảm chi phí nhưng phải xét chất lượng.",
-          "answer": "비용을 줄인다는 점은 인정하지만 품질도 고려해야 한다.",
+          "prompt": "Dịch Việt → Hàn: Thừa nhận có thể lấy thông tin nhanh nhưng cần kiểm tra nguồn.",
+          "answer": "정보를 빨리 얻을 수 있다는 점은 인정하지만 출처를 확인해야 한다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "비용을 줄인다는 점은 인정하지만 품질도 고려해야 한다.",
-            "vi": "Thừa nhận giảm chi phí nhưng phải xét chất lượng.",
-            "reading": "비용을 줄인다는 점은 인정하지만 품질도 고려해야 한다.",
-            "guide": "bi-yong-eul jul-in-da-neun jeom-eun in-jeong-ha-ji-man pum-jil-do go-ryeo-hae-ya han-da",
+            "reading": "정보를 빨리 얻을 수 있다는 점은 인정하지만 출처를 확인해야 한다.",
+            "guide": "jeong-bo-reul ppal-ri eot-eul su it-da-neun jeom-eun in-jeong-ha-ji-man chul-cheo-reul hwak-in-hae-ya han-da",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다는 점은 인정하지만; A-다는 점은 인정하지만",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Thừa nhận triển khai nhanh nhưng phải chuẩn bị đủ.",
-          "answer": "도입이 빠르다는 점은 인정하지만 준비가 충분해야 한다.",
+          "prompt": "Dịch Việt → Hàn: Thừa nhận chi phí thấp nhưng bảo trì cũng quan trọng.",
+          "answer": "비용이 낮다는 점은 인정하지만 유지 관리도 중요하다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "도입이 빠르다는 점은 인정하지만 준비가 충분해야 한다.",
-            "vi": "Thừa nhận triển khai nhanh nhưng phải chuẩn bị đủ.",
-            "reading": "도입이 빠르다는 점은 인정하지만 준비가 충분해야 한다.",
-            "guide": "do-ip-i ppa-reu-da-neun jeom-eun in-jeong-ha-ji-man jun-bi-ga chung-bun-hae-ya han-da",
+            "reading": "비용이 낮다는 점은 인정하지만 유지 관리도 중요하다.",
+            "guide": "bi-yong-i nat-da-neun jeom-eun in-jeong-ha-ji-man yu-ji gwan-ri-do jung-yo-ha-da",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다는 점은 인정하지만; A-다는 점은 인정하지만",
-            "change": "Phiên âm Latin theo chữ viết, tách âm tiết; nghe audio để đối chiếu nối âm/biến âm.",
-            "note": "Đọc theo cụm ý; chú ý sắc thái và văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "So sánh mẫu và sắc thái."
         },
@@ -6103,7 +6086,14 @@
           "answer": "Có ý kiến chuyển toàn bộ dịch vụ công sang trực tuyến. Việc dịch vụ trực tuyến giảm thời gian và chi phí đáng được thừa nhận. Nhưng người dùng không quen thiết bị có thể khó tiếp cận dịch vụ cần thiết.",
           "answerLanguage": "vi",
           "multiline": true,
-          "note": "Giữ liên kết ý, không thêm thông tin."
+          "note": "Giữ liên kết ý, không thêm thông tin.",
+          "meta": {
+            "reading": "공공기관의 모든 서비스를 온라인으로 전환하자는 의견이 있다. 온라인 서비스가 시간과 비용을 줄인다는 점은 인정할 만하다. 그러나 기기에 익숙하지 않은 이용자는 필요한 서비스를 받기 어려울 수도 있다.",
+            "guide": "gong-gong-gi-gwan-ui mo-deun seo-bi-seu-reul on-ra-in-eu-ro jeon-hwan-ha-ja-neun ui-gyeon-i it-da on-ra-in seo-bi-seu-ga si-gan-gwa bi-yong-eul jul-in-da-neun jeom-eun in-jeong-hal man-ha-da geu-reo-na gi-gi-e ik-suk-ha-ji an-eun i-yong-ja-neun pil-yo-han seo-bi-seu-reul bat-gi eo-ryeo-ul su-do it-da",
+            "pos": "Câu / cụm từ",
+            "form": "Dịch đoạn",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
+          }
         },
         {
           "prompt": "Viết 250–350 ký tự phản biện quan điểm chỉ cung cấp dịch vụ trực tuyến.",
@@ -8171,7 +8161,14 @@
           "answer": "Sự tiện lợi công nghệ và quyền người dùng là hai giá trị cần cân nhắc cùng nhau. Khoảng cách thông tin không đơn thuần là có thiết bị hay không. Năng lực hiểu và vận dụng thông tin cũng có thể khác nhau.",
           "answerLanguage": "vi",
           "multiline": true,
-          "note": "Giữ liên kết ý, không thêm thông tin."
+          "note": "Giữ liên kết ý, không thêm thông tin.",
+          "meta": {
+            "reading": "기술의 편리함과 이용자의 권리는 함께 고려해야 할 가치이다. 정보 격차는 단순히 기기 보유 여부만을 의미하지 않는다. 정보를 이해하고 활용하는 능력에도 차이가 있을 수 있다.",
+            "guide": "gi-sul-ui pyeon-ri-ham-gwa i-yong-ja-ui gwon-ri-neun ham-kke go-ryeo-hae-ya hal ga-chi-i-da jeong-bo gyeok-cha-neun dan-sun-hi gi-gi bo-yu yeo-bu-man-eul ui-mi-ha-ji an-neun-da jeong-bo-reul i-hae-ha-go hwal-yong-ha-neun neung-ryeok-e-do cha-i-ga it-eul su it-da",
+            "pos": "Câu / cụm từ",
+            "form": "Dịch đoạn",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
+          }
         },
         {
           "prompt": "TOPIK II PBT 54번 – đề tự soạn: 디지털 정보 격차를 줄이기 위한 노력. 600–700자. ① 정보 격차로 어떤 문제가 발생하는가? ② 개인과 사회는 어떤 노력을 해야 하는가? ③ 효율성과 접근성을 함께 확보하려면 어떻게 해야 하는가?",

@@ -1007,53 +1007,44 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch Việt → Hàn: Anh/chị kiểm tra mã đặt chỗ giúp tôi được không?",
-          "answer": "예약 번호를 확인해 주시겠어요?",
+          "prompt": "Dịch Việt → Hàn: Xin cho biết hạn chót đăng ký.",
+          "answer": "신청 마감일을 알려 주시겠어요?",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "예약 번호를 확인해 주시겠어요?",
-            "vi": "Anh/chị kiểm tra mã đặt chỗ giúp tôi được không?",
-            "reading": "예약 번호를 확인해 주시겠어요?",
-            "guide": "ye-yak beon-ho-reul hwak-in-hae ju-si-get-eo-yo",
+            "reading": "신청 마감일을 알려 주시겠어요?",
+            "guide": "sin-cheong ma-gam-il-eul al-ryeo ju-si-get-eo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-아/어 주시겠어요?; V-(으)시겠어요?",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Anh/chị muốn đổi sang ngày nào?",
-          "answer": "어느 날짜로 변경하시겠어요?",
+          "prompt": "Dịch Việt → Hàn: Anh/chị muốn đến vào giờ nào?",
+          "answer": "어느 시간에 방문하시겠어요?",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "어느 날짜로 변경하시겠어요?",
-            "vi": "Anh/chị muốn đổi sang ngày nào?",
-            "reading": "어느 날짜로 변경하시겠어요?",
-            "guide": "eo-neu nal-jja-ro byeon-gyeong-ha-si-get-eo-yo",
+            "reading": "어느 시간에 방문하시겠어요?",
+            "guide": "eo-neu si-gan-e bang-mun-ha-si-get-eo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-아/어 주시겠어요?; V-(으)시겠어요?",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Xin đợi ở đây một lát được không?",
-          "answer": "이쪽에서 잠시 기다려 주시겠어요?",
+          "prompt": "Dịch Việt → Hàn: Xin nói lại tên giúp tôi.",
+          "answer": "이름을 다시 말씀해 주시겠어요?",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "이쪽에서 잠시 기다려 주시겠어요?",
-            "vi": "Xin đợi ở đây một lát được không?",
-            "reading": "이쪽에서 잠시 기다려 주시겠어요?",
-            "guide": "i-jjok-e-seo jam-si gi-da-ryeo ju-si-get-eo-yo",
+            "reading": "이름을 다시 말씀해 주시겠어요?",
+            "guide": "i-reum-eul da-si mal-sseum-hae ju-si-get-eo-yo",
             "pos": "Câu / cụm từ",
             "form": "V-아/어 주시겠어요?; V-(으)시겠어요?",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
@@ -2293,53 +2284,44 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch Việt → Hàn: Tiện thì có tiện nhưng chi phí không nhỏ.",
-          "answer": "편리하기는 하지만 비용이 만만치 않다.",
+          "prompt": "Dịch Việt → Hàn: Giao thông tiện nhưng giá nhà cao.",
+          "answer": "교통이 편리하기는 하지만 집값이 높다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "편리하기는 하지만 비용이 만만치 않다.",
-            "vi": "Tiện thì có tiện nhưng chi phí không nhỏ.",
-            "reading": "편리하기는 하지만 비용이 만만치 않다.",
-            "guide": "pyeon-ri-ha-gi-neun ha-ji-man bi-yong-i man-man-chi an-da",
+            "reading": "교통이 편리하기는 하지만 집값이 높다.",
+            "guide": "gyo-tong-i pyeon-ri-ha-gi-neun ha-ji-man jip-gap-i nop-da",
             "pos": "Câu / cụm từ",
             "form": "V/A-기는 하지만",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Đồng ý nhưng cần xem lại cách làm.",
-          "answer": "의견에 동의하기는 하지만 방법은 다시 검토해야 한다.",
+          "prompt": "Dịch Việt → Hàn: Giải thích chi tiết nhưng thiếu ví dụ.",
+          "answer": "설명이 자세하기는 하지만 예시가 부족하다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "의견에 동의하기는 하지만 방법은 다시 검토해야 한다.",
-            "vi": "Đồng ý nhưng cần xem lại cách làm.",
-            "reading": "의견에 동의하기는 하지만 방법은 다시 검토해야 한다.",
-            "guide": "ui-gyeon-e dong-ui-ha-gi-neun ha-ji-man bang-beop-eun da-si geom-to-hae-ya han-da",
+            "reading": "설명이 자세하기는 하지만 예시가 부족하다.",
+            "guide": "seol-myeong-i ja-se-ha-gi-neun ha-ji-man ye-si-ga bu-jok-ha-da",
             "pos": "Câu / cụm từ",
             "form": "V/A-기는 하지만",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Tài liệu nhiều nhưng cần xác minh độ tin cậy.",
-          "answer": "자료가 많기는 하지만 신뢰성을 확인해야 한다.",
+          "prompt": "Dịch Việt → Hàn: Lịch ngắn nhưng cần thời gian chuẩn bị.",
+          "answer": "일정이 짧기는 하지만 준비할 시간이 필요하다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "자료가 많기는 하지만 신뢰성을 확인해야 한다.",
-            "vi": "Tài liệu nhiều nhưng cần xác minh độ tin cậy.",
-            "reading": "자료가 많기는 하지만 신뢰성을 확인해야 한다.",
-            "guide": "ja-ryo-ga man-gi-neun ha-ji-man sin-roe-seong-eul hwak-in-hae-ya han-da",
+            "reading": "일정이 짧기는 하지만 준비할 시간이 필요하다.",
+            "guide": "il-jeong-i jjal-gi-neun ha-ji-man jun-bi-hal si-gan-i pil-yo-ha-da",
             "pos": "Câu / cụm từ",
             "form": "V/A-기는 하지만",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
@@ -3579,53 +3561,44 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch Việt → Hàn: Đọc sách giúp mở rộng tư duy.",
-          "answer": "책을 읽는 것은 사고를 넓히는 데 도움이 된다.",
+          "prompt": "Dịch Việt → Hàn: Học biểu đạt mới mỗi ngày là quan trọng.",
+          "answer": "매일 새로운 표현을 익히는 것은 중요하다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "책을 읽는 것은 사고를 넓히는 데 도움이 된다.",
-            "vi": "Đọc sách giúp mở rộng tư duy.",
-            "reading": "책을 읽는 것은 사고를 넓히는 데 도움이 된다.",
-            "guide": "chaek-eul ik-neun geot-eun sa-go-reul neol-hi-neun de do-um-i doen-da",
+            "reading": "매일 새로운 표현을 익히는 것은 중요하다.",
+            "guide": "mae-il sae-ro-un pyo-hyeon-eul ik-hi-neun geot-eun jung-yo-ha-da",
             "pos": "Câu / cụm từ",
             "form": "V-는 것; V-기",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Tập đều không dễ.",
-          "answer": "꾸준히 운동하기가 쉽지 않다.",
+          "prompt": "Dịch Việt → Hàn: Thích nghi môi trường lạ không dễ.",
+          "answer": "낯선 환경에 적응하기가 쉽지 않다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "꾸준히 운동하기가 쉽지 않다.",
-            "vi": "Tập đều không dễ.",
-            "reading": "꾸준히 운동하기가 쉽지 않다.",
-            "guide": "kku-jun-hi un-dong-ha-gi-ga swip-ji an-da",
+            "reading": "낯선 환경에 적응하기가 쉽지 않다.",
+            "guide": "nat-seon hwan-gyeong-e jeok-eung-ha-gi-ga swip-ji an-da",
             "pos": "Câu / cụm từ",
             "form": "V-는 것; V-기",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Đã xem nguồn để xác minh thông tin.",
-          "answer": "정보를 확인하기 위해 출처를 살폈다.",
+          "prompt": "Dịch Việt → Hàn: Đã so sánh nhiều đơn vị để giảm chi phí.",
+          "answer": "비용을 줄이기 위해 여러 업체를 비교했다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "정보를 확인하기 위해 출처를 살폈다.",
-            "vi": "Đã xem nguồn để xác minh thông tin.",
-            "reading": "정보를 확인하기 위해 출처를 살폈다.",
-            "guide": "jeong-bo-reul hwak-in-ha-gi wi-hae chul-cheo-reul sal-pyeot-da",
+            "reading": "비용을 줄이기 위해 여러 업체를 비교했다.",
+            "guide": "bi-yong-eul jul-i-gi wi-hae yeo-reo eop-che-reul bi-gyo-haet-da",
             "pos": "Câu / cụm từ",
             "form": "V-는 것; V-기",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
@@ -4861,53 +4834,44 @@
       ],
       "practice": [
         {
-          "prompt": "Dịch Việt → Hàn: Có ý nghĩa vì mở rộng lựa chọn.",
-          "answer": "선택권을 넓힌다는 점에서 의미가 있다.",
+          "prompt": "Dịch Việt → Hàn: Có ý nghĩa vì phản ánh đặc trưng địa phương.",
+          "answer": "지역의 특성을 반영한다는 점에서 의미가 있다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "선택권을 넓힌다는 점에서 의미가 있다.",
-            "vi": "Có ý nghĩa vì mở rộng lựa chọn.",
-            "reading": "선택권을 넓힌다는 점에서 의미가 있다.",
-            "guide": "seon-taek-gwon-eul neol-hin-da-neun jeom-e-seo ui-mi-ga it-da",
+            "reading": "지역의 특성을 반영한다는 점에서 의미가 있다.",
+            "guide": "ji-yeok-ui teuk-seong-eul ban-yeong-han-da-neun jeom-e-seo ui-mi-ga it-da",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다는 점에서; A-다는 점에서",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Dễ tiếp cận ở khía cạnh chi phí thấp.",
-          "answer": "비용이 낮다는 점에서 접근성이 높다.",
+          "prompt": "Dịch Việt → Hàn: Tiện vì thời gian di chuyển ngắn.",
+          "answer": "이동 시간이 짧다는 점에서 편리하다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "비용이 낮다는 점에서 접근성이 높다.",
-            "vi": "Dễ tiếp cận ở khía cạnh chi phí thấp.",
-            "reading": "비용이 낮다는 점에서 접근성이 높다.",
-            "guide": "bi-yong-i nat-da-neun jeom-e-seo jeop-geun-seong-i nop-da",
+            "reading": "이동 시간이 짧다는 점에서 편리하다.",
+            "guide": "i-dong si-gan-i jjal-da-neun jeom-e-seo pyeon-ri-ha-da",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다는 점에서; A-다는 점에서",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Tích cực vì hỗ trợ tham gia.",
-          "answer": "참여를 돕는다는 점에서 긍정적이다.",
+          "prompt": "Dịch Việt → Hàn: Tích cực vì thu hút sự tham gia của cư dân.",
+          "answer": "주민의 참여를 이끌어 낸다는 점에서 긍정적이다.",
           "answerLanguage": "ko",
           "multiline": false,
           "meta": {
-            "ko": "참여를 돕는다는 점에서 긍정적이다.",
-            "vi": "Tích cực vì hỗ trợ tham gia.",
-            "reading": "참여를 돕는다는 점에서 긍정적이다.",
-            "guide": "cham-yeo-reul dop-neun-da-neun jeom-e-seo geung-jeong-jeok-i-da",
+            "reading": "주민의 참여를 이끌어 낸다는 점에서 긍정적이다.",
+            "guide": "ju-min-ui cham-yeo-reul i-kkeul-eo naen-da-neun jeom-e-seo geung-jeong-jeok-i-da",
             "pos": "Câu / cụm từ",
             "form": "V-ㄴ/는다는 점에서; A-다는 점에서",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Chú ý cấu trúc và sắc thái."
         },
@@ -6118,13 +6082,11 @@
           "answerLanguage": "ko",
           "multiline": true,
           "meta": {
-            "ko": "(ㄱ) 신청서를 제출하시기 바랍니다. (ㄴ) 신청해 주시기 바랍니다.",
-            "reading": "(ㄱ) 신청서를 제출하시기 바랍니다. (ㄴ) 신청해 주시기 바랍니다.",
-            "guide": "(-ㄱ-) sin-cheong-seo-reul je-chul-ha-si-gi ba-rap-ni-da (-ㄴ-) sin-cheong-hae ju-si-gi ba-rap-ni-da",
+            "reading": "신청서를 제출하시기 바랍니다.  신청해 주시기 바랍니다.",
+            "guide": "sin-cheong-seo-reul je-chul-ha-si-gi ba-rap-ni-da sin-cheong-hae ju-si-gi ba-rap-ni-da",
             "pos": "Câu / cụm từ",
-            "form": "Ôn tập",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "form": "Hoàn thành câu",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Mẫu tự soạn. Kiểm tra kính ngữ, ý nghĩa và liên kết. Câu 51: 10đ."
         },
@@ -6134,13 +6096,11 @@
           "answerLanguage": "ko",
           "multiline": true,
           "meta": {
-            "ko": "(ㄱ) 어려워질 수 있다. (ㄴ) 잠을 자는 것이 좋다.",
-            "reading": "(ㄱ) 어려워질 수 있다. (ㄴ) 잠을 자는 것이 좋다.",
-            "guide": "(-ㄱ-) eo-ryeo-wo-jil su it-da (-ㄴ-) jam-eul ja-neun geot-i jot-da",
+            "reading": "어려워질 수 있다.  잠을 자는 것이 좋다.",
+            "guide": "eo-ryeo-wo-jil su it-da jam-eul ja-neun geot-i jot-da",
             "pos": "Câu / cụm từ",
-            "form": "Ôn tập",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "form": "Hoàn thành câu",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Mẫu tự soạn. Câu 52: 10đ."
         },
@@ -6177,34 +6137,30 @@
           "note": "Mẫu tự soạn; 50đ: nội dung 12, triển khai 12, ngôn ngữ 26. Viết -다, đủ ba yêu cầu. 652 ký tự web; không tính xuống dòng. Gợi ý làm trọn phần viết riêng 50 phút: 51–52 10 phút, 53 12 phút, 54 25 phút, rà soát 3 phút."
         },
         {
-          "prompt": "Dịch Việt → Hàn: Theo khảo sát, tỷ lệ dùng tăng.",
-          "answer": "조사에 따르면 이용률이 증가했다.",
+          "prompt": "Dịch Việt → Hàn: Theo khảo sát, tỷ lệ đi bộ giảm.",
+          "answer": "설문에 따르면 도보 이용률이 감소했다.",
           "answerLanguage": "ko",
           "multiline": true,
           "meta": {
-            "ko": "조사에 따르면 이용률이 증가했다.",
-            "reading": "조사에 따르면 이용률이 증가했다.",
-            "guide": "jo-sa-e tta-reu-myeon i-yong-ryul-i jeung-ga-haet-da",
+            "reading": "설문에 따르면 도보 이용률이 감소했다.",
+            "guide": "seol-mun-e tta-reu-myeon do-bo i-yong-ryul-i gam-so-haet-da",
             "pos": "Câu / cụm từ",
-            "form": "Ôn tập",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "form": "N에 따르면; N에 비해",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Mẫu tham khảo, có thể diễn đạt khác."
         },
         {
-          "prompt": "Dịch Việt → Hàn: So với năm trước, người đăng ký giảm.",
-          "answer": "지난해에 비해 신청자가 줄었다.",
+          "prompt": "Dịch Việt → Hàn: So với năm trước, khách ghé thăm tăng.",
+          "answer": "전년도에 비해 방문객이 늘었다.",
           "answerLanguage": "ko",
           "multiline": true,
           "meta": {
-            "ko": "지난해에 비해 신청자가 줄었다.",
-            "reading": "지난해에 비해 신청자가 줄었다.",
-            "guide": "ji-nan-hae-e bi-hae sin-cheong-ja-ga jul-eot-da",
+            "reading": "전년도에 비해 방문객이 늘었다.",
+            "guide": "jeon-nyeon-do-e bi-hae bang-mun-gaek-i neul-eot-da",
             "pos": "Câu / cụm từ",
-            "form": "Ôn tập",
-            "change": "Guide Latin dựa trên chữ viết; đối chiếu audio để luyện nối âm, biến âm.",
-            "note": "Nghe theo cụm ý; chú ý văn phong."
+            "form": "N에 따르면; N에 비해",
+            "change": "Guide Latin theo chữ viết; nghe audio để đối chiếu nối âm, biến âm."
           },
           "note": "Mẫu tham khảo, có thể diễn đạt khác."
         }
