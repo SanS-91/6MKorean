@@ -1,0 +1,3441 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": 1,
+      "name": "Month 01–02 · Foundation",
+      "days": [
+        1,
+        60
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Month 03–04 · Intermediate",
+      "days": [
+        61,
+        120
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Month 05–06 · Advanced practice",
+      "days": [
+        121,
+        180
+      ]
+    }
+  ],
+  "note": "Bộ recap chọn lọc độc lập, các mức độ là phạm vi ôn đề xuất, không phải chứng nhận TOPIK. Guide Latin theo âm tiết; nếu ghi cách đọc Hangul, ưu tiên nghe đối chiếu. Các ví dụ và bài tập mới do dự án biên soạn.",
+  "references": [
+    {
+      "title": "국립국어원 · 표준 발음법",
+      "url": "https://www.korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002"
+    }
+  ],
+  "topicGroups": [
+    {
+      "ko": "일상과 가족",
+      "vi": "Nền tảng, đời sống & gia đình",
+      "cycles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        18
+      ]
+    },
+    {
+      "ko": "쇼핑과 음식",
+      "vi": "Mua sắm & ẩm thực",
+      "cycles": [
+        5,
+        6,
+        15,
+        22
+      ]
+    },
+    {
+      "ko": "여행과 문화",
+      "vi": "Du lịch & văn hóa",
+      "cycles": [
+        7,
+        16,
+        17,
+        19
+      ]
+    },
+    {
+      "ko": "건강과 취미",
+      "vi": "Sức khỏe & sở thích",
+      "cycles": [
+        8,
+        13,
+        14
+      ]
+    },
+    {
+      "ko": "관계와 성장",
+      "vi": "Quan hệ & phát triển",
+      "cycles": [
+        10,
+        11,
+        12,
+        20,
+        21,
+        23,
+        25,
+        26
+      ]
+    },
+    {
+      "ko": "사회와 의견",
+      "vi": "Xã hội & quan điểm",
+      "cycles": [
+        24,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "skills": {
+    "pronunciation": [
+      {
+        "id": "hangul",
+        "ko": "한글 체계",
+        "vi": "Hệ thống Hangul",
+        "intro": "Mỗi khối âm tiết có phụ âm đầu và nguyên âm; có thể thêm phụ âm cuối. ㅇ đầu âm tiết không phát âm, ㅇ cuối là âm ng.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "초성",
+            "rule": "14 phụ âm cơ bản + 5 phụ âm căng.",
+            "ko": "가 나 다 라 마 바 사 아 자 차 카 타 파 하",
+            "vi": "Đọc các âm tiết với ㅏ.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "중성",
+            "rule": "10 nguyên âm cơ bản; 11 nguyên âm ghép trong bảng chữ hiện đại.",
+            "ko": "아 야 어 여 오 요 우 유 으 이",
+            "vi": "Đọc nguyên âm qua âm tiết có ㅇ đầu.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "종성",
+            "rule": "Phụ âm cuối ở dưới khối âm tiết.",
+            "ko": "한글",
+            "vi": "Chữ Hàn",
+            "guide": "han-geul",
+            "note": "한 = ㅎ + ㅏ + ㄴ; 글 = ㄱ + ㅡ + ㄹ."
+          }
+        ],
+        "exercises": [
+          {
+            "level": 0,
+            "prompt": "Ghép ㄱ + ㅏ + ㅁ thành một âm tiết.",
+            "answer": "감",
+            "note": "Phụ âm cuối ㅁ đặt dưới.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "hangul-1"
+          }
+        ]
+      },
+      {
+        "id": "batchim",
+        "ko": "받침",
+        "vi": "7 âm cuối & phụ âm kép",
+        "intro": "Ở cuối từ trước khoảng nghỉ, phụ âm cuối chỉ có 7 âm đại diện. Khi đi với âm sau, cách đọc có thể đổi.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "ㄱ · ㄲ · ㅋ",
+            "rule": "Âm cuối [ㄱ].",
+            "ko": "밖",
+            "vi": "Bên ngoài",
+            "guide": "bak",
+            "note": "[박]"
+          },
+          {
+            "level": 0,
+            "form": "ㄴ · ㄹ · ㅁ · ㅇ",
+            "rule": "Giữ nhóm âm cuối tương ứng.",
+            "ko": "산 달 밤 강",
+            "vi": "Núi, trăng, đêm, sông",
+            "guide": "san dal bam gang",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "ㄷ · ㅅ · ㅆ · ㅈ · ㅊ · ㅌ · ㅎ",
+            "rule": "Âm cuối [ㄷ] khi đứng độc lập.",
+            "ko": "꽃",
+            "vi": "Hoa",
+            "guide": "kkot",
+            "note": "[꼳]"
+          },
+          {
+            "level": 0,
+            "form": "ㅂ · ㅍ",
+            "rule": "Âm cuối [ㅂ].",
+            "ko": "앞",
+            "vi": "Phía trước",
+            "guide": "ap",
+            "note": "[압]"
+          },
+          {
+            "level": 0,
+            "form": "겹받침",
+            "rule": "Âm cuối kép có quy tắc riêng, tùy từ và âm tiếp theo.",
+            "ko": "닭이",
+            "vi": "Con gà + trợ từ chủ ngữ",
+            "guide": "dal-gi",
+            "note": "[달기]; 닭 [닥], không đọc cả hai phụ âm cuối trước khoảng nghỉ."
+          }
+        ],
+        "exercises": [
+          {
+            "level": 0,
+            "prompt": "Viết âm đọc của 꽃 khi đứng riêng bằng Hangul.",
+            "answer": "꼳",
+            "note": "Âm cuối ㅊ quy về ㄷ.",
+            "audio": "꽃",
+            "sourceKo": "",
+            "id": "batchim-1"
+          },
+          {
+            "level": 0,
+            "prompt": "Viết âm đọc của 닭이.",
+            "answer": "달기",
+            "note": "Một phụ âm của 받침 kép nối sang âm tiết sau.",
+            "audio": "닭이",
+            "sourceKo": "",
+            "id": "batchim-2"
+          }
+        ]
+      },
+      {
+        "id": "soundchanges",
+        "ko": "음운 변동",
+        "vi": "Nối âm & biến âm",
+        "intro": "Đối chiếu chữ viết với cách đọc chuẩn trong môi trường cụ thể. Không áp dụng máy móc một quy tắc cho mọi từ.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "연음",
+            "rule": "Âm cuối nối với nguyên âm đầu của trợ từ hoặc đuôi thích hợp.",
+            "ko": "밥을",
+            "vi": "Cơm + trợ từ tân ngữ",
+            "guide": "ba-beul",
+            "note": "[바블]"
+          },
+          {
+            "level": 0,
+            "form": "비음화",
+            "rule": "Âm tắc cuối trước ㄴ/ㅁ chuyển sang âm mũi tương ứng.",
+            "ko": "국물",
+            "vi": "Nước dùng",
+            "guide": "gung-mul",
+            "note": "[궁물]"
+          },
+          {
+            "level": 0,
+            "form": "비음화",
+            "rule": "ㄷ cuối trước ㄴ có thể đổi thành ㄴ.",
+            "ko": "닫는",
+            "vi": "Đang đóng / dùng để bổ nghĩa",
+            "guide": "dan-neun",
+            "note": "[단는]"
+          },
+          {
+            "level": 0,
+            "form": "유음화",
+            "rule": "Trong nhiều môi trường ㄴ+ㄹ hoặc ㄹ+ㄴ thành ㄹㄹ.",
+            "ko": "신라",
+            "vi": "Tân La",
+            "guide": "sil-la",
+            "note": "[실라]"
+          },
+          {
+            "level": 0,
+            "form": "경음화",
+            "rule": "Âm đầu sau có thể trở thành âm căng.",
+            "ko": "학교",
+            "vi": "Trường học",
+            "guide": "hak-kkyo",
+            "note": "[학꾜]"
+          },
+          {
+            "level": 0,
+            "form": "격음화",
+            "rule": "ㅎ kết hợp với âm tắc thích hợp thành âm bật hơi.",
+            "ko": "좋다",
+            "vi": "Tốt",
+            "guide": "jo-ta",
+            "note": "[조타]"
+          },
+          {
+            "level": 0,
+            "form": "구개음화",
+            "rule": "ㄷ/ㅌ trước 이 của trợ từ/hậu tố trong môi trường thích hợp đổi sang ㅈ/ㅊ.",
+            "ko": "같이",
+            "vi": "Cùng nhau",
+            "guide": "ga-chi",
+            "note": "[가치]"
+          }
+        ],
+        "exercises": [
+          {
+            "level": 0,
+            "prompt": "Âm đọc của 먹는 là gì?",
+            "answer": "멍는",
+            "note": "ㄱ trước ㄴ chuyển thành ㅇ.",
+            "audio": "먹는",
+            "sourceKo": "",
+            "id": "soundchanges-1"
+          },
+          {
+            "level": 0,
+            "prompt": "Âm đọc của 입학 là gì?",
+            "answer": "이팍",
+            "note": "ㅂ và ㅎ kết hợp thành ㅍ.",
+            "audio": "입학",
+            "sourceKo": "",
+            "id": "soundchanges-2"
+          },
+          {
+            "level": 0,
+            "prompt": "Âm đọc của 설날 là gì?",
+            "answer": "설랄",
+            "note": "ㄹ + ㄴ thành ㄹㄹ trong từ này.",
+            "audio": "설날",
+            "sourceKo": "",
+            "id": "soundchanges-3"
+          }
+        ]
+      },
+      {
+        "id": "contrast",
+        "ko": "발음 비교",
+        "vi": "Âm dễ nhầm",
+        "intro": "Phân biệt âm thường, âm căng và âm bật hơi; nghe qua từ thật hoặc âm tiết mẫu, không cố gán sang phụ âm tiếng Việt.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "ㄱ / ㄲ / ㅋ",
+            "rule": "Đối chiếu nhóm âm velar.",
+            "ko": "가 까 카",
+            "vi": "Ba âm tiết mẫu",
+            "guide": "ga kka ka",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "ㄷ / ㄸ / ㅌ",
+            "rule": "Đối chiếu nhóm âm đầu lưỡi.",
+            "ko": "다 따 타",
+            "vi": "Ba âm tiết mẫu",
+            "guide": "da tta ta",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "ㅓ / ㅗ",
+            "rule": "ㅗ tròn môi hơn; ㅓ không tròn môi tương tự.",
+            "ko": "서 소",
+            "vi": "Hai âm tiết mẫu",
+            "guide": "seo so",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "ㅡ / ㅜ",
+            "rule": "ㅜ tròn môi; ㅡ không tròn môi.",
+            "ko": "그 구",
+            "vi": "Hai âm tiết mẫu",
+            "guide": "geu gu",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "ㅐ / ㅔ",
+            "rule": "Nhiều người nói hiện đại phát âm gần nhau; vẫn phải nhớ chính tả.",
+            "ko": "새 세",
+            "vi": "Chim / ba (định từ)",
+            "guide": "sae se",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 0,
+            "prompt": "Nghe rồi chép ba âm tiết.",
+            "answer": "가 까 카",
+            "note": "TTS chỉ hỗ trợ; nghe người bản ngữ để đối chiếu âm gần nhau.",
+            "audio": "가 까 카",
+            "sourceKo": "",
+            "id": "contrast-1"
+          }
+        ]
+      },
+      {
+        "id": "rhythm",
+        "ko": "억양과 리듬",
+        "vi": "Ngữ điệu & nhịp",
+        "intro": "Không đọc từng âm tiết tách rời khi nói câu. Chia theo cụm nghĩa, chú ý đuôi câu và ngữ cảnh.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "질문",
+            "rule": "Câu hỏi có ngữ điệu phụ thuộc kiểu hỏi và tình huống.",
+            "ko": "어디에 가요?",
+            "vi": "Bạn đi đâu?",
+            "guide": "eo-di-e ga-yo",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "의미 단위",
+            "rule": "Ngắt giữa các cụm ý, không ngắt giữa trợ từ và danh từ.",
+            "ko": "시간이 있으면 같이 가요.",
+            "vi": "Nếu có thời gian thì đi cùng nhé.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "강조",
+            "rule": "Nhấn vào thông tin đối chiếu; không nhấn mọi từ.",
+            "ko": "가격도 중요하지만 품질도 중요합니다.",
+            "vi": "Giá quan trọng nhưng chất lượng cũng quan trọng.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Đọc câu hỏi thành tiếng rồi nghe mẫu.",
+            "answer": "어디에 가요?",
+            "note": "Chú ý cụm 어디에.",
+            "audio": "어디에 가요?",
+            "sourceKo": "",
+            "id": "rhythm-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Nêu hai vị trí có thể ngắt cụm ý trong câu.",
+            "answer": "시간이 있으면 / 같이 가요.",
+            "note": "Giữ trợ từ gắn với danh từ.",
+            "audio": "시간이 있으면 같이 가요.",
+            "sourceKo": "",
+            "id": "rhythm-2"
+          }
+        ]
+      },
+      {
+        "id": "phon-practice",
+        "ko": "발음 연습",
+        "vi": "Tổng ôn phát âm",
+        "intro": "Dự đoán cách đọc trước khi nghe; tự ghi nhận âm hay nhầm để luyện lại.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "표기 → 발음",
+            "rule": "Nhìn chữ, dự đoán âm, nghe rồi sửa.",
+            "ko": "옷이",
+            "vi": "Áo + trợ từ",
+            "guide": "o-si",
+            "note": "[오시]"
+          },
+          {
+            "level": 0,
+            "form": "소리 → 표기",
+            "rule": "Khi nghe, dùng nghĩa và ngữ cảnh để khôi phục chính tả.",
+            "ko": "꽃이 피어요.",
+            "vi": "Hoa nở.",
+            "guide": "kko-chi pi-eo-yo",
+            "note": "[꼬치 피어요]"
+          }
+        ],
+        "exercises": [
+          {
+            "level": 0,
+            "prompt": "Viết cách đọc 학교 bằng Hangul.",
+            "answer": "학꾜",
+            "note": "Căng hóa.",
+            "audio": "학교",
+            "sourceKo": "",
+            "id": "phon-practice-1"
+          },
+          {
+            "level": 0,
+            "prompt": "Chép từ chỉ nước dùng.",
+            "answer": "국물",
+            "note": "Âm nghe [궁물], chính tả 국물.",
+            "audio": "국물",
+            "sourceKo": "",
+            "id": "phon-practice-2"
+          },
+          {
+            "level": 0,
+            "prompt": "Viết cách đọc 같이.",
+            "answer": "가치",
+            "note": "Vòm hóa.",
+            "audio": "같이",
+            "sourceKo": "",
+            "id": "phon-practice-3"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "themes",
+        "ko": "주제별 어휘",
+        "vi": "Từ vựng theo chủ đề",
+        "intro": "Nhóm từ theo tình huống và hành động; học cụm kết hợp thay vì chỉ nhớ nghĩa từng từ.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "일상",
+            "rule": "Sinh hoạt: 일어나다, 식사하다, 출근하다.",
+            "ko": "아침에 일찍 일어나요.",
+            "vi": "Tôi dậy sớm vào buổi sáng.",
+            "guide": "a-chi-me il-jjik i-reo-na-yo",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "여행",
+            "rule": "Di chuyển: 표, 역, 정류장, 환승.",
+            "ko": "다음 역에서 갈아타세요.",
+            "vi": "Hãy đổi tàu ở ga tiếp theo.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "감정",
+            "rule": "Cảm xúc: 기쁘다, 설레다, 속상하다, 긴장하다.",
+            "ko": "여행을 앞두고 설레요.",
+            "vi": "Tôi háo hức trước chuyến đi.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "사회",
+            "rule": "Xã hội: 변화, 문제, 대책, 근거, 영향.",
+            "ko": "근거를 바탕으로 의견을 제시합니다.",
+            "vi": "Trình bày quan điểm dựa trên căn cứ.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Từ tiếng Hàn chỉ trạm dừng xe buýt?",
+            "answer": "정류장",
+            "note": "버스 정류장.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "themes-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Điền động từ: 기분이 ___ (tâm trạng tốt).",
+            "answer": "좋다",
+            "note": "기분이 좋아요.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "themes-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Hoàn thành cụm: 의견을 ___ (trình bày ý kiến).",
+            "answer": "제시하다",
+            "note": "의견을 제시하다.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "themes-3"
+          }
+        ]
+      },
+      {
+        "id": "pos",
+        "ko": "품사별 어휘",
+        "vi": "Từ loại & dạng từ",
+        "intro": "Trong tiếng Hàn, động từ và tính từ đều biến đổi đuôi; danh từ đi cùng trợ từ.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "명사 · Danh từ",
+            "rule": "Có thể làm chủ ngữ, tân ngữ; gắn trợ từ.",
+            "ko": "책을 읽어요.",
+            "vi": "Tôi đọc sách.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "동사 · Động từ",
+            "rule": "Mô tả hành động hoặc diễn tiến; dạng từ điển -다.",
+            "ko": "먹다 → 먹어요",
+            "vi": "Ăn → dạng lịch sự",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "형용사 · Tính từ",
+            "rule": "Diễn tả trạng thái/tính chất; trực tiếp làm vị ngữ.",
+            "ko": "날씨가 좋아요.",
+            "vi": "Thời tiết đẹp.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "부사 · Phó từ",
+            "rule": "Bổ nghĩa vị ngữ hoặc toàn câu.",
+            "ko": "아주 천천히 말해 주세요.",
+            "vi": "Xin nói thật chậm.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "조사 · Trợ từ",
+            "rule": "Chỉ chức năng và quan hệ của danh từ.",
+            "ko": "친구와 카페에 가요.",
+            "vi": "Đi quán cà phê với bạn.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 0,
+            "prompt": "좋다 thuộc từ loại nào?",
+            "answer": "Tính từ (형용사).",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "pos-1"
+          },
+          {
+            "level": 0,
+            "prompt": "Đổi 먹다 sang dạng 해요체.",
+            "answer": "먹어요",
+            "note": "Không đổi nghĩa của động từ.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "pos-2"
+          }
+        ]
+      },
+      {
+        "id": "relations",
+        "ko": "단어 관계",
+        "vi": "Đồng nghĩa, trái nghĩa & đa nghĩa",
+        "intro": "Các cặp dưới đây là quan hệ có ngữ cảnh; từ gần nghĩa không phải lúc nào cũng thay thế được.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "크다 ↔ 작다",
+            "rule": "Kích thước lớn ↔ nhỏ.",
+            "ko": "방이 작아요.",
+            "vi": "Phòng nhỏ.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "빠르다 ↔ 느리다",
+            "rule": "Tốc độ nhanh ↔ chậm.",
+            "ko": "말이 너무 빨라요.",
+            "vi": "Nói nhanh quá.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "기쁘다 / 행복하다",
+            "rule": "Vui vì sự kiện / hạnh phúc rộng hơn.",
+            "ko": "합격해서 기뻐요.",
+            "vi": "Tôi vui vì đã đỗ.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "눈",
+            "rule": "Mắt hoặc tuyết, tùy ngữ cảnh.",
+            "ko": "눈이 와요.",
+            "vi": "Tuyết rơi.",
+            "guide": "nu-ni wa-yo",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "배",
+            "rule": "Bụng, lê hoặc thuyền.",
+            "ko": "배를 타요.",
+            "vi": "Đi thuyền.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "증가하다 / 늘다",
+            "rule": "Cả hai có thể chỉ tăng; 증가하다 thường hợp văn phong số liệu hơn.",
+            "ko": "이용자가 증가했다.",
+            "vi": "Số người sử dụng đã tăng.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Từ trái nghĩa với 크다?",
+            "answer": "작다",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "relations-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Trong 눈이 와요, 눈 có nghĩa gì?",
+            "answer": "Tuyết.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "relations-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Chọn từ trang trọng hơn để mô tả lượng người sử dụng tăng.",
+            "answer": "증가하다",
+            "note": "늘다 cũng có thể dùng trong văn viết; khác biệt là sắc thái.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "relations-3"
+          }
+        ]
+      },
+      {
+        "id": "collocation",
+        "ko": "연어와 표현",
+        "vi": "Cụm từ thường dùng",
+        "intro": "Ghi nhớ danh từ đi với động từ/tính từ nào và trợ từ đi kèm.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "약속을 잡다",
+            "rule": "Hẹn lịch.",
+            "ko": "친구와 약속을 잡았어요.",
+            "vi": "Tôi đã hẹn với bạn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "사진을 찍다",
+            "rule": "Chụp ảnh.",
+            "ko": "여기에서 사진을 찍어도 돼요?",
+            "vi": "Ở đây có được chụp ảnh không?",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "기분이 풀리다",
+            "rule": "Nguôi giận / nhẹ lòng.",
+            "ko": "이야기를 하고 나니 기분이 풀렸어요.",
+            "vi": "Nói chuyện xong tôi thấy nhẹ lòng.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "관심을 가지다",
+            "rule": "Quan tâm.",
+            "ko": "한국 문화에 관심을 가지고 있어요.",
+            "vi": "Tôi quan tâm văn hóa Hàn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "근거를 제시하다",
+            "rule": "Đưa ra căn cứ.",
+            "ko": "주장에는 근거를 제시해야 합니다.",
+            "vi": "Cần đưa căn cứ cho lập luận.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "영향을 미치다",
+            "rule": "Gây ảnh hưởng.",
+            "ko": "환경 변화가 생활에 영향을 미칩니다.",
+            "vi": "Thay đổi môi trường ảnh hưởng đến cuộc sống.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Hoàn thành: 사진을 ___",
+            "answer": "찍다",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "collocation-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Hoàn thành: 한국 문화에 ___을 가지다.",
+            "answer": "관심",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "collocation-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Điền danh từ: ___을 미치다 (gây ảnh hưởng).",
+            "answer": "영향",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "collocation-3"
+          }
+        ]
+      },
+      {
+        "id": "families",
+        "ko": "어휘 확장",
+        "vi": "Họ từ & từ Hán-Hàn",
+        "intro": "Dùng mối liên hệ hình thái để nhớ từ nhưng kiểm tra nghĩa từng từ; không suy ra mọi từ ghép theo máy móc.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "학 · 學",
+            "rule": "Liên quan học tập trong nhiều từ.",
+            "ko": "학교 학생 학습",
+            "vi": "Trường học, học sinh, học tập",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-하다",
+            "rule": "Nhiều danh từ Hán-Hàn kết hợp 하다 thành động từ/tính từ.",
+            "ko": "공부 → 공부하다",
+            "vi": "Việc học → học",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-적",
+            "rule": "Tạo dạng có tính chất/thuộc về; thường đi với -이다 hoặc danh từ.",
+            "ko": "문화적 차이",
+            "vi": "Khác biệt văn hóa",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-성",
+            "rule": "Trong nhiều từ tạo danh từ tính chất.",
+            "ko": "가능성 중요성",
+            "vi": "Khả năng, tính quan trọng",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-화",
+            "rule": "Chỉ quá trình thay đổi ở nhiều từ.",
+            "ko": "디지털화",
+            "vi": "Số hóa",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Tạo động từ từ 공부.",
+            "answer": "공부하다",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "families-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Danh từ chỉ khả năng (가능 + hậu tố).",
+            "answer": "가능성",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "families-2"
+          }
+        ]
+      },
+      {
+        "id": "srs",
+        "ko": "단어 카드",
+        "vi": "Flashcard & truy hồi chủ động",
+        "intro": "Nhớ nghĩa trước khi lật thẻ, tự đánh giá đúng mức. Học theo lịch SRS, không chạy đua số lượng.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "회상",
+            "rule": "Tự nhớ trước khi xem đáp án.",
+            "ko": "단어를 기억하다",
+            "vi": "Ghi nhớ từ",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "간격 반복",
+            "rule": "Ôn lại sau khoảng cách tăng dần khi nhớ được.",
+            "ko": "다시 복습하다",
+            "vi": "Ôn lại",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 0,
+            "prompt": "Không nhìn đáp án: viết từ có nghĩa 'ghi nhớ'.",
+            "answer": "기억하다",
+            "note": "Động từ.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "srs-1"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "id": "particles",
+        "ko": "조사",
+        "vi": "Trợ từ & vai trò thành phần",
+        "intro": "Chọn trợ từ theo vai trò và ý định thông tin, không dịch từng trợ từ sang tiếng Việt.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "N은/는",
+            "rule": "Chủ đề, đối chiếu; không nhất thiết là chủ ngữ.",
+            "ko": "저는 학생이에요.",
+            "vi": "Tôi là học sinh/sinh viên.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "N이/가",
+            "rule": "Chủ ngữ, thông tin được làm nổi bật.",
+            "ko": "비가 와요.",
+            "vi": "Trời mưa.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "N을/를",
+            "rule": "Tân ngữ của động từ.",
+            "ko": "커피를 마셔요.",
+            "vi": "Uống cà phê.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "N에 / N에서",
+            "rule": "에: nơi đến/thời điểm; 에서: nơi diễn ra hành động.",
+            "ko": "학교에 가요. 학교에서 공부해요.",
+            "vi": "Đi đến trường. Học ở trường.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "N도 / 만 / 까지 / 부터",
+            "rule": "Cũng / chỉ / đến / từ.",
+            "ko": "저도 아침부터 공부해요.",
+            "vi": "Tôi cũng học từ sáng.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "N보다 / N처럼",
+            "rule": "So sánh hơn / giống như.",
+            "ko": "오늘은 어제보다 따뜻해요.",
+            "vi": "Hôm nay ấm hơn hôm qua.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Điền trợ từ: 도서관___ 책을 읽어요.",
+            "answer": "에서",
+            "note": "Nơi hành động diễn ra.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "particles-1"
+          },
+          {
+            "level": 1,
+            "prompt": "Điền trợ từ: 오후 세 시___ 만나요.",
+            "answer": "에",
+            "note": "Thời điểm.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "particles-2"
+          },
+          {
+            "level": 2,
+            "prompt": "Dịch: Hôm nay lạnh hơn hôm qua.",
+            "answer": "오늘은 어제보다 추워요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "particles-3"
+          }
+        ]
+      },
+      {
+        "id": "tense",
+        "ko": "시제와 상",
+        "vi": "Thì, thể & phủ định",
+        "intro": "Phân biệt thời điểm, sự tiếp diễn, trải nghiệm và ý định; chú ý dạng bất quy tắc khi chia.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "-아/어요",
+            "rule": "Hiện tại hoặc sự thật trong lời nói lịch sự.",
+            "ko": "매일 걸어요.",
+            "vi": "Tôi đi bộ mỗi ngày.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "-았/었어요",
+            "rule": "Hành động hoặc trạng thái đã xảy ra.",
+            "ko": "어제 쉬었어요.",
+            "vi": "Hôm qua tôi nghỉ.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "-(으)ㄹ 거예요",
+            "rule": "Dự định hoặc dự đoán.",
+            "ko": "내일 갈 거예요.",
+            "vi": "Ngày mai tôi sẽ đi.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "-고 있다",
+            "rule": "Hành động đang diễn ra; một số động từ chỉ trạng thái.",
+            "ko": "지금 책을 읽고 있어요.",
+            "vi": "Đang đọc sách.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-아/어 본 적이 있다",
+            "rule": "Có trải nghiệm từng làm.",
+            "ko": "제주도에 가 본 적이 있어요.",
+            "vi": "Từng đến Jeju.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "안 / -지 않다; 못 / -지 못하다",
+            "rule": "Phủ định thông thường / không thể làm.",
+            "ko": "오늘은 못 가요.",
+            "vi": "Hôm nay tôi không thể đi.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Chia 먹다 ở quá khứ lịch sự.",
+            "answer": "먹었어요",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "tense-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Dịch: Tôi từng ăn món này.",
+            "answer": "이 음식을 먹어 본 적이 있어요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "tense-2"
+          }
+        ]
+      },
+      {
+        "id": "honorific",
+        "ko": "높임말과 문체",
+        "vi": "Kính ngữ & văn phong",
+        "intro": "Phân biệt tôn kính chủ thể với mức lịch sự hướng đến người nghe; dùng nhất quán theo tình huống.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "해요체 / 합쇼체",
+            "rule": "Lịch sự thường dùng / trang trọng.",
+            "ko": "감사해요. 감사합니다.",
+            "vi": "Cảm ơn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "-(으)시-",
+            "rule": "Tôn kính chủ thể.",
+            "ko": "선생님이 오세요.",
+            "vi": "Thầy/cô đến.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "계시다 / 드시다",
+            "rule": "Từ kính ngữ thay thế 있다 / 먹다 trong ngữ cảnh thích hợp.",
+            "ko": "할머니께서 집에 계세요.",
+            "vi": "Bà đang ở nhà.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-아/어 주시겠어요?",
+            "rule": "Nhờ vả lịch sự.",
+            "ko": "문을 닫아 주시겠어요?",
+            "vi": "Anh/chị đóng cửa giúp được không?",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-아/어 주시면 감사하겠습니다",
+            "rule": "Yêu cầu trang trọng.",
+            "ko": "자료를 보내 주시면 감사하겠습니다.",
+            "vi": "Tôi sẽ rất cảm ơn nếu anh/chị gửi tài liệu.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-는다/다",
+            "rule": "Văn viết trung tính, bài nghị luận; không pha đuôi hội thoại tùy tiện.",
+            "ko": "이 문제를 해결할 필요가 있다.",
+            "vi": "Cần giải quyết vấn đề này.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Đổi 오다 sang dạng kính ngữ lịch sự.",
+            "answer": "오세요",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "honorific-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Viết yêu cầu trang trọng: Xin gửi lịch trình.",
+            "answer": "일정을 보내 주시면 감사하겠습니다.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "honorific-2"
+          }
+        ]
+      },
+      {
+        "id": "cause",
+        "ko": "원인과 결과",
+        "vi": "Nguyên nhân & kết quả",
+        "intro": "Chọn cấu trúc theo quan hệ lý do, sắc thái, hệ quả và văn phong.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "-아/어서",
+            "rule": "Lý do hoặc trình tự; trong mẫu lý do sơ cấp, tránh dùng trực tiếp với mệnh lệnh/đề nghị.",
+            "ko": "비가 와서 집에 있었어요.",
+            "vi": "Vì mưa nên ở nhà.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "-(으)니까",
+            "rule": "Lý do làm căn cứ cho nhận định hoặc lời khuyên.",
+            "ko": "비가 오니까 우산을 가져가세요.",
+            "vi": "Vì mưa nên hãy mang ô.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-기 때문에",
+            "rule": "Nêu lý do rõ ràng, trung tính.",
+            "ko": "일이 많기 때문에 늦게 끝나요.",
+            "vi": "Vì nhiều việc nên kết thúc muộn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-느라고",
+            "rule": "Một hành động chiếm thời gian/sự chú ý dẫn tới kết quả thường bất lợi.",
+            "ko": "공부하느라고 잠을 못 잤어요.",
+            "vi": "Mải học nên không ngủ được.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-는 바람에",
+            "rule": "Sự việc bất ngờ, thường dẫn tới kết quả bất lợi.",
+            "ko": "버스가 늦게 오는 바람에 지각했어요.",
+            "vi": "Vì xe buýt đến muộn nên tôi đi trễ.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-(으)므로",
+            "rule": "Lý do trong văn phong trang trọng.",
+            "ko": "위험하므로 들어가지 마십시오.",
+            "vi": "Vì nguy hiểm nên không được vào.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Điền: 비가 오___ 우산을 가져가세요.",
+            "answer": "니까",
+            "note": "-으니까/니까 phù hợp với lời khuyên.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "cause-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Mải làm việc nên không nghe điện thoại. Dùng -느라고.",
+            "answer": "일하느라고 전화를 못 받았어요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "cause-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Chọn mẫu chỉ hệ quả bất lợi do sự cố bất ngờ.",
+            "answer": "-는 바람에",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "cause-3"
+          }
+        ]
+      },
+      {
+        "id": "connection",
+        "ko": "연결 표현",
+        "vi": "Điều kiện, mục đích & liên kết",
+        "intro": "Nối ý bằng quan hệ logic rõ ràng; chú ý loại từ và dạng gốc của mỗi cấu trúc.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "-(으)면",
+            "rule": "Điều kiện.",
+            "ko": "시간이 있으면 만나요.",
+            "vi": "Nếu có thời gian thì gặp nhé.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "-고 / -지만",
+            "rule": "Liệt kê / tương phản.",
+            "ko": "작지만 편해요.",
+            "vi": "Nhỏ nhưng tiện.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-기 위해(서)",
+            "rule": "Mục đích.",
+            "ko": "한국에서 일하기 위해 한국어를 배워요.",
+            "vi": "Học tiếng Hàn để làm việc tại Hàn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-(으)면서",
+            "rule": "Hai hành động đồng thời, thường cùng chủ thể.",
+            "ko": "음악을 들으면서 운동해요.",
+            "vi": "Tập thể dục trong khi nghe nhạc.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-더라도",
+            "rule": "Nhượng bộ, dù điều kiện xảy ra vẫn giữ kết luận.",
+            "ko": "시간이 걸리더라도 끝까지 하겠습니다.",
+            "vi": "Dù mất thời gian tôi vẫn làm đến cùng.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-기는 하지만",
+            "rule": "Thừa nhận một khía cạnh rồi đưa ý đối lập.",
+            "ko": "편리하기는 하지만 비용이 높아요.",
+            "vi": "Tiện thì tiện nhưng chi phí cao.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Dịch: Nếu rảnh thì gọi cho tôi.",
+            "answer": "시간이 있으면 전화해 주세요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "connection-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Dịch: Tôi nghe nhạc trong khi nấu ăn.",
+            "answer": "음악을 들으면서 요리해요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "connection-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Thừa nhận tiện lợi nhưng giá cao.",
+            "answer": "편리하기는 하지만 가격이 비싸요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "connection-3"
+          }
+        ]
+      },
+      {
+        "id": "quotation",
+        "ko": "인용과 추측",
+        "vi": "Trích dẫn, suy đoán & ý định",
+        "intro": "Đổi đuôi tùy loại câu gốc; phân biệt thông tin được thuật lại với đánh giá của người nói.",
+        "rows": [
+          {
+            "level": 2,
+            "form": "-ㄴ/는다고 하다; -다고 하다",
+            "rule": "Thuật lại câu trần thuật; động từ hiện tại có ㄴ/는, tính từ dùng 다고.",
+            "ko": "친구가 내일 온다고 했어요.",
+            "vi": "Bạn nói ngày mai sẽ đến.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-(으)라고 하다",
+            "rule": "Thuật lại mệnh lệnh.",
+            "ko": "일찍 오라고 했어요.",
+            "vi": "Đã bảo đến sớm.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-냐고 하다 / -자고 하다",
+            "rule": "Thuật câu hỏi / đề nghị.",
+            "ko": "같이 가자고 했어요.",
+            "vi": "Đã rủ đi cùng.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-(으)ㄹ 것 같다",
+            "rule": "Suy đoán về tương lai.",
+            "ko": "비가 올 것 같아요.",
+            "vi": "Có vẻ trời sẽ mưa.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-(으)ㄹ 수도 있다",
+            "rule": "Nêu khả năng.",
+            "ko": "일정이 바뀔 수도 있습니다.",
+            "vi": "Lịch có thể thay đổi.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-ㄴ/는다고 본다",
+            "rule": "Nêu nhận định có lập trường.",
+            "ko": "장기적으로 도움이 된다고 봅니다.",
+            "vi": "Tôi cho rằng về lâu dài sẽ có ích.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 2,
+            "prompt": "Thuật lại: 친구: 같이 가요 (đề nghị đi cùng).",
+            "answer": "친구가 같이 가자고 했어요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "quotation-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Dịch: Lịch có thể thay đổi.",
+            "answer": "일정이 바뀔 수도 있습니다.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "quotation-2"
+          }
+        ]
+      },
+      {
+        "id": "grammar-compare",
+        "ko": "문법 비교와 연습",
+        "vi": "So sánh & tổng vận dụng",
+        "intro": "Dựa trên chức năng để phân biệt các mẫu gần nghĩa. Danh mục bên dưới nối với toàn bộ nội dung gốc.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "은/는 vs 이/가",
+            "rule": "Đối chiếu/chủ đề so với chủ ngữ hoặc thông tin mới.",
+            "ko": "저는 학생이에요. 누가 학생이에요? 제가 학생이에요.",
+            "vi": "Tôi là sinh viên. Ai là sinh viên? Tôi là sinh viên.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-아/어서 vs -(으)니까",
+            "rule": "Lý do đơn thuần so với căn cứ cho lời khuyên.",
+            "ko": "피곤하니까 좀 쉬세요.",
+            "vi": "Vì mệt nên hãy nghỉ một chút.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "-지만 vs -기는 하지만",
+            "rule": "Đối lập trực tiếp so với thừa nhận một vế trước khi đối lập.",
+            "ko": "비싸기는 하지만 품질이 좋아요.",
+            "vi": "Đắt thì đúng là đắt, nhưng chất lượng tốt.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "반면에 / 따라서",
+            "rule": "Đối chiếu / kết luận từ căn cứ.",
+            "ko": "비용이 높다. 따라서 대안을 검토해야 한다.",
+            "vi": "Chi phí cao. Vì vậy cần xem xét phương án khác.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Điền cấu trúc tương phản: 작___ 좋아요.",
+            "answer": "지만",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "grammar-compare-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Dịch: Nếu cần thì tôi sẽ giúp.",
+            "answer": "필요하면 도와드릴게요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "grammar-compare-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Nối ý bằng 따라서: 시간이 부족하다. ___ 일정을 조정해야 한다.",
+            "answer": "따라서",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "grammar-compare-3"
+          }
+        ]
+      }
+    ],
+    "listening": [
+      {
+        "id": "sound-listen",
+        "ko": "소리 인식",
+        "vi": "Nhận diện âm",
+        "intro": "Nghe toàn bộ từ trước khi suy đoán; dùng ngữ cảnh để phân biệt chính tả và âm thực tế.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "듣기 1",
+            "rule": "Âm thường/căng/bật hơi: nghe từng mẫu rồi lặp lại.",
+            "ko": "가 까 카",
+            "vi": "Ba âm tiết.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "듣기 2",
+            "rule": "Chú ý biến âm khi nghe từ.",
+            "ko": "국물 학교 같이",
+            "vi": "Nước dùng, trường học, cùng nhau",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Nghe và chép từ.",
+            "answer": "학교",
+            "note": "Chính tả 학교, âm [학꾜].",
+            "audio": "학교",
+            "sourceKo": "",
+            "id": "sound-listen-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Nghe và chép từ chỉ cùng nhau.",
+            "answer": "같이",
+            "note": "[가치].",
+            "audio": "같이",
+            "sourceKo": "",
+            "id": "sound-listen-2"
+          }
+        ]
+      },
+      {
+        "id": "key-info",
+        "ko": "핵심 정보",
+        "vi": "Nghe thông tin chính",
+        "intro": "Trước khi nghe, đọc câu hỏi: ai, ở đâu, lúc nào, bao nhiêu, làm gì. Ghi ngắn thay vì dịch toàn bộ.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "시간 / 가격",
+            "rule": "Tập trung số, đơn vị và thời điểm.",
+            "ko": "세 시에 만나요.",
+            "vi": "Gặp lúc ba giờ.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "변경",
+            "rule": "Chú ý thông tin cũ và thông tin mới.",
+            "ko": "회의가 금요일로 바뀌었어요.",
+            "vi": "Cuộc họp đổi sang thứ Sáu.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "조건",
+            "rule": "Phân biệt điều kiện và kết quả.",
+            "ko": "신청은 오늘까지 가능하지만 결제는 내일까지 해야 합니다.",
+            "vi": "Đăng ký đến hôm nay nhưng thanh toán trước hết ngày mai.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Mấy giờ gặp?",
+            "answer": "3 giờ.",
+            "note": "Nghe 세 시.",
+            "audio": "세 시에 만나요.",
+            "sourceKo": "",
+            "id": "key-info-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Cuộc họp đổi sang ngày nào?",
+            "answer": "Thứ Sáu.",
+            "note": "금요일로 바뀌다.",
+            "audio": "회의가 금요일로 바뀌었어요.",
+            "sourceKo": "",
+            "id": "key-info-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Hạn thanh toán là khi nào?",
+            "answer": "Đến hết ngày mai.",
+            "note": "Không nhầm với hạn đăng ký.",
+            "audio": "신청은 오늘까지 가능하지만 결제는 내일까지 해야 합니다.",
+            "sourceKo": "",
+            "id": "key-info-3"
+          }
+        ]
+      },
+      {
+        "id": "dictation",
+        "ko": "받아쓰기",
+        "vi": "Nghe chép chính tả",
+        "intro": "Nghe 2 lượt: lượt đầu hiểu ý, lượt sau chép câu, đối chiếu dấu cách và đuôi.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "짧은 문장",
+            "rule": "Chép câu ngắn hoàn chỉnh.",
+            "ko": "오늘은 날씨가 좋아요.",
+            "vi": "Hôm nay thời tiết đẹp.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "연결 문장",
+            "rule": "Nghe từ nối và trợ từ.",
+            "ko": "시간이 없어서 택시를 탔어요.",
+            "vi": "Vì không có thời gian nên đi taxi.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "문장 단위",
+            "rule": "Nhớ theo cụm ý, không ghi từng âm rời.",
+            "ko": "결과를 확인한 뒤에 다시 연락드리겠습니다.",
+            "vi": "Tôi sẽ liên hệ lại sau khi xác nhận kết quả.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Chép câu nghe được.",
+            "answer": "오늘은 날씨가 좋아요.",
+            "note": "Đối chiếu trợ từ 은/가.",
+            "audio": "오늘은 날씨가 좋아요.",
+            "sourceKo": "",
+            "id": "dictation-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Chép câu nghe được.",
+            "answer": "시간이 없어서 택시를 탔어요.",
+            "note": "Chú ý 없어서.",
+            "audio": "시간이 없어서 택시를 탔어요.",
+            "sourceKo": "",
+            "id": "dictation-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Chép câu nghe được.",
+            "answer": "결과를 확인한 뒤에 다시 연락드리겠습니다.",
+            "note": "Chú ý 뒤에 và 드리겠습니다.",
+            "audio": "결과를 확인한 뒤에 다시 연락드리겠습니다.",
+            "sourceKo": "",
+            "id": "dictation-3"
+          }
+        ]
+      },
+      {
+        "id": "dialogue-listen",
+        "ko": "대화 이해",
+        "vi": "Nghe hội thoại & mục đích",
+        "intro": "Xác định vai, tình huống, mục đích và hành động tiếp theo. Đừng suy diễn giới tính khi audio chỉ có một giọng.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "주문",
+            "rule": "Nhận diện yêu cầu của khách.",
+            "ko": "따뜻한 차 한 잔 주세요.",
+            "vi": "Cho một tách trà nóng.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "요청",
+            "rule": "Nghe đề nghị thay đổi.",
+            "ko": "예약 시간을 바꿀 수 있을까요?",
+            "vi": "Có thể đổi giờ đặt chỗ không?",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "의도",
+            "rule": "Phân biệt đề xuất, từ chối và xác nhận.",
+            "ko": "검토한 뒤에 답변을 드리겠습니다.",
+            "vi": "Tôi sẽ phản hồi sau khi xem xét.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Khách muốn gì?",
+            "answer": "Một tách trà nóng.",
+            "note": "Lời đáp có thể là 네, 알겠습니다.",
+            "audio": "따뜻한 차 한 잔 주세요. 네, 알겠습니다.",
+            "sourceKo": "",
+            "id": "dialogue-listen-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Người nói muốn thay đổi gì?",
+            "answer": "Giờ đặt chỗ.",
+            "note": "예약 시간.",
+            "audio": "예약 시간을 바꿀 수 있을까요? 네, 오후 네 시는 어떠세요?",
+            "sourceKo": "",
+            "id": "dialogue-listen-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Người nghe nên làm gì tiếp theo?",
+            "answer": "Chờ phản hồi sau khi tài liệu được xem xét.",
+            "note": "Chưa có quyết định cuối cùng.",
+            "audio": "자료를 보내 주셔서 감사합니다. 검토한 뒤에 답변을 드리겠습니다.",
+            "sourceKo": "",
+            "id": "dialogue-listen-3"
+          }
+        ]
+      },
+      {
+        "id": "inference-listen",
+        "ko": "내용과 추론",
+        "vi": "Ý chính, thái độ & suy luận",
+        "intro": "Nghe tín hiệu chuyển ý và kết luận; đáp án phải có căn cứ, không chỉ lặp một từ xuất hiện trong bài.",
+        "rows": [
+          {
+            "level": 2,
+            "form": "중심 내용",
+            "rule": "Tìm thông điệp chính.",
+            "ko": "편리하지만 가격이 비싸요.",
+            "vi": "Tiện nhưng đắt.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "태도",
+            "rule": "Chú ý sự dè dặt, đồng tình một phần.",
+            "ko": "필요성은 인정하지만 방법은 다시 검토해야 합니다.",
+            "vi": "Thừa nhận sự cần thiết, nhưng cần xem lại phương pháp.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "추론",
+            "rule": "Phân biệt điều nói trực tiếp và điều suy ra hợp lý.",
+            "ko": "지금은 신청자가 많아서 다음 달에 자리가 날 것 같습니다.",
+            "vi": "Hiện có nhiều người đăng ký nên có lẽ tháng sau mới có chỗ.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 2,
+            "prompt": "Người nói đánh giá thế nào?",
+            "answer": "Có ưu điểm tiện lợi nhưng giá cao.",
+            "note": "Có cả tích cực và hạn chế.",
+            "audio": "편리하지만 가격이 비싸요.",
+            "sourceKo": "",
+            "id": "inference-listen-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Người nói có phản đối hoàn toàn không?",
+            "answer": "Không. Họ thừa nhận sự cần thiết nhưng muốn xem lại phương pháp.",
+            "note": "Chú ý 인정하지만.",
+            "audio": "필요성은 인정하지만 방법은 다시 검토해야 합니다.",
+            "sourceKo": "",
+            "id": "inference-listen-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Có thể đăng ký chỗ ngay hay nên chờ?",
+            "answer": "Có khả năng phải chờ đến tháng sau; chưa được bảo đảm.",
+            "note": "것 같습니다 là suy đoán.",
+            "audio": "지금은 신청자가 많아서 다음 달에 자리가 날 것 같습니다.",
+            "sourceKo": "",
+            "id": "inference-listen-3"
+          }
+        ]
+      },
+      {
+        "id": "listen-test",
+        "ko": "듣기 테스트",
+        "vi": "Tổng kiểm tra nghe",
+        "intro": "Nghe trước khi mở lời giải; bộ câu hỏi ngắn do dự án biên soạn, không phải đề TOPIK chính thức.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "1차",
+            "rule": "Nghe lần đầu để hiểu tình huống.",
+            "ko": "잘 듣고 생각해 보세요.",
+            "vi": "Hãy nghe kỹ rồi suy nghĩ.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 0,
+            "form": "2차",
+            "rule": "Nghe lại để tìm căn cứ.",
+            "ko": "중요한 표현을 확인하세요.",
+            "vi": "Hãy kiểm tra cách diễn đạt quan trọng.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Giá một chiếc là bao nhiêu?",
+            "answer": "3.000 won.",
+            "note": "한 개 chỉ một chiếc.",
+            "audio": "한 개에 삼천 원입니다.",
+            "sourceKo": "",
+            "options": [
+              "2.000 won",
+              "3.000 won",
+              "5.000 won"
+            ],
+            "correct": 1,
+            "id": "listen-test-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Lý do đổi lịch?",
+            "answer": "Vì có việc đột xuất.",
+            "note": "갑자기 일이 생기다.",
+            "audio": "갑자기 일이 생겨서 약속을 내일로 미뤘어요.",
+            "sourceKo": "",
+            "options": [
+              "Bị ốm",
+              "Có việc đột xuất",
+              "Quên hẹn"
+            ],
+            "correct": 1,
+            "id": "listen-test-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Thông báo yêu cầu người dùng làm gì?",
+            "answer": "Kiểm tra thông tin trước khi xác nhận.",
+            "note": "확인한 후에.",
+            "audio": "입력한 정보를 확인한 후에 신청을 완료해 주시기 바랍니다.",
+            "sourceKo": "",
+            "options": [
+              "Nộp ngay",
+              "Hủy đăng ký",
+              "Kiểm tra rồi hoàn tất đăng ký"
+            ],
+            "correct": 2,
+            "id": "listen-test-3"
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "id": "sentence",
+        "ko": "문장 분석",
+        "vi": "Phân tích câu",
+        "intro": "Tìm vị ngữ cuối câu, trợ từ, thành phần bổ nghĩa và quan hệ giữa các vế.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "S–O–V",
+            "rule": "Chủ ngữ, tân ngữ, vị ngữ.",
+            "ko": "친구가 책을 읽어요.",
+            "vi": "Bạn đọc sách.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "관형절",
+            "rule": "Mệnh đề bổ nghĩa đứng trước danh từ.",
+            "ko": "어제 만난 사람이 친구예요.",
+            "vi": "Người gặp hôm qua là bạn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "명사화",
+            "rule": "Nhận diện cụm được danh từ hóa.",
+            "ko": "정보를 확인하는 것이 중요하다.",
+            "vi": "Việc kiểm tra thông tin là quan trọng.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Trong câu sau, từ nào là tân ngữ?",
+            "answer": "책을 (danh từ 책).",
+            "note": "",
+            "audio": "",
+            "sourceKo": "친구가 책을 읽어요.",
+            "id": "sentence-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Cụm nào bổ nghĩa 사람?",
+            "answer": "어제 만난",
+            "note": "",
+            "audio": "",
+            "sourceKo": "어제 만난 사람이 친구예요.",
+            "id": "sentence-2"
+          }
+        ]
+      },
+      {
+        "id": "practical-read",
+        "ko": "실용문",
+        "vi": "Văn bản thực tế",
+        "intro": "Xác định người viết, đối tượng, mục đích, thời hạn và điều kiện.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "안내문",
+            "rule": "Tìm giờ mở cửa hoặc địa điểm.",
+            "ko": "월요일은 휴무입니다.",
+            "vi": "Thứ Hai nghỉ.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "문자 / 이메일",
+            "rule": "Tìm yêu cầu và thời điểm phản hồi.",
+            "ko": "내일까지 답변 부탁드립니다.",
+            "vi": "Xin phản hồi trước hết ngày mai.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "신청 안내",
+            "rule": "Tìm thứ tự và giấy tờ.",
+            "ko": "신분증을 지참하셔야 합니다.",
+            "vi": "Cần mang giấy tờ tùy thân.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Ngày nào không mở cửa?",
+            "answer": "Thứ Hai.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "월요일은 휴무입니다. 화요일부터 일요일까지 오전 열 시에 문을 엽니다.",
+            "id": "practical-read-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Người nhận cần làm gì?",
+            "answer": "Phản hồi trước hết ngày mai.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "일정 변경이 가능한지 내일까지 답변 부탁드립니다.",
+            "id": "practical-read-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Cần mang gì khi tham gia buổi đầu?",
+            "answer": "Giấy tờ tùy thân.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "신청이 완료되었습니다. 첫 수업에 참석할 때에는 신분증을 지참하셔야 합니다.",
+            "id": "practical-read-3"
+          }
+        ]
+      },
+      {
+        "id": "context",
+        "ko": "문맥 이해",
+        "vi": "Hiểu ngữ cảnh & tham chiếu",
+        "intro": "Đoán nghĩa từ quan hệ với các câu xung quanh, tìm đối tượng mà 이/그/저 hoặc 이러한 chỉ tới.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "지시어",
+            "rule": "Đại từ chỉ định nối thông tin.",
+            "ko": "이 책은 재미있어요.",
+            "vi": "Cuốn sách này thú vị.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "그 결과",
+            "rule": "Cụm chỉ kết quả nhắc lại hành động trước.",
+            "ko": "매일 운동했다. 그 결과 건강이 좋아졌다.",
+            "vi": "Tập hằng ngày. Kết quả là sức khỏe tốt hơn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "이러한 변화",
+            "rule": "Tìm chính xác hiện tượng được nhắc tới.",
+            "ko": "온라인 수업이 늘었다. 이러한 변화는 새로운 과제를 만든다.",
+            "vi": "Lớp trực tuyến tăng. Thay đổi này tạo vấn đề mới.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 2,
+            "prompt": "그 결과 chỉ kết quả của hành động nào?",
+            "answer": "Tập thể dục hằng ngày.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "매일 운동했다. 그 결과 건강이 좋아졌다.",
+            "id": "context-1"
+          },
+          {
+            "level": 3,
+            "prompt": "이러한 변화 là thay đổi gì?",
+            "answer": "Số lượng lớp học trực tuyến tăng.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "온라인 수업이 늘었다. 이러한 변화는 새로운 과제를 만든다.",
+            "id": "context-2"
+          }
+        ]
+      },
+      {
+        "id": "structure",
+        "ko": "글의 구조",
+        "vi": "Cấu trúc đoạn văn",
+        "intro": "Tìm câu chủ đề, căn cứ/ví dụ, phần đối chiếu và kết luận. Không phải mọi đoạn đều có cùng trật tự.",
+        "rows": [
+          {
+            "level": 2,
+            "form": "첫째 / 둘째",
+            "rule": "Liệt kê luận điểm.",
+            "ko": "첫째, 시간이 절약된다.",
+            "vi": "Thứ nhất, tiết kiệm thời gian.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "반면에",
+            "rule": "Chuyển sang khía cạnh đối lập.",
+            "ko": "반면에 비용이 증가할 수 있다.",
+            "vi": "Mặt khác, chi phí có thể tăng.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "따라서",
+            "rule": "Rút ra kết luận.",
+            "ko": "따라서 신중한 검토가 필요하다.",
+            "vi": "Vì vậy cần xem xét thận trọng.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 2,
+            "prompt": "Từ nối mở luận điểm thứ hai là gì?",
+            "answer": "둘째",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "structure-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Chọn từ nối kết luận: 비용이 높다. ___ 대안을 검토해야 한다.",
+            "answer": "따라서",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "structure-2"
+          }
+        ]
+      },
+      {
+        "id": "reading-strategy",
+        "ko": "독해 전략",
+        "vi": "Chiến lược đọc & suy luận",
+        "intro": "Đọc câu hỏi, tìm căn cứ, loại phương án quá rộng/quá hẹp hoặc trái văn bản.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "중심 생각",
+            "rule": "Tìm thông tin nổi bật lặp lại.",
+            "ko": "운동은 건강에 좋다.",
+            "vi": "Vận động tốt cho sức khỏe.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "빈칸",
+            "rule": "Chọn cụm khớp nghĩa và ngữ pháp.",
+            "ko": "비가 와서 밖에 나가지 않았다.",
+            "vi": "Vì mưa nên không ra ngoài.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "순서와 추론",
+            "rule": "Sắp xếp theo từ nối và quan hệ đề cập trước/sau.",
+            "ko": "문제가 생겼다. 그래서 해결책을 찾았다.",
+            "vi": "Có vấn đề, vì vậy đã tìm giải pháp.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Câu sau nói về lợi ích gì?",
+            "answer": "Sức khỏe.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "운동은 건강에 좋다.",
+            "id": "reading-strategy-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Điền từ nối nguyên nhân: 비가 ___ 밖에 나가지 않았다.",
+            "answer": "와서",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "reading-strategy-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Sắp xếp: A 해결책을 찾았다. B 문제가 생겼다. C 그래서 여러 방법을 검토했다.",
+            "answer": "B → C → A",
+            "note": "Quan hệ vấn đề → xem xét → tìm giải pháp.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "reading-strategy-3"
+          }
+        ]
+      },
+      {
+        "id": "read-test",
+        "ko": "읽기 테스트",
+        "vi": "Bài đọc tổng hợp",
+        "intro": "Đọc toàn văn, trả lời bằng căn cứ. Các bài là văn bản luyện tập mới, không phải đề thi chuẩn hóa.",
+        "rows": [
+          {
+            "level": 0,
+            "form": "읽고 찾기",
+            "rule": "Xác định câu chủ đề và từ khóa.",
+            "ko": "근거를 찾아보세요.",
+            "vi": "Hãy tìm căn cứ.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Người viết định làm gì cuối tuần?",
+            "answer": "Đi công viên với bạn.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "이번 주말에는 친구와 공원에 갈 거예요. 날씨가 좋으면 사진도 찍을 거예요.",
+            "options": [
+              "Đi công viên",
+              "Đi làm",
+              "Ở nhà"
+            ],
+            "correct": 0,
+            "id": "read-test-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Tại sao thư viện mở thêm buổi tối?",
+            "answer": "Để người đi làm có thể sử dụng.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "도서관은 직장인도 이용할 수 있도록 저녁까지 운영 시간을 연장했다.",
+            "options": [
+              "Giảm chi phí",
+              "Phục vụ người đi làm",
+              "Đóng cửa sớm"
+            ],
+            "correct": 1,
+            "id": "read-test-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Tác giả đề xuất cách tiếp cận nào?",
+            "answer": "Kết hợp tiện ích trực tuyến với hỗ trợ trực tiếp.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "온라인 서비스는 시간을 절약해 준다. 그러나 디지털 기기에 익숙하지 않은 사람은 이용하기 어렵다. 따라서 온라인 서비스를 확대하면서도 대면 지원을 유지할 필요가 있다.",
+            "options": [
+              "Chỉ cung cấp trực tuyến",
+              "Dừng mọi dịch vụ trực tuyến",
+              "Kết hợp trực tuyến và hỗ trợ trực tiếp"
+            ],
+            "correct": 2,
+            "id": "read-test-3"
+          }
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "id": "essentials",
+        "ko": "기본 표현",
+        "vi": "Giao tiếp thiết yếu",
+        "intro": "Dùng cụm hoàn chỉnh theo chức năng, chú ý mức lịch sự.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "인사",
+            "rule": "Chào hỏi.",
+            "ko": "안녕하세요. 만나서 반가워요.",
+            "vi": "Xin chào. Rất vui được gặp.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "부탁",
+            "rule": "Nhờ vả.",
+            "ko": "조금만 도와주세요.",
+            "vi": "Xin giúp tôi một chút.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "사과와 설명",
+            "rule": "Xin lỗi và giải thích.",
+            "ko": "늦어서 죄송해요. 길이 많이 막혔어요.",
+            "vi": "Xin lỗi vì đến muộn. Đường rất tắc.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "정중한 요청",
+            "rule": "Đề nghị trang trọng.",
+            "ko": "확인해 주시면 감사하겠습니다.",
+            "vi": "Xin kiểm tra giúp, tôi rất cảm ơn.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Nói lời xin giúp đỡ.",
+            "answer": "조금만 도와주세요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "essentials-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Xin lỗi vì đến muộn và giải thích lý do.",
+            "answer": "늦어서 죄송해요. 길이 많이 막혔어요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "essentials-2"
+          }
+        ]
+      },
+      {
+        "id": "situations",
+        "ko": "상황별 표현",
+        "vi": "Giao tiếp tình huống",
+        "intro": "Ghi nhớ khung mở lời → yêu cầu → xác nhận → kết thúc.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "식당",
+            "rule": "Gọi món.",
+            "ko": "이거 하나 주세요.",
+            "vi": "Cho tôi một phần này.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "교통",
+            "rule": "Hỏi đường.",
+            "ko": "시청에 어떻게 가요?",
+            "vi": "Đi đến tòa thị chính thế nào?",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "예약 변경",
+            "rule": "Đổi đặt chỗ.",
+            "ko": "예약 시간을 변경하고 싶어요.",
+            "vi": "Tôi muốn đổi giờ đặt chỗ.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "업무 협의",
+            "rule": "Thảo luận công việc.",
+            "ko": "가능한 일정을 먼저 확인해 보겠습니다.",
+            "vi": "Tôi sẽ kiểm tra lịch có thể sắp xếp trước.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Hỏi giá một món đồ.",
+            "answer": "이거 얼마예요?",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "situations-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Đề nghị đổi giờ đặt chỗ.",
+            "answer": "예약 시간을 바꿀 수 있을까요?",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "situations-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Đề nghị người đối thoại xác nhận lịch khả thi.",
+            "answer": "가능한 일정을 확인해 주시겠어요?",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "situations-3"
+          }
+        ]
+      },
+      {
+        "id": "qa-speaking",
+        "ko": "질문과 대답",
+        "vi": "Phản xạ hỏi đáp",
+        "intro": "Nghe câu hỏi, trả lời trong 5–15 giây. Mẫu chỉ là một cách trả lời.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "정보 질문",
+            "rule": "Hỏi thông tin.",
+            "ko": "어디에 살아요?",
+            "vi": "Bạn sống ở đâu?",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "경험 질문",
+            "rule": "Hỏi trải nghiệm.",
+            "ko": "한국에 가 본 적이 있어요?",
+            "vi": "Bạn từng đến Hàn Quốc chưa?",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "의견 질문",
+            "rule": "Hỏi quan điểm.",
+            "ko": "어떤 방법이 더 효과적이라고 생각하세요?",
+            "vi": "Bạn nghĩ cách nào hiệu quả hơn?",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Trả lời thành tiếng câu hỏi.",
+            "answer": "베트남에 살아요.",
+            "note": "Trả lời theo thông tin thật.",
+            "audio": "어디에 살아요?",
+            "sourceKo": "",
+            "id": "qa-speaking-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Trả lời và bổ sung một chi tiết.",
+            "answer": "네, 작년에 서울에 다녀왔어요.",
+            "note": "Nếu chưa đi: 아니요, 아직 못 가 봤어요.",
+            "audio": "한국에 가 본 적이 있어요?",
+            "sourceKo": "",
+            "id": "qa-speaking-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Nêu một lựa chọn và lý do.",
+            "answer": "저는 온라인 학습이 더 효과적이라고 생각해요. 시간을 절약할 수 있기 때문이에요.",
+            "note": "Đây là ví dụ, tự chọn ý.",
+            "audio": "어떤 방법이 더 효과적이라고 생각하세요?",
+            "sourceKo": "",
+            "id": "qa-speaking-3"
+          }
+        ]
+      },
+      {
+        "id": "shadow",
+        "ko": "따라 말하기",
+        "vi": "Shadowing & nhịp nói",
+        "intro": "Nghe, chia cụm ý, nhắc lại với khoảng nghỉ rồi nói lại tự nhiên.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "짧은 표현",
+            "rule": "Câu ngắn.",
+            "ko": "오늘 뭐 할 거예요? 같이 점심 먹어요.",
+            "vi": "Hôm nay làm gì? Ăn trưa cùng nhé.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "연결 표현",
+            "rule": "Câu có điều kiện.",
+            "ko": "시간이 있으면 같이 산책해요.",
+            "vi": "Nếu có thời gian thì đi dạo cùng nhé.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "의견 표현",
+            "rule": "Câu nhiều mệnh đề.",
+            "ko": "장점도 있지만 현실적인 제약도 고려해야 합니다.",
+            "vi": "Có ưu điểm nhưng cần cân nhắc hạn chế thực tế.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Shadowing: lặp lại sau khi nghe.",
+            "answer": "오늘 뭐 할 거예요? 같이 점심 먹어요.",
+            "note": "Nghe tốc độ chậm trước.",
+            "audio": "오늘 뭐 할 거예요? 같이 점심 먹어요.",
+            "sourceKo": "",
+            "id": "shadow-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Shadowing: chia thành hai cụm ý.",
+            "answer": "장점도 있지만 / 현실적인 제약도 고려해야 합니다.",
+            "note": "Sau đó nói liền mạch.",
+            "audio": "장점도 있지만 현실적인 제약도 고려해야 합니다.",
+            "sourceKo": "",
+            "id": "shadow-2"
+          }
+        ]
+      },
+      {
+        "id": "opinions",
+        "ko": "의견 말하기",
+        "vi": "Kể chuyện & trình bày quan điểm",
+        "intro": "Khung nói: kết luận ngắn → lý do → ví dụ → kết luận/đề xuất. Điều chỉnh độ dài theo trình độ.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "제 생각에는",
+            "rule": "Nêu ý kiến đơn giản.",
+            "ko": "제 생각에는 좋은 것 같아요.",
+            "vi": "Theo tôi có vẻ tốt.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "-다고 생각하다",
+            "rule": "Nêu lập trường có lý do.",
+            "ko": "이 방법이 더 편리하다고 생각해요.",
+            "vi": "Tôi nghĩ cách này tiện hơn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "인정하지만",
+            "rule": "Thừa nhận một vế rồi phản biện.",
+            "ko": "장점이 있다는 점은 인정하지만 비용도 고려해야 한다고 봅니다.",
+            "vi": "Tôi thừa nhận có ưu điểm nhưng cho rằng cũng cần cân nhắc chi phí.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Nói 3 câu về sở thích của bạn.",
+            "answer": "저는 음악을 좋아해요. 매일 음악을 들어요. 기분이 좋아져요.",
+            "note": "Mẫu minh họa; dùng trải nghiệm thật.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "opinions-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Nói 45–60 giây về lợi ích học ngoại ngữ.",
+            "answer": "Mở ý, hai lý do, ví dụ thực tế, kết luận.",
+            "note": "Tự đánh giá: đủ ý và nói liền mạch.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "opinions-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Nói 90 giây: dịch vụ trực tuyến có nên thay hoàn toàn dịch vụ trực tiếp?",
+            "answer": "Nêu lập trường, lợi ích, hạn chế và giải pháp.",
+            "note": "Không yêu cầu đúng một đáp án.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "opinions-3"
+          }
+        ]
+      },
+      {
+        "id": "roleplay",
+        "ko": "실전 대화",
+        "vi": "Roleplay & ghi âm",
+        "intro": "Nghe cả hội thoại rồi đóng vai A hoặc B. Tự đánh giá độ rõ, nhịp, từ vựng và mục tiêu giao tiếp.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "식당",
+            "rule": "Mở lời và gọi món.",
+            "ko": "주문할게요.",
+            "vi": "Tôi muốn gọi món.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "변경 요청",
+            "rule": "Giải thích và xác nhận phương án.",
+            "ko": "다른 시간은 가능할까요?",
+            "vi": "Có giờ khác được không?",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "협의",
+            "rule": "Thương lượng và chốt bước tiếp.",
+            "ko": "조건을 다시 검토해 보면 어떨까요?",
+            "vi": "Thử xem lại điều kiện thì sao?",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [],
+        "dialogs": [
+          {
+            "level": 1,
+            "title": "식당 · Nhà hàng",
+            "lines": [
+              [
+                "A",
+                "어서 오세요. 주문하시겠어요?",
+                "Xin chào. Quý khách gọi món chưa?"
+              ],
+              [
+                "B",
+                "비빔밥 하나 주세요.",
+                "Cho tôi một bibimbap."
+              ],
+              [
+                "A",
+                "음료도 필요하세요?",
+                "Có cần đồ uống không?"
+              ],
+              [
+                "B",
+                "물 주세요. 감사합니다.",
+                "Cho tôi nước. Cảm ơn."
+              ]
+            ]
+          },
+          {
+            "level": 2,
+            "title": "예약 변경 · Đổi lịch",
+            "lines": [
+              [
+                "A",
+                "예약 시간을 바꾸고 싶어요.",
+                "Tôi muốn đổi giờ đặt chỗ."
+              ],
+              [
+                "B",
+                "오후 네 시는 어떠세요?",
+                "Bốn giờ chiều thì sao?"
+              ],
+              [
+                "A",
+                "네, 그 시간으로 부탁드려요.",
+                "Vâng, xin đổi sang giờ đó."
+              ],
+              [
+                "B",
+                "변경해 드리겠습니다.",
+                "Tôi sẽ đổi giúp."
+              ]
+            ]
+          },
+          {
+            "level": 3,
+            "title": "업무 협의 · Thảo luận",
+            "lines": [
+              [
+                "A",
+                "현재 일정으로 진행하기는 어려울 것 같습니다.",
+                "Có vẻ khó thực hiện theo lịch hiện tại."
+              ],
+              [
+                "B",
+                "그렇다면 어떤 대안이 가능할까요?",
+                "Vậy có phương án nào khả thi?"
+              ],
+              [
+                "A",
+                "일정을 이틀 연장하는 방안을 제안합니다.",
+                "Tôi đề xuất kéo dài lịch thêm hai ngày."
+              ],
+              [
+                "B",
+                "검토한 뒤에 답변드리겠습니다.",
+                "Tôi sẽ phản hồi sau khi xem xét."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "writing": [
+      {
+        "id": "sentence-writing",
+        "ko": "문장 구성",
+        "vi": "Cấu tạo câu & mở rộng",
+        "intro": "Bắt đầu từ vị ngữ và thành phần bắt buộc; thêm thời gian, nơi chốn, bổ nghĩa.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "N이/가 + V/A",
+            "rule": "Câu cơ bản.",
+            "ko": "비가 와요.",
+            "vi": "Trời mưa.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 1,
+            "form": "N을/를 + V",
+            "rule": "Tân ngữ và động từ.",
+            "ko": "책을 읽어요.",
+            "vi": "Đọc sách.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "관형절",
+            "rule": "Mệnh đề đứng trước danh từ.",
+            "ko": "제가 어제 산 책이에요.",
+            "vi": "Là cuốn sách tôi mua hôm qua.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "명사화",
+            "rule": "Danh từ hóa để viết lập luận.",
+            "ko": "정보를 정확히 전달하는 것이 중요하다.",
+            "vi": "Việc truyền đạt thông tin chính xác là quan trọng.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Sắp xếp: 읽어요 / 책을 / 친구가",
+            "answer": "친구가 책을 읽어요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "sentence-writing-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Dịch: Đây là món ăn tôi đã làm hôm qua.",
+            "answer": "이것은 제가 어제 만든 음식이에요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "sentence-writing-2"
+          }
+        ]
+      },
+      {
+        "id": "connect-writing",
+        "ko": "문장 연결",
+        "vi": "Liên kết ý",
+        "intro": "Dùng từ nối theo logic, tránh lặp một mẫu quá nhiều, giữ văn phong nhất quán.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "그리고 / 하지만",
+            "rule": "Bổ sung / đối lập.",
+            "ko": "방이 작아요. 하지만 편해요.",
+            "vi": "Phòng nhỏ nhưng tiện.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "그래서 / 왜냐하면",
+            "rule": "Nêu kết quả / mở lời giải thích.",
+            "ko": "일이 많아요. 그래서 늦게 끝나요.",
+            "vi": "Nhiều việc nên kết thúc muộn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "반면에 / 따라서",
+            "rule": "So sánh hai mặt / kết luận.",
+            "ko": "편리하다. 반면에 비용이 높다.",
+            "vi": "Tiện lợi. Mặt khác chi phí cao.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Nối: 방이 작아요. 편해요.",
+            "answer": "방이 작지만 편해요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "connect-writing-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Viết lại bằng 따라서: 인력이 부족하다. 일정 조정이 필요하다.",
+            "answer": "인력이 부족하다. 따라서 일정 조정이 필요하다.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "connect-writing-2"
+          }
+        ]
+      },
+      {
+        "id": "translation",
+        "ko": "양방향 번역",
+        "vi": "Dịch hai chiều",
+        "intro": "Xác định ý định, vai người nói, thời gian, mức lịch sự. Ưu tiên câu tự nhiên, không dịch từng từ.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "Việt → Hàn",
+            "rule": "Dùng cấu trúc phù hợp tình huống.",
+            "ko": "커피 한 잔 주세요.",
+            "vi": "Cho tôi một tách cà phê.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "Hàn → Việt",
+            "rule": "Giữ ý và sắc thái.",
+            "ko": "시간이 있으면 같이 가요.",
+            "vi": "Nếu có thời gian thì đi cùng nhé.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "Sắc thái",
+            "rule": "Giữ mức trang trọng.",
+            "ko": "자료를 보내 주시면 감사하겠습니다.",
+            "vi": "Tôi rất cảm ơn nếu anh/chị gửi tài liệu.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Dịch Việt → Hàn: Tôi đi làm bằng xe buýt.",
+            "answer": "버스를 타고 출근해요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "translation-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Dịch Hàn → Việt.",
+            "answer": "Tôi từng xem bộ phim này.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "이 영화를 본 적이 있어요.",
+            "answerLanguage": "vi",
+            "id": "translation-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Dịch Việt → Hàn: Chúng ta cần xem xét cả chi phí và hiệu quả.",
+            "answer": "비용과 효과를 모두 고려해야 합니다.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "translation-3"
+          },
+          {
+            "level": 3,
+            "prompt": "Dịch đoạn Hàn → Việt.",
+            "answer": "Dịch vụ trực tuyến tiện lợi. Tuy nhiên, không phải ai cũng có thể sử dụng dễ dàng. Vì vậy cần có phương án hỗ trợ.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "온라인 서비스는 편리하다. 그러나 모든 사람이 쉽게 이용할 수 있는 것은 아니다. 따라서 지원 방안이 필요하다.",
+            "multiline": true,
+            "answerLanguage": "vi",
+            "id": "translation-4"
+          }
+        ]
+      },
+      {
+        "id": "practical-writing",
+        "ko": "실용적인 글쓰기",
+        "vi": "Tin nhắn, email & yêu cầu",
+        "intro": "Nêu bối cảnh, mục đích, thông tin cụ thể và lời kết đúng văn phong.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "문자",
+            "rule": "Tin nhắn ngắn, rõ thời gian.",
+            "ko": "오늘 조금 늦을 것 같아요.",
+            "vi": "Có lẽ hôm nay tôi sẽ đến muộn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "요청",
+            "rule": "Đề nghị và nêu lý do.",
+            "ko": "일정을 바꿀 수 있을까요?",
+            "vi": "Có thể đổi lịch không?",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "이메일",
+            "rule": "Mở lời, lý do, yêu cầu, kết thúc.",
+            "ko": "확인해 주시면 감사하겠습니다.",
+            "vi": "Xin xác nhận giúp.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Nhắn bạn: hôm nay đến muộn 10 phút.",
+            "answer": "오늘 십 분 정도 늦을 것 같아요. 미안해요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "practical-writing-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Viết tin nhắn đổi lịch hẹn sang ngày mai.",
+            "answer": "갑자기 일이 생겨서 오늘 만나기 어려울 것 같아요. 내일로 바꿀 수 있을까요?",
+            "note": "Nêu lý do và đề xuất.",
+            "audio": "",
+            "sourceKo": "",
+            "multiline": true,
+            "id": "practical-writing-2"
+          },
+          {
+            "level": 3,
+            "prompt": "Soạn email xin thêm một ngày để gửi báo cáo.",
+            "answer": "안녕하세요. 보고서 작성에 시간이 조금 더 필요하여 제출 일정을 하루 연장하고자 합니다. 내일까지 보고서를 보내 드리겠습니다. 확인해 주시면 감사하겠습니다.",
+            "note": "Mẫu ngắn; giữ kính ngữ nhất quán.",
+            "audio": "",
+            "sourceKo": "",
+            "multiline": true,
+            "id": "practical-writing-3"
+          }
+        ]
+      },
+      {
+        "id": "essay",
+        "ko": "문단과 논술",
+        "vi": "Viết đoạn, số liệu & nghị luận",
+        "intro": "Khung: chủ đề → luận điểm/căn cứ → ví dụ/đối chiếu → kết luận. Khi mô tả số liệu, không tự suy đoán nguyên nhân.",
+        "rows": [
+          {
+            "level": 2,
+            "form": "문단",
+            "rule": "Một đoạn một ý chính.",
+            "ko": "외국어를 배우면 새로운 문화를 이해할 수 있다.",
+            "vi": "Học ngoại ngữ giúp hiểu văn hóa mới.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "수치",
+            "rule": "Phân biệt % và điểm phần trăm.",
+            "ko": "이용률이 40%에서 50%로 높아졌다.",
+            "vi": "Tỷ lệ sử dụng tăng từ 40% lên 50%, tức 10 điểm phần trăm.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "논술",
+            "rule": "Nêu quan điểm, giải thích, ví dụ, đề xuất.",
+            "ko": "따라서 접근성을 높이기 위한 지원이 필요하다.",
+            "vi": "Vì vậy cần hỗ trợ để nâng khả năng tiếp cận.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 2,
+            "prompt": "Viết đoạn 3–5 câu về một thói quen tốt.",
+            "answer": "매일 조금씩 운동하는 습관이 중요하다. 운동을 하면 건강을 유지할 수 있고 스트레스도 줄일 수 있다. 따라서 꾸준히 운동할 필요가 있다.",
+            "note": "Mẫu ngắn, có ý chính và kết luận.",
+            "audio": "",
+            "sourceKo": "",
+            "multiline": true,
+            "id": "essay-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Mô tả số liệu giả định: 2025 40%, 2026 50%.",
+            "answer": "이용률은 2025년 40%에서 2026년 50%로 높아졌다. 이는 10%포인트 증가한 것이다.",
+            "note": "Không suy đoán nguyên nhân.",
+            "audio": "",
+            "sourceKo": "",
+            "multiline": true,
+            "id": "essay-2"
+          }
+        ]
+      },
+      {
+        "id": "topik-writing",
+        "ko": "TOPIK 쓰기",
+        "vi": "TOPIK II Writing (PBT)",
+        "intro": "Luyện điền câu 51–52, mô tả thông tin 53 và nghị luận 54. Đề và bài mẫu dài có sẵn ở Day 179; bên dưới là bài truy hồi kỹ thuật độc lập, không phải đề đầy đủ.",
+        "rows": [
+          {
+            "level": 3,
+            "form": "51–52번",
+            "rule": "Điền biểu đạt phù hợp ngữ cảnh, ngữ pháp và văn phong.",
+            "ko": "참석 여부를 알려 주시면 감사하겠습니다.",
+            "vi": "Xin cho biết có tham dự hay không.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "53번 · 200–300자",
+            "rule": "Mô tả số liệu và thông tin đã cho, không thêm căn cứ không có.",
+            "ko": "응답자의 비율이 증가했다.",
+            "vi": "Tỷ lệ người trả lời đã tăng.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "54번 · 600–700자",
+            "rule": "Trả lời đủ yêu cầu, lập luận nhất quán, văn phong -다.",
+            "ko": "이 문제를 해결하기 위해서는 여러 가지 노력이 필요하다.",
+            "vi": "Để giải quyết vấn đề cần nhiều nỗ lực.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 3,
+            "prompt": "51번 mini: điền lời nhờ phù hợp: 참석 여부를 ___ 감사하겠습니다.",
+            "answer": "알려 주시면",
+            "note": "Giữ văn phong lịch sự.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "topik-writing-1"
+          },
+          {
+            "level": 3,
+            "prompt": "52번 mini: điền liên từ kết luận: 이용이 어렵다. ___ 지원이 필요하다.",
+            "answer": "따라서",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "topik-writing-2"
+          },
+          {
+            "level": 3,
+            "prompt": "53번 – luyện dàn ý cho số liệu giả định: tỷ lệ dùng xe buýt 35% → 45%, xe cá nhân 50% → 40%, đi bộ/xe đạp 15% → 15%. Viết 200–300 ký tự.",
+            "answer": "Dàn ý: giới thiệu khảo sát giả định; nêu xe buýt tăng 10 điểm %, xe cá nhân giảm 10 điểm %, nhóm còn lại không đổi; kết luận xu hướng. Đối chiếu bài mẫu đủ độ dài ở Day 179.",
+            "note": "Đây là khung tự kiểm, không phải bài mẫu đủ ký tự.",
+            "audio": "",
+            "sourceKo": "",
+            "multiline": true,
+            "range": [
+              200,
+              300
+            ],
+            "id": "topik-writing-3"
+          },
+          {
+            "level": 3,
+            "prompt": "54번 – luyện lập dàn ý và viết 600–700 ký tự: làm thế nào để duy trì thói quen học tập? Nêu khó khăn, giải pháp cá nhân và hỗ trợ xã hội.",
+            "answer": "Dàn ý: nêu tầm quan trọng; giải thích thiếu thời gian/động lực; chia mục tiêu nhỏ và theo dõi tiến độ; tạo môi trường hỗ trợ; kết luận. Tự viết đủ 600–700 ký tự. Xem bài mẫu ở Day 174 hoặc 179.",
+            "note": "Tự đánh giá nội dung, bố cục và sử dụng ngôn ngữ.",
+            "audio": "",
+            "sourceKo": "",
+            "multiline": true,
+            "range": [
+              600,
+              700
+            ],
+            "id": "topik-writing-4"
+          }
+        ],
+        "sources": [
+          174,
+          179
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "daily-family",
+        "ko": "일상과 가족",
+        "vi": "Nền tảng, đời sống & gia đình",
+        "intro": "Kết hợp chào hỏi, giới thiệu, lịch sinh hoạt, gia đình và sinh hoạt thực tế.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "시간과 일상",
+            "rule": "시간, 아침, 학교, 집, 가족.",
+            "ko": "아침 일곱 시에 일어나요.",
+            "vi": "Tôi dậy lúc bảy giờ sáng.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "생활 문제",
+            "rule": "Dùng điều kiện để hỏi thủ tục/giải quyết vấn đề.",
+            "ko": "시간을 바꾸려면 어떻게 해야 해요?",
+            "vi": "Nếu muốn đổi giờ phải làm thế nào?",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Giới thiệu bản thân bằng 3 câu.",
+            "answer": "안녕하세요. 저는 베트남 사람이에요. 한국어를 공부해요.",
+            "note": "Mẫu để tham khảo.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "daily-family-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Nêu một vấn đề trong sinh hoạt và đề nghị giải pháp.",
+            "answer": "시간을 바꿀 수 있을까요?",
+            "note": "Tự thêm bối cảnh.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "daily-family-2"
+          }
+        ]
+      },
+      {
+        "id": "food-shopping",
+        "ko": "쇼핑과 음식",
+        "vi": "Mua sắm & ẩm thực",
+        "intro": "Nói số lượng, sở thích, chất lượng, giá và yêu cầu.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "음식 주문",
+            "rule": "주문, 메뉴, 가격, 포장.",
+            "ko": "이거 포장해 주세요.",
+            "vi": "Xin gói món này mang đi.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "비교",
+            "rule": "Nêu ưu nhược điểm khi mua hàng.",
+            "ko": "이 제품은 저렴하지만 품질이 좋아요.",
+            "vi": "Sản phẩm này rẻ nhưng chất lượng tốt.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "소비",
+            "rule": "Nêu lý do lựa chọn.",
+            "ko": "가격뿐만 아니라 필요성도 고려해야 한다.",
+            "vi": "Cần cân nhắc không chỉ giá mà cả sự cần thiết.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Đóng vai gọi đồ ăn và hỏi giá.",
+            "answer": "비빔밥 하나 주세요. 얼마예요?",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "food-shopping-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Nêu hai tiêu chí mua hàng có trách nhiệm.",
+            "answer": "필요성과 품질을 고려해야 한다.",
+            "note": "Có thể thêm giá, độ bền, môi trường.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "food-shopping-2"
+          }
+        ]
+      },
+      {
+        "id": "travel-culture",
+        "ko": "여행과 문화",
+        "vi": "Du lịch & văn hóa",
+        "intro": "Hỏi đường, đặt lịch, kể trải nghiệm, giao tiếp phù hợp văn hóa.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "교통",
+            "rule": "역, 표, 버스, 환승.",
+            "ko": "어디에서 갈아타요?",
+            "vi": "Đổi tàu ở đâu?",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "경험",
+            "rule": "Kể trải nghiệm bằng -아/어 본 적이 있다.",
+            "ko": "한국 음식을 만들어 본 적이 있어요.",
+            "vi": "Tôi từng thử làm món Hàn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "문화 비교",
+            "rule": "Giải thích khác biệt mà không đánh đồng mọi người.",
+            "ko": "문화마다 표현 방식이 다를 수 있다.",
+            "vi": "Mỗi nền văn hóa có thể có cách diễn đạt khác.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Hỏi đường tới ga gần nhất.",
+            "answer": "가까운 역이 어디에 있어요?",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "travel-culture-1"
+          },
+          {
+            "level": 2,
+            "prompt": "Kể một trải nghiệm văn hóa hoặc du lịch.",
+            "answer": "Mở đầu – trải nghiệm – cảm nhận.",
+            "note": "Tự nói 45 giây.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "travel-culture-2"
+          }
+        ]
+      },
+      {
+        "id": "health-hobby",
+        "ko": "건강과 취미",
+        "vi": "Sức khỏe & sở thích",
+        "intro": "Diễn đạt sở thích, thói quen, sức khỏe và kế hoạch cá nhân.",
+        "rows": [
+          {
+            "level": 1,
+            "form": "운동과 건강",
+            "rule": "건강, 운동, 병원, 휴식.",
+            "ko": "매일 조금씩 운동해요.",
+            "vi": "Tôi tập thể dục một chút mỗi ngày.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "취미",
+            "rule": "Dùng -는 것을 좋아하다.",
+            "ko": "음악을 듣는 것을 좋아해요.",
+            "vi": "Tôi thích nghe nhạc.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "습관",
+            "rule": "Đề xuất giải pháp duy trì thói quen.",
+            "ko": "작은 목표부터 시작하는 것이 효과적이다.",
+            "vi": "Bắt đầu từ mục tiêu nhỏ có hiệu quả.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 1,
+            "prompt": "Nói bạn tập môn gì và tần suất.",
+            "answer": "저는 일주일에 세 번 운동해요.",
+            "note": "Tự thay số và hoạt động.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "health-hobby-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Viết 3 câu đề xuất thói quen khỏe mạnh.",
+            "answer": "충분히 쉬고 규칙적으로 운동하는 것이 좋다.",
+            "note": "Mẫu mở ý.",
+            "audio": "",
+            "sourceKo": "",
+            "multiline": true,
+            "id": "health-hobby-2"
+          }
+        ]
+      },
+      {
+        "id": "relationships-growth",
+        "ko": "관계와 성장",
+        "vi": "Quan hệ & phát triển",
+        "intro": "Nói cảm xúc, mối quan hệ, kế hoạch học tập, sự nghiệp và giao tiếp công việc.",
+        "rows": [
+          {
+            "level": 2,
+            "form": "감정",
+            "rule": "설레다, 속상하다, 긴장하다.",
+            "ko": "새로운 일을 시작해서 설레요.",
+            "vi": "Tôi háo hức vì bắt đầu việc mới.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 2,
+            "form": "관계",
+            "rule": "Sử dụng lời xin lỗi và kính ngữ.",
+            "ko": "늦어서 죄송해요.",
+            "vi": "Xin lỗi vì đến muộn.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "성장",
+            "rule": "Nêu ưu tiên và lựa chọn.",
+            "ko": "목표를 이루려면 꾸준한 노력이 필요하다.",
+            "vi": "Muốn đạt mục tiêu cần nỗ lực đều đặn.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 2,
+            "prompt": "Diễn đạt cảm giác lo lắng trước cuộc họp.",
+            "answer": "회의를 앞두고 긴장돼요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "relationships-growth-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Nói 1 phút về mục tiêu học tập.",
+            "answer": "Mục tiêu – lý do – cách thực hiện – cách theo dõi.",
+            "note": "Tự đánh giá độ rõ.",
+            "audio": "",
+            "sourceKo": "",
+            "id": "relationships-growth-2"
+          }
+        ]
+      },
+      {
+        "id": "society-opinion",
+        "ko": "사회와 의견",
+        "vi": "Xã hội & quan điểm",
+        "intro": "Đọc tin, nhận diện căn cứ, nêu quan điểm có lập luận và mô tả số liệu.",
+        "rows": [
+          {
+            "level": 2,
+            "form": "사회와 환경",
+            "rule": "환경, 문제, 변화, 실천.",
+            "ko": "환경을 보호하기 위해 노력해야 해요.",
+            "vi": "Cần nỗ lực để bảo vệ môi trường.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "근거와 주장",
+            "rule": "Phân biệt thông tin, ý kiến và căn cứ.",
+            "ko": "주장을 뒷받침할 근거가 필요하다.",
+            "vi": "Cần căn cứ hỗ trợ lập luận.",
+            "guide": "",
+            "note": ""
+          },
+          {
+            "level": 3,
+            "form": "논리",
+            "rule": "Thừa nhận, đối chiếu và đề xuất.",
+            "ko": "장점은 인정하지만 부작용도 검토해야 한다.",
+            "vi": "Thừa nhận ưu điểm nhưng phải xem xét tác dụng phụ.",
+            "guide": "",
+            "note": ""
+          }
+        ],
+        "exercises": [
+          {
+            "level": 2,
+            "prompt": "Nêu một hành động cá nhân bảo vệ môi trường.",
+            "answer": "일회용품 사용을 줄일 수 있어요.",
+            "note": "",
+            "audio": "",
+            "sourceKo": "",
+            "id": "society-opinion-1"
+          },
+          {
+            "level": 3,
+            "prompt": "Viết 4–5 câu về ưu và hạn chế công nghệ.",
+            "answer": "기술은 생활을 편리하게 만든다. 그러나 모든 사람이 쉽게 이용할 수 있는 것은 아니다. 따라서 필요한 지원을 제공해야 한다.",
+            "note": "Mẫu lập luận ngắn; bổ sung ví dụ riêng.",
+            "audio": "",
+            "sourceKo": "",
+            "multiline": true,
+            "id": "society-opinion-2"
+          }
+        ]
+      }
+    ]
+  }
+}
