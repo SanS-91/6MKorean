@@ -18,7 +18,7 @@ let saved=JSON.stringify({done:{1:true},notes:{1:"keep"},scores:{1:{correct:9,to
 const storage={getItem:()=>saved,setItem:(k,v)=>{saved=v}};
 let calls=[],fail=false;
 const fetch=async p=>{p=p.split("?")[0];calls.push(p);if(fail&&p==="data/lessons-007-012.json")return {ok:false,status:503};try{const j=JSON.parse(read(p));return {ok:true,json:async()=>j}}catch{return {ok:false,status:404}}};
-const app=new Function("document","window","location","localStorage","fetch",read("assets/app.js").replace(/\ninit\(\);\s*$/,"\nreturn {init,refresh,loadBatch,sectionCount,clean,quizPass,setBatch:i=>skillBatch=i,setMonth:i=>month=i,skillGroups,reviewWords,startReviewSession,reviewSessionStatus,setReview:(m,c,l,p)=>{reviewMonth=m;reviewCycle=c;reviewLimit=l;reviewPool=p},setReviewCalendar:m=>reviewCalendarMonth=m};"))(doc,win,loc,storage,fetch);
+const app=new Function("document","window","location","localStorage","fetch",read("assets/app.js").replace(/\ninit\(\);\s*$/,"\nreturn {init,refresh,loadBatch,sectionCount,clean,quizPass,setBatch:i=>skillBatch=i,setHandbookScope:i=>handbookScope=i,setMonth:i=>month=i,skillGroups,reviewWords,startReviewSession,reviewSessionStatus,setReview:(m,c,l,p)=>{reviewMonth=m;reviewCycle=c;reviewLimit=l;reviewPool=p},setReviewCalendar:m=>reviewCalendarMonth=m};"))(doc,win,loc,storage,fetch);
 await app.init();
 assert.ok(node("#main").innerHTML.includes("오늘의 학습"));
 assert.ok(!calls.some(p=>p.includes("lessons-")));
@@ -31,7 +31,7 @@ loc.hash="#day-007";fail=true;await app.refresh();assert.ok(node("#main").innerH
 loc.hash="#home";await app.refresh();assert.ok(node("#main").innerHTML.includes("오늘의 학습"));
 fail=false;loc.hash="#day-007";await app.refresh();assert.ok(node("#main").innerHTML.includes("lesson-jump"));
 loc.hash="#day-060";await app.refresh();assert.ok(node("#main").innerHTML.includes("MONTHLY ASSESSMENT")&&node("#main").innerHTML.includes("section-progress-label"));
-loc.hash="#skill-reading";await app.refresh();assert.ok(node("#main").innerHTML.includes("skill-batch")&&node("#main").innerHTML.includes("skill-reading-0"));
+loc.hash="#skill-reading";await app.refresh();assert.ok(node("#main").innerHTML.includes("hb-reading-read-test")&&node("#main").innerHTML.includes("data-hb-scope"));
 assert.equal(JSON.parse(saved).notes[1],"keep");
 const p=B.restore(JSON.parse(saved),app.clean(),L);assert.ok(p.notes[1]==="keep"&&p.done[1]&&p.srs);
 assert.throws(()=>B.restore({done:{1:"yes"},scores:{},notes:{}},app.clean(),L));
@@ -79,11 +79,11 @@ const allDays=idx.batches.flatMap(b=>JSON.parse(read(b.path)).lessons);
 let audioControls=0;
 function inspectRoute(label){const h=node("#main").innerHTML;assert.ok(h.length>500&&!h.includes("Chưa tải được nhóm bài")&&!h.includes("Bài học chưa phát hành"),label);const ids=[...h.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length,label+" duplicate HTML IDs");for(const match of h.matchAll(/data-(?:speak|sequence)="([^"]*)"/g)){assert.ok(match[1].length>0,label+" empty audio control");audioControls++;}return h}
 for(const d of allDays){loc.hash="#day-"+String(d.day).padStart(3,"0");await app.refresh();const h=inspectRoute(loc.hash);assert.ok(h.includes('id="quizform"')&&h.includes('id="section-progress-label"'));assert.equal(app.quizPass(d,{correct:Math.ceil(d.quiz.length*.75),total:d.quiz.length,version:d.quizVersion||1}),true);assert.equal(app.quizPass(d,{correct:Math.ceil(d.quiz.length*.75)-1,total:d.quiz.length,version:d.quizVersion||1,pct:100}),false);assert.equal(app.quizPass(d,{correct:d.quiz.length,total:d.quiz.length+1,version:d.quizVersion||1}),false);assert.equal(app.quizPass(d,{correct:d.quiz.length,total:d.quiz.length,version:(d.quizVersion||1)+1}),false);}
-for(let i=0;i<idx.batches.length;i++){app.setBatch(i);for(const g of app.skillGroups.filter(g=>!["vocab","topics"].includes(g.id))){loc.hash="#skill-"+g.id;await app.refresh();inspectRoute(loc.hash+" batch "+i)}}
+for(let i=0;i<=3;i++){app.setHandbookScope(i);for(const g of app.skillGroups){loc.hash="#skill-"+g.id;await app.refresh();inspectRoute(loc.hash+" scope "+i)}}app.setHandbookScope(0);
 for(let i=1;i<=6;i++){app.setMonth(i);loc.hash="#roadmap";await app.refresh();const h=inspectRoute(loc.hash+" month "+i);assert.equal((h.match(/class="day cycle-tone-/g)||[]).length,30);assert.ok(!h.includes("skill-hub"));}
 assert.throws(()=>B.restore({done:{},notes:{},scores:{1:{correct:1,total:10,pct:100}}},app.clean(),L));
 assert.equal(B.restore({done:{},notes:{},scores:{1:{correct:2,total:3,pct:67}}},app.clean(),L).scores[1].pct,67);
-console.log("Full coverage:",allDays.length,"lessons,",idx.batches.length*6,"batch-specific skill routes, 6 roadmap months; threshold and backup guards passed.");
+console.log("Full coverage:",allDays.length,"lessons,",32,"handbook skill/scope routes, 6 roadmap months; threshold and backup guards passed.");
 
 assert.equal(app.clean().rate,"auto");assert.equal(B.restore({done:{},scores:{},notes:{},rate:"auto",audioStandard:1},app.clean(),L).rate,"auto");assert.ok(audioControls>0);console.log("Rendered audio controls:",audioControls);
 
@@ -160,15 +160,24 @@ loc.hash='#progress';await app.refresh();finalH=inspectRoute(loc.hash);assert.ok
 assert.equal(idx.days.length,180);assert.equal(idx.words.length,2157);assert.equal(new Set(idx.words.map(w=>w.key)).size,idx.words.length);
 console.log('Final release: TOPIK writing counter, assessment history and full index passed.');
 
-/* Review Center regression: scope filters, bounded sessions and monthly cards */
-loc.hash='#review';await app.refresh();let rv=inspectRoute(loc.hash);assert.ok(rv.includes('review-hero')&&rv.includes('review-month')&&rv.includes('review-cycle')&&rv.includes('review-limit')&&rv.includes('skill-hub'));assert.equal((rv.match(/class="review-day /g)||[]).length,5);assert.equal((rv.match(/class="skill-card /g)||[]).length,8);
-app.setReview(6,5,10,'all');const scoped=app.reviewWords('all');assert.ok(scoped.length>=10);assert.ok(scoped.every(w=>w.days.some(d=>d>=175&&d<=180)));app.startReviewSession();assert.ok(app.reviewSessionStatus().includes('0/10'));app.setReviewCalendar(6);await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('DAY 180')&&rv.includes('최종 종합 평가'));assert.ok(!rv.includes('DAY 030'));loc.hash='#skill-vocab';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('review-month')&&rv.includes('review-session'));app.setBatch(29);loc.hash='#skill-writing';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('skill-month')&&rv.includes('Day 175–180')&&rv.includes('54번'));assert.ok(!rv.includes('Day 001–006'));loc.hash='#skill-grammar';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(!rv.includes('문법 기초 · Mẫu câu nền tảng'));console.log('Review Center: scope, sessions, monthly review links, skill navigation passed.');
 
-/* Phase 6.7: vertical review; six learning-task sections, all batch routes. */
-loc.hash='#review';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('review-layout review-stacked'));assert.ok(rv.indexOf('id="review-flash"')<rv.indexOf('skill-hub')&&rv.indexOf('skill-hub')<rv.indexOf('id="review-calendar"'));
-for(const n of [0,14,29]){app.setBatch(n);for(const g of app.skillGroups){loc.hash='#skill-'+g.id;await app.refresh();rv=inspectRoute(loc.hash);assert.equal((rv.match(/class="panel skill-part"/g)||[]).length,6,loc.hash+' '+n);assert.ok(rv.includes('skill-jumps')&&rv.includes('skill-header'));if(g.id!=='vocab')assert.ok(rv.includes('skill-month')&&rv.includes('skill-bottom'));}}
-app.setBatch(29);loc.hash='#skill-pronunciation';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('비음화')&&!rv.includes('핵심 표현 · Cấu trúc trọng tâm')&&!rv.includes('lesson-data-chart'));
-loc.hash='#skill-topics';await app.refresh();rv=inspectRoute(loc.hash);assert.equal((rv.match(/data-skill-batch="/g)||[]).length,32);assert.ok(rv.includes('Day 180 · 최종 종합 평가'));
-loc.hash='#skill-listening';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('Chép chính xác câu vừa nghe.')&&rv.includes('data-skill-choice'));
+/* Phase 6.8 independent handbook regression, all 8 skills and all scope modes. */
+const hb=JSON.parse(read("data/review-handbook.json"));
+loc.hash='#review';await app.refresh();let rv=inspectRoute(loc.hash);
+assert.ok(rv.includes('review-hero')&&rv.includes('skill-hub')&&rv.includes('hb-quick'));
+assert.ok(!rv.includes('id="review-flash"')&&!rv.includes('id="audio-status"'));
+assert.ok(rv.indexOf('skill-hub')<rv.indexOf('id="review-calendar"')&&rv.indexOf('id="review-calendar"')<rv.indexOf('hb-quick'));
+assert.equal((rv.match(/class="review-day /g)||[]).length,5);
+assert.equal((rv.match(/class="skill-card /g)||[]).length,8);
+app.setReviewCalendar(6);await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('DAY 180')&&!rv.includes('DAY 030'));
+const prevFetch=calls.filter(p=>p.includes('lessons-')).length;
+for(const n of [0,1,2,3]){app.setHandbookScope(n);for(const g of app.skillGroups){loc.hash='#skill-'+g.id;await app.refresh();rv=inspectRoute(loc.hash);assert.equal((rv.match(/class="panel skill-part hb-section"/g)||[]).length,hb.skills[g.id].length);assert.ok(rv.includes('hb-toc')&&rv.includes('data-hb-scope')&&!rv.includes('id="skill-batch"'));assert.equal(rv.includes('id="review-flash"'),g.id==='vocab');if(g.id==='vocab')assert.ok(rv.indexOf('hb-content')<rv.indexOf('id="review-flash"'));}}
+assert.equal(calls.filter(p=>p.includes('lessons-')).length,prevFetch);
+assert.equal(calls.filter(p=>p==='data/review-handbook.json').length,1);
+app.setHandbookScope(0);loc.hash='#skill-grammar';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('원인과 결과')&&rv.includes('느라고')&&rv.includes('150 bài có mô tả ngữ pháp'));
+loc.hash='#skill-writing';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('data-writing-min="600"')&&rv.includes('data-writing-max="700"'));
 loc.hash='#skill-speaking';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('record-start')&&rv.includes('Tôi đóng vai'));
-console.log('Phase 6.7 vertical review, six-part skills, topic map, new retrieval tasks and pronunciation filters passed.');
+loc.hash='#skill-listening';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('data-speak')&&rv.includes('data-skill-choice'));
+loc.hash='#skill-vocab';app.setReview(6,5,10,'all');await app.refresh();const scoped=app.reviewWords('all');assert.ok(scoped.length>=10&&scoped.every(w=>w.days.some(d=>d>=175&&d<=180)));assert.ok(app.reviewSessionStatus().includes('0/10'));
+assert.equal(JSON.parse(saved).notes[1],'keep');assert.equal(JSON.parse(saved).done[1],true);
+console.log('Phase 6.8: all skill scopes, independent handbook load, SRS, TOPIK counters, preserved progress passed.');
