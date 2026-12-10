@@ -232,6 +232,14 @@
       "readingOffset": 163,
       "readingCount": 6,
       "revision": "phase6-4-v2"
+    },
+    {
+      "path": "data/lessons-175-180.json",
+      "from": 175,
+      "to": 180,
+      "readingOffset": 169,
+      "readingCount": 6,
+      "revision": "phase6-5-v1"
     }
   ],
   "days": [
@@ -3514,6 +3522,115 @@
         "finish"
       ],
       "quizCount": 20,
+      "quizVersion": 1
+    },
+    {
+      "day": 175,
+      "koTitle": "TOPIK II 듣기: 대화와 목적",
+      "subtitle": "Nghe TOPIK II: hội thoại và mục đích",
+      "sections": [
+        "objectives",
+        "learn",
+        "compare",
+        "vocab",
+        "examples",
+        "listening",
+        "practice",
+        "speaking",
+        "quiz",
+        "finish"
+      ],
+      "quizCount": 10,
+      "quizVersion": 1
+    },
+    {
+      "day": 176,
+      "koTitle": "TOPIK II 듣기: 내용과 태도",
+      "subtitle": "Nghe TOPIK II: nội dung và thái độ",
+      "sections": [
+        "objectives",
+        "learn",
+        "compare",
+        "vocab",
+        "examples",
+        "listening",
+        "practice",
+        "speaking",
+        "quiz",
+        "finish"
+      ],
+      "quizCount": 10,
+      "quizVersion": 1
+    },
+    {
+      "day": 177,
+      "koTitle": "TOPIK II 읽기: 빈칸과 순서",
+      "subtitle": "Đọc TOPIK II: điền câu và sắp xếp",
+      "sections": [
+        "objectives",
+        "learn",
+        "compare",
+        "vocab",
+        "examples",
+        "listening",
+        "practice",
+        "speaking",
+        "quiz",
+        "finish"
+      ],
+      "quizCount": 10,
+      "quizVersion": 1
+    },
+    {
+      "day": 178,
+      "koTitle": "TOPIK II 읽기: 긴 글과 추론",
+      "subtitle": "Đọc TOPIK II: văn bản dài và suy luận",
+      "sections": [
+        "objectives",
+        "learn",
+        "compare",
+        "vocab",
+        "examples",
+        "listening",
+        "practice",
+        "speaking",
+        "quiz",
+        "finish"
+      ],
+      "quizCount": 10,
+      "quizVersion": 1
+    },
+    {
+      "day": 179,
+      "koTitle": "TOPIK II 쓰기: 51–54번과 전략",
+      "subtitle": "Viết TOPIK II: câu 51–54 và chiến lược",
+      "sections": [
+        "objectives",
+        "learn",
+        "compare",
+        "vocab",
+        "examples",
+        "listening",
+        "practice",
+        "speaking",
+        "quiz",
+        "finish"
+      ],
+      "quizCount": 10,
+      "quizVersion": 1
+    },
+    {
+      "day": 180,
+      "koTitle": "최종 종합 평가",
+      "subtitle": "Final Assessment · Đánh giá cuối khóa 6 tháng",
+      "sections": [
+        "objectives",
+        "quiz",
+        "practice",
+        "speaking",
+        "finish"
+      ],
+      "quizCount": 30,
       "quizVersion": 1
     }
   ],
@@ -11187,11 +11304,13 @@
       "days": [
         27,
         57,
-        159
+        159,
+        175
       ],
       "glosses": [
         "Trạm dừng",
-        "Trạm xe buýt"
+        "Trạm xe buýt",
+        "trạm xe"
       ]
     },
     {
@@ -11610,11 +11729,13 @@
         50,
         58,
         65,
-        71
+        71,
+        175
       ],
       "glosses": [
         "Có thể / khả thi",
-        "Có thể"
+        "Có thể",
+        "có thể"
       ]
     },
     {
@@ -11732,10 +11853,13 @@
       "key": "s:%EC%9E%A5%EC%86%8C:danh%20t%E1%BB%AB%7C%C4%91%E1%BB%8Ba%20%C4%91i%E1%BB%83m",
       "days": [
         28,
-        58
+        58,
+        175,
+        180
       ],
       "glosses": [
-        "Địa điểm"
+        "Địa điểm",
+        "địa điểm"
       ]
     },
     {
@@ -14684,10 +14808,12 @@
       "days": [
         39,
         63,
-        134
+        134,
+        177
       ],
       "glosses": [
-        "Tự nhiên"
+        "Tự nhiên",
+        "tự nhiên"
       ]
     },
     {
@@ -14909,10 +15035,12 @@
         42,
         60,
         90,
-        135
+        135,
+        175
       ],
       "glosses": [
-        "Đổi hàng"
+        "Đổi hàng",
+        "đổi hàng"
       ]
     },
     {
@@ -14933,10 +15061,12 @@
         60,
         90,
         135,
-        157
+        157,
+        175
       ],
       "glosses": [
-        "Hoàn tiền"
+        "Hoàn tiền",
+        "hoàn tiền"
       ]
     },
     {
@@ -15136,10 +15266,12 @@
       "key": "s:%EB%AC%B8%EC%9D%98%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Ch%E1%BB%8Fi%20th%C3%B4ng%20tin",
       "days": [
         40,
-        50
+        50,
+        175
       ],
       "glosses": [
-        "Hỏi thông tin"
+        "Hỏi thông tin",
+        "hỏi thông tin"
       ]
     },
     {
@@ -16479,7 +16611,8 @@
       "days": [
         45,
         173,
-        174
+        174,
+        176
       ],
       "glosses": [
         "Đối diện / ngược",
@@ -17049,10 +17182,12 @@
       "key": "s:%EB%B6%84%EC%8B%A4%EB%AC%BC:danh%20t%E1%BB%AB%7C%C4%91%E1%BB%93%20th%E1%BA%A5t%20l%E1%BA%A1c",
       "days": [
         47,
-        48
+        48,
+        175
       ],
       "glosses": [
-        "Đồ thất lạc"
+        "Đồ thất lạc",
+        "đồ thất lạc"
       ]
     },
     {
@@ -17679,11 +17814,13 @@
       "days": [
         50,
         54,
-        158
+        158,
+        175
       ],
       "glosses": [
         "Tiếp nhận / đăng ký",
-        "Tiếp nhận"
+        "Tiếp nhận",
+        "tiếp nhận"
       ]
     },
     {
@@ -21950,10 +22087,12 @@
         77,
         78,
         154,
-        156
+        156,
+        176
       ],
       "glosses": [
-        "Tiếc nuối"
+        "Tiếc nuối",
+        "đáng tiếc"
       ]
     },
     {
@@ -23458,10 +23597,13 @@
       "days": [
         70,
         152,
-        156
+        156,
+        176,
+        180
       ],
       "glosses": [
-        "Lý do"
+        "Lý do",
+        "lý do"
       ]
     },
     {
@@ -23732,10 +23874,12 @@
       "day": 71,
       "key": "s:%EB%B6%80%ED%83%81%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Cnh%E1%BB%9D%20v%E1%BA%A3",
       "days": [
-        71
+        71,
+        175
       ],
       "glosses": [
-        "Nhờ vả"
+        "Nhờ vả",
+        "nhờ vả"
       ]
     },
     {
@@ -24705,10 +24849,13 @@
         75,
         78,
         151,
-        163
+        163,
+        179,
+        180
       ],
       "glosses": [
-        "Sự thay đổi"
+        "Sự thay đổi",
+        "thay đổi"
       ]
     },
     {
@@ -25098,11 +25245,13 @@
         76,
         129,
         132,
-        154
+        154,
+        176
       ],
       "glosses": [
         "Sự kỳ vọng",
-        "Kỳ vọng"
+        "Kỳ vọng",
+        "kỳ vọng"
       ]
     },
     {
@@ -26543,7 +26692,9 @@
         81,
         84,
         170,
-        174
+        174,
+        177,
+        180
       ],
       "glosses": [
         "Chủ đề",
@@ -26673,10 +26824,12 @@
       "days": [
         81,
         107,
-        143
+        143,
+        176
       ],
       "glosses": [
-        "Ý kiến"
+        "Ý kiến",
+        "ý kiến"
       ]
     },
     {
@@ -29311,10 +29464,13 @@
         132,
         149,
         165,
-        168
+        168,
+        175,
+        180
       ],
       "glosses": [
-        "Mối quan hệ"
+        "Mối quan hệ",
+        "mối quan hệ"
       ]
     },
     {
@@ -29333,10 +29489,12 @@
         91,
         151,
         153,
-        156
+        156,
+        175
       ],
       "glosses": [
-        "Tình huống"
+        "Tình huống",
+        "tình huống"
       ]
     },
     {
@@ -34133,11 +34291,14 @@
       "days": [
         110,
         158,
-        159
+        159,
+        179,
+        180
       ],
       "glosses": [
         "Hướng dẫn",
-        "Chỉ dẫn"
+        "Chỉ dẫn",
+        "hướng dẫn"
       ]
     },
     {
@@ -34403,10 +34564,12 @@
       "day": 111,
       "key": "s:%EC%8B%A0%EB%B6%84%EC%A6%9D:danh%20t%E1%BB%AB%7Cgi%E1%BA%A5y%20t%E1%BB%9D%20t%C3%B9y%20th%C3%A2n",
       "days": [
-        111
+        111,
+        175
       ],
       "glosses": [
-        "Giấy tờ tùy thân"
+        "Giấy tờ tùy thân",
+        "giấy tờ tùy thân"
       ]
     },
     {
@@ -35065,10 +35228,13 @@
       "day": 113,
       "key": "s:%EC%9E%90%EB%A3%8C:danh%20t%E1%BB%AB%7Ct%C3%A0i%20li%E1%BB%87u",
       "days": [
-        113
+        113,
+        179,
+        180
       ],
       "glosses": [
-        "Tài liệu"
+        "Tài liệu",
+        "dữ liệu, tài liệu"
       ]
     },
     {
@@ -35349,7 +35515,8 @@
         161,
         167,
         173,
-        174
+        174,
+        178
       ],
       "glosses": [
         "Góc nhìn",
@@ -36591,10 +36758,12 @@
       "days": [
         121,
         141,
-        144
+        144,
+        177
       ],
       "glosses": [
-        "Lặp lại"
+        "Lặp lại",
+        "sự lặp lại"
       ]
     },
     {
@@ -37258,12 +37427,14 @@
       "days": [
         124,
         166,
-        173
+        173,
+        179
       ],
       "glosses": [
         "Bổ khuyết",
         "Bổ sung, khắc phục",
-        "bổ sung, khắc phục"
+        "bổ sung, khắc phục",
+        "khắc phục"
       ]
     },
     {
@@ -37299,10 +37470,13 @@
       "key": "s:%ED%83%9C%EB%8F%84:danh%20t%E1%BB%AB%7Cth%C3%A1i%20%C4%91%E1%BB%99",
       "days": [
         124,
-        167
+        167,
+        176,
+        180
       ],
       "glosses": [
-        "Thái độ"
+        "Thái độ",
+        "thái độ"
       ]
     },
     {
@@ -37438,10 +37612,13 @@
       "days": [
         125,
         152,
-        156
+        156,
+        179,
+        180
       ],
       "glosses": [
-        "Nguyên nhân"
+        "Nguyên nhân",
+        "nguyên nhân"
       ]
     },
     {
@@ -38335,11 +38512,13 @@
       "days": [
         130,
         158,
-        162
+        162,
+        176
       ],
       "glosses": [
         "Bất mãn",
-        "Sự không hài lòng"
+        "Sự không hài lòng",
+        "bất mãn"
       ]
     },
     {
@@ -39913,10 +40092,13 @@
       "day": 139,
       "key": "s:%EC%97%B0%EA%B2%B0:danh%20t%E1%BB%AB%7Ck%E1%BA%BFt%20n%E1%BB%91i",
       "days": [
-        139
+        139,
+        177,
+        180
       ],
       "glosses": [
-        "Kết nối"
+        "Kết nối",
+        "liên kết"
       ]
     },
     {
@@ -40438,10 +40620,13 @@
       "day": 141,
       "key": "s:%EB%AC%B8%EB%A7%A5:danh%20t%E1%BB%AB%7Cng%E1%BB%AF%20c%E1%BA%A3nh",
       "days": [
-        141
+        141,
+        177,
+        180
       ],
       "glosses": [
-        "Ngữ cảnh"
+        "Ngữ cảnh",
+        "ngữ cảnh"
       ]
     },
     {
@@ -40867,7 +41052,8 @@
         144,
         167,
         168,
-        170
+        170,
+        178
       ],
       "glosses": [
         "Căn cứ",
@@ -41102,10 +41288,12 @@
       "day": 143,
       "key": "s:%ED%8C%90%EB%8B%A8%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7C%C4%91%C3%A1nh%20gi%C3%A1%2C%20ph%C3%A1n%20%C4%91o%C3%A1n",
       "days": [
-        143
+        143,
+        178
       ],
       "glosses": [
-        "Đánh giá, phán đoán"
+        "Đánh giá, phán đoán",
+        "phán đoán"
       ]
     },
     {
@@ -42049,7 +42237,8 @@
       "days": [
         148,
         167,
-        169
+        169,
+        176
       ],
       "glosses": [
         "Thận trọng",
@@ -42367,10 +42556,12 @@
       "day": 151,
       "key": "s:%ED%9D%90%EB%A6%84:danh%20t%E1%BB%AB%7Cm%E1%BA%A1ch%2C%20di%E1%BB%85n%20bi%E1%BA%BFn",
       "days": [
-        151
+        151,
+        177
       ],
       "glosses": [
-        "Mạch, diễn biến"
+        "Mạch, diễn biến",
+        "mạch văn"
       ]
     },
     {
@@ -42636,10 +42827,12 @@
       "day": 152,
       "key": "s:%EB%8C%80%EC%B1%85:danh%20t%E1%BB%AB%7Cbi%E1%BB%87n%20ph%C3%A1p%20%C4%91%E1%BB%91i%20ph%C3%B3",
       "days": [
-        152
+        152,
+        179
       ],
       "glosses": [
-        "Biện pháp đối phó"
+        "Biện pháp đối phó",
+        "biện pháp"
       ]
     },
     {
@@ -43007,7 +43200,9 @@
       "days": [
         155,
         156,
-        172
+        172,
+        178,
+        180
       ],
       "glosses": [
         "Tóm tắt",
@@ -43029,11 +43224,14 @@
       "days": [
         155,
         172,
-        174
+        174,
+        178,
+        180
       ],
       "glosses": [
         "Cốt lõi",
-        "trọng tâm"
+        "trọng tâm",
+        "cốt lõi"
       ]
     },
     {
@@ -43108,10 +43306,13 @@
       "days": [
         155,
         167,
-        168
+        168,
+        175,
+        180
       ],
       "glosses": [
-        "Ý định"
+        "Ý định",
+        "ý định"
       ]
     },
     {
@@ -43168,11 +43369,13 @@
       "key": "s:%EC%82%AC%EB%A1%80:danh%20t%E1%BB%AB%7Ctr%C6%B0%E1%BB%9Dng%20h%E1%BB%A3p%20minh%20h%E1%BB%8Da",
       "days": [
         155,
-        170
+        170,
+        178
       ],
       "glosses": [
         "Trường hợp minh họa",
-        "ví dụ thực tế"
+        "ví dụ thực tế",
+        "ví dụ"
       ]
     },
     {
@@ -43790,10 +43993,12 @@
       "day": 159,
       "key": "s:%EA%B0%80%EB%A6%AC%ED%82%A4%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Cch%E1%BB%89%20v%E1%BB%81%20ph%C3%ADa",
       "days": [
-        159
+        159,
+        177
       ],
       "glosses": [
-        "Chỉ về phía"
+        "Chỉ về phía",
+        "chỉ đến"
       ]
     },
     {
@@ -44040,10 +44245,12 @@
       "day": 161,
       "key": "s:%EC%9D%BC%EB%B0%98%ED%99%94:danh%20t%E1%BB%AB%7Ckh%C3%A1i%20qu%C3%A1t%20h%C3%B3a",
       "days": [
-        161
+        161,
+        178
       ],
       "glosses": [
-        "Khái quát hóa"
+        "Khái quát hóa",
+        "khái quát hóa"
       ]
     },
     {
@@ -44117,10 +44324,12 @@
       "key": "s:%EC%A0%9C%EB%AA%A9:danh%20t%E1%BB%AB%7Cti%C3%AAu%20%C4%91%E1%BB%81",
       "days": [
         163,
-        168
+        168,
+        178
       ],
       "glosses": [
-        "Tiêu đề"
+        "Tiêu đề",
+        "tiêu đề"
       ]
     },
     {
@@ -44137,10 +44346,13 @@
       "key": "s:%EC%9A%94%EC%A7%80:danh%20t%E1%BB%AB%7C%C3%BD%20ch%C3%ADnh",
       "days": [
         163,
-        168
+        168,
+        176,
+        180
       ],
       "glosses": [
-        "Ý chính"
+        "Ý chính",
+        "ý chính"
       ]
     },
     {
@@ -44349,10 +44561,12 @@
       "day": 163,
       "key": "s:%EB%82%98%ED%83%80%EB%82%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Cxu%E1%BA%A5t%20hi%E1%BB%87n%2C%20%C4%91%C6%B0%E1%BB%A3c%20ghi%20nh%E1%BA%ADn",
       "days": [
-        163
+        163,
+        179
       ],
       "glosses": [
-        "Xuất hiện, được ghi nhận"
+        "Xuất hiện, được ghi nhận",
+        "được ghi nhận"
       ]
     },
     {
@@ -44369,10 +44583,12 @@
       "key": "s:%EB%B9%84%EC%9C%A8:danh%20t%E1%BB%AB%7Ct%E1%BB%B7%20l%E1%BB%87",
       "days": [
         164,
-        168
+        168,
+        179
       ],
       "glosses": [
-        "Tỷ lệ"
+        "Tỷ lệ",
+        "tỷ lệ"
       ]
     },
     {
@@ -44389,10 +44605,12 @@
       "key": "s:%EC%A6%9D%EA%B0%80:danh%20t%E1%BB%AB%7Cs%E1%BB%B1%20gia%20t%C4%83ng",
       "days": [
         164,
-        168
+        168,
+        179
       ],
       "glosses": [
-        "Sự gia tăng"
+        "Sự gia tăng",
+        "sự tăng"
       ]
     },
     {
@@ -44409,10 +44627,12 @@
       "key": "s:%EA%B0%90%EC%86%8C:danh%20t%E1%BB%AB%7Cs%E1%BB%B1%20suy%20gi%E1%BA%A3m",
       "days": [
         164,
-        168
+        168,
+        179
       ],
       "glosses": [
-        "Sự suy giảm"
+        "Sự suy giảm",
+        "sự giảm"
       ]
     },
     {
@@ -44581,10 +44801,12 @@
       "day": 164,
       "key": "s:%EA%B2%A9%EC%B0%A8:danh%20t%E1%BB%AB%7Ckho%E1%BA%A3ng%20c%C3%A1ch%2C%20ch%C3%AAnh%20l%E1%BB%87ch",
       "days": [
-        164
+        164,
+        179
       ],
       "glosses": [
-        "Khoảng cách, chênh lệch"
+        "Khoảng cách, chênh lệch",
+        "khoảng cách"
       ]
     },
     {
@@ -44638,10 +44860,12 @@
       "day": 164,
       "key": "s:%EC%B0%A8%EC%A7%80%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Cchi%E1%BA%BFm",
       "days": [
-        164
+        164,
+        179
       ],
       "glosses": [
-        "Chiếm"
+        "Chiếm",
+        "chiếm"
       ]
     },
     {
@@ -44909,7 +45133,8 @@
       "key": "s:%ED%95%9C%EA%B3%84:danh%20t%E1%BB%AB%7Cgi%E1%BB%9Bi%20h%E1%BA%A1n",
       "days": [
         166,
-        173
+        173,
+        178
       ],
       "glosses": [
         "Giới hạn",
@@ -45027,7 +45252,9 @@
       "days": [
         167,
         168,
-        170
+        170,
+        176,
+        179
       ],
       "glosses": [
         "Kết luận",
@@ -45047,10 +45274,13 @@
       "day": 167,
       "key": "s:%EC%B6%94%EB%A1%A0:danh%20t%E1%BB%AB%7Csuy%20lu%E1%BA%ADn",
       "days": [
-        167
+        167,
+        178,
+        180
       ],
       "glosses": [
-        "Suy luận"
+        "Suy luận",
+        "suy luận"
       ]
     },
     {
@@ -45085,10 +45315,12 @@
       "day": 167,
       "key": "s:%EC%A0%84%EC%A0%9C:danh%20t%E1%BB%AB%7Cti%E1%BB%81n%20%C4%91%E1%BB%81",
       "days": [
-        167
+        167,
+        178
       ],
       "glosses": [
-        "Tiền đề"
+        "Tiền đề",
+        "tiền đề"
       ]
     },
     {
@@ -45125,10 +45357,12 @@
       "day": 167,
       "key": "s:%ED%95%A8%EC%9D%98:danh%20t%E1%BB%AB%7Ch%C3%A0m%20%C3%BD",
       "days": [
-        167
+        167,
+        178
       ],
       "glosses": [
-        "Hàm ý"
+        "Hàm ý",
+        "hàm ý"
       ]
     },
     {
@@ -45204,11 +45438,13 @@
       "key": "s:%EB%92%B7%EB%B0%9B%EC%B9%A8%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Ch%E1%BB%97%20tr%E1%BB%A3%2C%20c%E1%BB%A7ng%20c%E1%BB%91",
       "days": [
         167,
-        170
+        170,
+        178
       ],
       "glosses": [
         "Hỗ trợ, củng cố",
-        "hỗ trợ luận điểm"
+        "hỗ trợ luận điểm",
+        "hỗ trợ"
       ]
     },
     {
@@ -45399,7 +45635,8 @@
       "day": 170,
       "key": "s:%EB%AC%B8%EB%8B%A8:danh%20t%E1%BB%AB%7C%C4%91o%E1%BA%A1n%20v%C4%83n",
       "days": [
-        170
+        170,
+        179
       ],
       "glosses": [
         "đoạn văn"
@@ -45706,10 +45943,12 @@
       "day": 172,
       "key": "s:%EC%A0%84%ED%99%98:danh%20t%E1%BB%AB%7Cchuy%E1%BB%83n%20ti%E1%BA%BFp",
       "days": [
-        172
+        172,
+        177
       ],
       "glosses": [
-        "chuyển tiếp"
+        "chuyển tiếp",
+        "sự chuyển đổi"
       ]
     },
     {
@@ -45877,7 +46116,8 @@
       "day": 173,
       "key": "s:%EC%9A%B0%EB%A0%A4:danh%20t%E1%BB%AB%7Clo%20ng%E1%BA%A1i",
       "days": [
-        173
+        173,
+        176
       ],
       "glosses": [
         "lo ngại"
@@ -45953,10 +46193,568 @@
       "day": 173,
       "key": "s:%ED%83%80%EB%8B%B9%ED%95%98%EB%8B%A4:t%C3%ADnh%20t%E1%BB%AB%7Ch%E1%BB%A3p%20l%C3%BD",
       "days": [
-        173
+        173,
+        178
       ],
       "glosses": [
-        "hợp lý"
+        "hợp lý",
+        "có căn cứ"
+      ]
+    },
+    {
+      "ko": "목적",
+      "vi": "mục đích",
+      "reading": "목쩍",
+      "guide": "mok-jjeok",
+      "pos": "Danh từ",
+      "form": "목적을 밝히다",
+      "note": "목적을 밝히다",
+      "change": "목적 → [목쩍]; đối chiếu audio.",
+      "review": false,
+      "day": 175,
+      "key": "s:%EB%AA%A9%EC%A0%81:danh%20t%E1%BB%AB%7Cm%E1%BB%A5c%20%C4%91%C3%ADch",
+      "days": [
+        175,
+        180
+      ],
+      "glosses": [
+        "mục đích"
+      ]
+    },
+    {
+      "ko": "예약",
+      "vi": "đặt chỗ",
+      "reading": "예약",
+      "guide": "ye-yak",
+      "pos": "Danh từ",
+      "form": "예약을 변경하다",
+      "note": "예약을 변경하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 175,
+      "key": "s:%EC%98%88%EC%95%BD:danh%20t%E1%BB%AB%7C%C4%91%E1%BA%B7t%20ch%E1%BB%97",
+      "days": [
+        175
+      ],
+      "glosses": [
+        "đặt chỗ"
+      ]
+    },
+    {
+      "ko": "이용권",
+      "vi": "vé sử dụng",
+      "reading": "이용권",
+      "guide": "i-yong-gwon",
+      "pos": "Danh từ",
+      "form": "이용권을 구입하다",
+      "note": "이용권을 구입하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 175,
+      "key": "s:%EC%9D%B4%EC%9A%A9%EA%B6%8C:danh%20t%E1%BB%AB%7Cv%C3%A9%20s%E1%BB%AD%20d%E1%BB%A5ng",
+      "days": [
+        175
+      ],
+      "glosses": [
+        "vé sử dụng"
+      ]
+    },
+    {
+      "ko": "안내 방송",
+      "vi": "thông báo phát thanh",
+      "reading": "안내 방송",
+      "guide": "an-nae bang-song",
+      "pos": "Danh từ",
+      "form": "안내 방송을 듣다",
+      "note": "안내 방송을 듣다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 175,
+      "key": "s:%EC%95%88%EB%82%B4%20%EB%B0%A9%EC%86%A1:danh%20t%E1%BB%AB%7Cth%C3%B4ng%20b%C3%A1o%20ph%C3%A1t%20thanh",
+      "days": [
+        175
+      ],
+      "glosses": [
+        "thông báo phát thanh"
+      ]
+    },
+    {
+      "ko": "지참하다",
+      "vi": "mang theo",
+      "reading": "지참하다",
+      "guide": "ji-cham-ha-da",
+      "pos": "Động từ",
+      "form": "서류를 지참하다",
+      "note": "서류를 지참하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 175,
+      "key": "s:%EC%A7%80%EC%B0%B8%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Cmang%20theo",
+      "days": [
+        175
+      ],
+      "glosses": [
+        "mang theo"
+      ]
+    },
+    {
+      "ko": "강조",
+      "vi": "nhấn mạnh",
+      "reading": "강조",
+      "guide": "gang-jo",
+      "pos": "Danh từ",
+      "form": "강조점을 찾다",
+      "note": "강조점을 찾다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 176,
+      "key": "s:%EA%B0%95%EC%A1%B0:danh%20t%E1%BB%AB%7Cnh%E1%BA%A5n%20m%E1%BA%A1nh",
+      "days": [
+        176,
+        180
+      ],
+      "glosses": [
+        "nhấn mạnh"
+      ]
+    },
+    {
+      "ko": "찬성",
+      "vi": "tán thành",
+      "reading": "찬성",
+      "guide": "chan-seong",
+      "pos": "Danh từ",
+      "form": "찬성 의견",
+      "note": "찬성 의견",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 176,
+      "key": "s:%EC%B0%AC%EC%84%B1:danh%20t%E1%BB%AB%7Ct%C3%A1n%20th%C3%A0nh",
+      "days": [
+        176
+      ],
+      "glosses": [
+        "tán thành"
+      ]
+    },
+    {
+      "ko": "긍정적",
+      "vi": "tích cực",
+      "reading": "긍정적",
+      "guide": "geung-jeong-jeok",
+      "pos": "Danh từ / định ngữ",
+      "form": "긍정적인 반응",
+      "note": "긍정적인 반응",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 176,
+      "key": "s:%EA%B8%8D%EC%A0%95%EC%A0%81:danh%20t%E1%BB%AB%20%2F%20%C4%91%E1%BB%8Bnh%20ng%E1%BB%AF%7Ct%C3%ADch%20c%E1%BB%B1c",
+      "days": [
+        176
+      ],
+      "glosses": [
+        "tích cực"
+      ]
+    },
+    {
+      "ko": "부정적",
+      "vi": "tiêu cực",
+      "reading": "부정적",
+      "guide": "bu-jeong-jeok",
+      "pos": "Danh từ / định ngữ",
+      "form": "부정적인 평가",
+      "note": "부정적인 평가",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 176,
+      "key": "s:%EB%B6%80%EC%A0%95%EC%A0%81:danh%20t%E1%BB%AB%20%2F%20%C4%91%E1%BB%8Bnh%20ng%E1%BB%AF%7Cti%C3%AAu%20c%E1%BB%B1c",
+      "days": [
+        176
+      ],
+      "glosses": [
+        "tiêu cực"
+      ]
+    },
+    {
+      "ko": "대조",
+      "vi": "đối chiếu",
+      "reading": "대조",
+      "guide": "dae-jo",
+      "pos": "Danh từ",
+      "form": "두 관점을 대조하다",
+      "note": "두 관점을 대조하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 176,
+      "key": "s:%EB%8C%80%EC%A1%B0:danh%20t%E1%BB%AB%7C%C4%91%E1%BB%91i%20chi%E1%BA%BFu",
+      "days": [
+        176
+      ],
+      "glosses": [
+        "đối chiếu"
+      ]
+    },
+    {
+      "ko": "동의하다",
+      "vi": "đồng ý",
+      "reading": "동의하다",
+      "guide": "dong-ui-ha-da",
+      "pos": "Động từ",
+      "form": "제안에 동의하다",
+      "note": "제안에 동의하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 176,
+      "key": "s:%EB%8F%99%EC%9D%98%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7C%C4%91%E1%BB%93ng%20%C3%BD",
+      "days": [
+        176
+      ],
+      "glosses": [
+        "đồng ý"
+      ]
+    },
+    {
+      "ko": "지적하다",
+      "vi": "chỉ ra",
+      "reading": "지적하다",
+      "guide": "ji-jeok-ha-da",
+      "pos": "Động từ",
+      "form": "문제점을 지적하다",
+      "note": "문제점을 지적하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 176,
+      "key": "s:%EC%A7%80%EC%A0%81%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Cch%E1%BB%89%20ra",
+      "days": [
+        176
+      ],
+      "glosses": [
+        "chỉ ra"
+      ]
+    },
+    {
+      "ko": "순서",
+      "vi": "thứ tự",
+      "reading": "순서",
+      "guide": "sun-seo",
+      "pos": "Danh từ",
+      "form": "순서를 정하다",
+      "note": "순서를 정하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EC%88%9C%EC%84%9C:danh%20t%E1%BB%AB%7Cth%E1%BB%A9%20t%E1%BB%B1",
+      "days": [
+        177,
+        180
+      ],
+      "glosses": [
+        "thứ tự"
+      ]
+    },
+    {
+      "ko": "빈칸",
+      "vi": "chỗ trống",
+      "reading": "빈칸",
+      "guide": "bin-kan",
+      "pos": "Danh từ",
+      "form": "빈칸을 채우다",
+      "note": "빈칸을 채우다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EB%B9%88%EC%B9%B8:danh%20t%E1%BB%AB%7Cch%E1%BB%97%20tr%E1%BB%91ng",
+      "days": [
+        177
+      ],
+      "glosses": [
+        "chỗ trống"
+      ]
+    },
+    {
+      "ko": "단서",
+      "vi": "manh mối",
+      "reading": "단서",
+      "guide": "dan-seo",
+      "pos": "Danh từ",
+      "form": "단서를 찾다",
+      "note": "단서를 찾다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EB%8B%A8%EC%84%9C:danh%20t%E1%BB%AB%7Cmanh%20m%E1%BB%91i",
+      "days": [
+        177
+      ],
+      "glosses": [
+        "manh mối"
+      ]
+    },
+    {
+      "ko": "지시어",
+      "vi": "từ chỉ định",
+      "reading": "지시어",
+      "guide": "ji-si-eo",
+      "pos": "Danh từ",
+      "form": "지시어를 확인하다",
+      "note": "지시어를 확인하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EC%A7%80%EC%8B%9C%EC%96%B4:danh%20t%E1%BB%AB%7Ct%E1%BB%AB%20ch%E1%BB%89%20%C4%91%E1%BB%8Bnh",
+      "days": [
+        177
+      ],
+      "glosses": [
+        "từ chỉ định"
+      ]
+    },
+    {
+      "ko": "접속사",
+      "vi": "liên từ",
+      "reading": "접쏙싸",
+      "guide": "jeop-ssok-ssa",
+      "pos": "Danh từ",
+      "form": "접속사를 고르다",
+      "note": "접속사를 고르다",
+      "change": "접속사 → [접쏙싸]; đối chiếu audio.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EC%A0%91%EC%86%8D%EC%82%AC:danh%20t%E1%BB%AB%7Cli%C3%AAn%20t%E1%BB%AB",
+      "days": [
+        177
+      ],
+      "glosses": [
+        "liên từ"
+      ]
+    },
+    {
+      "ko": "문장",
+      "vi": "câu",
+      "reading": "문장",
+      "guide": "mun-jang",
+      "pos": "Danh từ",
+      "form": "문장을 배열하다",
+      "note": "문장을 배열하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EB%AC%B8%EC%9E%A5:danh%20t%E1%BB%AB%7Cc%C3%A2u",
+      "days": [
+        177
+      ],
+      "glosses": [
+        "câu"
+      ]
+    },
+    {
+      "ko": "앞부분",
+      "vi": "phần trước",
+      "reading": "압뿌분",
+      "guide": "ap-ppu-bun",
+      "pos": "Danh từ",
+      "form": "앞부분을 읽다",
+      "note": "앞부분을 읽다",
+      "change": "앞부분 → [압뿌분]; đối chiếu audio.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EC%95%9E%EB%B6%80%EB%B6%84:danh%20t%E1%BB%AB%7Cph%E1%BA%A7n%20tr%C6%B0%E1%BB%9Bc",
+      "days": [
+        177
+      ],
+      "glosses": [
+        "phần trước"
+      ]
+    },
+    {
+      "ko": "뒷부분",
+      "vi": "phần sau",
+      "reading": "뒤뿌분",
+      "guide": "dwi-ppu-bun",
+      "pos": "Danh từ",
+      "form": "뒷부분을 확인하다",
+      "note": "뒷부분을 확인하다",
+      "change": "뒷부분 → [뒤뿌분]; đối chiếu audio.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EB%92%B7%EB%B6%80%EB%B6%84:danh%20t%E1%BB%AB%7Cph%E1%BA%A7n%20sau",
+      "days": [
+        177
+      ],
+      "glosses": [
+        "phần sau"
+      ]
+    },
+    {
+      "ko": "배열하다",
+      "vi": "sắp xếp",
+      "reading": "배열하다",
+      "guide": "bae-yeol-ha-da",
+      "pos": "Động từ",
+      "form": "문장을 배열하다",
+      "note": "문장을 배열하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EB%B0%B0%EC%97%B4%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Cs%E1%BA%AFp%20x%E1%BA%BFp",
+      "days": [
+        177
+      ],
+      "glosses": [
+        "sắp xếp"
+      ]
+    },
+    {
+      "ko": "이어지다",
+      "vi": "nối tiếp",
+      "reading": "이어지다",
+      "guide": "i-eo-ji-da",
+      "pos": "Động từ",
+      "form": "내용이 이어지다",
+      "note": "내용이 이어지다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 177,
+      "key": "s:%EC%9D%B4%EC%96%B4%EC%A7%80%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Cn%E1%BB%91i%20ti%E1%BA%BFp",
+      "days": [
+        177
+      ],
+      "glosses": [
+        "nối tiếp"
+      ]
+    },
+    {
+      "ko": "주장",
+      "vi": "luận điểm",
+      "reading": "주장",
+      "guide": "ju-jang",
+      "pos": "Danh từ",
+      "form": "주장을 제시하다",
+      "note": "주장을 제시하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 178,
+      "key": "s:%EC%A3%BC%EC%9E%A5:danh%20t%E1%BB%AB%7Clu%E1%BA%ADn%20%C4%91i%E1%BB%83m",
+      "days": [
+        178,
+        179,
+        180
+      ],
+      "glosses": [
+        "luận điểm"
+      ]
+    },
+    {
+      "ko": "필자",
+      "vi": "tác giả",
+      "reading": "필짜",
+      "guide": "pil-jja",
+      "pos": "Danh từ",
+      "form": "필자의 의도",
+      "note": "필자의 의도",
+      "change": "필자 → [필짜]; đối chiếu audio.",
+      "review": false,
+      "day": 178,
+      "key": "s:%ED%95%84%EC%9E%90:danh%20t%E1%BB%AB%7Ct%C3%A1c%20gi%E1%BA%A3",
+      "days": [
+        178
+      ],
+      "glosses": [
+        "tác giả"
+      ]
+    },
+    {
+      "ko": "범위",
+      "vi": "phạm vi",
+      "reading": "범위",
+      "guide": "beom-wi",
+      "pos": "Danh từ",
+      "form": "범위를 제한하다",
+      "note": "범위를 제한하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 178,
+      "key": "s:%EB%B2%94%EC%9C%84:danh%20t%E1%BB%AB%7Cph%E1%BA%A1m%20vi",
+      "days": [
+        178
+      ],
+      "glosses": [
+        "phạm vi"
+      ]
+    },
+    {
+      "ko": "시사하다",
+      "vi": "gợi ra",
+      "reading": "시사하다",
+      "guide": "si-sa-ha-da",
+      "pos": "Động từ",
+      "form": "가능성을 시사하다",
+      "note": "가능성을 시사하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 178,
+      "key": "s:%EC%8B%9C%EC%82%AC%ED%95%98%EB%8B%A4:%C4%91%E1%BB%99ng%20t%E1%BB%AB%7Cg%E1%BB%A3i%20ra",
+      "days": [
+        178
+      ],
+      "glosses": [
+        "gợi ra"
+      ]
+    },
+    {
+      "ko": "글자 수",
+      "vi": "số ký tự",
+      "reading": "글짜 수",
+      "guide": "geul-jja su",
+      "pos": "Danh từ",
+      "form": "글자 수를 확인하다",
+      "note": "글자 수를 확인하다",
+      "change": "글자 수 → [글짜 수]; đối chiếu audio.",
+      "review": false,
+      "day": 179,
+      "key": "s:%EA%B8%80%EC%9E%90%20%EC%88%98:danh%20t%E1%BB%AB%7Cs%E1%BB%91%20k%C3%BD%20t%E1%BB%B1",
+      "days": [
+        179
+      ],
+      "glosses": [
+        "số ký tự"
+      ]
+    },
+    {
+      "ko": "서술형",
+      "vi": "dạng tự luận",
+      "reading": "서술형",
+      "guide": "seo-sul-hyeong",
+      "pos": "Danh từ",
+      "form": "서술형 문항",
+      "note": "서술형 문항",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 179,
+      "key": "s:%EC%84%9C%EC%88%A0%ED%98%95:danh%20t%E1%BB%AB%7Cd%E1%BA%A1ng%20t%E1%BB%B1%20lu%E1%BA%ADn",
+      "days": [
+        179
+      ],
+      "glosses": [
+        "dạng tự luận"
+      ]
+    },
+    {
+      "ko": "일정하다",
+      "vi": "ổn định",
+      "reading": "일정하다",
+      "guide": "il-jeong-ha-da",
+      "pos": "Tính từ",
+      "form": "비율이 일정하다",
+      "note": "비율이 일정하다",
+      "change": "Nghe mẫu; chú ý nối âm khi ghép trợ từ.",
+      "review": false,
+      "day": 179,
+      "key": "s:%EC%9D%BC%EC%A0%95%ED%95%98%EB%8B%A4:t%C3%ADnh%20t%E1%BB%AB%7C%E1%BB%95n%20%C4%91%E1%BB%8Bnh",
+      "days": [
+        179
+      ],
+      "glosses": [
+        "ổn định"
       ]
     }
   ]
