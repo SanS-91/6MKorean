@@ -152,3 +152,10 @@ if(idx.days.length>=174){const t=allDays.find(x=>x.day===174).practice.find(x=>x
 
 /* Phase 6.5 — complete 180-day roadmap and final assessment */
 if(idx.days.length>=180){assert.equal(idx.days.length,180);assert.equal(idx.batches.length,30);const d179=allDays.find(x=>x.day===179),d180=allDays.find(x=>x.day===180);for(const n of [51,52,53,54])assert.ok(d179.practice.some(t=>t.prompt.includes(n+'번')));for(const [n,lo,hi] of [[53,200,300],[54,600,700]]){const t=d179.practice.find(x=>x.prompt.includes(n+'번'));const size=[...t.answer.replace(/\n/g,'')].length;assert.ok(size>=lo&&size<=hi);}assert.equal(d180.quiz.length,30);for(const k of ['listening','reading','language'])assert.equal(d180.quiz.filter(q=>q.group===k).length,10);loc.hash='#day-180';await app.refresh();const h=inspectRoute(loc.hash);assert.ok(h.includes('FINAL ASSESSMENT')&&h.includes('Cuối lộ trình'));assert.equal((h.match(/class="assess-passage ko"/g)||[]).length,10);assert.equal((h.match(/data-answer="180-assessment-writing-/g)||[]).length,6);assert.equal(app.quizPass(d180,{correct:23,total:30,version:1}),true);assert.equal(app.quizPass(d180,{correct:22,total:30,version:1}),false);console.log('Phase 6.5 full roadmap and final assessment regression passed.');}
+
+/* Final release: writing length and course assessment history */
+loc.hash='#day-174';await app.refresh();let finalH=inspectRoute(loc.hash);assert.ok(finalH.includes('data-writing-min="600"')&&finalH.includes('data-writing-max="700"')&&finalH.includes('paragraph-model'));
+loc.hash='#day-179';await app.refresh();finalH=inspectRoute(loc.hash);assert.ok(finalH.includes('data-writing-min="200"')&&finalH.includes('data-writing-max="300"')&&finalH.includes('data-writing-min="600"'));
+loc.hash='#progress';await app.refresh();finalH=inspectRoute(loc.hash);assert.ok(finalH.includes('평가 기록')&&finalH.includes('assessment-history')&&finalH.includes('Day 180'));
+assert.equal(idx.days.length,180);assert.equal(idx.words.length,2157);assert.equal(new Set(idx.words.map(w=>w.key)).size,idx.words.length);
+console.log('Final release: TOPIK writing counter, assessment history and full index passed.');

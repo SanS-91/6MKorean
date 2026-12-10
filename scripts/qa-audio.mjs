@@ -94,3 +94,7 @@ assert.equal(A.effectiveRate(alt,{day:149,shadow:true}),.9);
 assert.equal(A.effectiveRate(alt,{day:150,rate:.75}),.75);
 const m5ios=A.createLegacy({...env,synth:iosSynth});iosSynth.getVoices=()=>[google,alt];m5ios.play('한국어를 공부해요.',{day:150,rate:'auto'});assert.equal(iosCalls.at(-1).voice.voiceURI,'yuna');assert.equal(iosCalls.at(-1).rate,1.05);assert.equal(iosCalls.at(-1).pitch,undefined);assert.equal(tasks.size,0);m5ios.cancel();
 console.log('Month 05 audio rate and iOS direct path passed.');
+
+/* Phase 6.6 final month and device compatibility */
+assert.equal(A.effectiveRate(google,{day:180}),1);assert.equal(A.effectiveRate(alt,{day:180}),1.1);assert.equal(A.effectiveRate(alt,{day:180,shadow:true}),.95);assert.equal(A.effectiveRate(google,{day:180,skill:'vocab'}),.95);assert.equal(A.effectiveRate(alt,{day:180,rate:.85}),.85);
+console.log('Month 06 Google/Yuna speed and override checks passed.');

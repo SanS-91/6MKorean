@@ -46,3 +46,8 @@ const chosen=m5[0],second=m5.find(w=>w.key!==chosen.key),saved=L.grade(null,'eas
 const restored={learningVersion:2,done:{[chosen.days.at(-1)]:true},scores:{126:{correct:18,total:20,pct:90,version:1}},notes:{126:'keep'},answers:{a:'keep'},weak:{[second.key]:true},srs:{[chosen.key]:saved}};
 assert.equal(L.migrate(restored,all,now),true);assert.deepEqual(restored.srs[chosen.key],saved);assert.ok(L.valid(restored.srs[second.key]));assert.equal(restored.scores[126].version,1);assert.equal(restored.notes[126],'keep');assert.equal(restored.answers.a,'keep');assert.equal(L.migrate(restored,all,now+day),false);
 console.log('Month 05 SRS repair and existing progress preserved.');
+
+/* Phase 6.6: every published vocabulary key must match the canonical index */
+const canonical=JSON.parse(fs.readFileSync(path.join(root,'data','published-index.json'),'utf8'));
+assert.equal(allLessons.length,180);assert.deepEqual(canonical.words.map(w=>w.key),all.map(w=>w.key));assert.deepEqual(canonical.words.map(w=>w.days),all.map(w=>w.days));
+console.log('Final 180-day canonical index, stable vocabulary keys and review days passed.');
