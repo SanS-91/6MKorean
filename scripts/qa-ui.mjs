@@ -22,7 +22,7 @@ const app=new Function("document","window","location","localStorage","fetch",rea
 await app.init();
 assert.ok(node("#main").innerHTML.includes("오늘의 학습"));
 assert.ok(!calls.some(p=>p.includes("lessons-")));
-for(const route of ["#roadmap","#review","#library","#progress","#skill-vocab","#skill-topics"]){loc.hash=route;await app.refresh();assert.ok(node("#main").innerHTML.length>500&&!node("#main").innerHTML.includes("Chưa tải được nhóm bài"),route)}
+for(const route of ["#roadmap","#review","#library","#progress","#skill-vocab"]){loc.hash=route;await app.refresh();assert.ok(node("#main").innerHTML.length>500&&!node("#main").innerHTML.includes("Chưa tải được nhóm bài"),route)}
 assert.ok(!calls.some(p=>p.includes("lessons-")));
 loc.hash="#day-002";await app.refresh();assert.ok(node("#main").innerHTML.includes("lesson-jump")&&node("#main").innerHTML.includes("data-section-check"));
 assert.equal(calls.filter(p=>p.includes("lessons-")).length,1);
@@ -163,3 +163,12 @@ console.log('Final release: TOPIK writing counter, assessment history and full i
 /* Review Center regression: scope filters, bounded sessions and monthly cards */
 loc.hash='#review';await app.refresh();let rv=inspectRoute(loc.hash);assert.ok(rv.includes('review-hero')&&rv.includes('review-month')&&rv.includes('review-cycle')&&rv.includes('review-limit')&&rv.includes('skill-hub'));assert.equal((rv.match(/class="review-day /g)||[]).length,5);assert.equal((rv.match(/class="skill-card /g)||[]).length,8);
 app.setReview(6,5,10,'all');const scoped=app.reviewWords('all');assert.ok(scoped.length>=10);assert.ok(scoped.every(w=>w.days.some(d=>d>=175&&d<=180)));app.startReviewSession();assert.ok(app.reviewSessionStatus().includes('0/10'));app.setReviewCalendar(6);await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('DAY 180')&&rv.includes('최종 종합 평가'));assert.ok(!rv.includes('DAY 030'));loc.hash='#skill-vocab';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('review-month')&&rv.includes('review-session'));app.setBatch(29);loc.hash='#skill-writing';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('skill-month')&&rv.includes('Day 175–180')&&rv.includes('54번'));assert.ok(!rv.includes('Day 001–006'));loc.hash='#skill-grammar';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(!rv.includes('문법 기초 · Mẫu câu nền tảng'));console.log('Review Center: scope, sessions, monthly review links, skill navigation passed.');
+
+/* Phase 6.7: vertical review; six learning-task sections, all batch routes. */
+loc.hash='#review';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('review-layout review-stacked'));assert.ok(rv.indexOf('id="review-flash"')<rv.indexOf('skill-hub')&&rv.indexOf('skill-hub')<rv.indexOf('id="review-calendar"'));
+for(const n of [0,14,29]){app.setBatch(n);for(const g of app.skillGroups){loc.hash='#skill-'+g.id;await app.refresh();rv=inspectRoute(loc.hash);assert.equal((rv.match(/class="panel skill-part"/g)||[]).length,6,loc.hash+' '+n);assert.ok(rv.includes('skill-jumps')&&rv.includes('skill-header'));if(g.id!=='vocab')assert.ok(rv.includes('skill-month')&&rv.includes('skill-bottom'));}}
+app.setBatch(29);loc.hash='#skill-pronunciation';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('비음화')&&!rv.includes('핵심 표현 · Cấu trúc trọng tâm')&&!rv.includes('lesson-data-chart'));
+loc.hash='#skill-topics';await app.refresh();rv=inspectRoute(loc.hash);assert.equal((rv.match(/data-skill-batch="/g)||[]).length,32);assert.ok(rv.includes('Day 180 · 최종 종합 평가'));
+loc.hash='#skill-listening';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('Chép chính xác câu vừa nghe.')&&rv.includes('data-skill-choice'));
+loc.hash='#skill-speaking';await app.refresh();rv=inspectRoute(loc.hash);assert.ok(rv.includes('record-start')&&rv.includes('Tôi đóng vai'));
+console.log('Phase 6.7 vertical review, six-part skills, topic map, new retrieval tasks and pronunciation filters passed.');
