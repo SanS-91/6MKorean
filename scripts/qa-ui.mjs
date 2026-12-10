@@ -18,7 +18,7 @@ let saved=JSON.stringify({done:{1:true},notes:{1:"keep"},scores:{1:{correct:9,to
 const storage={getItem:()=>saved,setItem:(k,v)=>{saved=v}};
 let calls=[],fail=false;
 const fetch=async p=>{p=p.split("?")[0];calls.push(p);if(fail&&p==="data/lessons-007-012.json")return {ok:false,status:503};try{const j=JSON.parse(read(p));return {ok:true,json:async()=>j}}catch{return {ok:false,status:404}}};
-const app=new Function("document","window","location","localStorage","fetch",read("assets/app.js").replace(/\ninit\(\);\s*$/,"\nreturn {init,refresh,loadBatch,sectionCount,clean,quizPass,setBatch:i=>skillBatch=i,setHandbookScope:i=>handbookScope=i,setMonth:i=>month=i,skillGroups,reviewWords,startReviewSession,reviewSessionStatus,setReview:(m,c,l,p)=>{reviewMonth=m;reviewCycle=c;reviewLimit=l;reviewPool=p},setReviewCalendar:m=>reviewCalendarMonth=m};"))(doc,win,loc,storage,fetch);
+const app=new Function("document","window","location","localStorage","fetch",read("assets/app.js").replace(/\ninit\(\);\s*$/,"\nreturn {init,refresh,loadBatch,sectionCount,clean,quizPass,setBatch:i=>skillBatch=i,setHandbookScope:i=>handbookScope=i,libraryQuery,libraryModeSet:m=>libraryMode=m,libraryParamsSet:p=>Object.assign(libraryParams,p),libraryParams,setMonth:i=>month=i,skillGroups,reviewWords,startReviewSession,reviewSessionStatus,setReview:(m,c,l,p)=>{reviewMonth=m;reviewCycle=c;reviewLimit=l;reviewPool=p},setReviewCalendar:m=>reviewCalendarMonth=m};"))(doc,win,loc,storage,fetch);
 await app.init();
 assert.ok(node("#main").innerHTML.includes("오늘의 학습"));
 assert.ok(!calls.some(p=>p.includes("lessons-")));
@@ -181,3 +181,15 @@ loc.hash='#skill-listening';await app.refresh();rv=inspectRoute(loc.hash);assert
 loc.hash='#skill-vocab';app.setReview(6,5,10,'all');await app.refresh();const scoped=app.reviewWords('all');assert.ok(scoped.length>=10&&scoped.every(w=>w.days.some(d=>d>=175&&d<=180)));assert.ok(app.reviewSessionStatus().includes('0/10'));
 assert.equal(JSON.parse(saved).notes[1],'keep');assert.equal(JSON.parse(saved).done[1],true);
 console.log('Phase 6.8: all skill scopes, independent handbook load, SRS, TOPIK counters, preserved progress passed.');
+
+/* Phase 6.9: nested recap-first layers; compact Library lookup. */
+app.setHandbookScope(0);
+for(const g of app.skillGroups){loc.hash='#skill-'+g.id;await app.refresh();const h=inspectRoute(loc.hash);assert.equal((h.match(/class="panel skill-part hb-section"[^>]* open>/g)||[]).length,hb.skills[g.id].length,g.id);assert.equal((h.match(/class="hb-recap"/g)||[]).length,hb.skills[g.id].length,g.id);assert.ok(h.includes('class="hb-layer hb-layer-deep"')&&h.includes('class="hb-layer hb-layer-practice"'));assert.ok(!/class="hb-layer hb-layer-(?:deep|practice)"[^>]*\bopen\b/.test(h));}
+loc.hash='#library';await app.refresh();let lib=inspectRoute(loc.hash);assert.ok(lib.includes('lib-hero')&&lib.includes('lib-reference')&&lib.includes('lib-pages-top'));assert.ok(!lib.includes('Kiến thức · Hangul & phát âm'));let result=node('#library-results').innerHTML;assert.equal((result.match(/class="lib-entry"/g)||[]).length,24);assert.equal((result.match(/class="lib-detail"/g)||[]).length,24);assert.ok(!/class="lib-detail"[^>]*\bopen\b/.test(result));assert.ok(result.includes('data-weak')&&result.includes('data-srs')&&result.includes('data-speak'));
+const blank={q:"",month:"",topic:"",pos:"",status:"",sort:"course",size:24};assert.equal(app.libraryQuery(idx.words,blank).length,2157);
+let found=app.libraryQuery(idx.words,{...blank,q:'cay'});assert.ok(found.some(w=>w.ko==='나무'));
+found=app.libraryQuery(idx.words,{...blank,q:'나무'});assert.equal(found[0].ko,'나무');
+found=app.libraryQuery(idx.words,{...blank,month:"6",topic:"6-5"});assert.ok(found.length>0&&found.every(w=>w.days.some(d=>d>=175&&d<=180)));
+assert.equal(app.libraryQuery(idx.words,{...blank,month:"1",topic:"6-5"}).length,0);
+app.libraryModeSet("cards");app.libraryParamsSet({q:"나무",size:12});await app.refresh();lib=inspectRoute(loc.hash);assert.ok(lib.includes('lib-results lib-cards'));assert.ok(node('#library-results').innerHTML.includes('나무'));assert.ok(JSON.parse(saved).notes[1]==='keep');
+console.log('Phase 6.9: 8 recap-first skills, collapsed layers, list/cards, search, scoped filters and Library details passed.');
